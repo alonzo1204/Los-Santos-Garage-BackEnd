@@ -1,0 +1,200 @@
+
+import {
+    Op,
+    UniqueConstraintError,
+} from 'sequelize';
+
+import type {
+    WhereOptions,
+    OrderItem,
+    InferAttributes,
+} from 'sequelize';
+
+import {
+    ProductBrand,
+} from '../../../database/models/product-brand.model';
+
+import type {
+    CreateProductBrandInput,
+    UpdateProductBrandInput,
+} from './product-brand.schema';
+
+import {
+    getPagination,
+    buildPaginationMeta,
+    generateProductSlug,
+    escapeLikePattern,
+} from '../shared/product-service.utils';
+
+import type {
+    CatalogListQuery,
+} from '../shared/product-service.utils';
+
+import {
+    ProductServiceError,
+} from '../shared/product-service.error';
+
+export class ProductBrandService {
+
+    // ========================================
+    // FIND ALL
+    // ========================================
+
+
+    async findAll(query: CatalogListQuery) {
+        const where: WhereOptions<
+            InferAttributes<ProductBrand>
+        > = {};
+
+        if (query.isActive !== undefined) {
+            where.isActive = query.isActive;
+        }
+
+        if (query.search) {
+            const search = `%${escapeLikePattern(
+                query.search
+            )}%`;
+
+            Object.assign(where, {
+                [Op.or]: [
+                    {
+                        name: {
+                            [Op.iLike]: search,
+                        },
+                    },
+                    {
+                        slug: {
+                            [Op.iLike]: search,
+                        },
+                    },
+                ],
+            });
+        }
+
+        const orders: Record<
+            CatalogListQuery['sortBy'],
+            OrderItem[]
+        > = {
+            name_asc: [['name', 'ASC']],
+            name_desc: [['name', 'DESC']],
+            newest: [['createdAt', 'DESC']],
+            oldest: [['createdAt', 'ASC']],
+        };
+
+        const { rows, count } =
+            await ProductBrand.findAndCountAll({
+                where,
+                ...getPagination(query),
+                order: [
+                    ...orders[query.sortBy],
+                    ['id', 'ASC'],
+                ],
+            });
+
+        return {
+            items: rows,
+            pagination: buildPaginationMeta(
+                count,
+                query
+            ),
+        };
+    }
+
+
+    // ========================================
+    // FIND BY ID
+    // ========================================
+
+    async findById(id: string): Promise<ProductBrand> {
+        const brand = await ProductBrand.findByPk(id);
+
+        if (!brand) {
+            throw new ProductServiceError(
+                404,
+                'PRODUCT_BRAND_NOT_FOUND',
+                'Product brand not found'
+            );
+        }
+
+        return brand;
+    }
+
+    // ========================================
+    // CREATE
+    // ========================================
+
+    async create(
+        input: CreateProductBrandInput
+    ): Promise<ProductBrand> {
+        const slug = generateProductSlug(input.name);
+
+        try {
+            return await ProductBrand.create({
+                name: input.name,
+                slug,
+
+                countryCode: input.countryCode ?? null,
+                logoUrl: input.logoUrl ?? null,
+                websiteUrl: input.websiteUrl ?? null,
+                description: input.description ?? null,
+
+                isActive: input.isActive ?? true,
+            });
+        } catch (error) {
+            this.handleUniqueError(error);
+        }
+    }
+
+    // ========================================
+    // UPDATE
+    // ========================================
+
+    async update(
+        id: string,
+        input: UpdateProductBrandInput
+    ): Promise<ProductBrand> {
+        const brand = await this.findById(id);
+
+        try {
+            return await brand.update(input);
+        } catch (error) {
+            this.handleUniqueError(error);
+        }
+    }
+
+    // ========================================
+    // CHANGE STATUS
+    // ========================================
+
+    async changeStatus(
+        id: string,
+        isActive: boolean
+    ): Promise<ProductBrand> {
+        const brand = await this.findById(id);
+
+        return brand.update({
+            isActive,
+        });
+    }
+
+    // ========================================
+    // ERROR HANDLER
+    // ========================================
+
+    private handleUniqueError(
+        error: unknown
+    ): never {
+        if (error instanceof UniqueConstraintError) {
+            throw new ProductServiceError(
+                409,
+                'PRODUCT_BRAND_ALREADY_EXISTS',
+                'A product brand with this unique value already exists'
+            );
+        }
+
+        throw error;
+    }
+}
+
+export const productBrandService =
+    new ProductBrandService();

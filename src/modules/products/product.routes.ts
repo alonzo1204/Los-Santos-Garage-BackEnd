@@ -1,0 +1,116 @@
+
+import { Router } from 'express';
+
+// ========================================
+// PRODUCT BRANDS
+// ========================================
+
+import {
+    createProductBrandRouter,
+} from './brands/product-brand.routes';
+
+import type {
+    ProductBrandRouteGuards,
+} from './brands/product-brand.routes';
+
+// ========================================
+// PRODUCT CATEGORIES
+// ========================================
+
+import {
+    createCategoryRouter,
+} from './categories/category.routes';
+
+import type {
+    CategoryRouteGuards,
+} from './categories/category.routes';
+
+// ========================================
+// PRODUCT CATALOG
+// ========================================
+
+import {
+    createProductCatalogRouter,
+} from './catalog/product.routes';
+
+import type {
+    ProductCatalogRouteGuards,
+} from './catalog/product.routes';
+
+// ========================================
+// PRODUCT IDENTIFIERS
+// ========================================
+
+import {
+    createProductIdentifierRouter,
+} from './identifiers/product-identifier.routes';
+
+import type {
+    ProductIdentifierRouteGuards,
+} from './identifiers/product-identifier.routes';
+
+// ========================================
+// ADMIN ROUTE GUARDS
+// ========================================
+
+export interface ProductAdminRouteGuards {
+
+    brands: ProductBrandRouteGuards;
+
+    categories: CategoryRouteGuards;
+
+    catalog: ProductCatalogRouteGuards;
+
+    identifiers: ProductIdentifierRouteGuards;
+}
+
+// ========================================
+// ROUTER FACTORY
+// ========================================
+
+export const createProductAdminRouter = (
+    guards: ProductAdminRouteGuards
+): Router => {
+
+    const router = Router();
+
+    // ========================================
+    // BRANDS
+    // ========================================
+
+    router.use(
+        '/brands',
+        createProductBrandRouter(guards.brands)
+    );
+
+    // ========================================
+    // CATEGORIES
+    // ========================================
+
+    router.use(
+        '/categories',
+        createCategoryRouter(guards.categories)
+    );
+
+    // ========================================
+    // PRODUCT IDENTIFIERS
+    // ========================================
+
+    router.use(
+        '/:productId/identifiers',
+        createProductIdentifierRouter(
+            guards.identifiers
+        )
+    );
+
+    // ========================================
+    // PRODUCT CATALOG
+    // ========================================
+
+    router.use(
+        '/',
+        createProductCatalogRouter(guards.catalog)
+    );
+
+    return router;
+};

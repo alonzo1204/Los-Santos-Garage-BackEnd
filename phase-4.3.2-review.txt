@@ -1,0 +1,1508 @@
+﻿========================================
+FILE: src/modules/products/shared/product.constants.ts
+========================================
+
+export const PRODUCT_TYPES = [
+  'PART',
+  'CONSUMABLE',
+  'ACCESSORY',
+  'TOOL',
+] as const;
+
+export const COMPATIBILITY_TYPES = [
+  'UNIVERSAL',
+  'SPECIFIC',
+  'UNVERIFIED',
+] as const;
+
+export const PRODUCT_CONDITIONS = [
+  'NEW',
+  'USED',
+  'REFURBISHED',
+] as const;
+
+export const UNITS_OF_MEASURE = [
+  'UNIT',
+  'PAIR',
+  'SET',
+  'KIT',
+  'LITER',
+  'METER',
+  'KILOGRAM',
+] as const;
+
+export const IDENTIFIER_TYPES = [
+  'OEM',
+  'MPN',
+  'EAN',
+  'UPC',
+  'BARCODE',
+  'ALTERNATIVE',
+] as const;
+
+export const PRODUCT_CURRENCIES = [
+  'PEN',
+  'USD',
+] as const;
+
+export const LISTING_STATUSES = [
+  'DRAFT',
+  'PUBLISHED',
+  'ARCHIVED',
+] as const;
+
+export const PRODUCT_AVAILABILITIES = [
+  'IN_STOCK',
+  'LOW_STOCK',
+  'OUT_OF_STOCK',
+  'ON_REQUEST',
+  'PREORDER',
+] as const;
+
+export const FITMENT_TYPES = [
+  'DIRECT',
+  'REQUIRES_MODIFICATION',
+] as const;
+
+export const VERIFICATION_STATUSES = [
+  'PENDING',
+  'VERIFIED',
+  'REJECTED',
+] as const;
+
+// ========================================
+// TYPES
+// ========================================
+
+export type ProductType =
+  typeof PRODUCT_TYPES[number];
+
+export type CompatibilityType =
+  typeof COMPATIBILITY_TYPES[number];
+
+export type ProductCondition =
+  typeof PRODUCT_CONDITIONS[number];
+
+export type UnitOfMeasure =
+  typeof UNITS_OF_MEASURE[number];
+
+export type IdentifierType =
+  typeof IDENTIFIER_TYPES[number];
+
+export type ProductCurrency =
+  typeof PRODUCT_CURRENCIES[number];
+
+export type ListingStatus =
+  typeof LISTING_STATUSES[number];
+
+export type ProductAvailability =
+  typeof PRODUCT_AVAILABILITIES[number];
+
+export type FitmentType =
+  typeof FITMENT_TYPES[number];
+
+export type VerificationStatus =
+  typeof VERIFICATION_STATUSES[number];
+
+
+========================================
+FILE: src/modules/products/shared/product.utils.ts
+========================================
+
+export const normalizeSku = (
+  value: string
+): string => {
+  return value
+    .trim()
+    .toUpperCase();
+};
+
+export const normalizeIdentifier = (
+  value: string
+): string => {
+  return value
+    .trim()
+    .toUpperCase()
+    .replace(/[\s-]+/g, '');
+};
+
+
+========================================
+FILE: src/modules/products/shared/product-common.schema.ts
+========================================
+
+import { z } from 'zod';
+
+export const uuidSchema = z.string().uuid();
+
+export const activeSchema = z.boolean();
+
+export const sortOrderSchema = z
+    .number()
+    .int()
+    .min(0)
+    .max(2147483647);
+
+export const nullableTextSchema = (
+    maxLength: number
+) =>
+    z.string()
+        .trim()
+        .max(maxLength)
+        .nullable();
+
+export const httpUrlSchema = z
+    .string()
+    .url()
+    .max(2048)
+    .refine(
+        (value) => /^https?:\/\//i.test(value),
+        'Only HTTP and HTTPS URLs are allowed'
+    );
+
+export const moneySchema = z
+    .string()
+    .trim()
+    .regex(
+        /^\d{1,10}(\.\d{1,2})?$/,
+        'Invalid monetary amount'
+    )
+    .refine(
+        (value) => Number(value) > 0,
+        'Amount must be greater than zero'
+    );
+
+export const dimensionSchema = z
+    .string()
+    .trim()
+    .regex(
+        /^\d{1,9}(\.\d{1,3})?$/,
+        'Invalid decimal value'
+    )
+    .refine(
+        (value) => Number(value) > 0,
+        'Value must be greater than zero'
+    );
+
+export const yearSchema = z
+    .number()
+    .int()
+    .min(1885)
+    .max(2100);
+
+export const nonEmptyUpdate = (
+    data: object
+): boolean => Object.keys(data).length > 0;
+
+
+========================================
+FILE: src/modules/products/shared/product-query.schema.ts
+========================================
+
+import { z } from 'zod';
+
+import {
+    PRODUCT_TYPES,
+    PRODUCT_CURRENCIES,
+    PRODUCT_AVAILABILITIES,
+    LISTING_STATUSES,
+} from './product.constants';
+
+import {
+    uuidSchema,
+    moneySchema,
+} from './product-common.schema';
+
+const queryBooleanSchema = z
+    .enum(['true', 'false'])
+    .transform((value) => value === 'true');
+
+const commonQueryFields = z.object({
+    page: z.coerce
+        .number()
+        .int()
+        .min(1)
+        .max(10000)
+        .default(1),
+
+    limit: z.coerce
+        .number()
+        .int()
+        .min(1)
+        .max(100)
+        .default(20),
+
+    search: z
+        .string()
+        .trim()
+        .min(1)
+        .max(150)
+        .optional(),
+
+    brandId: uuidSchema.optional(),
+
+    categoryId: uuidSchema.optional(),
+
+    productType: z.enum(PRODUCT_TYPES).optional(),
+
+    sortBy: z.enum([
+        'newest',
+        'oldest',
+        'name_asc',
+        'name_desc',
+        'price_asc',
+        'price_desc',
+    ]).default('newest'),
+});
+
+const commercialQueryFields = commonQueryFields.extend({
+    currency: z.enum(PRODUCT_CURRENCIES).optional(),
+
+    minPrice: moneySchema.optional(),
+
+    maxPrice: moneySchema.optional(),
+
+    availability: z
+        .enum(PRODUCT_AVAILABILITIES)
+        .optional(),
+
+    variantId: uuidSchema.optional(),
+
+    year: z.coerce
+        .number()
+        .int()
+        .min(1885)
+        .max(2100)
+        .optional(),
+
+    featured: queryBooleanSchema.optional(),
+});
+
+type CommercialQuery =
+    z.infer<typeof commercialQueryFields>;
+
+const validateCommercialQuery = (
+    data: CommercialQuery,
+    ctx: z.RefinementCtx
+): void => {
+
+    if (
+        data.minPrice !== undefined &&
+        data.maxPrice !== undefined &&
+        Number(data.minPrice) > Number(data.maxPrice)
+    ) {
+        ctx.addIssue({
+            code: 'custom',
+            path: ['maxPrice'],
+            message: 'Maximum price must be greater than or equal to minimum price',
+        });
+    }
+
+    const usesPrice =
+        data.minPrice !== undefined ||
+        data.maxPrice !== undefined ||
+        data.sortBy === 'price_asc' ||
+        data.sortBy === 'price_desc';
+
+    if (usesPrice && !data.currency) {
+        ctx.addIssue({
+            code: 'custom',
+            path: ['currency'],
+            message: 'Currency is required for price filters and sorting',
+        });
+    }
+
+    if (
+        data.year !== undefined &&
+        data.variantId === undefined
+    ) {
+        ctx.addIssue({
+            code: 'custom',
+            path: ['variantId'],
+            message: 'Variant is required when filtering by year',
+        });
+    }
+};
+
+export const publicProductQuerySchema =
+    commercialQueryFields
+        .strict()
+        .superRefine(validateCommercialQuery);
+
+export const adminProductQuerySchema =
+    commercialQueryFields
+        .extend({
+            isActive: queryBooleanSchema.optional(),
+
+            listingStatus: z
+                .enum(LISTING_STATUSES)
+                .optional(),
+        })
+        .strict()
+        .superRefine(validateCommercialQuery);
+
+export type PublicProductQuery =
+    z.infer<typeof publicProductQuerySchema>;
+
+export type AdminProductQuery =
+    z.infer<typeof adminProductQuerySchema>;
+
+
+========================================
+FILE: src/modules/products/shared/product-service.error.ts
+========================================
+
+import { AppError } from '../../../shared/errors/app-error';
+
+export class ProductServiceError extends AppError {
+    constructor(
+        statusCode: number,
+        code: string,
+        message: string
+    ) {
+        super(statusCode, message, code);
+
+        this.name = 'ProductServiceError';
+
+        Object.setPrototypeOf(
+            this,
+            new.target.prototype
+        );
+    }
+}
+
+
+========================================
+FILE: src/modules/products/shared/product-service.utils.ts
+========================================
+
+import { z } from 'zod';
+
+import { ProductServiceError } from './product-service.error';
+
+// ========================================
+// PAGINATION
+// ========================================
+
+export interface PaginationQuery {
+    page: number;
+    limit: number;
+}
+
+export interface PaginationMeta {
+    page: number;
+    limit: number;
+    total: number;
+    totalPages: number;
+    hasNextPage: boolean;
+    hasPreviousPage: boolean;
+}
+
+export const getPagination = (
+    query: PaginationQuery
+) => ({
+    limit: query.limit,
+    offset: (query.page - 1) * query.limit,
+});
+
+export const buildPaginationMeta = (
+    total: number,
+    query: PaginationQuery
+): PaginationMeta => {
+    const totalPages = Math.ceil(total / query.limit);
+
+    return {
+        page: query.page,
+        limit: query.limit,
+        total,
+        totalPages,
+        hasNextPage: query.page < totalPages,
+        hasPreviousPage: query.page > 1,
+    };
+};
+
+// ========================================
+// SLUG
+// ========================================
+
+export const generateProductSlug = (
+    value: string
+): string => {
+    const slug = value
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .trim()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+
+    if (!slug) {
+        throw new ProductServiceError(
+            400,
+            'INVALID_SLUG',
+            'Unable to generate a valid slug'
+        );
+    }
+
+    return slug;
+};
+
+// ========================================
+// SEARCH
+// ========================================
+
+export const escapeLikePattern = (
+    value: string
+): string =>
+    value.replace(/[\\%_]/g, '\\$&');
+
+// ========================================
+// COMMON QUERY SCHEMA
+// ========================================
+
+export const catalogListQuerySchema = z.object({
+    page: z.coerce
+        .number()
+        .int()
+        .min(1)
+        .max(10000)
+        .default(1),
+
+    limit: z.coerce
+        .number()
+        .int()
+        .min(1)
+        .max(100)
+        .default(20),
+
+    search: z
+        .string()
+        .trim()
+        .min(1)
+        .max(150)
+        .optional(),
+
+    isActive: z
+        .enum(['true', 'false'])
+        .transform((value) => value === 'true')
+        .optional(),
+
+    sortBy: z.enum([
+        'name_asc',
+        'name_desc',
+        'newest',
+        'oldest',
+    ]).default('name_asc'),
+}).strict();
+
+export type CatalogListQuery =
+    z.infer<typeof catalogListQuerySchema>;
+
+export const idParamsSchema = z.object({
+    id: z.string().uuid(),
+}).strict();
+
+export const changeActiveStatusSchema = z.object({
+    isActive: z.boolean(),
+}).strict();
+
+
+========================================
+FILE: src/modules/products/brands/product-brand.schema.ts
+========================================
+
+import { z } from 'zod';
+
+import {
+    httpUrlSchema,
+    nullableTextSchema,
+    nonEmptyUpdate,
+} from '../shared/product-common.schema';
+
+const productBrandFields = z.object({
+    name: z.string().trim().min(1).max(150),
+
+    countryCode: z
+        .string()
+        .trim()
+        .toUpperCase()
+        .regex(/^[A-Z]{2}$/)
+        .nullable()
+        .optional(),
+
+    logoUrl: httpUrlSchema.nullable().optional(),
+
+    websiteUrl: httpUrlSchema.nullable().optional(),
+
+    description: nullableTextSchema(5000).optional(),
+
+    isActive: z.boolean().optional(),
+}).strict();
+
+export const createProductBrandSchema =
+    productBrandFields;
+
+export const updateProductBrandSchema =
+    productBrandFields
+        .partial()
+        .refine(nonEmptyUpdate, 'No fields to update');
+
+export type CreateProductBrandInput =
+    z.infer<typeof createProductBrandSchema>;
+
+export type UpdateProductBrandInput =
+    z.infer<typeof updateProductBrandSchema>;
+
+
+========================================
+FILE: src/modules/products/brands/product-brand.service.ts
+========================================
+
+import {
+    Op,
+    UniqueConstraintError,
+} from 'sequelize';
+
+import type {
+    WhereOptions,
+    OrderItem,
+    InferAttributes,
+} from 'sequelize';
+
+import {
+    ProductBrand,
+} from '../../../database/models/product-brand.model';
+
+import type {
+    CreateProductBrandInput,
+    UpdateProductBrandInput,
+} from './product-brand.schema';
+
+import {
+    getPagination,
+    buildPaginationMeta,
+    generateProductSlug,
+    escapeLikePattern,
+} from '../shared/product-service.utils';
+
+import type {
+    CatalogListQuery,
+} from '../shared/product-service.utils';
+
+import {
+    ProductServiceError,
+} from '../shared/product-service.error';
+
+export class ProductBrandService {
+
+    // ========================================
+    // FIND ALL
+    // ========================================
+
+
+    async findAll(query: CatalogListQuery) {
+        const where: WhereOptions<
+            InferAttributes<ProductBrand>
+        > = {};
+
+        if (query.isActive !== undefined) {
+            where.isActive = query.isActive;
+        }
+
+        if (query.search) {
+            const search = `%${escapeLikePattern(
+                query.search
+            )}%`;
+
+            Object.assign(where, {
+                [Op.or]: [
+                    {
+                        name: {
+                            [Op.iLike]: search,
+                        },
+                    },
+                    {
+                        slug: {
+                            [Op.iLike]: search,
+                        },
+                    },
+                ],
+            });
+        }
+
+        const orders: Record<
+            CatalogListQuery['sortBy'],
+            OrderItem[]
+        > = {
+            name_asc: [['name', 'ASC']],
+            name_desc: [['name', 'DESC']],
+            newest: [['createdAt', 'DESC']],
+            oldest: [['createdAt', 'ASC']],
+        };
+
+        const { rows, count } =
+            await ProductBrand.findAndCountAll({
+                where,
+                ...getPagination(query),
+                order: [
+                    ...orders[query.sortBy],
+                    ['id', 'ASC'],
+                ],
+            });
+
+        return {
+            items: rows,
+            pagination: buildPaginationMeta(
+                count,
+                query
+            ),
+        };
+    }
+
+
+    // ========================================
+    // FIND BY ID
+    // ========================================
+
+    async findById(id: string): Promise<ProductBrand> {
+        const brand = await ProductBrand.findByPk(id);
+
+        if (!brand) {
+            throw new ProductServiceError(
+                404,
+                'PRODUCT_BRAND_NOT_FOUND',
+                'Product brand not found'
+            );
+        }
+
+        return brand;
+    }
+
+    // ========================================
+    // CREATE
+    // ========================================
+
+    async create(
+        input: CreateProductBrandInput
+    ): Promise<ProductBrand> {
+        const slug = generateProductSlug(input.name);
+
+        try {
+            return await ProductBrand.create({
+                name: input.name,
+                slug,
+
+                countryCode: input.countryCode ?? null,
+                logoUrl: input.logoUrl ?? null,
+                websiteUrl: input.websiteUrl ?? null,
+                description: input.description ?? null,
+
+                isActive: input.isActive ?? true,
+            });
+        } catch (error) {
+            this.handleUniqueError(error);
+        }
+    }
+
+    // ========================================
+    // UPDATE
+    // ========================================
+
+    async update(
+        id: string,
+        input: UpdateProductBrandInput
+    ): Promise<ProductBrand> {
+        const brand = await this.findById(id);
+
+        try {
+            return await brand.update(input);
+        } catch (error) {
+            this.handleUniqueError(error);
+        }
+    }
+
+    // ========================================
+    // CHANGE STATUS
+    // ========================================
+
+    async changeStatus(
+        id: string,
+        isActive: boolean
+    ): Promise<ProductBrand> {
+        const brand = await this.findById(id);
+
+        return brand.update({
+            isActive,
+        });
+    }
+
+    // ========================================
+    // ERROR HANDLER
+    // ========================================
+
+    private handleUniqueError(
+        error: unknown
+    ): never {
+        if (error instanceof UniqueConstraintError) {
+            throw new ProductServiceError(
+                409,
+                'PRODUCT_BRAND_ALREADY_EXISTS',
+                'A product brand with this unique value already exists'
+            );
+        }
+
+        throw error;
+    }
+}
+
+export const productBrandService =
+    new ProductBrandService();
+
+
+========================================
+FILE: src/modules/products/brands/product-brand.controller.ts
+========================================
+
+import type {
+    Request,
+    Response,
+    NextFunction,
+} from 'express';
+
+import {
+    productBrandService,
+} from './product-brand.service';
+
+import {
+    createProductBrandSchema,
+    updateProductBrandSchema,
+} from './product-brand.schema';
+
+import {
+    catalogListQuerySchema,
+    idParamsSchema,
+    changeActiveStatusSchema,
+} from '../shared/product-service.utils';
+
+export class ProductBrandController {
+
+    // ========================================
+    // FIND ALL
+    // ========================================
+
+    findAll = async (
+        req: Request,
+        res: Response,
+        next: NextFunction
+    ): Promise<void> => {
+        try {
+            const query =
+                catalogListQuerySchema.parse(req.query);
+
+            const result =
+                await productBrandService.findAll(query);
+
+            res.status(200).json({
+                success: true,
+                data: result.items,
+                pagination: result.pagination,
+            });
+        } catch (error) {
+            next(error);
+        }
+    };
+
+    // ========================================
+    // FIND BY ID
+    // ========================================
+
+    findById = async (
+        req: Request,
+        res: Response,
+        next: NextFunction
+    ): Promise<void> => {
+        try {
+            const { id } =
+                idParamsSchema.parse(req.params);
+
+            const brand =
+                await productBrandService.findById(id);
+
+            res.status(200).json({
+                success: true,
+                data: brand,
+            });
+        } catch (error) {
+            next(error);
+        }
+    };
+
+    // ========================================
+    // CREATE
+    // ========================================
+
+    create = async (
+        req: Request,
+        res: Response,
+        next: NextFunction
+    ): Promise<void> => {
+        try {
+            const input =
+                createProductBrandSchema.parse(req.body);
+
+            const brand =
+                await productBrandService.create(input);
+
+            res.status(201).json({
+                success: true,
+                message: 'Product brand created successfully',
+                data: brand,
+            });
+        } catch (error) {
+            next(error);
+        }
+    };
+
+    // ========================================
+    // UPDATE
+    // ========================================
+
+    update = async (
+        req: Request,
+        res: Response,
+        next: NextFunction
+    ): Promise<void> => {
+        try {
+            const { id } =
+                idParamsSchema.parse(req.params);
+
+            const input =
+                updateProductBrandSchema.parse(req.body);
+
+            const brand =
+                await productBrandService.update(id, input);
+
+            res.status(200).json({
+                success: true,
+                message: 'Product brand updated successfully',
+                data: brand,
+            });
+        } catch (error) {
+            next(error);
+        }
+    };
+
+    // ========================================
+    // CHANGE STATUS
+    // ========================================
+
+    changeStatus = async (
+        req: Request,
+        res: Response,
+        next: NextFunction
+    ): Promise<void> => {
+        try {
+            const { id } =
+                idParamsSchema.parse(req.params);
+
+            const { isActive } =
+                changeActiveStatusSchema.parse(req.body);
+
+            const brand =
+                await productBrandService.changeStatus(
+                    id,
+                    isActive
+                );
+
+            res.status(200).json({
+                success: true,
+                message: 'Product brand status updated',
+                data: brand,
+            });
+        } catch (error) {
+            next(error);
+        }
+    };
+}
+
+export const productBrandController =
+    new ProductBrandController();
+
+
+========================================
+FILE: src/modules/products/brands/product-brand.routes.ts
+========================================
+
+import { Router } from 'express';
+
+import type {
+    RequestHandler,
+} from 'express';
+
+import {
+    productBrandController,
+} from './product-brand.controller';
+
+export interface ProductBrandRouteGuards {
+    authenticate: RequestHandler;
+    read: RequestHandler;
+    create: RequestHandler;
+    update: RequestHandler;
+}
+
+export const createProductBrandRouter = (
+    guards: ProductBrandRouteGuards
+): Router => {
+    const router = Router();
+
+    router.use(guards.authenticate);
+
+    router.get(
+        '/',
+        guards.read,
+        productBrandController.findAll
+    );
+
+    router.get(
+        '/:id',
+        guards.read,
+        productBrandController.findById
+    );
+
+    router.post(
+        '/',
+        guards.create,
+        productBrandController.create
+    );
+
+    router.patch(
+        '/:id',
+        guards.update,
+        productBrandController.update
+    );
+
+    router.patch(
+        '/:id/status',
+        guards.update,
+        productBrandController.changeStatus
+    );
+
+    return router;
+};
+
+
+========================================
+FILE: src/modules/products/catalog/product.schema.ts
+========================================
+
+import { z } from 'zod';
+
+import {
+    PRODUCT_TYPES,
+    COMPATIBILITY_TYPES,
+    PRODUCT_CONDITIONS,
+    UNITS_OF_MEASURE,
+} from '../shared/product.constants';
+
+import {
+    uuidSchema,
+    nullableTextSchema,
+    dimensionSchema,
+    nonEmptyUpdate,
+} from '../shared/product-common.schema';
+
+import {
+    normalizeSku,
+} from '../shared/product.utils';
+
+const productFields = z.object({
+    brandId: uuidSchema.nullable().optional(),
+
+    categoryId: uuidSchema,
+
+    sku: z
+        .string()
+        .trim()
+        .min(1)
+        .max(100)
+        .transform(normalizeSku),
+
+    name: z.string().trim().min(1).max(200),
+
+    productType: z.enum(PRODUCT_TYPES).optional(),
+
+    compatibilityType: z
+        .enum(COMPATIBILITY_TYPES)
+        .optional(),
+
+    condition: z
+        .enum(PRODUCT_CONDITIONS)
+        .optional(),
+
+    unitOfMeasure: z
+        .enum(UNITS_OF_MEASURE)
+        .optional(),
+
+    description: nullableTextSchema(20000).optional(),
+
+    internalNotes: nullableTextSchema(10000).optional(),
+
+    weightGrams: dimensionSchema.nullable().optional(),
+    lengthMm: dimensionSchema.nullable().optional(),
+    widthMm: dimensionSchema.nullable().optional(),
+    heightMm: dimensionSchema.nullable().optional(),
+
+    isActive: z.boolean().optional(),
+}).strict();
+
+export const createProductSchema =
+    productFields;
+
+export const updateProductSchema =
+    productFields
+        .partial()
+        .refine(nonEmptyUpdate, 'No fields to update');
+
+export type CreateProductInput =
+    z.infer<typeof createProductSchema>;
+
+export type UpdateProductInput =
+    z.infer<typeof updateProductSchema>;
+
+
+========================================
+FILE: src/modules/products/catalog/product.types.ts
+========================================
+
+import type {
+    ProductType,
+    CompatibilityType,
+    ProductCondition,
+    UnitOfMeasure,
+} from '../shared/product.constants';
+
+// ========================================
+// CREATE PRODUCT
+// ========================================
+
+export interface CreateProductInput {
+    brandId?: string | null;
+    categoryId: string;
+
+    sku: string;
+    name: string;
+    slug?: string;
+
+    productType?: ProductType;
+    compatibilityType?: CompatibilityType;
+    condition?: ProductCondition;
+    unitOfMeasure?: UnitOfMeasure;
+
+    description?: string | null;
+    internalNotes?: string | null;
+
+    weightGrams?: string | null;
+    lengthMm?: string | null;
+    widthMm?: string | null;
+    heightMm?: string | null;
+
+    isActive?: boolean;
+}
+
+// ========================================
+// UPDATE PRODUCT
+// ========================================
+
+export type UpdateProductInput =
+    Partial<CreateProductInput>;
+
+// ========================================
+// PRODUCT SORTING
+// ========================================
+
+export type ProductSortBy =
+    | 'name'
+    | 'sku'
+    | 'createdAt'
+    | 'updatedAt';
+
+export type ProductSortOrder =
+    | 'ASC'
+    | 'DESC';
+
+// ========================================
+// PRODUCT FILTERS
+// ========================================
+
+export interface ProductListQuery {
+    page?: number;
+    limit?: number;
+
+    search?: string;
+
+    brandId?: string;
+    categoryId?: string;
+
+    productType?: ProductType;
+    compatibilityType?: CompatibilityType;
+    condition?: ProductCondition;
+    unitOfMeasure?: UnitOfMeasure;
+
+    isActive?: boolean;
+
+    sortBy?: ProductSortBy;
+    sortOrder?: ProductSortOrder;
+}
+
+// ========================================
+// PAGINATION
+// ========================================
+
+export interface ProductPagination {
+    page: number;
+    limit: number;
+    total: number;
+    totalPages: number;
+    hasNextPage: boolean;
+    hasPreviousPage: boolean;
+}
+
+
+========================================
+FILE: src/modules/products/catalog/product.validation.ts
+========================================
+
+========================================
+FILE: src/modules/products/catalog/product.service.ts
+========================================
+
+========================================
+FILE: src/modules/products/catalog/product.controller.ts
+========================================
+
+========================================
+FILE: src/modules/products/catalog/product.routes.ts
+========================================
+
+========================================
+FILE: src/modules/products/identifiers/product-identifier.schema.ts
+========================================
+
+import { z } from 'zod';
+
+import {
+    IDENTIFIER_TYPES,
+} from '../shared/product.constants';
+
+import {
+    normalizeIdentifier,
+} from '../shared/product.utils';
+
+import {
+    nullableTextSchema,
+    nonEmptyUpdate,
+} from '../shared/product-common.schema';
+
+const identifierFields = z.object({
+    identifierType: z.enum(IDENTIFIER_TYPES),
+
+    value: z
+        .string()
+        .trim()
+        .min(1)
+        .max(150)
+        .refine(
+            (value) => normalizeIdentifier(value).length > 0,
+            'Invalid identifier'
+        ),
+
+    manufacturer: nullableTextSchema(150).optional(),
+
+    isPrimary: z.boolean().optional(),
+}).strict();
+
+export const createProductIdentifierSchema =
+    identifierFields;
+
+export const updateProductIdentifierSchema =
+    identifierFields
+        .partial()
+        .refine(nonEmptyUpdate, 'No fields to update');
+
+export type CreateProductIdentifierInput =
+    z.infer<typeof createProductIdentifierSchema>;
+
+export type UpdateProductIdentifierInput =
+    z.infer<typeof updateProductIdentifierSchema>;
+
+
+========================================
+FILE: src/modules/products/identifiers/product-identifier.types.ts
+========================================
+
+import { IDENTIFIER_TYPES }
+    from '../shared/product.constants';
+
+// ========================================
+// IDENTIFIER TYPE
+// ========================================
+
+export type ProductIdentifierType =
+    (typeof IDENTIFIER_TYPES)[number];
+
+// ========================================
+// CREATE IDENTIFIER
+// ========================================
+
+export interface CreateProductIdentifierInput {
+    identifierType: ProductIdentifierType;
+
+    value: string;
+
+    manufacturer?: string | null;
+
+    isPrimary?: boolean;
+}
+
+// ========================================
+// UPDATE IDENTIFIER
+// ========================================
+
+export type UpdateProductIdentifierInput =
+    Partial<CreateProductIdentifierInput>;
+
+// ========================================
+// IDENTIFIER FILTERS
+// ========================================
+
+export interface ProductIdentifierListQuery {
+    identifierType?: ProductIdentifierType;
+
+    search?: string;
+
+    isPrimary?: boolean;
+}
+
+
+========================================
+FILE: src/modules/products/identifiers/product-identifier.validation.ts
+========================================
+
+========================================
+FILE: src/modules/products/identifiers/product-identifier.service.ts
+========================================
+
+========================================
+FILE: src/modules/products/identifiers/product-identifier.controller.ts
+========================================
+
+========================================
+FILE: src/modules/products/identifiers/product-identifier.routes.ts
+========================================
+
+========================================
+FILE: src/modules/products/product.routes.ts
+========================================
+
+import { Router } from 'express';
+
+import {
+    createProductBrandRouter,
+} from './brands/product-brand.routes';
+
+import type {
+    ProductBrandRouteGuards,
+} from './brands/product-brand.routes';
+
+import {
+    createCategoryRouter,
+} from './categories/category.routes';
+
+import type {
+    CategoryRouteGuards,
+} from './categories/category.routes';
+
+export interface ProductAdminRouteGuards {
+    brands: ProductBrandRouteGuards;
+    categories: CategoryRouteGuards;
+}
+
+export const createProductAdminRouter = (
+    guards: ProductAdminRouteGuards
+): Router => {
+    const router = Router();
+
+    router.use(
+        '/brands',
+        createProductBrandRouter(guards.brands)
+    );
+
+    router.use(
+        '/categories',
+        createCategoryRouter(guards.categories)
+    );
+
+    return router;
+};
+
+
+========================================
+FILE: src/modules/products/product.admin.routes.ts
+========================================
+
+import { authenticate } from '../../middlewares/auth.middleware';
+
+import {
+    requirePermissions,
+} from '../../middlewares/permission.middleware';
+
+import {
+    PERMISSIONS,
+} from '../../shared/constants/permissions';
+
+import {
+    createProductAdminRouter,
+} from './product.routes';
+
+// ========================================
+// PRODUCT ADMIN ROUTER
+// ========================================
+
+const router = createProductAdminRouter({
+
+    // ========================================
+    // PRODUCT BRANDS
+    // ========================================
+
+    brands: {
+        authenticate,
+
+        read: requirePermissions(
+            PERMISSIONS.PRODUCTS_READ
+        ),
+
+        create: requirePermissions(
+            PERMISSIONS.PRODUCTS_CREATE
+        ),
+
+        update: requirePermissions(
+            PERMISSIONS.PRODUCTS_UPDATE
+        ),
+    },
+
+    // ========================================
+    // PRODUCT CATEGORIES
+    // ========================================
+
+    categories: {
+        authenticate,
+
+        read: requirePermissions(
+            PERMISSIONS.PRODUCTS_READ
+        ),
+
+        create: requirePermissions(
+            PERMISSIONS.PRODUCTS_CREATE
+        ),
+
+        update: requirePermissions(
+            PERMISSIONS.PRODUCTS_UPDATE
+        ),
+    },
+});
+
+export default router;
+
+
+========================================
+FILE: src/database/models/product-identifier.model.ts
+========================================
+
+import {
+    Model,
+    DataTypes,
+    Sequelize,
+    InferAttributes,
+    InferCreationAttributes,
+    CreationOptional,
+    NonAttribute,
+} from 'sequelize';
+
+import type {
+    IdentifierType,
+} from '../../modules/products/shared/product.constants';
+
+import type { Product } from './product.model';
+
+import {
+    uuidPrimaryKey,
+    uuidForeignKey,
+    timestampFields,
+    productModelOptions,
+} from './product-model.helpers';
+
+export class ProductIdentifier extends Model<
+    InferAttributes<ProductIdentifier>,
+    InferCreationAttributes<ProductIdentifier>
+> {
+    declare id: CreationOptional<string>;
+
+    declare productId: string;
+    declare identifierType: IdentifierType;
+
+    declare value: string;
+    declare normalizedValue: string;
+
+    declare manufacturer: string | null;
+    declare isPrimary: CreationOptional<boolean>;
+
+    declare createdAt: CreationOptional<Date>;
+    declare updatedAt: CreationOptional<Date>;
+
+    declare product?: NonAttribute<Product>;
+}
+
+export const initProductIdentifier = (
+    sequelize: Sequelize
+): void => {
+    ProductIdentifier.init(
+        {
+            id: uuidPrimaryKey(),
+
+            productId: uuidForeignKey('products'),
+
+            identifierType: {
+                type: DataTypes.STRING(30),
+                allowNull: false,
+            },
+
+            value: {
+                type: DataTypes.STRING(150),
+                allowNull: false,
+            },
+
+            normalizedValue: {
+                type: DataTypes.STRING(150),
+                allowNull: false,
+            },
+
+            manufacturer: DataTypes.STRING(150),
+
+            isPrimary: {
+                type: DataTypes.BOOLEAN,
+                allowNull: false,
+                defaultValue: false,
+            },
+
+            ...timestampFields(),
+        },
+        {
+            sequelize,
+            modelName: 'ProductIdentifier',
+            tableName: 'product_identifiers',
+            ...productModelOptions,
+        }
+    );
+};
+
+

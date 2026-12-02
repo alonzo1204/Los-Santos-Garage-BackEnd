@@ -1,0 +1,96 @@
+import dotenv from 'dotenv';
+import { z } from 'zod';
+
+dotenv.config();
+
+const envSchema = z.object({
+  NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
+
+  PORT: z.coerce.number().int().min(1).max(65535).default(3000),
+
+  APP_NAME: z.string().default('LOS SANTOS GARAGE'),
+
+  API_PREFIX: z.string().default('/api/v1'),
+
+  LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent']).default('info'),
+
+  DB_HOST: z.string().min(1),
+
+  DB_PORT: z.coerce.number().int().positive().default(5432),
+
+  DB_NAME: z.string().min(1),
+
+  DB_TEST_NAME: z.string().default('lsg_test'),
+
+  DB_USER: z.string().min(1),
+
+  DB_PASSWORD: z.string().min(1),
+
+  DB_SSL: z
+    .enum(['true', 'false'])
+    .default('false')
+    .transform((value) => value === 'true'),
+
+  JWT_SECRET: z.string().min(64),
+
+  JWT_EXPIRES_IN: z.coerce
+    .number()
+    .int()
+    .positive()
+    .default(900),
+
+  BCRYPT_ROUNDS: z.coerce.number().int().min(10).max(15).default(12),
+
+  CORS_ORIGINS: z
+    .string()
+    .default('http://localhost:4200,http://localhost:4201')
+    .transform((value) =>
+      value
+        .split(',')
+        .map((origin) => origin.trim())
+        .filter(Boolean)
+    ),
+
+  BUSINESS_NAME: z.string().default('Los Santos Garage'),
+
+  BUSINESS_CURRENCY: z.string().length(3).default('PEN'),
+
+  BUSINESS_TIMEZONE: z.string().default('America/Lima'),
+
+  BUSINESS_WHATSAPP: z
+    .string()
+    .regex(/^(\d{8,15})?$/)
+    .default(''),
+  REFRESH_TOKEN_EXPIRES_DAYS: z.coerce
+    .number()
+    .int()
+    .min(1)
+    .max(30)
+    .default(7),
+
+  JWT_ISSUER: z.string().default('lsg-backend'),
+
+  JWT_AUDIENCE: z.string().default('lsg-admin'),
+
+  AUTH_COOKIE_NAME: z.string().default('lsg_refresh_token'),
+
+  AUTH_COOKIE_SECURE: z
+    .enum(['true', 'false'])
+    .default('false')
+    .transform((value) => value === 'true'),
+
+  AUTH_COOKIE_SAME_SITE: z
+    .enum(['strict', 'lax', 'none'])
+    .default('lax'),
+}
+);
+
+const result = envSchema.safeParse(process.env);
+
+if (!result.success) {
+  console.error('Invalid environment variables:', result.error.flatten().fieldErrors);
+
+  process.exit(1);
+}
+
+export const env = result.data;
