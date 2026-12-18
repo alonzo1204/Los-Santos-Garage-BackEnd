@@ -1,5 +1,9 @@
 # Historial de desarrollo
 
+## 18 de diciembre de 2026 · Cierre 4.3.2.4 y Product Listings
+
+El operador reportó 17/17 casos físicos aprobados en 4,21 s con limpieza, historial y ACL verificados. Se cierra 4.3.2.4 con las 111 pruebas offline anteriores. En 4.3.3 se incorporaron cinco endpoints, permisos separados, auditoría, control de publicación, validación monetaria exacta y una colección Postman. Regresión nueva 155/155 offline. Sin escrituras en PostgreSQL ni asignación de permisos. [Validación física pendiente](handoff/PENDING_REVIEW.md).
+
 ## 18 de diciembre de 2026 · Fase 4.3.2.4
 
 El operador confirmó los cuatro marcadores de 9.1. Se revisaron RBAC, validación, integridad, auditoría, concurrencia y limpieza. Regresión nueva de 111 pruebas offline aprobadas y controles estáticos correctos. Pruebas reales autorizadas, pendientes de evidencia interactiva y comprobación posterior. [Estado técnico](handoff/TEST_RESULTS.md). Sin cambios funcionales ni inicio de Product Listings.

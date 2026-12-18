@@ -1,6 +1,6 @@
 # Los Santos Garage · Contexto del backend
 
-**Fase actual — 4.3.2.4, integración y seguridad.** El catálogo técnico tiene rutas administrativas. La publicación comercial y la API pública de productos siguen pendientes. La [hoja de ruta](ROADMAP.md) distingue implementación observada de aceptación funcional.
+**Fase actual 4.3.3 — Product Listings.** 4.3.2.4 cerrada. El catálogo y las publicaciones tienen rutas administrativas. Pendientes habilitación de permisos y validación PostgreSQL de listings. La API pública pertenece a una fase posterior. [Hoja de ruta](ROADMAP.md).
 
 ## Alcance del MVP
 

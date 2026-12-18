@@ -1,3 +1,12 @@
+# 4.3.3 · 18 de diciembre de 2026
+
+- Cierre 4.3.2.4. Operador reportó 17/17 físicas, 1/1 archivo, 4,21 s, PASS_CLEAN, PASS_HISTORY y PASS_SCHEMA_ACL. Regresión histórica de 111/111 offline y controles anteriores aprobados. Total histórico de 128 entre ambas ejecuciones.
+- Ejecución nueva de Codex. npm.cmd test offline con puerto 1, 155/155 en ocho archivos, 3,45 s, incluidas 44 pruebas nuevas de validación y HTTP con dobles Sequelize. npm.cmd run typecheck, typecheck:tests, lint y build pasaron tras corregir tipos de los dobles. Los conflictos y rollback de listings son simulados. No se repitieron pruebas físicas ni se ejecutaron seeders o migraciones.
+- git diff --check terminó con código 0 y avisos LF/CRLF. Se validaron la sintaxis del seeder y los ocho pares de ejemplos de Postman (JSON y sintaxis de scripts, sin envío HTTP).
+- Los resultados históricos de PostgreSQL no certifican los nuevos endpoints. Ver [pendientes](PENDING_REVIEW.md).
+
+## Historial · No ejecutar procedimientos previos
+
 # Prompts 10 y 11 · 18 de diciembre de 2026
 
 git diff --check terminó con código 0 y avisos de conversión LF/CRLF.

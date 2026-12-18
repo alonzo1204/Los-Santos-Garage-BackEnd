@@ -7,7 +7,7 @@ import { env } from '../src/config/env';
 import { sequelize } from '../src/config/database';
 import {
   AuditLog, AuthSession, Category, initializeModels, Product, ProductBrand,
-  ProductIdentifier, User,
+  ProductIdentifier, ProductListing, User,
 } from '../src/database/models';
 import { generateAccessToken } from '../src/modules/auth/utils/token.util';
 
@@ -31,6 +31,7 @@ const input = { name: 'Filter', categoryId, sku: ' abc-01 ' };
 const code = { identifierType: 'OEM', value: ' ab- 12 ', isPrimary: true };
 
 function setup() {
+  vi.spyOn(ProductListing, 'findOne').mockResolvedValue(null);
   // Exercise Sequelize's managed transaction callback without acquiring a connection.
   const prototype = Transaction.prototype as Transaction & { prepareEnvironment(): Promise<void> };
   vi.spyOn(prototype, 'prepareEnvironment').mockResolvedValue(undefined);

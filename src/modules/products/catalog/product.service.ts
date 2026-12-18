@@ -1,4 +1,5 @@
 import { Transaction } from 'sequelize';
+import { ProductListing } from '../../../database/models/product-listing.model';
 import { sequelize } from '../../../config/database';
 import { auditService } from '../../audit/audit.service';
 import type { ProductActor } from '../shared/product-audit';
@@ -368,6 +369,13 @@ export class ProductService {
             }
             const previous = product.isActive;
             if (previous !== isActive) {
+                if (!isActive && await ProductListing.findOne({
+                    where: { productId: id, status: 'PUBLISHED' },
+                    attributes: ['id'], transaction,
+                })) {
+                    throw new ProductServiceError(409, 'PRODUCT_LISTING_PUBLISHED',
+                        'Unpublish or archive the listing before deactivating the product');
+                }
                 await product.update({ isActive }, { transaction });
                 await auditService.log({
                     ...actor,

@@ -11,6 +11,7 @@ import {
 import {
     uuidSchema,
     moneySchema,
+    compareMoney,
 } from './product-common.schema';
 
 const queryBooleanSchema = z
@@ -89,7 +90,7 @@ const validateCommercialQuery = (
     if (
         data.minPrice !== undefined &&
         data.maxPrice !== undefined &&
-        Number(data.minPrice) > Number(data.maxPrice)
+        compareMoney(data.minPrice, data.maxPrice) > 0
     ) {
         ctx.addIssue({
             code: 'custom',

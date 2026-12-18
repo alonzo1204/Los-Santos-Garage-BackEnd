@@ -80,3 +80,42 @@ Los PATCH generales de productos y subrecursos requieren al menos un campo admit
 - Los errores normalizados incluyen `success: false`, `message` y `code`. Zod agrega `errors` con `field` y `message`. Casos habituales: 400 validación, 401 sesión, 403 permisos u origen, 404 recurso, 409 conflicto, 429 límite y 500 error interno. El exceso de tamaño devuelve 413. Un conflicto de serialización o interbloqueo devuelve 409. El fallo de auditoría transaccional devuelve 500 con `AUDIT_WRITE_FAILED`.
 
 Fuentes: [montaje](../src/modules/products/product.routes.ts), [permisos](../src/modules/products/product.admin.routes.ts), [paginación](../src/modules/products/shared/product-service.utils.ts) y [errores](../src/middlewares/error.middleware.ts).
+
+## Product Listings · API administrativa 4.3.3
+
+[Importar colección Postman con ocho solicitudes y respuestas de ejemplo](postman/Product-Listings.postman_collection.json). Definir `baseUrl` con el prefijo incluido (por defecto `http://127.0.0.1:3000/api/v1`), `productId` de un producto activo sin listing y `accessToken` como secreto local de entorno. El POST captura `listingId`. Ejecutar en orden solo en un entorno autorizado para escrituras. Los ejemplos son ilustrativos y no ejecutan limpieza. No compartir valores de autenticación.
+
+| Método y ruta desde /api/v1/admin/products | Permiso | Resultado |
+|---|---|---|
+| GET /listings | listings.read | 200, lista paginada con resumen del producto |
+| GET /listings/:id | listings.read | 200, detalle comercial |
+| POST /listings | listings.create | 201, DRAFT |
+| PATCH /listings/:id | listings.update | 200, edición parcial |
+| PATCH /listings/:id/status | listings.publish para PUBLISH y UNPUBLISH, listings.archive para ARCHIVE y RESTORE | 200, estado resultante |
+
+**Crear.** Enviar JSON. Solo productId (UUID) y title (1–250) son obligatorios. Moneda PEN por defecto o USD. Importes DECIMAL(12,2) como cadenas positivas con hasta diez enteros y dos decimales, respuesta con dos decimales o null. Se permite un borrador sin precios. salePrice requiere regularPrice y debe ser menor. Si priceOnRequest es true ambos deben ser null. Para cambiar a ese modo enviar ambos null en el mismo PATCH si estaban informados.
+
+```json
+{"productId":"{{productId}}","title":"Filtro de aceite","regularPrice":"45.00","salePrice":"39.90","currency":"PEN","availability":"IN_STOCK"}
+```
+
+**Consultar.** GET `/listings?page=1&limit=20&search=Filtro&status=DRAFT&currency=PEN&isFeatured=false&sortBy=title_asc`. Se admiten productId, status, availability, currency e isFeatured (true o false). search busca literalmente en título, SKU y nombre técnico. Página 1–10000, límite 1–100, valores iniciales 1 y 20. Orden newest predeterminado, oldest, updated, title_asc, title_desc o sort_order, con desempate por id. GET `/listings/{{listingId}}` no requiere cuerpo.
+
+**Editar.** PATCH `/listings/{{listingId}}` admite título, shortDescription (1000), description (20000), currency, regularPrice, salePrice, priceOnRequest, availability, isFeatured, sortOrder entero no negativo, seoTitle (200) y seoDescription (320). Campos de texto opcionales anulables. El parche no puede estar vacío ni modificar productId, status o publishedAt. Los archivados requieren restauración. Disponibilidad manual IN_STOCK, LOW_STOCK, OUT_OF_STOCK, ON_REQUEST (inicial) o PREORDER. No implica cantidades ni determina priceOnRequest.
+
+```json
+{"regularPrice":"49.90","salePrice":null,"availability":"LOW_STOCK","isFeatured":true}
+```
+
+**Cambiar estado.** PATCH `/listings/{{listingId}}/status` con `{"action":"PUBLISH"}`. Acciones explícitas para distinguir restauración de despublicación. No hay DELETE.
+
+| Acción | Origen | Destino | publishedAt |
+|---|---|---|---|
+| PUBLISH | DRAFT | PUBLISHED | Fecha UTC de esta publicación, asignada por el servidor |
+| UNPUBLISH | PUBLISHED | DRAFT | null |
+| ARCHIVE | DRAFT o PUBLISHED | ARCHIVED | null |
+| RESTORE | ARCHIVED | DRAFT | null |
+
+Repetir el destino actual devuelve 200 sin otra auditoría ni cambio de fecha. Un archivado nunca se publica directamente. La publicación y edición publicada requieren producto y categoría activos, marca activa si existe, título, moneda, disponibilidad y precio regular o cotización. No requieren imágenes ni compatibilidades. Desactivar un producto publicado devuelve 409 PRODUCT_LISTING_PUBLISHED.
+
+**Respuestas abreviadas.** La colección incluye los cuerpos completos. GET de lista devuelve `{"success":true,"data":[],"pagination":{"page":1,"limit":20,"total":0,"totalPages":0,"hasNextPage":false,"hasPreviousPage":false}}`. POST, GET detalle y ambos PATCH devuelven `{"success":true,"data":{...}}` con el listing. Los errores devuelven success false, message y code. Se usan 400 para validación, 401/403 para acceso, 404 para ausencia, 409 para duplicados, transiciones inválidas, padres inactivos, falta de precio al publicar o conflictos concurrentes, y 500 AUDIT_WRITE_FAILED con reversión.

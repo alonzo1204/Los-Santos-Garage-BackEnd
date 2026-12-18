@@ -1,0 +1,506 @@
+{
+  "info": {
+    "name": "LSG · Product Listings",
+    "description": "Ejemplos administrativos. Usar solo en un entorno autorizado con un producto activo sin listing. Configurar accessToken como secreto local de entorno. Las operaciones persisten cambios.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{accessToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:3000/api/v1"
+    },
+    {
+      "key": "productId",
+      "value": ""
+    },
+    {
+      "key": "listingId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "01 Crear borrador",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/admin/products/listings",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"productId\": \"{{productId}}\",\n  \"title\": \"Filtro de aceite\",\n  \"currency\": \"PEN\",\n  \"regularPrice\": \"45.00\",\n  \"salePrice\": \"39.90\",\n  \"availability\": \"IN_STOCK\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", () => pm.response.to.have.status(201));",
+              "if (pm.response.code === 201) pm.collectionVariables.set(\"listingId\", pm.response.json().data.id);"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 201",
+          "originalRequest": {
+            "method": "POST",
+            "url": "{{baseUrl}}/admin/products/listings",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": \"{{productId}}\",\n  \"title\": \"Filtro de aceite\",\n  \"currency\": \"PEN\",\n  \"regularPrice\": \"45.00\",\n  \"salePrice\": \"39.90\",\n  \"availability\": \"IN_STOCK\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"title\": \"Filtro de aceite\",\n    \"currency\": \"PEN\",\n    \"regularPrice\": \"45.00\",\n    \"salePrice\": \"39.90\",\n    \"availability\": \"IN_STOCK\",\n    \"shortDescription\": null,\n    \"description\": null,\n    \"priceOnRequest\": false,\n    \"status\": \"DRAFT\",\n    \"isFeatured\": false,\n    \"sortOrder\": 0,\n    \"seoTitle\": null,\n    \"seoDescription\": null,\n    \"publishedAt\": null,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "02 Buscar",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/admin/products/listings?search=Filtro&status=DRAFT&currency=PEN&limit=20&page=1",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/admin/products/listings?search=Filtro&status=DRAFT&currency=PEN&limit=20&page=1",
+            "header": []
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"22222222-2222-4222-8222-222222222222\",\n      \"productId\": \"11111111-1111-4111-8111-111111111111\",\n      \"title\": \"Filtro de aceite\",\n      \"currency\": \"PEN\",\n      \"regularPrice\": \"45.00\",\n      \"salePrice\": \"39.90\",\n      \"availability\": \"IN_STOCK\",\n      \"shortDescription\": null,\n      \"description\": null,\n      \"priceOnRequest\": false,\n      \"status\": \"DRAFT\",\n      \"isFeatured\": false,\n      \"sortOrder\": 0,\n      \"seoTitle\": null,\n      \"seoDescription\": null,\n      \"publishedAt\": null,\n      \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n      \"updatedAt\": \"2026-12-18T15:00:00.000Z\",\n      \"product\": {\n        \"id\": \"11111111-1111-4111-8111-111111111111\",\n        \"sku\": \"FILT-01\",\n        \"name\": \"Filtro\",\n        \"isActive\": true\n      }\n    }\n  ],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 1,\n    \"totalPages\": 1,\n    \"hasNextPage\": false,\n    \"hasPreviousPage\": false\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "03 Detalle",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/admin/products/listings/{{listingId}}",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/admin/products/listings/{{listingId}}",
+            "header": []
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"title\": \"Filtro de aceite\",\n    \"currency\": \"PEN\",\n    \"regularPrice\": \"45.00\",\n    \"salePrice\": \"39.90\",\n    \"availability\": \"IN_STOCK\",\n    \"shortDescription\": null,\n    \"description\": null,\n    \"priceOnRequest\": false,\n    \"status\": \"DRAFT\",\n    \"isFeatured\": false,\n    \"sortOrder\": 0,\n    \"seoTitle\": null,\n    \"seoDescription\": null,\n    \"publishedAt\": null,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "04 Editar",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/listings/{{listingId}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"regularPrice\": \"49.90\",\n  \"salePrice\": null,\n  \"availability\": \"LOW_STOCK\",\n  \"isFeatured\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/listings/{{listingId}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"regularPrice\": \"49.90\",\n  \"salePrice\": null,\n  \"availability\": \"LOW_STOCK\",\n  \"isFeatured\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"title\": \"Filtro de aceite\",\n    \"currency\": \"PEN\",\n    \"regularPrice\": \"49.90\",\n    \"salePrice\": null,\n    \"availability\": \"LOW_STOCK\",\n    \"shortDescription\": null,\n    \"description\": null,\n    \"priceOnRequest\": false,\n    \"status\": \"DRAFT\",\n    \"isFeatured\": true,\n    \"sortOrder\": 0,\n    \"seoTitle\": null,\n    \"seoDescription\": null,\n    \"publishedAt\": null,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:01:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "05 PUBLISH",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/listings/{{listingId}}/status",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"PUBLISH\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/listings/{{listingId}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"action\": \"PUBLISH\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"title\": \"Filtro de aceite\",\n    \"currency\": \"PEN\",\n    \"regularPrice\": \"49.90\",\n    \"salePrice\": null,\n    \"availability\": \"LOW_STOCK\",\n    \"shortDescription\": null,\n    \"description\": null,\n    \"priceOnRequest\": false,\n    \"status\": \"PUBLISHED\",\n    \"isFeatured\": true,\n    \"sortOrder\": 0,\n    \"seoTitle\": null,\n    \"seoDescription\": null,\n    \"publishedAt\": \"2026-12-18T15:05:00.000Z\",\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:05:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "06 UNPUBLISH",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/listings/{{listingId}}/status",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"UNPUBLISH\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/listings/{{listingId}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"action\": \"UNPUBLISH\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"title\": \"Filtro de aceite\",\n    \"currency\": \"PEN\",\n    \"regularPrice\": \"49.90\",\n    \"salePrice\": null,\n    \"availability\": \"LOW_STOCK\",\n    \"shortDescription\": null,\n    \"description\": null,\n    \"priceOnRequest\": false,\n    \"status\": \"DRAFT\",\n    \"isFeatured\": true,\n    \"sortOrder\": 0,\n    \"seoTitle\": null,\n    \"seoDescription\": null,\n    \"publishedAt\": null,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:06:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "07 ARCHIVE",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/listings/{{listingId}}/status",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"ARCHIVE\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/listings/{{listingId}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"action\": \"ARCHIVE\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"title\": \"Filtro de aceite\",\n    \"currency\": \"PEN\",\n    \"regularPrice\": \"49.90\",\n    \"salePrice\": null,\n    \"availability\": \"LOW_STOCK\",\n    \"shortDescription\": null,\n    \"description\": null,\n    \"priceOnRequest\": false,\n    \"status\": \"ARCHIVED\",\n    \"isFeatured\": true,\n    \"sortOrder\": 0,\n    \"seoTitle\": null,\n    \"seoDescription\": null,\n    \"publishedAt\": null,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:07:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "08 RESTORE",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/listings/{{listingId}}/status",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"RESTORE\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/listings/{{listingId}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"action\": \"RESTORE\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"title\": \"Filtro de aceite\",\n    \"currency\": \"PEN\",\n    \"regularPrice\": \"49.90\",\n    \"salePrice\": null,\n    \"availability\": \"LOW_STOCK\",\n    \"shortDescription\": null,\n    \"description\": null,\n    \"priceOnRequest\": false,\n    \"status\": \"DRAFT\",\n    \"isFeatured\": true,\n    \"sortOrder\": 0,\n    \"seoTitle\": null,\n    \"seoDescription\": null,\n    \"publishedAt\": null,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:08:00.000Z\"\n  }\n}"
+        }
+      ]
+    }
+  ]
+}

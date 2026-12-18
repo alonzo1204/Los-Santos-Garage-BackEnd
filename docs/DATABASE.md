@@ -61,4 +61,6 @@ La migración define borrado en cascada desde producto hacia identificadores, im
 
 ## Historial y datos iniciales
 
-Las [ocho migraciones](../migrations) crean roles, usuarios, permisos, asignaciones, sesiones, auditoría, motocicletas y productos. Los [siete seeders](../seeders) cargan roles, permisos, asignaciones, segmentos y marcas de motocicletas, categorías y marcas de productos. Usan transacciones y `ON CONFLICT DO NOTHING`. Un conflicto omite la inserción y no actualiza automáticamente la fila existente. Para cambiar datos desplegados preparar un cambio versionado y autorizado.
+Las [ocho migraciones](../migrations) crean roles, usuarios, permisos, asignaciones, sesiones, auditoría, motocicletas y productos. Los [siete seeders históricos](../seeders) cargan roles, permisos, asignaciones, segmentos y marcas de motocicletas, categorías y marcas de productos. Usan transacciones y `ON CONFLICT DO NOTHING`. Un conflicto omite la inserción y no actualiza automáticamente la fila existente. Para cambiar datos desplegados preparar un cambio versionado y autorizado.
+
+La fase 4.3.3 reutiliza product_listings sin DDL. El [octavo seeder](../seeders/20261218120000-listing-permissions.js) registra cuatro permisos comerciales adicionales de forma idempotente. Sin ejecución ni asignación automática de roles.

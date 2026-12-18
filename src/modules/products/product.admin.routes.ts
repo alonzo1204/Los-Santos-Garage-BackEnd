@@ -45,6 +45,14 @@ const productGuards = {
 // ========================================
 
 const router = createProductAdminRouter({
+    listings: {
+        authenticate,
+        read: requirePermissions(PERMISSIONS.LISTINGS_READ),
+        create: requirePermissions(PERMISSIONS.LISTINGS_CREATE),
+        update: requirePermissions(PERMISSIONS.LISTINGS_UPDATE),
+        publish: requirePermissions(PERMISSIONS.LISTINGS_PUBLISH),
+        archive: requirePermissions(PERMISSIONS.LISTINGS_ARCHIVE),
+    },
 
     brands: productGuards,
 

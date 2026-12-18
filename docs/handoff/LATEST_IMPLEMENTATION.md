@@ -1,3 +1,9 @@
+# 4.3.3 · Implementación administrativa · 18 de diciembre de 2026
+
+Se reutilizaron ProductListing, su FK única y DECIMAL(12,2). [Servicio](../../src/modules/products/listings/product-listing.service.ts), controlador, esquema y rutas bajo /admin/products/listings. RBAC por operación, estados mediante action, publicación con fecha del servidor, filtros paginados y auditoría transaccional. El catálogo bloquea la desactivación de productos publicados. Precios como texto decimal normalizado. Sin DDL ni ejecución del seeder de permisos. [Contrato y Postman](../API.md).
+
+## Historial · No ejecutar procedimientos previos
+
 # Prompts 10 y 11 · 18 de diciembre de 2026
 
 Sin cambios funcionales. El bloque único de PENDING_REVIEW.md utiliza la sección 4 de la guía, el perfil vitest.postgres.config.mts y npm.cmd run test:postgres en el checkout independiente. Las lecturas previas y posteriores reutilizan test-target.cjs y test-schema.cjs, comprueban 19 tablas vacías y comparan historial, metadatos e información de permisos visible al runner. El manifiesto se archiva solo tras limpieza en tests/integration/fixtures.ts.

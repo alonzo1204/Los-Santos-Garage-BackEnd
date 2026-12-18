@@ -36,9 +36,20 @@ export const moneySchema = z
         'Invalid monetary amount'
     )
     .refine(
-        (value) => Number(value) > 0,
+        (value) => /[1-9]/.test(value),
         'Amount must be greater than zero'
-    );
+    )
+    .transform(value => {
+        const [whole, cents = ''] = value.split('.');
+        return whole.replace(/^0+(?=\d)/, '') + '.' + cents.padEnd(2, '0');
+    });
+
+// Canonical DECIMAL(12,2) strings compare exactly at a fixed width.
+export const compareMoney = (a: string, b: string) => {
+    const left = a.padStart(13, '0');
+    const right = b.padStart(13, '0');
+    return left === right ? 0 : left < right ? -1 : 1;
+};
 
 export const dimensionSchema = z
     .string()

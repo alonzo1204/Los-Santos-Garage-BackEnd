@@ -1,5 +1,6 @@
 
 import { Router } from 'express';
+import { createListingRouter, type ListingGuards } from './listings/product-listing.routes';
 
 // ========================================
 // PRODUCT BRANDS
@@ -54,6 +55,7 @@ import type {
 // ========================================
 
 export interface ProductAdminRouteGuards {
+    listings: ListingGuards;
 
     brands: ProductBrandRouteGuards;
 
@@ -73,6 +75,7 @@ export const createProductAdminRouter = (
 ): Router => {
 
     const router = Router();
+    router.use('/listings', createListingRouter(guards.listings));
 
     // ========================================
     // BRANDS

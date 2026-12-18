@@ -16,6 +16,10 @@ export const PERMISSIONS = {
   PRODUCTS_DELETE: 'products.delete',
   
   LISTINGS_READ: 'listings.read',
+  LISTINGS_CREATE: 'listings.create',
+  LISTINGS_UPDATE: 'listings.update',
+  LISTINGS_PUBLISH: 'listings.publish',
+  LISTINGS_ARCHIVE: 'listings.archive',
   LISTINGS_MANAGE: 'listings.manage',
 
   CATEGORIES_READ: 'categories.read',

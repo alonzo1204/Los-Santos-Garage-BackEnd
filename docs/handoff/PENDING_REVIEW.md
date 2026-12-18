@@ -1,3 +1,12 @@
+# 4.3.3 · Activación y pruebas físicas pendientes
+
+1. Aprobar el registro del [seeder comercial](../../seeders/20261218120000-listing-permissions.js) en el entorno de aplicación y asignar únicamente los permisos requeridos a cada rol. Sin ejecución en esta entrega. El clúster de pruebas no requiere seeders.
+2. Para PostgreSQL, aprobar sincronizar la revisión funcional del clon conservando sus cambios. Actualmente el runner solo lee id de product_listings. La nueva comprobación de desactivación también lee product_id y status. Para la suite comercial completa se necesitarían SELECT, INSERT, UPDATE y DELETE exclusivamente sobre product_listings, sin DDL ni permisos globales. No aplicar permisos aisladamente. Coordinar el cambio exacto con la lista editable de src/config/test-schema.cjs, el inventario y limpieza de tests/integration/fixtures.ts (eliminar listings propios antes de productos), los permisos sintéticos y la guía de integración. No cambiar los ocho historiales ni usar el migrador.
+3. Casos físicos preparados como plan, no ejecutados. En sesiones independientes competir por crear dos listings de un producto (un 201, un 409, un registro y un evento). Competir PUBLISH con desactivación (nunca publicación activa sobre producto inactivo). Forzar fallo después de insertar la auditoría al editar precio y publicar (sin cambio de importe, estado, fecha ni evento). Repetir publicación y restauración verificando idempotencia. Comprobar precio máximo y céntimos, búsqueda SKU, inventario vacío, manifiesto archivado e historial y permisos sin cambios.
+4. Siguiente fase 4.3.4 pendiente de autorización. Mantener el alcance de imágenes y atributos separado. No ejecutar los procedimientos históricos siguientes para esta nueva revisión.
+
+## Historial · No ejecutar procedimientos previos
+
 # Prompt 10 + 11 · Ejecución autorizada · 18 de diciembre de 2026
 
 Usar una ventana exclusiva, Windows PowerShell 5.1 sin elevar, sin perfil ni transcripción. Copiar este único bloque completo. Introducir solo la clave del runner en el prompt privado. Confirmar 17 passed sin omisiones además de PASS_PREFLIGHT y PASS_CLEAN PASS_HISTORY PASS_SCHEMA_ACL. Comparación de metadatos y permisos visibles al runner. Si hay error, detenerse, conservar el manifiesto y seguir la [sección 5](../INTEGRATION_TEST_SETUP.md). No reenviar secretos ni volcar variables o registros. No repetir preparación ni migraciones.

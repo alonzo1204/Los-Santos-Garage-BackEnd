@@ -1,3 +1,9 @@
+# 4.3.3 · Product Listings · 18 de diciembre de 2026
+
+**4.3.2.4 COMPLETED.** El operador reportó los 17 casos físicos aprobados y las tres verificaciones posteriores. [Resultados](TEST_RESULTS.md). Product Listings implementado en el backend administrativo con 155 pruebas offline aprobadas. Pendientes habilitación de permisos por el propietario y verificación física específica. No se inició 4.3.4.
+
+## Historial · No ejecutar procedimientos previos
+
 # Prompts 10 y 11 · 18 de diciembre de 2026 · PHASE 4.3.2.4 BLOCKED
 
 Preparación cerrada por evidencia del operador en 9.1. Pruebas persistentes y limpieza autorizadas en el destino exclusivo. Pasaron 111 pruebas offline y controles estáticos. Falta resultado de [la ejecución interactiva](PENDING_REVIEW.md) y comparación posterior. No repetir migraciones ni permisos. Product Listings pendiente.

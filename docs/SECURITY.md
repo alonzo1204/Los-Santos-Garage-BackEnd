@@ -27,7 +27,7 @@ La [lista tipada](../src/shared/constants/permissions.ts) define códigos. Los s
 | SALES | Lista explícita de ventas | `products.read` y `categories.read` |
 | INVENTORY | Lista explícita de inventario | `products.read` y `categories.read` |
 
-[Los guards](../src/modules/products/product.admin.routes.ts) separan `categories.read` para lista, árbol y detalle de `categories.manage` para alta, edición y estado. Ninguno implica el otro. Marcas, catálogo e identificadores conservan `products.*`. No se añadieron códigos. [La configuración](../src/config/env.ts) rechaza cookies sin Secure en producción o con SameSite=None. Desarrollo local con Lax sigue permitido. La ejecución persistente requiere [aislamiento verificado](DATABASE.md).
+[Los guards](../src/modules/products/product.admin.routes.ts) separan `categories.read` para lista, árbol y detalle de `categories.manage` para alta, edición y estado. Ninguno implica el otro. Marcas, catálogo e identificadores conservan `products.*`. Los permisos comerciales se detallan abajo. [La configuración](../src/config/env.ts) rechaza cookies sin Secure en producción o con SameSite=None. Desarrollo local con Lax sigue permitido. La ejecución persistente requiere [aislamiento verificado](DATABASE.md).
 
 ## Auditoría y confidencialidad
 
@@ -53,3 +53,9 @@ Los identificadores LSG remiten al informe del 17 de diciembre de 2026. Las medi
 | LSG-013 | Combinaciones de Secure, SameSite y entorno probadas en [configuración](../tests/config.security.test.ts) | No se evaluó el despliegue real |
 
 La rotación de renovación sustituye el hash actual. No se comprobó detección histórica de reutilización. Tampoco se ha certificado la ausencia de vulnerabilidades de dependencias ni se realizaron pruebas de penetración.
+
+## Publicaciones comerciales · 4.3.3
+
+El [router](../src/modules/products/listings/product-listing.routes.ts) autentica cada solicitud. Se conserva listings.read. El [seeder nuevo](../seeders/20261218120000-listing-permissions.js) prepara listings.create, listings.update, listings.publish y listings.archive. Requiere ejecución autorizada y asignación explícita a roles. No reejecutar seeders históricos para asignar permisos. listings.manage y products.* no conceden acceso implícito. Los permisos de edición permiten cambiar precio y disponibilidad de publicaciones vigentes, no su estado.
+
+Las escrituras usan SERIALIZABLE. El producto se bloquea antes del listing y se verifican marca y categoría bajo lectura compartida al publicar. La desactivación técnica consulta el listing publicado bajo el mismo bloqueo de producto. Los conflictos requieren releer el estado antes de reintentar. La auditoría comparte transacción, registra actor, acción, identificadores y nombres de campos, sin copiar textos comerciales ni credenciales. Una edición combinada registra un evento, con prioridad para precio y luego disponibilidad. El contrato público futuro debe filtrar PUBLISHED y producto, categoría y marca opcional activos en la consulta. No existe endpoint público en esta fase.
