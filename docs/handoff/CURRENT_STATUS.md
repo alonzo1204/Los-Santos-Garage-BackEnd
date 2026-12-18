@@ -1,17 +1,11 @@
 # Los Santos Garage · Estado actual
 
-**17 de diciembre de 2026 · Backend · 4.3.2.4 — Integration & Security · En progreso**
+**17 de diciembre de 2026 · 4.3.2.4 — Integration & Security · En progreso**
 
-El catálogo administrativo y los identificadores cuentan con controles de estado, protección de referencias y auditoría transaccional. Pasaron 49 pruebas en seis archivos. La persistencia se simuló en las pruebas de productos. Queda por demostrar el comportamiento concurrente y la reversión efectiva de cambios en PostgreSQL.
+Categorías ya usa permisos independientes. Marcas y categorías completan la auditoría transaccional de los cuatro submódulos administrativos de productos. Se endurecieron las cookies y el aislamiento de pruebas. Las 75 pruebas no persistentes pasaron. La suite PostgreSQL está preparada, pero no se ejecutó.
 
-**Alcance de esta entrega.** El estado descrito corresponde al árbol de trabajo local sobre la base Git `2ebc2fe`. Ese commit por sí solo no contiene la implementación descrita. La entrega documental no incluye commit ni push. Para revisar en GitHub, comprobar que la rama consultada contiene el [nuevo archivo de pruebas](../../tests/product.security.test.ts), el [auxiliar de auditoría](../../src/modules/products/shared/product-audit.ts) y los cambios de los servicios.
+**Bloqueo.** El destino local `lsg-test` existe. Su esquema public tiene 13 tablas que no coinciden con las esperadas. Confirmar su finalidad y disponer de un destino aislado antes de solicitar o aplicar cambios de esquema. No iniciar Product Listings.
 
-## Ruta de revisión
+Esta entrega es local sobre la base Git `36b41b1`. Sin commit ni push. Para revisar en GitHub confirmar que la rama ya contiene [el control de destino](../../src/config/test-target.cjs) y [la suite de integración](../../tests/integration/products.postgres.test.ts).
 
-1. [Última implementación](LATEST_IMPLEMENTATION.md) detalla decisiones, cambios de contrato y archivos afectados.
-2. [Resultados](TEST_RESULTS.md) separa las pruebas automatizadas de la inspección de PostgreSQL.
-3. [Revisión pendiente](PENDING_REVIEW.md) recoge las decisiones abiertas y las verificaciones que faltan.
-
-**Siguiente paso recomendado.** Confirmar el destino de pruebas aislado antes de preparar pruebas persistentes autorizadas. Resolver la separación de permisos de categorías y la auditoría pendiente de marcas y categorías. La fase 4.3.3, Product Listings, sigue sin iniciar.
-
-Consultar el [contexto del proyecto](../PROJECT_CONTEXT.md), la [hoja de ruta](../ROADMAP.md), el [historial](../DEVELOPMENT_LOG.md) y las [reglas del repositorio](../../AGENTS.md).
+[Últimos cambios](LATEST_IMPLEMENTATION.md) · [Resultados](TEST_RESULTS.md) · [Revisión pendiente](PENDING_REVIEW.md) · [Roadmap](../ROADMAP.md) · [Historial](../DEVELOPMENT_LOG.md) · [Reglas](../../AGENTS.md)

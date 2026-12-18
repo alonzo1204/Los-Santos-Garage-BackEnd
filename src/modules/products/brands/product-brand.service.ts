@@ -1,3 +1,4 @@
+import { auditReference, type ProductActor } from '../shared/product-audit';
 import { Product } from '../../../database/models/product.model';
 import { sequelize } from '../../../config/database';
 import { Transaction } from 'sequelize';
@@ -127,21 +128,26 @@ export class ProductBrandService {
     // ========================================
 
     async create(
-        input: CreateProductBrandInput
+        input: CreateProductBrandInput,
+        actor: ProductActor
     ): Promise<ProductBrand> {
         const slug = generateProductSlug(input.name);
 
         try {
-            return await ProductBrand.create({
-                name: input.name,
-                slug,
+            return await sequelize.transaction(async (transaction) => {
+                const brand = await ProductBrand.create({
+                    name: input.name,
+                    slug,
 
-                countryCode: input.countryCode ?? null,
-                logoUrl: input.logoUrl ?? null,
-                websiteUrl: input.websiteUrl ?? null,
-                description: input.description ?? null,
+                    countryCode: input.countryCode ?? null,
+                    logoUrl: input.logoUrl ?? null,
+                    websiteUrl: input.websiteUrl ?? null,
+                    description: input.description ?? null,
 
-                isActive: input.isActive ?? true,
+                    isActive: input.isActive ?? true,
+                }, { transaction });
+                await auditReference(actor, transaction, 'PRODUCT_BRAND', brand);
+                return brand;
             });
         } catch (error) {
             this.handleUniqueError(error);
@@ -154,7 +160,8 @@ export class ProductBrandService {
 
     async update(
         id: string,
-        input: UpdateProductBrandInput
+        input: UpdateProductBrandInput,
+        actor: ProductActor
     ): Promise<ProductBrand> {
         try {
             return await sequelize.transaction({
@@ -175,7 +182,13 @@ export class ProductBrandService {
                     throw new ProductServiceError(409, 'PRODUCT_BRAND_HAS_ACTIVE_PRODUCTS',
                         'Deactivate or move active products first');
                 }
-                return brand.update(input, { transaction });
+                const previous = brand.isActive;
+                await brand.update(input, { transaction });
+                await auditReference(actor, transaction, 'PRODUCT_BRAND', brand, {
+                    previous,
+                    fields: Object.keys(input),
+                });
+                return brand;
             });
         } catch (error) {
             this.handleUniqueError(error);
@@ -188,9 +201,10 @@ export class ProductBrandService {
 
     async changeStatus(
         id: string,
-        isActive: boolean
+        isActive: boolean,
+        actor: ProductActor
     ): Promise<ProductBrand> {
-        return this.update(id, { isActive });
+        return this.update(id, { isActive }, actor);
     }
 
     // ========================================

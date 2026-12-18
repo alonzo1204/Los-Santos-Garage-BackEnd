@@ -16,7 +16,7 @@ Las rutas siguientes son relativas a `API_PREFIX`, cuyo valor predeterminado es 
 | GET | `/auth/me` | Bearer. Perfil con rol y permisos |
 | PATCH | `/auth/change-password` | Bearer y protección CSRF. Campos `currentPassword`, `newPassword` y `confirmPassword`. Revoca sesiones |
 
-Las operaciones con protección CSRF exigen `X-LSG-Client: admin` y validan el origen cuando está presente. Las rutas Bearer usan la cabecera `Authorization`. Login y renovación devuelven `accessToken`, `expiresIn`, `tokenType` y `user` dentro de `data`. La cookie es HttpOnly. Las respuestas de autenticación usan `Cache-Control: no-store`.
+Las operaciones con protección CSRF exigen `X-LSG-Client: admin` y validan el origen cuando está presente. Las rutas Bearer usan la cabecera `Authorization`. Login y renovación devuelven `accessToken`, `expiresIn`, `tokenType` y `user` dentro de `data`. La cookie es HttpOnly. Secure es obligatorio en producción y con SameSite=None. Las respuestas de autenticación usan `Cache-Control: no-store`.
 
 Fuentes: [salud](../src/modules/health/health.routes.ts), [rutas de autenticación](../src/modules/auth/auth.routes.ts), [controlador](../src/modules/auth/auth.controller.ts) y [esquemas](../src/modules/auth/auth.schema.ts).
 
@@ -40,16 +40,18 @@ Fuentes: [router público](../src/modules/motorcycles/motorcycle.public.routes.t
 
 ## Productos administrativos
 
-Base relativa `/admin/products`. Todas las operaciones exigen Bearer y el permiso indicado. En las tres primeras filas, `{colección}` representa cada uno de estos tres destinos: la propia base para productos, `/brands` para marcas o `/categories` para categorías. Por ejemplo, `GET /api/v1/admin/products` lista productos con el prefijo predeterminado.
+Base relativa `/admin/products`. Todas las operaciones exigen Bearer. En las tres primeras filas, `{colección}` significa la propia base para productos o `/brands` para marcas. Los permisos de categorías son independientes. Los clientes con roles personalizados deben revisar las asignaciones antes de desplegar.
 
 | Método | Sufijo de la base | Permiso vigente | Operación |
 |---|---|---|---|
 | GET | `{colección}` o `{colección}/:id` | `products.read` | Lista o detalle |
 | POST | `{colección}` | `products.create` | Alta |
 | PATCH | `{colección}/:id` | `products.update` | Edición parcial |
-| PATCH | `/brands/:id/status` o `/categories/:id/status` | `products.update` | `isActive` booleano. Desactivar con productos activos devuelve 409 |
+| PATCH | `/brands/:id/status` | `products.update` | `isActive` booleano. Desactivar con productos activos devuelve 409 |
 | PATCH | `/:id/status` | `products.update` para activar o reactivar, `products.delete` para desactivar | Solo `isActive` booleano. Al activar se comprueba la marca si existe y la categoría |
-| GET | `/categories/tree` | `products.read` | Árbol sin paginación, incluye inactivas |
+| GET | `/categories`, `/categories/:id` o `/categories/tree` | `categories.read` | Lista, detalle o árbol sin paginación que incluye inactivas |
+| POST | `/categories` | `categories.manage` | Alta |
+| PATCH | `/categories/:id` o `/categories/:id/status` | `categories.manage` | Edición o cambio de estado. Desactivar con productos o hijos activos devuelve 409 |
 | DELETE | `/:id` | `products.delete` | Desactiva el producto |
 | GET | `/:productId/identifiers` | `products.read` | Lista de códigos del producto |
 | GET | `/:productId/identifiers/:identifierId` | `products.read` | Detalle bajo el producto indicado |

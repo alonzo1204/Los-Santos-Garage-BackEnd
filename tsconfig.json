@@ -8,6 +8,7 @@
     "rootDir": "./src",
     "outDir": "./dist",
     "strict": true,
+    "allowJs": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "skipLibCheck": true,
@@ -19,6 +20,6 @@
     "noFallthroughCasesInSwitch": true,
     "noEmitOnError": true
   },
-  "include": ["src/**/*.ts"],
+  "include": ["src/**/*.ts", "src/config/test-target.cjs"],
   "exclude": ["node_modules", "dist", "tests"]
 }

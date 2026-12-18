@@ -11,5 +11,14 @@ export default [
 
   ...tseslint.configs.recommended,
 
+  {
+    files: ['src/config/**/*.cjs'],
+    languageOptions: {
+      sourceType: 'commonjs',
+      globals: { process: 'readonly' },
+    },
+    rules: { '@typescript-eslint/no-require-imports': 'off' },
+  },
+
   prettier,
 ];

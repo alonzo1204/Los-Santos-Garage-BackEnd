@@ -1,3 +1,4 @@
+import { auditReference, type ProductActor } from '../shared/product-audit';
 import { Product } from '../../../database/models/product.model';
 
 import {
@@ -126,6 +127,7 @@ export class CategoryService {
     ): Promise<Category> {
         const category = await Category.findByPk(id, {
             transaction,
+            lock: transaction?.LOCK.UPDATE,
         });
 
         if (!category) {
@@ -200,7 +202,8 @@ export class CategoryService {
     // ========================================
 
     async create(
-        input: CreateCategoryInput
+        input: CreateCategoryInput,
+        actor: ProductActor
     ): Promise<Category> {
         const sequelize = this.getSequelize();
 
@@ -221,7 +224,7 @@ export class CategoryService {
                         transaction
                     );
 
-                    return Category.create(
+                    const category = await Category.create(
                         {
                             parentId,
                             name: input.name,
@@ -235,6 +238,8 @@ export class CategoryService {
                         },
                         { transaction }
                     );
+                    await auditReference(actor, transaction, 'CATEGORY', category);
+                    return category;
                 }
             );
         } catch (error) {
@@ -248,7 +253,8 @@ export class CategoryService {
 
     async update(
         id: string,
-        input: UpdateCategoryInput
+        input: UpdateCategoryInput,
+        actor: ProductActor
     ): Promise<Category> {
         const sequelize = this.getSequelize();
 
@@ -286,10 +292,13 @@ export class CategoryService {
                         );
                     }
 
-                    return category.update(
-                        input,
-                        { transaction }
-                    );
+                    const previous = category.isActive;
+                    await category.update(input, { transaction });
+                    await auditReference(actor, transaction, 'CATEGORY', category, {
+                        previous,
+                        fields: Object.keys(input),
+                    });
+                    return category;
                 }
             );
         } catch (error) {
@@ -303,11 +312,10 @@ export class CategoryService {
 
     async changeStatus(
         id: string,
-        isActive: boolean
+        isActive: boolean,
+        actor: ProductActor
     ): Promise<Category> {
-        return this.update(id, {
-            isActive,
-        });
+        return this.update(id, { isActive }, actor);
     }
 
     // ========================================

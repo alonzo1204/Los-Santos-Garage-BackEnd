@@ -1,3 +1,4 @@
+const { testDatabase, testHooks } = require('./test-target.cjs');
 require('dotenv').config();
 
 const baseConfig = {
@@ -33,7 +34,8 @@ module.exports = {
 
   test: {
     ...baseConfig,
-    database: process.env.DB_TEST_NAME || 'lsg_test',
+    database: process.env.DB_TEST_NAME ?? testDatabase,
+    hooks: testHooks(process.env),
   },
 
   production: {

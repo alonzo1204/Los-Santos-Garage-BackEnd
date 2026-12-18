@@ -4,6 +4,14 @@
 
 Mantener las entradas en orden cronológico inverso. Registrar fecha, alcance, evidencia, decisiones, limitaciones y pendientes. Distinguir pruebas ejecutadas en la entrega de resultados históricos. Evitar datos personales, credenciales y volcados de configuración.
 
+## 2026-12-17 — 4.3.2.4, categorías, auditoría y aislamiento
+
+Se separaron los permisos de categorías sin modificar catálogo, marcas ni identificadores. Las escrituras de marcas y categorías comparten transacción con AuditService. Las actualizaciones bloquean la fila antes de determinar la transición. Se exige Secure en producción y para SameSite=None. Se ajustaron ESLint CommonJS, la comprobación de tipos de pruebas y las configuraciones independientes de Vitest. [Archivos y decisiones](handoff/LATEST_IMPLEMENTATION.md).
+
+Las consultas READ ONLY confirmaron `lsg-test` local en 5432 y 13 tablas en public sin coincidencias con las esperadas. No se alteró `.env`. No se aplicaron migraciones, seeders ni escrituras. La suite persistente se detiene si faltan tablas o encuentra otras desconocidas. Queda pendiente confirmar el destino y autorizar preparación y pruebas por separado.
+
+`npm run typecheck`, `npm run typecheck:tests`, `npm run build` y `npm run lint` aprobaron. `npm test` pasó 75 de 75 en siete archivos tras corregir la categoría raíz simulada. Los ocho casos de integración solo se comprobaron estáticamente. [Resultados y límites](handoff/TEST_RESULTS.md). No se inició 4.3.3.
+
 ## 2026-12-17 — 4.3.2.4, seguridad de catálogo e identificadores
 
 - El PATCH general de productos rechaza `isActive`. En `/status`, activar o reactivar requiere `products.update` y desactivar requiere `products.delete`, igual que DELETE. Las altas mantienen `products.create`. Desactivar una marca o categoría con productos activos devuelve 409.

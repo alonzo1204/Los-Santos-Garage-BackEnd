@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "rootDir": ".", "noEmit": true, "module": "NodeNext", "moduleResolution": "NodeNext" },
+  "include": ["src/**/*.ts", "src/config/test-target.cjs", "tests/**/*.ts", "vitest*.mts"],
+  "exclude": ["node_modules", "dist"]
+}

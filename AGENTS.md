@@ -89,11 +89,15 @@ lsg_development
 Documented test database target:
 lsg-test
 
-Both src/config/env.ts and src/config/sequelize.cjs default
-DB_TEST_NAME to lsg_test (underscore). This discrepancy is
-unresolved. Verify the effective test target for both the
-application and CLI before persistent tests. Never use
-development or production as a substitute for a test database.
+The application and CLI default DB_TEST_NAME to lsg-test.
+Never use development or production as a test database.
+npm test must remain isolated from PostgreSQL. Run npm run
+typecheck:tests as well as the main typecheck.
+Persistent tests require explicit approval and an isolated
+local lsg-test on port 5432 with the expected public schema.
+Read docs/DATABASE.md first. Do not run migrations or persistent
+tests against a schema with unidentified tables. Never store
+LSG_ALLOW_TEST_DB in .env or bypass the destination checks.
 
 Application database role:
 lsg_app
@@ -164,9 +168,9 @@ Current phase:
 
 4.3.2.4 - Integration and Security
 
-Open findings include category routes using products.*
-permissions, missing brand and category audit events and
-pending PostgreSQL concurrency tests.
+Categories require categories.read or categories.manage.
+All four product submodules have transactional audit writes.
+PostgreSQL integration, concurrency and rollback remain unverified.
 See docs/ROADMAP.md for evidence and proposed exit criteria.
 Models and schemas for future features do not imply that
 their API routes are available.

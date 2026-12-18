@@ -1,3 +1,4 @@
+import { productActor } from '../shared/product-audit';
 
 import type {
     Request,
@@ -109,7 +110,7 @@ export class CategoryController {
                 createCategorySchema.parse(req.body);
 
             const category =
-                await categoryService.create(input);
+                await categoryService.create(input, productActor(req));
 
             res.status(201).json({
                 success: true,
@@ -138,7 +139,7 @@ export class CategoryController {
                 updateCategorySchema.parse(req.body);
 
             const category =
-                await categoryService.update(id, input);
+                await categoryService.update(id, input, productActor(req));
 
             res.status(200).json({
                 success: true,
@@ -169,7 +170,8 @@ export class CategoryController {
             const category =
                 await categoryService.changeStatus(
                     id,
-                    isActive
+                    isActive,
+                    productActor(req)
                 );
 
             res.status(200).json({

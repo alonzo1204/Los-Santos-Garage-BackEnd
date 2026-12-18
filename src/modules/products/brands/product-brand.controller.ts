@@ -1,3 +1,4 @@
+import { productActor } from '../shared/product-audit';
 
 import type {
     Request,
@@ -87,7 +88,7 @@ export class ProductBrandController {
                 createProductBrandSchema.parse(req.body);
 
             const brand =
-                await productBrandService.create(input);
+                await productBrandService.create(input, productActor(req));
 
             res.status(201).json({
                 success: true,
@@ -116,7 +117,7 @@ export class ProductBrandController {
                 updateProductBrandSchema.parse(req.body);
 
             const brand =
-                await productBrandService.update(id, input);
+                await productBrandService.update(id, input, productActor(req));
 
             res.status(200).json({
                 success: true,
@@ -147,7 +148,8 @@ export class ProductBrandController {
             const brand =
                 await productBrandService.changeStatus(
                     id,
-                    isActive
+                    isActive,
+                    productActor(req)
                 );
 
             res.status(200).json({

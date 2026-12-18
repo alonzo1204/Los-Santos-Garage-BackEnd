@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "main": "dist/server.js",
   "scripts": {
-    "test": "vitest run",
+    "test": "vitest run --config vitest.config.mts",
+    "test:postgres": "vitest run --config vitest.postgres.config.mts",
+    "typecheck:tests": "tsc -p tsconfig.tests.json",
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
     "start": "node dist/server.js",

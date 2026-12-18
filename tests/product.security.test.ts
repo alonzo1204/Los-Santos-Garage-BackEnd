@@ -45,7 +45,7 @@ function setup() {
   const find = vi.spyOn(Product, 'findByPk').mockResolvedValue(product);
   const create = vi.spyOn(Product, 'create').mockResolvedValue(product);
   const brand = ProductBrand.build({ id: brandId, isActive: true } as ProductBrand);
-  const category = Category.build({ id: categoryId, isActive: true } as Category);
+  const category = Category.build({ id: categoryId, parentId: null, isActive: true } as Category);
   vi.spyOn(ProductBrand, 'findByPk').mockResolvedValue(brand);
   vi.spyOn(Category, 'findByPk').mockResolvedValue(category);
   const audit = vi.spyOn(AuditLog, 'create').mockResolvedValue(AuditLog.build());
@@ -143,7 +143,7 @@ describe('Catalog authorization and integrity', () => {
   });
 
   it.each(['brands', 'categories'])('protects %s with active products', async resource => {
-    permissions.push('products.update');
+    permissions.push(resource === 'brands' ? 'products.update' : 'categories.manage');
     vi.spyOn(Product, 'findOne').mockResolvedValue(db.product);
     const url = root + '/' + resource + '/' + (resource === 'brands' ? brandId : categoryId);
     await patch(url).send({ isActive: false }).expect(409);
@@ -252,6 +252,73 @@ describe('Identifier ownership, uniqueness and audit', () => {
     expect(response.body.code).toBe('AUDIT_WRITE_FAILED');
     expect(response.text).not.toContain('database details');
     expect(db.rollback).toHaveBeenCalledOnce();
+    expect(db.commit).not.toHaveBeenCalled();
+  });
+});
+
+describe('Category permissions', () => {
+  const url = root + '/categories';
+  it('denies all category operations to product-only administrators', async () => {
+    permissions.push('products.read', 'products.create', 'products.update', 'products.delete');
+    await request(app).get(url).set('Authorization', auth).expect(403);
+    await request(app).get(url + '/tree').set('Authorization', auth).expect(403);
+    await post(url).send({ name: 'Test' }).expect(403);
+    await patch(url + '/' + categoryId).send({ name: 'Test' }).expect(403);
+    await patch(url + '/' + categoryId + '/status').send({ isActive: false }).expect(403);
+    expect(db.audit).not.toHaveBeenCalled();
+  });
+  it('allows only reads to category readers', async () => {
+    permissions.push('categories.read');
+    vi.spyOn(Category, 'findAll').mockResolvedValue([]);
+    await request(app).get(url + '/tree').set('Authorization', auth).expect(200);
+    await request(app).get(url + '/' + categoryId).set('Authorization', auth).expect(200);
+    await post(url).send({ name: 'test' }).expect(403);
+    await patch(url + '/' + categoryId).send({ name: 'Test' }).expect(403);
+  });
+  it('does not grant implicit reads or brand writes to category managers', async () => {
+    permissions.push('categories.manage');
+    await request(app).get(url).set('Authorization', auth).expect(403);
+    await post(root + '/brands').send({ name: 'Test' }).expect(403);
+  });
+});
+
+describe.each(['brands', 'categories'])('%s administrative audit', resource => {
+  const brands = resource === 'brands';
+  const entity = brands ? 'PRODUCT_BRAND' : 'CATEGORY';
+  const url = root + '/' + resource;
+  const refId = brands ? brandId : categoryId;
+  const ref = url + '/' + refId;
+  beforeEach(() => {
+    permissions.push(...(brands ? ['products.create', 'products.update'] : ['categories.manage']));
+    vi.spyOn(Product, 'findOne').mockResolvedValue(null);
+    vi.spyOn(Category, 'count').mockResolvedValue(0);
+    vi.spyOn(Category, 'create').mockResolvedValue(db.category);
+    vi.spyOn(ProductBrand, 'create').mockResolvedValue(db.brand);
+    vi.spyOn(db.brand, 'update').mockImplementation(async values => Object.assign(db.brand, values));
+    vi.spyOn(db.category, 'update').mockImplementation(async values => Object.assign(db.category, values));
+  });
+  it('records creation, edits and transitions with request context', async () => {
+    await post(url).set('User-Agent', 'test-client').send({ name: 'Test' }).expect(201);
+    await patch(ref).send({ description: 'private sample' }).expect(200);
+    await patch(ref + '/status').send({ isActive: false }).expect(200);
+    await patch(ref + '/status').send({ isActive: false }).expect(200);
+    await patch(ref).send({ isActive: true }).expect(200);
+    expect(db.audit.mock.calls.map(([event]) => event?.action)).toEqual(
+      ['CREATED', 'UPDATED', 'DEACTIVATED', 'ACTIVATED'].map(action => entity + '_' + action));
+    expect(db.audit.mock.calls[0][0]).toMatchObject({
+      userId, entity, entityId: refId, userAgent: 'test-client', ipAddress: expect.any(String),
+    });
+    expect(JSON.stringify(db.audit.mock.calls[1][0])).not.toContain('private sample');
+    const create = brands ? ProductBrand.create : Category.create;
+    expect(db.audit.mock.calls[0][1]?.transaction === vi.mocked(create).mock.calls[0][1]?.transaction).toBe(true);
+    const update = brands ? db.brand.update : db.category.update;
+    expect(db.audit.mock.calls[1][1]?.transaction === vi.mocked(update).mock.calls[0][1]?.transaction).toBe(true);
+  });
+  it('rolls back failed audit writes', async () => {
+    db.audit.mockRejectedValue(new Error('simulated failure'));
+    await post(url).send({ name: 'Test' }).expect(500);
+    await patch(ref).send({ name: 'Updated' }).expect(500);
+    expect(db.rollback).toHaveBeenCalledTimes(2);
     expect(db.commit).not.toHaveBeenCalled();
   });
 });

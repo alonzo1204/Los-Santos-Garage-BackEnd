@@ -4,9 +4,13 @@
 
 ## Configuración y seguridad operativa
 
-[La aplicación](../src/config/database.ts) usa `DB_TEST_NAME` cuando `NODE_ENV=test` y `DB_NAME` en los demás entornos. [Sequelize CLI](../src/config/sequelize.cjs) mantiene configuración independiente. El destino documentado de desarrollo es `lsg_development`. Para pruebas, AGENTS.md indica `lsg-test` mientras que [env.ts](../src/config/env.ts) y la CLI usan `lsg_test` como valor predeterminado. No se ha establecido cuál existe en cada equipo.
+[La aplicación](../src/config/database.ts) selecciona `DB_TEST_NAME` en modo test. [env.ts](../src/config/env.ts), [la CLI](../src/config/sequelize.cjs) y [.env.example](../.env.example) usan `lsg-test` por defecto. El 17 de diciembre se confirmó por SELECT la existencia de `lsg-test` en localhost:5432 (dirección ::1), no de `lsg_test`. La configuración efectiva previa no coincide y no se modificó `.env`.
 
-Antes de una prueba persistente, verificar explícitamente entorno, servidor y nombre de destino para aplicación y CLI. Detenerse si el destino es ambiguo o coincide con desarrollo o producción. La discrepancia sigue pendiente.
+**Bloqueo actual.** En `lsg-test.public`, `information_schema.tables` no mostró tablas visibles. `pg_class` contó 13 tablas ordinarias o particionadas y una consulta por los 19 nombres de modelos y los dos historiales no halló coincidencias. No considerar la base vacía. Confirmar propietario y finalidad antes de cualquier intervención. No eliminar tablas ni aplicar migraciones sobre este estado.
+
+`npm test` excluye integración y anula la habilitación de conexiones. El [control compartido](../src/config/test-target.cjs) exige modo test, habilitación expresa, base de aplicación definida y distinta, nombre exacto, host local y puerto 5432. Comprueba en cada conexión física `current_database()`, `current_schema()`, dirección de bucle local y puerto. Ante discrepancia se cierra la conexión. La [suite persistente](../tests/integration/products.postgres.test.ts) comprueba además las 19 tablas y rechaza tablas desconocidas antes de crear datos.
+
+Solo tras confirmar aislamiento y obtener aprobación específica, la [configuración de integración](../vitest.postgres.config.mts) requiere `NODE_ENV=test`, `DB_TEST_NAME=lsg-test` y `LSG_ALLOW_TEST_DB=lsg-test` limitados al proceso de `npm run test:postgres`. No guardar la habilitación en archivos de entorno. La suite no migra ni siembra. Requiere el esquema preparado por separado y realiza escrituras y limpieza acotada. La CLI de pruebas requiere también el entorno test y la habilitación expresa. No usar URL alternativa ni cambiar a desarrollo para sortear un rechazo.
 
 - No modificar producción. No usar sincronización con `force` o `alter`. No eliminar ni truncar bases sin aprobación.
 - Inspeccionar índices y restricciones antes de diseñar migraciones versionadas. Pedir autorización antes de aplicar migraciones, ejecutar seeders o modificar datos persistentes. No ejecutar migraciones destructivas automáticamente.

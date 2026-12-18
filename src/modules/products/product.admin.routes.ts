@@ -48,7 +48,12 @@ const router = createProductAdminRouter({
 
     brands: productGuards,
 
-    categories: productGuards,
+    categories: {
+        authenticate,
+        read: requirePermissions(PERMISSIONS.CATEGORIES_READ),
+        create: requirePermissions(PERMISSIONS.CATEGORIES_MANAGE),
+        update: requirePermissions(PERMISSIONS.CATEGORIES_MANAGE),
+    },
 
     catalog: productGuards,
 

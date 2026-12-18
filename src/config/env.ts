@@ -1,9 +1,10 @@
+import { testDatabase } from './test-target.cjs';
 import dotenv from 'dotenv';
 import { z } from 'zod';
 
 dotenv.config();
 
-const envSchema = z.object({
+export const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
 
   PORT: z.coerce.number().int().min(1).max(65535).default(3000),
@@ -20,7 +21,7 @@ const envSchema = z.object({
 
   DB_NAME: z.string().min(1),
 
-  DB_TEST_NAME: z.string().default('lsg_test'),
+  DB_TEST_NAME: z.string().default(testDatabase),
 
   DB_USER: z.string().min(1),
 
@@ -82,7 +83,10 @@ const envSchema = z.object({
   AUTH_COOKIE_SAME_SITE: z
     .enum(['strict', 'lax', 'none'])
     .default('lax'),
-}
+}).refine(
+  value => value.AUTH_COOKIE_SECURE ||
+    (value.NODE_ENV !== 'production' && value.AUTH_COOKIE_SAME_SITE !== 'none'),
+  { path: ['AUTH_COOKIE_SECURE'], message: 'Secure cookies required in production or with SameSite=None' }
 );
 
 const result = envSchema.safeParse(process.env);

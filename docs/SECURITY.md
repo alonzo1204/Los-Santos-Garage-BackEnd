@@ -23,11 +23,15 @@ La [lista tipada](../src/shared/constants/permissions.ts) define códigos. Los s
 | SALES | Lista explícita de ventas | `products.read` y `categories.read` |
 | INVENTORY | Lista explícita de inventario | `products.read` y `categories.read` |
 
-[Los guards de productos](../src/modules/products/product.admin.routes.ts) usan `products.*` para los cuatro submódulos. En particular, conceder solo `categories.manage` no habilita la modificación de categorías. Conceder `products.update` sí permite editarlas. En motocicletas se distinguen `motorcycles.read` y `motorcycles.manage`.
+[Los guards](../src/modules/products/product.admin.routes.ts) separan `categories.read` para lista, árbol y detalle de `categories.manage` para alta, edición y estado. Ninguno implica el otro. Marcas, catálogo e identificadores conservan `products.*`. No se añadieron códigos. [La configuración](../src/config/env.ts) rechaza cookies sin Secure en producción o con SameSite=None. Desarrollo local con Lax sigue permitido. La ejecución persistente requiere [aislamiento verificado](DATABASE.md).
 
 ## Auditoría y confidencialidad
 
-[AuditService](../src/modules/audit/audit.service.ts) admite actor, acción, entidad, ID, metadata, IP y agente de usuario. Sin transacción conserva el registro de mejor esfuerzo para autenticación y motocicletas. En catálogo e identificadores recibe la transacción de negocio. Un fallo interrumpe la operación con `AUDIT_WRITE_FAILED`. Marcas y categorías siguen pendientes.\n\nEl [catálogo](../src/modules/products/catalog/product.service.ts) registra `PRODUCT_CREATED`, `PRODUCT_UPDATED`, `PRODUCT_ACTIVATED` y `PRODUCT_DEACTIVATED`. Repetir el estado actual no genera otra transición. Se registran nombres de campos editados, no sus valores. Los [identificadores](../src/modules/products/identifiers/product-identifier.service.ts) registran `PRODUCT_IDENTIFIER_CREATED`, `PRODUCT_IDENTIFIER_UPDATED` y `PRODUCT_IDENTIFIER_DELETED`, con producto, tipo, condición de principal y, al sustituir uno, el ID desplazado.
+[AuditService](../src/modules/audit/audit.service.ts) admite actor, acción, entidad, ID, metadata, IP y agente de usuario. Sin transacción conserva el registro de mejor esfuerzo para autenticación y motocicletas. En los cuatro submódulos de productos recibe la transacción de negocio. Un fallo interrumpe la operación con `AUDIT_WRITE_FAILED`.
+
+[El auxiliar de auditoría](../src/modules/products/shared/product-audit.ts) usa las entidades `PRODUCT_BRAND` y `CATEGORY` y las acciones con sufijos `CREATED`, `UPDATED`, `ACTIVATED` y `DEACTIVATED`. Registra actor, entidad, ID, IP, agente de usuario, estado y nombres de campos. Una transición combinada con edición genera un solo evento. Repetir únicamente el estado vigente no genera otro.
+
+El [catálogo](../src/modules/products/catalog/product.service.ts) registra `PRODUCT_CREATED`, `PRODUCT_UPDATED`, `PRODUCT_ACTIVATED` y `PRODUCT_DEACTIVATED`. Repetir el estado actual no genera otra transición. Se registran nombres de campos editados, no sus valores. Los [identificadores](../src/modules/products/identifiers/product-identifier.service.ts) registran `PRODUCT_IDENTIFIER_CREATED`, `PRODUCT_IDENTIFIER_UPDATED` y `PRODUCT_IDENTIFIER_DELETED`, con producto, tipo, condición de principal y, al sustituir uno, el ID desplazado.
 
 [Pino](../src/config/logger.ts) redacta cabeceras seleccionadas y determinados campos sensibles. Evitar volcar solicitudes, errores SQL con parámetros o modelos completos. No publicar `internalNotes`. La futura respuesta pública de productos debe seleccionar campos permitidos explícitamente. No guardar valores de credenciales, cookies o tokens en ejemplos, pruebas registradas, commits ni bitácoras. Mantener intactas las restricciones de [base de datos](DATABASE.md).
 
@@ -38,10 +42,10 @@ Los identificadores LSG remiten al informe del 17 de diciembre de 2026. Las medi
 | Referencia | Evidencia o riesgo | Verificación requerida |
 |---|---|---|
 | LSG-001, 004, 006, 007 | PATCH general rechaza estado. Activar exige `products.update`, desactivar exige `products.delete` por ambas rutas. Se protegen padres activos y se usan transacciones | Confirmar carreras con PostgreSQL real |
-| LSG-002, 008 | Auditoría transaccional de catálogo e identificadores probada con persistencia simulada | Comprobar rollback real y cubrir marcas y categorías |
-| LSG-003 | Categorías usa permisos de producto | Probar roles con solo permisos de categoría y con solo permisos de producto antes y después de separar guards |
+| LSG-002, 008 | Auditoría transaccional de los cuatro submódulos probada con persistencia simulada | Comprobar rollback físico |
+| LSG-003 | Permisos de categorías separados y pruebas parciales aprobadas | Validar asignaciones de roles personalizados antes del despliegue |
 | LSG-005 | [Pruebas de seguridad](../tests/product.security.test.ts) con JWT, roles simulados y rutas reales | Ampliar pruebas persistentes y jerarquía |
 | LSG-009, 015 | Respuesta 413 verificada con Supertest. El fallo de auditoría transaccional no expone el error original | Revisar sanitización de otros errores anidados |
-| LSG-013 | [Configuración](../src/config/env.ts) permite cookie sin Secure y no obliga a combinar SameSite=None con Secure | Validar configuración de producción y combinaciones de cookie. El despliegue real no fue evaluado |
+| LSG-013 | Combinaciones de Secure, SameSite y entorno probadas en [configuración](../tests/config.security.test.ts) | No se evaluó el despliegue real |
 
 La rotación de renovación sustituye el hash actual. No se comprobó detección histórica de reutilización. Tampoco se ha certificado la ausencia de vulnerabilidades de dependencias ni se realizaron pruebas de penetración.

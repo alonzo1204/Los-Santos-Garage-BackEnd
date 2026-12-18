@@ -1,5 +1,10 @@
+import { testHooks } from './test-target.cjs';
 import { Sequelize } from 'sequelize';
 import { env } from './env';
+
+if (process.env.VITEST && env.NODE_ENV !== 'test') {
+  throw new Error('Vitest must run in test mode');
+}
 
 export const sequelize = new Sequelize(
   env.NODE_ENV === 'test' ? env.DB_TEST_NAME : env.DB_NAME,
@@ -11,6 +16,7 @@ export const sequelize = new Sequelize(
     host: env.DB_HOST,
     port: env.DB_PORT,
     dialect: 'postgres',
+    hooks: env.NODE_ENV === 'test' ? testHooks(process.env) : {},
 
     logging: false,
 
