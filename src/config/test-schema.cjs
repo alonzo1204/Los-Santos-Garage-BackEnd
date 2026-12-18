@@ -12,7 +12,8 @@ const migrations = [
 ];
 const files = migrations.map(([file]) => file);
 const readInsertDelete = ['roles', 'permissions', 'users', 'role_permissions', 'audit_logs', 'auth_sessions'];
-const editable = ['product_brands', 'products', 'categories', 'product_identifiers'];
+const editable = ['product_brands', 'products', 'categories', 'product_identifiers',
+  'product_listings', 'product_images', 'product_attributes'];
 
 function checkInventory(tables, history, runner, owner) {
   if (history.length > files.length || (runner && history.length !== files.length) ||
@@ -44,6 +45,10 @@ const inventorySql = `SELECT relname AS name, relkind AS kind, pg_get_userbyid(r
   has_any_column_privilege(oid,'INSERT') AS can_insert, has_table_privilege(oid,'DELETE') AS can_delete,
   has_any_column_privilege(oid,'UPDATE') AS can_update,
   (has_table_privilege(oid,'TRUNCATE,TRIGGER,REFERENCES,MAINTAIN') OR
+   has_table_privilege(oid,'SELECT WITH GRANT OPTION,INSERT WITH GRANT OPTION,UPDATE WITH GRANT OPTION,DELETE WITH GRANT OPTION') OR
+   has_any_column_privilege(oid,'SELECT WITH GRANT OPTION,INSERT WITH GRANT OPTION,UPDATE WITH GRANT OPTION') OR
+   has_any_column_privilege(oid,'INSERT') <> has_table_privilege(oid,'INSERT') OR
+   has_any_column_privilege(oid,'UPDATE') <> has_table_privilege(oid,'UPDATE') OR
    has_any_column_privilege(oid,'REFERENCES') OR EXISTS (SELECT FROM pg_trigger tr
      WHERE tr.tgrelid=pg_class.oid AND NOT tr.tgisinternal)) AS excess
   FROM pg_class WHERE relnamespace='public'::regnamespace AND relkind IN ('r','p','v','m','f')`;
@@ -54,6 +59,9 @@ const indexes = {
   uq_products_sku_ci: ['products', 'uppersku', ''],
   uq_product_identifier: ['product_identifiers', 'product_id,identifier_type,normalized_value', ''],
   uq_product_primary_identifier: ['product_identifiers', 'product_id,identifier_type', 'is_primary=true'],
+  product_listings_product_id_key: ['product_listings', 'product_id', ''],
+  uq_product_primary_image: ['product_images', 'product_id', 'is_primary=trueANDis_active=true'],
+  uq_product_attribute_key: ['product_attributes', 'product_id,attribute_key', ''],
 };
 
 function checkConstraints(keys, constraints) {
@@ -67,11 +75,15 @@ function checkConstraints(keys, constraints) {
   const required = [
     ['products','brand_id','product_brands','r'], ['products','category_id','categories','r'],
     ['product_identifiers','product_id','products','c'], ['categories','parent_id','categories','r'],
+    ['product_listings','product_id','products','r'], ['product_images','product_id','products','c'],
+    ['product_attributes','product_id','products','c'],
   ];
   if (constraints.some(row => !row.valid) || required.some(([table, column, parent, action]) =>
     !constraints.some(row => row.kind === 'f' && row.table_name === table && row.column_name === column &&
       row.parent === parent && row.parent_column === 'id' && row.action === action && row.on_update === 'c')) ||
-    !['chk_identifier_type', 'chk_category_parent', 'chk_product_type'].every(name =>
+    !['chk_identifier_type', 'chk_category_parent', 'chk_product_type', 'chk_image_sort_order',
+      'chk_attribute_sort_order', 'chk_listing_currency', 'chk_listing_prices', 'chk_listing_price_on_request',
+      'chk_listing_status', 'chk_listing_publish', 'chk_listing_availability', 'chk_listing_sort_order'].every(name =>
       constraints.some(row => row.kind === 'c' && row.name === name))) {
     throw new Error('Unexpected integration constraints');
   }

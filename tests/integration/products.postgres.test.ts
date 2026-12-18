@@ -11,7 +11,7 @@ import { PERMISSIONS } from '../../src/shared/constants/permissions';
 import { generateAccessToken } from '../../src/modules/auth/utils/token.util';
 import {
   initializeModels, AuditLog, Role, Permission, RolePermission, User, AuthSession,
-  Product, ProductBrand, Category, ProductIdentifier,
+  Product, ProductBrand, Category, ProductIdentifier, ProductListing, ProductImage, ProductAttribute,
 } from '../../src/database/models';
 
 const roleId = runId;
@@ -29,7 +29,9 @@ beforeAll(async () => {
   await sequelize.transaction(async transaction => {
     await Role.create({ id: roleId, code: roleId, name: roleId }, { transaction });
     for (const code of [PERMISSIONS.PRODUCTS_CREATE, PERMISSIONS.PRODUCTS_UPDATE,
-      PERMISSIONS.PRODUCTS_DELETE, PERMISSIONS.CATEGORIES_MANAGE]) {
+      PERMISSIONS.PRODUCTS_DELETE, PERMISSIONS.PRODUCTS_READ, PERMISSIONS.CATEGORIES_MANAGE,
+      PERMISSIONS.LISTINGS_READ, PERMISSIONS.LISTINGS_CREATE, PERMISSIONS.LISTINGS_UPDATE,
+      PERMISSIONS.LISTINGS_PUBLISH, PERMISSIONS.LISTINGS_ARCHIVE]) {
       const permission = await Permission.create({ code, module: code.split('.')[0], name: code }, { transaction });
       await RolePermission.create({ roleId, permissionId: permission.id }, { transaction });
     }
@@ -61,6 +63,99 @@ async function fixture() {
 async function product() {
   return Product.create({ ...await fixture(), slug: randomUUID() });
 }
+
+const getChild = (path: string) => request(app).get(root + path).set(headers());
+const removeChild = (path: string) => request(app).delete(root + path).set(headers());
+const imageInput = { url: 'https://example.invalid/part.jpg', storagePath: 'products/test/part.jpg' };
+const attributeInput = { attributeKey: 'Chain Pitch', label: 'Chain pitch', value: 525, isPublic: false };
+
+it('serializes duplicate listings, preserves decimal cents and searches by SKU', async () => {
+  const { id: productId, sku } = await product();
+  const create = () => post('/listings', { productId, title: 'Filter', regularPrice: '9999999999.99' });
+  const results = await race(Product, create(), create());
+  expect(results.map(r => r.status).sort()).toEqual([201, 409]);
+  const result = await getChild('/listings').query({ search: sku }).expect(200);
+  expect(result.body.data).toHaveLength(1);
+  expect(result.body.data[0]).toMatchObject({ productId, regularPrice: '9999999999.99' });
+  expect(await AuditLog.count({ where: { entityId: result.body.data[0].id }, transaction: reader() })).toBe(1);
+});
+
+it('prevents a published listing on a concurrently deactivated product', async () => {
+  const { id: productId } = await product();
+  const { body } = await post('/listings', { productId, title: 'Filter', priceOnRequest: true }).expect(201);
+  const responses = await race(Product, patch('/listings/' + body.data.id + '/status', { action: 'PUBLISH' }),
+    patch('/' + productId + '/status', { isActive: false }));
+  expect(responses.map(r => r.status).sort()).toEqual([200, 409]);
+  const listing = await ProductListing.findByPk(body.data.id, { transaction: reader() });
+  expect(listing?.status).toBe(responses[0].status === 200 ? 'PUBLISHED' : 'DRAFT');
+  expect((await Product.findByPk(productId, { transaction: reader() }))?.isActive).toBe(responses[0].status === 200);
+});
+
+it('rolls back commercial updates and makes publication idempotent', async () => {
+  const { id: productId } = await product();
+  const { body } = await post('/listings', { productId, title: 'Part', regularPrice: '10.00' }).expect(201);
+  const id = body.data.id;
+  const path = '/listings/' + id;
+  const publish = () => patch(path + '/status', { action: 'PUBLISH' });
+  await failAudit('PRODUCT_LISTING_PRICE_CHANGED', () => patch(path, { regularPrice: '20.00' }), id);
+  await failAudit('PRODUCT_LISTING_PUBLISHED', publish, id);
+  expect((await ProductListing.findByPk(id, { transaction: reader() }))?.get()).toMatchObject({
+    regularPrice: '10.00', status: 'DRAFT', publishedAt: null,
+  });
+  await publish().expect(200);
+  await publish().expect(200);
+  expect(await AuditLog.count({ where: { entityId: id, action: 'PRODUCT_LISTING_PUBLISHED' }, transaction: reader() })).toBe(1);
+});
+
+it('serializes image promotions and enforces the partial unique index', async () => {
+  const { id: productId } = await product();
+  const path = '/' + productId + '/images';
+  const a = await post(path, imageInput).expect(201);
+  const b = await post(path, { ...imageInput, url: 'https://example.invalid/b.jpg' }).expect(201);
+  const promote = (id: string) => patch(path + '/' + id + '/primary', { isPrimary: true });
+  const results = await race(Product, promote(a.body.data.id), promote(b.body.data.id));
+  expect(results.map(r => r.status)).toEqual([200, 200]);
+  const where = { productId, isActive: true, isPrimary: true };
+  expect(await ProductImage.count({ where, transaction: reader() })).toBe(1);
+  await expect(ProductImage.create({ ...imageInput, ...where })).rejects.toBeInstanceOf(UniqueConstraintError);
+});
+
+it('restores both images on audit failure and clears the primary on deactivation', async () => {
+  const { id: productId } = await product();
+  const path = '/' + productId + '/images';
+  const first = (await post(path, { ...imageInput, isPrimary: true }).expect(201)).body.data.id;
+  const second = (await post(path, imageInput).expect(201)).body.data.id;
+  await failAudit('PRODUCT_IMAGE_PRIMARY_CHANGED', () => patch(path + '/' + second + '/primary', { isPrimary: true }), second);
+  expect((await ProductImage.findByPk(first, { transaction: reader() }))?.isPrimary).toBe(true);
+  expect((await ProductImage.findByPk(second, { transaction: reader() }))?.isPrimary).toBe(false);
+  await patch(path + '/' + first + '/status', { isActive: false }).expect(200);
+  await patch(path + '/' + first + '/primary', { isPrimary: true }).expect(409);
+  expect(await ProductImage.count({ where: { productId, isPrimary: true }, transaction: reader() })).toBe(0);
+  await removeChild(path + '/' + first).expect(200);
+});
+
+it('enforces normalized attribute uniqueness per product across sessions', async () => {
+  const { id } = await product();
+  const path = '/' + id + '/attributes';
+  const results = await race(Product, post(path, attributeInput), post(path, { ...attributeInput, attributeKey: 'chain-pitch' }));
+  expect(results.map(r => r.status).sort()).toEqual([201, 409]);
+  const rows = (await getChild(path).expect(200)).body.data;
+  expect(rows).toHaveLength(1);
+  expect(rows[0]).toMatchObject({ attributeKey: 'chain_pitch', value: 525, isPublic: false });
+  const other = '/' + (await product()).id + '/attributes';
+  await post(other, attributeInput).expect(201);
+  await removeChild(other + '/' + rows[0].id).expect(404);
+});
+
+it('rolls back attribute visibility and deletion on audit failures', async () => {
+  const path = '/' + (await product()).id + '/attributes';
+  const id = (await post(path, attributeInput).expect(201)).body.data.id;
+  const item = path + '/' + id;
+  await failAudit('PRODUCT_ATTRIBUTE_UPDATED', () => patch(item, { isPublic: true }), id);
+  await failAudit('PRODUCT_ATTRIBUTE_DELETED', () => removeChild(item), id);
+  expect((await ProductAttribute.findByPk(id, { transaction: reader() }))?.isPublic).toBe(false);
+  await removeChild(item).expect(200);
+});
 
 it('enforces case-insensitive SKU, unique slug and foreign keys in PostgreSQL', async () => {
   const input = await fixture();

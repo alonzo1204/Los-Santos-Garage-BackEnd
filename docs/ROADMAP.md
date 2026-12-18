@@ -2,7 +2,7 @@
 
 [Contexto](PROJECT_CONTEXT.md) · [Historial](DEVELOPMENT_LOG.md) · [Riesgos](SECURITY.md)
 
-**4.3.3 — Product Listings.** Implementación administrativa y validación offline completas. Habilitación de permisos y validación física pendientes.
+**4.3.4 — Product Images & Attributes.** Implementación administrativa y regresión offline completas. Sigue pendiente habilitar permisos comerciales de 4.3.3 y validar las dos fases en PostgreSQL.
 
 ## Estado del repositorio
 
@@ -17,7 +17,7 @@
 | Product Identifiers | [Servicio transaccional](../src/modules/products/identifiers/product-identifier.service.ts) con auditoría y seguimiento del principal desplazado | Mantener la regresión de concurrencia y borrado de principal |
 | 4.3.2.4 | COMPLETED · 128 pruebas entre dos ejecuciones | Mantener la regresión |
 | 4.3.3 Product Listings | [Servicio](../src/modules/products/listings/product-listing.service.ts), [HTTP](API.md) y 44 casos nuevos | Registro y asignación comercial, pruebas físicas |
-| 4.3.4 Product Images and Attributes | Modelos, tablas y esquemas de [imágenes](../src/modules/products/images) y [atributos](../src/modules/products/attributes) | Operaciones HTTP e integración pendientes |
+| 4.3.4 Product Images and Attributes | [Imágenes](../src/modules/products/images), [atributos](../src/modules/products/attributes) y 48 pruebas offline | Validación física conjunta |
 | 4.3.5 Product Compatibilities | Modelo, tabla y [esquema](../src/modules/products/compatibilities/product-compatibility.schema.ts) | Gestión y pruebas de compatibilidad pendientes |
 | 4.3.6 Public Product API | El [router](../src/routes/index.ts) solo monta productos administrativos | Diseñar respuesta pública sin campos internos y reglas de visibilidad |
 | 4.3.7 Final Integration and Security | Pendiente de las funciones anteriores | Verificar recorrido completo y seguridad final |
@@ -37,4 +37,6 @@ La suite offline pasó 155 pruebas, incluidas 44 nuevas de listings. La [revisi�
 - Evaluar el costo de materializar IDs al buscar identificadores, la comprobación de modelos al arrancar y las colisiones de slugs truncados (LSG-012, 016, 017).
 - Revisar el [README](../README.md) y el [volcado histórico](../phase-4.3.2-review.txt). AGENTS.md ya está bajo seguimiento de Git.
 
-**Próxima fase 4.3.4.** Mantener imágenes y atributos separados del estado comercial. Revisar orden, imagen principal y permisos al recibir autorización. No iniciada.
+**18 de diciembre de 2026 · 4.3.4.** 204 pruebas offline aprobadas. Se conservan los 17 casos físicos y se prepararon siete casos conjuntos. Pendientes aprobación de permisos mínimos, sincronización del clon y ejecución de los 24. Ver [handoff](handoff/PENDING_REVIEW.md).
+
+**Próxima fase 4.3.5.** Revisar el modelo de compatibilidades y unicidad de variante y años cuando se autorice. No iniciada.

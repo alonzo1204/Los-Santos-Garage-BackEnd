@@ -182,9 +182,59 @@ SELECT has_schema_privilege('lsg_it_runner','public','CREATE') AS must_be_false,
 
 El runner solo recibe SELECT de id en las nueve tablas no modificadas para detectar residuos y dependencias antes de borrar. Las otras diez admiten lectura, inserción y borrado de datos sintéticos. Solo las cuatro editables permiten UPDATE. No conceder TEMP, TRUNCATE ni CREATE al runner. Las restricciones de acceso del esquema y las reglas HBA se limitan al clúster dedicado. El migrador queda sin login después del paso anterior. Si necesita otra ventana, pedir autorización al DBA. No ejecutar semillas, undo ni cambios automáticos sobre tablas desconocidas.
 
+### 3.1 Ampliación única propuesta para 4.3.3 y 4.3.4 · Pendiente de aprobación
+
+No ejecutar durante Prompt 13. La sección 3 anterior documenta el aprovisionamiento inicial ya realizado. No repetir migraciones ni habilitar al migrador. Antes de aprobar, sincronizar de forma revisada el checkout independiente preservando las modificaciones locales. Comparar el historial exacto con las ocho migraciones y verificar la identidad del proceso, la ruta de datos, los permisos previos del Prompt 9.1, las 19 tablas vacías y la ausencia de manifiesto activo. Si falla alguna condición, detenerse. En una ventana exclusiva, solo tras autorización, usar psql -X -W como lsg_it_admin en 127.0.0.1:55432/lsg_integration_test. Ejecutar el bloque como unidad. La operación no incluye privilegios en producción o desarrollo, permisos de roles del backend ni seeders.
+
+```sql
+\set ON_ERROR_STOP on
+BEGIN;
+SET LOCAL lock_timeout = '5s';
+DO $guard$
+BEGIN
+  IF current_database() <> 'lsg_integration_test' OR current_user <> 'lsg_it_admin'
+    OR session_user <> current_user OR inet_server_addr() IS DISTINCT FROM inet '127.0.0.1'
+    OR inet_server_port() IS DISTINCT FROM 55432 OR current_setting('server_version_num') <> '180004'
+    OR NOT EXISTS (SELECT FROM pg_database WHERE datname=current_database() AND datdba=current_user::regrole)
+    OR EXISTS (SELECT FROM pg_database WHERE datname='lsg_disabled')
+    OR NOT EXISTS (SELECT FROM pg_roles WHERE rolname='lsg_it_migrator' AND NOT rolcanlogin)
+    OR NOT EXISTS (SELECT FROM pg_roles WHERE rolname='lsg_it_runner' AND rolcanlogin
+      AND NOT (rolsuper OR rolcreatedb OR rolcreaterole OR rolinherit OR rolreplication OR rolbypassrls))
+    OR EXISTS (SELECT FROM pg_auth_members WHERE member='lsg_it_runner'::regrole)
+    OR has_database_privilege('lsg_it_runner',current_database(),'CREATE,TEMP')
+    OR has_schema_privilege('lsg_it_runner','public','CREATE')
+    OR (SELECT count(*) FROM public.sequelize_meta) <> 8
+    OR (SELECT count(*) FROM pg_class WHERE relnamespace='public'::regnamespace
+      AND relkind='r' AND relowner='lsg_it_migrator'::regrole
+      AND relname IN ('product_listings','product_images','product_attributes')
+      AND has_column_privilege('lsg_it_runner',oid,'id','SELECT')
+      AND NOT has_table_privilege('lsg_it_runner',oid,'SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER,MAINTAIN')) <> 3
+  THEN RAISE EXCEPTION 'Unexpected integration target or privileges';
+  END IF;
+END;
+$guard$;
+GRANT SELECT, INSERT, UPDATE, DELETE ON public.product_listings, public.product_images,
+  public.product_attributes TO lsg_it_runner;
+DO $verify$
+BEGIN
+  IF EXISTS (
+    SELECT FROM pg_class c CROSS JOIN unnest(ARRAY['SELECT','INSERT','UPDATE','DELETE']) p(privilege)
+    WHERE c.relnamespace='public'::regnamespace
+    AND c.relname IN ('product_listings','product_images','product_attributes')
+    AND (NOT has_table_privilege('lsg_it_runner',c.oid,p.privilege)
+      OR has_table_privilege('lsg_it_runner',c.oid,p.privilege || ' WITH GRANT OPTION'))
+  ) THEN RAISE EXCEPTION 'Runner permissions incomplete or delegable';
+  END IF;
+END;
+$verify$;
+COMMIT;
+```
+
+Si se interrumpe antes de COMMIT, cerrar la sesión sin confirmar y revisar. Si se desconoce el resultado, inspeccionar antes de reintentar. Tras aprobación y aplicación, seis tablas conservan solo SELECT(id), seis son de lectura, inserción y borrado, siete son editables y sequelize_meta sigue en solo lectura. El borrado del listing se requiere para la limpieza selectiva del fixture antes de products, no hay DELETE comercial. No ejecutar el bloque histórico del Prompt 9.1 que presupone la matriz anterior. El control actualizado de test-schema.cjs rechaza la matriz anterior y permisos excesivos.
+
 ## 4. Aprobación de escrituras de prueba
 
-Confirmar que no hay otra ejecución, otro proceso escribiendo ni manifiesto sin resolver. En una sesión limpia reutilizar únicamente las variables de proceso siguientes. Nunca poner LSG_IT_PASSWORD, LSG_ALLOW_TEST_DB ni el secreto de firma de la corrida en .env. Los valores de contraseña se introducen de forma interactiva. No habilitar trazas de PowerShell ni imprimir el entorno.
+Para esta revisión exigir primero la sección 3.1 aprobada y aplicada. Confirmar que no hay otra ejecución, otro proceso escribiendo ni manifiesto sin resolver. En una sesión limpia reutilizar únicamente las variables de proceso siguientes. Nunca poner LSG_IT_PASSWORD, LSG_ALLOW_TEST_DB ni el secreto de firma de la corrida en .env. Los valores de contraseña se introducen de forma interactiva. No habilitar trazas de PowerShell ni imprimir el entorno.
 
 ```powershell
 $ErrorActionPreference = 'Stop'
@@ -223,7 +273,9 @@ try {
 ```
 
 
-`npm run test:postgres` usa el [perfil específico](../vitest.postgres.config.mts) y crea registros sintéticos de permisos, rol, usuario, sesión, marcas, categorías, productos, identificadores y auditoría. Las solicitudes confirman y revierten transacciones independientes. No ejecutar si no se autorizan tanto esos cambios como su limpieza selectiva. `npm test` queda separado, sin conexiones PostgreSQL.
+`npm run test:postgres` usa el [perfil específico](../vitest.postgres.config.mts) y crea registros sintéticos de permisos, rol, usuario, sesión, marcas, categorías, productos, identificadores, listings, imágenes, atributos y auditoría. Las solicitudes confirman y revierten transacciones independientes. No ejecutar si no se autorizan tanto esos cambios como su limpieza selectiva. `npm test` queda separado, sin conexiones PostgreSQL.
+
+La suite ampliada espera 24 casos (17 originales y siete nuevos). Los permisos RBAC se crean como fixtures, sin el seeder comercial. Verificar al terminar el resumen sin omisiones, cero filas en las 19 tablas de negocio, ocho entradas exactas de historial, esquema y privilegios intactos, migrador sin login y manifiesto archivado con evento clean. El hook de fixtures registra las tres nuevas tablas con clave y fecha de creación. El borrado revisa primero la propiedad de todas las filas y elimina auditorías, imágenes, atributos, listings e identificadores antes del producto. No realizar llamadas Firebase.
 
 ## 5. Interrupciones y recuperación
 

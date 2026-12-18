@@ -1,5 +1,9 @@
 # Historial de desarrollo
 
+## 18 de diciembre de 2026 · 4.3.4 Product Images & Attributes
+
+Implementados servicios, Zod, HTTP administrativo, auditoría, permisos de producto y colección Postman. Selección exclusiva de imagen principal bajo bloqueo, sin promoción al desactivar o borrar. Claves de atributo normalizadas por producto, valor JSONB y visibilidad. Pasaron 204 pruebas offline y controles estáticos. Se prepararon siete pruebas físicas adicionales y la transacción de permisos de [integración](INTEGRATION_TEST_SETUP.md), sin ejecutarlas. Persisten los pendientes comerciales de 4.3.3. No se inició 4.3.5.
+
 ## 18 de diciembre de 2026 · Cierre 4.3.2.4 y Product Listings
 
 El operador reportó 17/17 casos físicos aprobados en 4,21 s con limpieza, historial y ACL verificados. Se cierra 4.3.2.4 con las 111 pruebas offline anteriores. En 4.3.3 se incorporaron cinco endpoints, permisos separados, auditoría, control de publicación, validación monetaria exacta y una colección Postman. Regresión nueva 155/155 offline. Sin escrituras en PostgreSQL ni asignación de permisos. [Validación física pendiente](handoff/PENDING_REVIEW.md).

@@ -1,5 +1,7 @@
 
 import { Router } from 'express';
+import { createImageRouter } from './images/product-image.routes';
+import { createAttributeRouter } from './attributes/product-attribute.routes';
 import { createListingRouter, type ListingGuards } from './listings/product-listing.routes';
 
 // ========================================
@@ -76,6 +78,8 @@ export const createProductAdminRouter = (
 
     const router = Router();
     router.use('/listings', createListingRouter(guards.listings));
+    router.use('/:productId/images', createImageRouter(guards.catalog));
+    router.use('/:productId/attributes', createAttributeRouter(guards.catalog));
 
     // ========================================
     // BRANDS

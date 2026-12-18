@@ -1,6 +1,6 @@
 # Los Santos Garage · Contexto del backend
 
-**Fase actual 4.3.3 — Product Listings.** 4.3.2.4 cerrada. El catálogo y las publicaciones tienen rutas administrativas. Pendientes habilitación de permisos y validación PostgreSQL de listings. La API pública pertenece a una fase posterior. [Hoja de ruta](ROADMAP.md).
+**Fase actual 4.3.4 — Product Images & Attributes.** Catálogo, listings, imágenes y atributos administrativos implementados. Pendientes activación comercial de 4.3.3 y validación física conjunta. [Hoja de ruta](ROADMAP.md).
 
 ## Alcance del MVP
 

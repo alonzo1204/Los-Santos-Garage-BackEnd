@@ -1,3 +1,12 @@
+# 4.3.4 · 18 de diciembre de 2026
+
+- npm.cmd test offline con puerto de descarte 1, 204/204 en 9 archivos, 5,02 s. Incluye 48 casos de tests/product-media.test.ts y uno adicional en tests/config.security.test.ts. HTTP con Supertest y dobles de Sequelize. Se comprobaron CRUD, pertenencia, acceso parcial, URLs, rutas de objeto, JSONB, orden, privacidad, conflictos y rollback simulado.
+- Pasaron npm.cmd run typecheck, typecheck:tests, lint y build. git diff --check sin errores, con avisos de finales de línea. Validados JSON y sintaxis de scripts de Postman (11 solicitudes y 10 rutas, sin envíos).
+- 24 casos físicos preparados sin ejecutar. Tres de listings (duplicados y SKU, carrera con desactivación, rollback e idempotencia), dos de imágenes (promoción concurrente e índice, rollback y desactivación), dos de atributos (unicidad normalizada y pertenencia, rollback de visibilidad y borrado) y los 17 anteriores.
+- Histórico separado: 155 pruebas offline en 4.3.3. Solo 4.3.2.4 tiene evidencia física de 17/17 reportada por el operador. Sin cambios al clúster.
+
+## Historial · No ejecutar estos procedimientos
+
 # 4.3.3 · 18 de diciembre de 2026
 
 - Cierre 4.3.2.4. Operador reportó 17/17 físicas, 1/1 archivo, 4,21 s, PASS_CLEAN, PASS_HISTORY y PASS_SCHEMA_ACL. Regresión histórica de 111/111 offline y controles anteriores aprobados. Total histórico de 128 entre ambas ejecuciones.

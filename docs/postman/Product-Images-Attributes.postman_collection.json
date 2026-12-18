@@ -1,0 +1,664 @@
+{
+  "info": {
+    "name": "LSG · Product Images & Attributes",
+    "description": "Ejecutar solo sobre un producto de prueba sin imágenes ni atributos. Modifica metadatos, puede desplazar una imagen principal y elimina los registros de ejemplo. Guardar accessToken solo en el entorno local.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{accessToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:3000/api/v1"
+    },
+    {
+      "key": "productId",
+      "value": ""
+    },
+    {
+      "key": "imageId",
+      "value": ""
+    },
+    {
+      "key": "attributeId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "01 Registrar imagen",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/images",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"url\": \"https://example.invalid/parts/filter.jpg\",\n  \"storagePath\": \"products/filter/front.jpg\",\n  \"altText\": \"Filtro frontal\",\n  \"sortOrder\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", () => pm.response.to.have.status(201));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));",
+              "if (pm.response.code === 201) pm.collectionVariables.set(\"imageId\", pm.response.json().data.id);"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 201",
+          "originalRequest": {
+            "method": "POST",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/images",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"url\": \"https://example.invalid/parts/filter.jpg\",\n  \"storagePath\": \"products/filter/front.jpg\",\n  \"altText\": \"Filtro frontal\",\n  \"sortOrder\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"url\": \"https://example.invalid/parts/filter.jpg\",\n    \"storagePath\": \"products/filter/front.jpg\",\n    \"altText\": \"Filtro frontal\",\n    \"sortOrder\": 1,\n    \"isPrimary\": false,\n    \"isActive\": true,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "02 Listar imágenes",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/images?page=1&limit=20",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/images?page=1&limit=20",
+            "header": []
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"22222222-2222-4222-8222-222222222222\",\n      \"productId\": \"11111111-1111-4111-8111-111111111111\",\n      \"url\": \"https://example.invalid/parts/filter.jpg\",\n      \"storagePath\": \"products/filter/front.jpg\",\n      \"altText\": \"Filtro frontal\",\n      \"sortOrder\": 1,\n      \"isPrimary\": false,\n      \"isActive\": true,\n      \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n      \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n    }\n  ],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 1,\n    \"totalPages\": 1,\n    \"hasNextPage\": false,\n    \"hasPreviousPage\": false\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "03 Editar imagen",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"altText\": \"Vista lateral\",\n  \"sortOrder\": 2\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"altText\": \"Vista lateral\",\n  \"sortOrder\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"url\": \"https://example.invalid/parts/filter.jpg\",\n    \"storagePath\": \"products/filter/front.jpg\",\n    \"altText\": \"Vista lateral\",\n    \"sortOrder\": 2,\n    \"isPrimary\": false,\n    \"isActive\": true,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "04 Elegir principal",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}/primary",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"isPrimary\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}/primary",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isPrimary\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"url\": \"https://example.invalid/parts/filter.jpg\",\n    \"storagePath\": \"products/filter/front.jpg\",\n    \"altText\": \"Vista lateral\",\n    \"sortOrder\": 2,\n    \"isPrimary\": true,\n    \"isActive\": true,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "05 Desactivar",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}/status",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"isActive\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isActive\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"url\": \"https://example.invalid/parts/filter.jpg\",\n    \"storagePath\": \"products/filter/front.jpg\",\n    \"altText\": \"Vista lateral\",\n    \"sortOrder\": 2,\n    \"isPrimary\": false,\n    \"isActive\": false,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "06 Reactivar",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}/status",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"isActive\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isActive\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"url\": \"https://example.invalid/parts/filter.jpg\",\n    \"storagePath\": \"products/filter/front.jpg\",\n    \"altText\": \"Vista lateral\",\n    \"sortOrder\": 2,\n    \"isPrimary\": false,\n    \"isActive\": true,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "07 Eliminar registro de imagen",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/images/{{imageId}}",
+            "header": []
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"22222222-2222-4222-8222-222222222222\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "08 Crear atributo privado",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/attributes",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"attributeKey\": \"Chain Pitch\",\n  \"label\": \"Paso de cadena\",\n  \"value\": 525,\n  \"isPublic\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", () => pm.response.to.have.status(201));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));",
+              "if (pm.response.code === 201) pm.collectionVariables.set(\"attributeId\", pm.response.json().data.id);"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 201",
+          "originalRequest": {
+            "method": "POST",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/attributes",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"attributeKey\": \"Chain Pitch\",\n  \"label\": \"Paso de cadena\",\n  \"value\": 525,\n  \"isPublic\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"33333333-3333-4333-8333-333333333333\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"attributeKey\": \"chain_pitch\",\n    \"label\": \"Paso de cadena\",\n    \"value\": 525,\n    \"isPublic\": false,\n    \"unit\": null,\n    \"sortOrder\": 0,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "09 Listar atributos",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/attributes?page=1&limit=20",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/attributes?page=1&limit=20",
+            "header": []
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"33333333-3333-4333-8333-333333333333\",\n      \"productId\": \"11111111-1111-4111-8111-111111111111\",\n      \"attributeKey\": \"chain_pitch\",\n      \"label\": \"Paso de cadena\",\n      \"value\": 525,\n      \"isPublic\": false,\n      \"unit\": null,\n      \"sortOrder\": 0,\n      \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n      \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n    }\n  ],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 1,\n    \"totalPages\": 1,\n    \"hasNextPage\": false,\n    \"hasPreviousPage\": false\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "10 Editar y hacer público",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/attributes/{{attributeId}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": 520,\n  \"isPublic\": true,\n  \"sortOrder\": 2\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/attributes/{{attributeId}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"value\": 520,\n  \"isPublic\": true,\n  \"sortOrder\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"33333333-3333-4333-8333-333333333333\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\",\n    \"attributeKey\": \"chain_pitch\",\n    \"label\": \"Paso de cadena\",\n    \"value\": 520,\n    \"isPublic\": true,\n    \"unit\": null,\n    \"sortOrder\": 2,\n    \"createdAt\": \"2026-12-18T15:00:00.000Z\",\n    \"updatedAt\": \"2026-12-18T15:00:00.000Z\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "11 Eliminar atributo",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/admin/products/{{productId}}/attributes/{{attributeId}}",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Success\", () => pm.expect(pm.response.json().success).to.equal(true));"
+            ]
+          }
+        }
+      ],
+      "response": [
+        {
+          "name": "Ejemplo 200",
+          "originalRequest": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/admin/products/{{productId}}/attributes/{{attributeId}}",
+            "header": []
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"33333333-3333-4333-8333-333333333333\",\n    \"productId\": \"11111111-1111-4111-8111-111111111111\"\n  }\n}"
+        }
+      ]
+    }
+  ]
+}

@@ -119,3 +119,42 @@ Fuentes: [montaje](../src/modules/products/product.routes.ts), [permisos](../src
 Repetir el destino actual devuelve 200 sin otra auditoría ni cambio de fecha. Un archivado nunca se publica directamente. La publicación y edición publicada requieren producto y categoría activos, marca activa si existe, título, moneda, disponibilidad y precio regular o cotización. No requieren imágenes ni compatibilidades. Desactivar un producto publicado devuelve 409 PRODUCT_LISTING_PUBLISHED.
 
 **Respuestas abreviadas.** La colección incluye los cuerpos completos. GET de lista devuelve `{"success":true,"data":[],"pagination":{"page":1,"limit":20,"total":0,"totalPages":0,"hasNextPage":false,"hasPreviousPage":false}}`. POST, GET detalle y ambos PATCH devuelven `{"success":true,"data":{...}}` con el listing. Los errores devuelven success false, message y code. Se usan 400 para validación, 401/403 para acceso, 404 para ausencia, 409 para duplicados, transiciones inválidas, padres inactivos, falta de precio al publicar o conflictos concurrentes, y 500 AUDIT_WRITE_FAILED con reversión.
+
+## 4.3.4 · Imágenes y atributos administrativos
+
+[Importar colección Postman](postman/Product-Images-Attributes.postman_collection.json). Usar un producto de prueba sin imágenes ni atributos en un entorno autorizado. Configurar baseUrl con prefijo (por defecto http://127.0.0.1:3000/api/v1), productId y accessToken en entorno privado. La colección captura imageId y attributeId en cada alta. Sus 11 ejemplos incluyen la reactivación y eliminan los registros de ejemplo al final. No modifican archivos remotos.
+
+Rutas relativas a `/api/v1/admin/products/:productId`. Autenticación Bearer. productId, imageId y attributeId son UUID. No enviar claves de pertenencia en el cuerpo. Los GET aceptan únicamente page (1–10000) y limit (1–100), predeterminados 1 y 20. Orden ascendente por sortOrder, createdAt e id. Los administradores con lectura ven también imágenes inactivas y atributos privados.
+
+| Método | Ruta | Permiso | Cuerpo |
+|---|---|---|---|
+| GET | /images | products.read | Sin cuerpo |
+| POST | /images | products.create y además products.update si es principal | URL y metadatos |
+| PATCH | /images/:imageId | products.update | Subconjunto de url, storagePath, altText, sortOrder |
+| PATCH | /images/:imageId/primary | products.update | `{"isPrimary":true}` o false para quitar |
+| PATCH | /images/:imageId/status | products.update al activar, products.delete al desactivar | `{"isActive":false}` o true |
+| DELETE | /images/:imageId | products.delete | Sin cuerpo |
+| GET | /attributes | products.read | Sin cuerpo |
+| POST | /attributes | products.create | attributeKey, label, value y opcionales |
+| PATCH | /attributes/:attributeId | products.update | Uno o más campos de atributo |
+| DELETE | /attributes/:attributeId | products.delete | Sin cuerpo |
+
+### Imagen
+
+```json
+{"url":"https://example.invalid/products/filter.jpg","storagePath":"products/filter/front.jpg","altText":"Vista frontal","sortOrder":1,"isPrimary":true}
+```
+
+URL HTTPS obligatoria de hasta 2048 caracteres sin credenciales, fragmentos ni parámetros salvo alt=media. Para Firebase Storage se admite una URL pública HTTPS con objeto codificado y el nombre relativo del objeto por separado. storagePath admite null o hasta 1024 caracteres ASCII, segmentos separados por / que comienzan con letra, dígito, guion o guion bajo y permiten puntos interiores. No usar rutas absolutas, escapes ni URLs firmadas. altText admite null y hasta 250 caracteres. Inicialmente activa y no principal salvo indicación expresa. sortOrder es entero entre 0 y 2147483647 para ambos recursos.
+
+Solo una principal activa por producto. Elegir otra desplaza la anterior en la misma transacción. Desactivar o eliminar una principal deja el producto sin principal. Reactivar no la restaura. El backend no comprueba existencia ni propiedad remota, no descarga URLs ni borra objetos. Cambiar de objeto requiere que el cliente mantenga coherentes url y storagePath.
+
+### Atributo
+
+```json
+{"attributeKey":"Chain Pitch","label":"Paso de cadena","value":525,"sortOrder":1,"isPublic":false}
+```
+
+La clave se recorta y normaliza a minúsculas con espacios, guiones y guiones bajos consecutivos reducidos a un guion bajo. El resultado debe empezar por letra ASCII y seguir snake_case alfanumérico (máximo 100). Así Chain Pitch y chain-pitch representan chain_pitch. label es obligatorio (1–150). unit es opcional y anulable (30). value es JSONB no nulo, texto de hasta 5000, número finito, booleano, arreglo u objeto. Se admiten hasta cuatro niveles de contenedores y 100 elementos por arreglo. isPublic es true por defecto. Ejemplo de PATCH para diámetro: `{"value":41,"unit":"mm","isPublic":true}`.
+
+POST responde 201. GET, PATCH y DELETE responden 200 con success y data. Listas añaden pagination. DELETE devuelve id y productId y elimina solo el registro asociado. Errores 400 de validación, 401/403 de acceso, 404 de producto o recurso ajeno, 409 por inactividad de la principal solicitada, duplicado o concurrencia, 500 ante fallo de auditoría con rollback.

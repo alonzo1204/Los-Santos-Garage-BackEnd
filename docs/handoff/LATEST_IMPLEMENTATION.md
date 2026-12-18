@@ -1,3 +1,11 @@
+# 4.3.4 · 18 de diciembre de 2026
+
+Diez endpoints bajo /admin/products/:productId. Reutilizan modelos, FK, índice parcial y restricción de clave existentes. Ver [router](../../src/modules/products/product.routes.ts), [imágenes](../../src/modules/products/images), [atributos](../../src/modules/products/attributes) y [bloqueo de producto](../../src/modules/products/shared/product-child.ts). Transacciones con auditoría, permisos products.*, orden determinista y controles de pertenencia. El backend no descarga, sube ni elimina archivos remotos. [API](../API.md) y [colección](../postman/Product-Images-Attributes.postman_collection.json).
+
+Se ampliaron src/config/test-schema.cjs, tests/integration/fixtures.ts y products.postgres.test.ts. La misma política de inventario, manifiesto y marcas temporales cubre ahora las tres tablas adicionales antes de limpiar los productos. Se conservan las ocho migraciones y los 17 casos físicos anteriores.
+
+## Historial · No ejecutar estos procedimientos
+
 # 4.3.3 · Implementación administrativa · 18 de diciembre de 2026
 
 Se reutilizaron ProductListing, su FK única y DECIMAL(12,2). [Servicio](../../src/modules/products/listings/product-listing.service.ts), controlador, esquema y rutas bajo /admin/products/listings. RBAC por operación, estados mediante action, publicación con fecha del servidor, filtros paginados y auditoría transaccional. El catálogo bloquea la desactivación de productos publicados. Precios como texto decimal normalizado. Sin DDL ni ejecución del seeder de permisos. [Contrato y Postman](../API.md).

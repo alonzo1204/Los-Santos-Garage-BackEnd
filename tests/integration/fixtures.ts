@@ -6,7 +6,8 @@ import { sequelize } from '../../src/config/database';
 import { files } from '../../src/config/test-schema.cjs';
 
 const mutations = [
-  'audit_logs', 'product_identifiers', 'products', 'categories', 'product_brands',
+  'audit_logs', 'product_images', 'product_attributes', 'product_listings',
+  'product_identifiers', 'products', 'categories', 'product_brands',
   'auth_sessions', 'users', 'role_permissions', 'roles', 'permissions',
 ];
 const directory = resolve('.lsg-runs');

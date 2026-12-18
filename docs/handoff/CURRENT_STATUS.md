@@ -1,3 +1,9 @@
+# 4.3.4 · Product Images & Attributes · 18 de diciembre de 2026
+
+Implementación administrativa y regresión offline completas. 204/204 en nueve archivos. La validación física de 4.3.3 y 4.3.4 sigue pendiente. Se prepararon 24 casos conjuntos. No se han ampliado permisos, sincronizado el checkout ni ejecutado la suite física. Listings sigue pendiente de registro y asignación de permisos en el entorno de aplicación. [Próximas autorizaciones](PENDING_REVIEW.md). 4.3.5 no iniciada.
+
+## Historial · No ejecutar estos procedimientos
+
 # 4.3.3 · Product Listings · 18 de diciembre de 2026
 
 **4.3.2.4 COMPLETED.** El operador reportó los 17 casos físicos aprobados y las tres verificaciones posteriores. [Resultados](TEST_RESULTS.md). Product Listings implementado en el backend administrativo con 155 pruebas offline aprobadas. Pendientes habilitación de permisos por el propietario y verificación física específica. No se inició 4.3.4.

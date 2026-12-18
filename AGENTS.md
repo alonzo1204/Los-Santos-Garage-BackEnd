@@ -175,21 +175,23 @@ Implemented in code, pending full integration verification:
 
 Current phase:
 
-4.3.3 - Product Listings
+4.3.4 - Product Images and Attributes
 
 Categories require categories.read or categories.manage.
 4.3.2.4 completed with 111 offline and 17 operator-reported PostgreSQL tests.
 Listings require listings.read/create/update/publish/archive as appropriate.
 Do not treat listings.manage or products.* as commercial write privileges.
 Unpublish or archive before deactivating a published product.
-Physical listing tests and new permission assignments remain pending.
+Listing permission assignments and physical validation remain pending.
+Images and attributes use products.*. Do not fetch or delete remote files.
+The 24-case integration suite requires separate approval for the runner
+privilege change in section 3.1 of docs/INTEGRATION_TEST_SETUP.md.
 See docs/ROADMAP.md for evidence and proposed exit criteria.
 Models and schemas for future features do not imply that
 their API routes are available.
 
 Pending phases:
 
-- 4.3.4 Product Images and Attributes
 - 4.3.5 Product Compatibilities
 - 4.3.6 Public Product API
 - 4.3.7 Final Integration and Security

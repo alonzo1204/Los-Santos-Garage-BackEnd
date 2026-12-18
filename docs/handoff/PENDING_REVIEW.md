@@ -1,3 +1,12 @@
+# 4.3.4 · Revisión pendiente · 18 de diciembre de 2026
+
+1. Mantener pendiente la activación del seeder comercial de 4.3.3 y asignación explícita de permisos en el entorno de aplicación. Las imágenes y atributos no necesitan permisos nuevos.
+2. Autorizar la actualización revisada del checkout aislado sin perder cambios locales y la [única transacción propuesta en la sección 3.1](../INTEGRATION_TEST_SETUP.md). Otorgaría al runner SELECT, INSERT, UPDATE y DELETE solo en product_listings, product_images y product_attributes. No reactivar al migrador ni repetir inicialización o migraciones. El guard actualizado bloquea la matriz anterior. No ejecutar los bloques históricos.
+3. Tras verificar permisos, autorizar la suite protegida con fixtures y limpieza en 127.0.0.1:55432/lsg_integration_test. Exigir 24/24, cero residuos en 19 tablas, historial y permisos intactos, manifiesto archivado. Detenerse ante error o interrupción y seguir la sección 5.
+4. Contrato de Firebase limitado a metadatos HTTPS y storagePath relativo. La API pública futura excluirá atributos privados, imágenes inactivas y rutas internas. 4.3.5 requiere autorización independiente.
+
+## Historial · No ejecutar estos procedimientos
+
 # 4.3.3 · Activación y pruebas físicas pendientes
 
 1. Aprobar el registro del [seeder comercial](../../seeders/20261218120000-listing-permissions.js) en el entorno de aplicación y asignar únicamente los permisos requeridos a cada rol. Sin ejecución en esta entrega. El clúster de pruebas no requiere seeders.
