@@ -1,3 +1,4 @@
+import { Product } from '../../../database/models/product.model';
 
 import {
     Op,
@@ -374,6 +375,15 @@ export class CategoryService {
         id: string,
         transaction: Transaction
     ): Promise<void> {
+        if (await Product.findOne({
+            attributes: ['id'],
+            where: { categoryId: id, isActive: true },
+            transaction,
+        })) {
+            throw new ProductServiceError(409, 'CATEGORY_HAS_ACTIVE_PRODUCTS',
+                'Deactivate or move active products first');
+        }
+
         const activeChildren = await Category.count({
             where: {
                 parentId: id,

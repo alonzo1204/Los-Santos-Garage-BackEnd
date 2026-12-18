@@ -1,0 +1,269 @@
+
+# LOS SANTOS GARAGE — Engineering Guidelines
+
+## 1. Project Overview
+
+Los Santos Garage (LSG) is a motorcycle workshop and
+spare parts commercial platform supporting all motorcycle
+brands.
+
+The MVP includes:
+
+- Public motorcycle and spare parts catalog.
+- Workshop services and ECU reprogramming.
+- Product detail pages.
+- WhatsApp-based sales.
+- Private administration panel.
+- No mandatory customer registration.
+- No online payment gateway during MVP.
+
+Future phases include inventory, suppliers, purchases,
+work orders and ERP capabilities.
+
+## 2. Technology Stack
+
+Backend:
+- Node.js
+- TypeScript
+- Express
+- Sequelize
+- PostgreSQL
+- Zod
+- JWT Authentication
+- RBAC Authorization
+- Pino Logger
+
+Frontend:
+- Angular Standalone
+- Responsive design
+
+Infrastructure:
+- GitHub
+- Firebase Storage where applicable
+
+## 3. Engineering Principles
+
+- SOLID
+- DRY
+- KISS
+- Separation of concerns
+- Secure by default
+- Fail fast
+- Single source of truth
+- Backward compatibility
+- Database integrity
+- Transactional consistency
+
+Do not introduce unnecessary architectural complexity.
+
+## 4. Backend Architecture
+
+Respect the existing modular architecture.
+
+Sequelize models are centralized in src/database/models.
+Use index.ts for the shared registry and product.models.ts
+and product.associations.ts for product initialization and
+relationships. HTTP modules live in src/modules.
+
+Each business module should reuse existing patterns:
+
+- Models
+- Schemas
+- Services
+- Controllers
+- Routes
+- Shared utilities
+
+Use Zod schemas as the source of truth for request
+validation and infer TypeScript input types when possible.
+
+Do not duplicate existing schemas or utilities.
+
+Keep controllers thin and business logic in services.
+
+## 5. Database Rules
+
+Development database:
+lsg_development
+
+Documented test database target:
+lsg-test
+
+Both src/config/env.ts and src/config/sequelize.cjs default
+DB_TEST_NAME to lsg_test (underscore). This discrepancy is
+unresolved. Verify the effective test target for both the
+application and CLI before persistent tests. Never use
+development or production as a substitute for a test database.
+
+Application database role:
+lsg_app
+
+- Never drop or truncate databases without approval.
+- Never execute destructive migrations automatically.
+- Never run sequelize.sync({ force: true }).
+- Never run sequelize.sync({ alter: true }).
+- Use versioned migrations for schema changes.
+- Inspect existing constraints and indexes first.
+- Use transactions for critical operations.
+- Preserve existing records and relationships.
+- Never modify production databases.
+
+Ask for approval before applying database migrations
+or executing SQL statements that modify persistent data.
+
+## 6. Security Rules
+
+- Preserve existing JWT authentication.
+- Preserve granular RBAC permissions.
+- Validate all external input.
+- Do not expose internalNotes in public endpoints.
+- Never print or commit passwords, tokens or secrets.
+- Do not modify .env without explicit authorization.
+- Prefer .env.example for configuration documentation.
+- Do not bypass authentication or authorization.
+- Preserve administrative audit trails.
+
+## 7. Product Management Architecture
+
+Keep these responsibilities separate:
+
+Product:
+Technical identity and master catalog.
+
+ProductIdentifier:
+OEM, MPN and other external identifiers.
+
+ProductListing:
+Commercial information and publication.
+
+ProductCompatibility:
+Motorcycle compatibility.
+
+ProductImage:
+Product media.
+
+ProductAttribute:
+Technical specifications.
+
+Inventory:
+Future independent business module.
+
+## 8. Current Project Status
+
+Implemented in code, pending full integration verification:
+
+- Infrastructure
+- Authentication and Authorization
+- Motorcycle Catalog
+- Product Models and Associations
+- Product Brands and Categories
+- Product Catalog
+- Product Identifiers
+
+Current phase:
+
+4.3.2.4 - Integration and Security
+
+Open findings include category routes using products.*
+permissions, missing brand and category audit events and
+pending PostgreSQL concurrency tests.
+See docs/ROADMAP.md for evidence and proposed exit criteria.
+Models and schemas for future features do not imply that
+their API routes are available.
+
+Pending phases:
+
+- 4.3.3 Product Listings
+- 4.3.4 Product Images and Attributes
+- 4.3.5 Product Compatibilities
+- 4.3.6 Public Product API
+- 4.3.7 Final Integration and Security
+
+Verify the actual repository before marking any
+phase as completed.
+
+## 9. Development Workflow
+
+Before implementing:
+
+1. Inspect existing source code.
+2. Read project documentation.
+3. Identify affected modules.
+4. Verify existing dependencies and conventions.
+5. Produce an implementation plan.
+
+During implementation:
+
+1. Make incremental changes.
+2. Preserve existing behavior.
+3. Reuse shared utilities.
+4. Handle errors consistently.
+5. Add relevant automated tests.
+6. Avoid unrelated refactoring.
+
+After implementation:
+
+1. Run npm run typecheck.
+2. Run npm run build.
+3. Run relevant available tests.
+4. Review the complete diff.
+5. Update project documentation.
+6. Report remaining risks and blockers.
+
+Start with docs/PROJECT_CONTEXT.md. Keep the relevant files
+in docs/ synchronized with changes to architecture, data,
+HTTP contracts, permissions and phase status. Record dated
+verification results and limitations in docs/DEVELOPMENT_LOG.md.
+
+Do not claim tests passed unless they were executed.
+
+### Required Codex and ChatGPT handoff
+
+At the end of every development task, update all four files in
+docs/handoff/ together, including when work is partial or blocked.
+Date the snapshot and link to the actual repository files using
+relative Markdown links. Explicitly note unchanged areas.
+
+- CURRENT_STATUS.md — active phase, verified progress and next step.
+- LATEST_IMPLEMENTATION.md — latest code changes, decisions, affected
+  files and compatibility implications.
+- TEST_RESULTS.md — commands, actual results, failures, skipped checks
+  and limits of the test environment. Label earlier results by date.
+- PENDING_REVIEW.md — unresolved risks, questions for external review
+  and evidence needed to close them.
+
+Keep the snapshot consistent with ROADMAP.md and DEVELOPMENT_LOG.md.
+Distinguish local work from changes available on GitHub. Never include
+credentials, secrets, tokens, personal data or raw environment output.
+This requirement does not authorize commits, pushes or database writes.
+
+## 10. Git Rules
+
+- Preserve existing user changes.
+- Do not force push.
+- Do not reset or discard user work.
+- Do not commit or push without authorization.
+- Suggest Conventional Commit messages.
+- Keep changes focused on the current task.
+
+The developer uses GitHub Desktop for version control.
+
+## 11. Communication
+
+Respond in Spanish.
+
+Keep source code, identifiers, technical comments
+and commit messages in English.
+
+Explain important architectural decisions.
+
+Report:
+
+- Files created.
+- Files modified.
+- Tests executed.
+- Errors found.
+- Security implications.
+- Pending work.
+
+Do not invent files, dependencies or test results.

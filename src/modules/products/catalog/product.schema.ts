@@ -85,6 +85,7 @@ export const createProductSchema =
 
 export const updateProductSchema =
     productFields
+        .omit({ isActive: true })
         .partial()
         .refine(
             nonEmptyUpdate,

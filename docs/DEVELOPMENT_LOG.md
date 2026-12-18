@@ -1,0 +1,39 @@
+# Historial de desarrollo
+
+[Contexto](PROJECT_CONTEXT.md) · [Hoja de ruta](ROADMAP.md)
+
+Mantener las entradas en orden cronológico inverso. Registrar fecha, alcance, evidencia, decisiones, limitaciones y pendientes. Distinguir pruebas ejecutadas en la entrega de resultados históricos. Evitar datos personales, credenciales y volcados de configuración.
+
+## 2026-12-17 — 4.3.2.4, seguridad de catálogo e identificadores
+
+- El PATCH general de productos rechaza `isActive`. En `/status`, activar o reactivar requiere `products.update` y desactivar requiere `products.delete`, igual que DELETE. Las altas mantienen `products.create`. Desactivar una marca o categoría con productos activos devuelve 409.
+- Escrituras de catálogo serializables, con bloqueos de producto y referencias. Auditoría transaccional en catálogo e identificadores mediante [AuditService](../src/modules/audit/audit.service.ts). Se identifican sustituciones de principal. El middleware devuelve 413 para cuerpos excesivos y 409 para conflictos de serialización o interbloqueos.
+- Consulta de metadatos locales READ ONLY con rollback. Confirmados índices únicos de SKU, SKU en mayúsculas, slug, identificador normalizado por producto y tipo, y principal parcial por producto y tipo. FK validadas de marca y categoría con borrado restringido y de identificador a producto con cascada. Sin migración ni cambios de datos.
+- `npm run typecheck`, `npm run build` y comprobación TypeScript independiente de [la nueva suite](../tests/product.security.test.ts) aprobados. Vitest pasó 49 de 49 en seis archivos, 23 pruebas nuevas. Se usaron JWT y router reales con sesiones, permisos y persistencia simulados. Se comprobó la invocación de rollback, no su efecto físico en PostgreSQL. La primera ejecución detectó un usuario simulado mal inicializado que se corrigió.
+- `git diff --check` sin errores. `npm run lint` conserva los diez errores previos en `src/config/sequelize.cjs`. Fase abierta. No se inició Product Listings.
+
+## 2026-12-17 — Documentación de la fase 4.3.2.4
+
+Se creó la colección de siete documentos en `docs/` y se aclararon en [AGENTS.md](../AGENTS.md) el registro de modelos, el destino de pruebas, las diferencias de integración y la guía de mantenimiento. Se contrastaron rutas, esquemas, asociaciones, permisos y configuración con el código. No se cerró ninguna fase.
+
+Se verificaron los 134 enlaces locales de los siete documentos y la lectura en UTF-8. No se modificaron fuentes, dependencias, migraciones ni datos. No se repitieron la compilación, las pruebas de aplicación ni las consultas de PostgreSQL en esta entrega. Los resultados siguientes corresponden a la auditoría anterior.
+
+## 2026-12-17 — Auditoría técnica tras la restauración local
+
+**Entorno observado.** Node.js 24.19.0, TypeScript 5.9.3, Express 5.3.0, Sequelize 6.37.8 y Zod 4.6.7. El inventario local de dependencias directas terminó sin errores. No se ejecutó una auditoría externa de vulnerabilidades.
+
+| Comprobación | Resultado observado |
+|---|---|
+| `npm run typecheck` | Código de salida 0. No incluye tests |
+| `npm run build` | Código de salida 0 con destino temporal |
+| `npm run lint` | 10 errores de CommonJS y variables de Node en [sequelize.cjs](../src/config/sequelize.cjs) |
+| `npm test` | 26 de 26 en cinco archivos. La primera ejecución bloqueó conexiones locales de Supertest. La repetición autorizada pasó con PostgreSQL aislado |
+| Registro Sequelize | 19 modelos inicializados. Sin columnas ausentes ni diferencias de longitud en las comprobaciones efectuadas |
+| Desarrollo local, solo lectura | 8 migraciones y 7 seeders registrados, nueve índices con prefijo `uq_` observados y revisión de permisos de cuatro roles |
+| Integridad observada | Cero productos activos con marca o categoría inactiva en la consulta realizada. No demuestra protección ante cambios futuros |
+
+Distribución de pruebas: [autenticación](../tests/auth.test.ts) 6, [salud](../tests/health.test.ts) 2, [rutas de motocicletas](../tests/motorcycle.routes.test.ts) 5, [validación de motocicletas](../tests/motorcycle.schema.test.ts) 9 y [tokens](../tests/token.test.ts) 4. Ninguna suite específica de productos.
+
+Se reprodujeron en memoria dos diferencias. Al reactivar con una marca simulada inactiva, el PATCH general omitió comprobarla mientras que el método de cambio de estado rechazó la operación. El middleware convirtió un error simulado de tamaño 413 en 500. Estas pruebas aisladas no equivalen a solicitudes con persistencia real.
+
+La consulta de restauración usó una transacción de solo lectura terminada con rollback. No se aplicaron migraciones ni seeders. No se verificaron exhaustivamente todas las restricciones, el comportamiento bajo carga ni una instalación de producción. La decisión fue mantener la fase 4.3.2.4 abierta y proponer el [plan de trabajo](ROADMAP.md).

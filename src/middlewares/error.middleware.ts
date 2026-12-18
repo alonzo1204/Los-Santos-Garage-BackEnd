@@ -16,6 +16,15 @@ export const errorMiddleware: ErrorRequestHandler = (error, req, res, next) => {
     return;
   }
 
+  if (error?.type === 'entity.too.large') {
+    res.status(413).json({
+      success: false,
+      message: 'Request body too large',
+      code: 'PAYLOAD_TOO_LARGE',
+    });
+    return;
+  }
+
   if (error instanceof ZodError) {
     res.status(400).json({
       success: false,
@@ -85,6 +94,15 @@ export const errorMiddleware: ErrorRequestHandler = (error, req, res, next) => {
     const parent = error.parent as Error & {
       code?: string;
     };
+
+    if (parent.code === '40001' || parent.code === '40P01') {
+      res.status(409).json({
+        success: false,
+        message: 'Concurrent modification. Retry the operation.',
+        code: 'CONCURRENT_MODIFICATION',
+      });
+      return;
+    }
 
     if (parent.code === '23514') {
       res.status(400).json({

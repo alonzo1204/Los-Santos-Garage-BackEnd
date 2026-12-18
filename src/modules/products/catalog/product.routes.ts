@@ -1,3 +1,4 @@
+import { changeActiveStatusSchema } from '../shared/product-service.utils';
 
 import { Router } from 'express';
 
@@ -75,7 +76,11 @@ export const createProductCatalogRouter = (
 
     router.patch(
         '/:id/status',
-        guards.update,
+        (req, res, next) => {
+            const { isActive } = changeActiveStatusSchema.parse(req.body);
+            const authorize = isActive ? guards.update : guards.delete;
+            return authorize(req, res, next);
+        },
         productController.changeStatus
     );
 

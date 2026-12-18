@@ -1,3 +1,7 @@
+import { Transaction } from 'sequelize';
+import { sequelize } from '../../../config/database';
+import { auditService } from '../../audit/audit.service';
+import type { ProductActor } from '../shared/product-audit';
 
 import {
     Op,
@@ -244,9 +248,10 @@ export class ProductService {
     // FIND BY ID
     // ========================================
 
-    async findById(id: string): Promise<Product> {
+    async findById(id: string, transaction?: Transaction): Promise<Product> {
 
         const product = await Product.findByPk(id, {
+            transaction,
             include: [
                 {
                     model: ProductBrand,
@@ -278,164 +283,129 @@ export class ProductService {
     // CREATE
     // ========================================
 
-    async create(
-        input: CreateProductInput
-    ): Promise<Product> {
-
-        await this.validateBrand(input.brandId);
-
-        await this.validateCategory(input.categoryId);
-
+    async create(input: CreateProductInput, actor: ProductActor): Promise<Product> {
         const sku = normalizeSku(input.sku);
-
         const slug = generateProductSlug(
             `${input.name}-${sku}`
         ).slice(0, 250).replace(/-+$/, '');
 
-        try {
-
+        return this.write(async (transaction) => {
+            await this.validateBrand(input.brandId, transaction);
+            await this.validateCategory(input.categoryId, transaction);
             const product = await Product.create({
-
                 brandId: input.brandId ?? null,
-
                 categoryId: input.categoryId,
-
                 sku,
-
                 name: input.name,
-
                 slug,
-
                 productType:
                     input.productType ?? 'PART',
-
                 compatibilityType:
                     input.compatibilityType ?? 'UNVERIFIED',
-
                 condition:
                     input.condition ?? 'NEW',
-
                 unitOfMeasure:
                     input.unitOfMeasure ?? 'UNIT',
-
                 description:
                     input.description ?? null,
-
                 internalNotes:
                     input.internalNotes ?? null,
-
                 weightGrams:
                     input.weightGrams ?? null,
-
                 lengthMm:
                     input.lengthMm ?? null,
-
                 widthMm:
                     input.widthMm ?? null,
-
                 heightMm:
                     input.heightMm ?? null,
-
                 isActive:
                     input.isActive ?? true,
-            });
+            }, { transaction });
 
-            return this.findById(product.id);
-
-        } catch (error) {
-            this.handleDatabaseError(error);
-        }
-    }
-
-    // ========================================
-    // UPDATE
-    // ========================================
-
-    async update(
-        id: string,
-        input: UpdateProductInput
-    ): Promise<Product> {
-
-        const product = await this.findById(id);
-
-        if (
-            input.brandId !== undefined &&
-            input.brandId !== product.brandId
-        ) {
-            await this.validateBrand(input.brandId);
-        }
-
-        if (
-            input.categoryId !== undefined &&
-            input.categoryId !== product.categoryId
-        ) {
-            await this.validateCategory(
-                input.categoryId
-            );
-        }
-
-        const updateData = {
-            ...input,
-        };
-
-        if (input.sku !== undefined) {
-            updateData.sku = normalizeSku(input.sku);
-        }
-
-        try {
-
-            await product.update(updateData);
-
-            return this.findById(id);
-
-        } catch (error) {
-            this.handleDatabaseError(error);
-        }
-    }
-
-    // ========================================
-    // CHANGE STATUS
-    // ========================================
-
-    async changeStatus(
-        id: string,
-        isActive: boolean
-    ): Promise<Product> {
-
-        const product = await this.findById(id);
-
-        if (isActive) {
-            await this.validateBrand(product.brandId);
-
-            await this.validateCategory(
-                product.categoryId
-            );
-        }
-
-        await product.update({
-            isActive,
+            await auditService.log({
+                ...actor,
+                action: 'PRODUCT_CREATED',
+                entity: 'PRODUCT',
+                entityId: product.id,
+                metadata: { isActive: product.isActive },
+            }, transaction);
+            return this.findById(product.id, transaction);
         });
-
-        return this.findById(id);
     }
 
-    // ========================================
-    // SOFT DELETE
-    // ========================================
-
-    async deactivate(
-        id: string
-    ): Promise<Product> {
-
-        return this.changeStatus(id, false);
+    async update(id: string, input: UpdateProductInput, actor: ProductActor): Promise<Product> {
+        if ('isActive' in input) {
+            throw new ProductServiceError(400, 'INVALID_STATUS_UPDATE', 'Use the status endpoint');
+        }
+        return this.write(async (transaction) => {
+            const product = await this.lockProduct(id, transaction);
+            const brandId = input.brandId === undefined ? product.brandId : input.brandId;
+            if (product.isActive || input.brandId !== undefined) {
+                await this.validateBrand(brandId, transaction);
+            }
+            if (product.isActive || input.categoryId !== undefined) {
+                await this.validateCategory(input.categoryId ?? product.categoryId, transaction);
+            }
+            const data = input.sku === undefined ? input : { ...input, sku: normalizeSku(input.sku) };
+            await product.update(data, { transaction });
+            await auditService.log({
+                ...actor,
+                action: 'PRODUCT_UPDATED',
+                entity: 'PRODUCT',
+                entityId: id,
+                metadata: { fields: Object.keys(input) },
+            }, transaction);
+            return this.findById(id, transaction);
+        });
     }
 
-    // ========================================
-    // VALIDATE BRAND
-    // ========================================
+    async changeStatus(id: string, isActive: boolean, actor: ProductActor): Promise<Product> {
+        return this.write(async (transaction) => {
+            const product = await this.lockProduct(id, transaction);
+            if (isActive) {
+                await this.validateBrand(product.brandId, transaction);
+                await this.validateCategory(product.categoryId, transaction);
+            }
+            const previous = product.isActive;
+            if (previous !== isActive) {
+                await product.update({ isActive }, { transaction });
+                await auditService.log({
+                    ...actor,
+                    action: isActive ? 'PRODUCT_ACTIVATED' : 'PRODUCT_DEACTIVATED',
+                    entity: 'PRODUCT',
+                    entityId: id,
+                    metadata: { previous, isActive },
+                }, transaction);
+            }
+            return this.findById(id, transaction);
+        });
+    }
+
+    async deactivate(id: string, actor: ProductActor): Promise<Product> {
+        return this.changeStatus(id, false, actor);
+    }
+
+    private async write(operation: (transaction: Transaction) => Promise<Product>): Promise<Product> {
+        try {
+            return await sequelize.transaction({
+                isolationLevel: Transaction.ISOLATION_LEVELS.SERIALIZABLE,
+            }, operation);
+        } catch (error) {
+            this.handleDatabaseError(error);
+        }
+    }
+
+    private async lockProduct(id: string, transaction: Transaction): Promise<Product> {
+        const product = await Product.findByPk(id, { transaction, lock: transaction.LOCK.UPDATE });
+        if (!product) {
+            throw new ProductServiceError(404, 'PRODUCT_NOT_FOUND', 'Product not found');
+        }
+        return product;
+    }
 
     private async validateBrand(
-        brandId?: string | null
+        brandId: string | null | undefined,
+        transaction: Transaction
     ): Promise<void> {
 
         if (!brandId) {
@@ -443,7 +413,7 @@ export class ProductService {
         }
 
         const brand =
-            await ProductBrand.findByPk(brandId);
+            await ProductBrand.findByPk(brandId, { transaction, lock: transaction.LOCK.SHARE });
 
         if (!brand) {
             throw new ProductServiceError(
@@ -467,11 +437,12 @@ export class ProductService {
     // ========================================
 
     private async validateCategory(
-        categoryId: string
+        categoryId: string,
+        transaction: Transaction
     ): Promise<void> {
 
         const category =
-            await Category.findByPk(categoryId);
+            await Category.findByPk(categoryId, { transaction, lock: transaction.LOCK.SHARE });
 
         if (!category) {
             throw new ProductServiceError(

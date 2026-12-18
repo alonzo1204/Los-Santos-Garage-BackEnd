@@ -1,3 +1,6 @@
+import { Product } from '../../../database/models/product.model';
+import { sequelize } from '../../../config/database';
+import { Transaction } from 'sequelize';
 
 import {
     Op,
@@ -153,10 +156,27 @@ export class ProductBrandService {
         id: string,
         input: UpdateProductBrandInput
     ): Promise<ProductBrand> {
-        const brand = await this.findById(id);
-
         try {
-            return await brand.update(input);
+            return await sequelize.transaction({
+                isolationLevel: Transaction.ISOLATION_LEVELS.SERIALIZABLE,
+            }, async (transaction) => {
+                const brand = await ProductBrand.findByPk(id, {
+                    transaction,
+                    lock: transaction.LOCK.UPDATE,
+                });
+                if (!brand) {
+                    throw new ProductServiceError(404, 'PRODUCT_BRAND_NOT_FOUND', 'Product brand not found');
+                }
+                if (input.isActive === false && await Product.findOne({
+                    attributes: ['id'],
+                    where: { brandId: id, isActive: true },
+                    transaction,
+                })) {
+                    throw new ProductServiceError(409, 'PRODUCT_BRAND_HAS_ACTIVE_PRODUCTS',
+                        'Deactivate or move active products first');
+                }
+                return brand.update(input, { transaction });
+            });
         } catch (error) {
             this.handleUniqueError(error);
         }
@@ -170,11 +190,7 @@ export class ProductBrandService {
         id: string,
         isActive: boolean
     ): Promise<ProductBrand> {
-        const brand = await this.findById(id);
-
-        return brand.update({
-            isActive,
-        });
+        return this.update(id, { isActive });
     }
 
     // ========================================

@@ -1,0 +1,30 @@
+# Los Santos Garage · Contexto del backend
+
+**Fase actual — 4.3.2.4, integración y seguridad.** El catálogo técnico tiene rutas administrativas. La publicación comercial y la API pública de productos siguen pendientes. La [hoja de ruta](ROADMAP.md) distingue implementación observada de aceptación funcional.
+
+## Alcance del MVP
+
+Los Santos Garage atiende un taller multimarca y la venta de repuestos para motocicletas. El MVP previsto incluye catálogo público, detalle de productos, servicios de taller, reprogramación de ECU, contacto comercial por WhatsApp y panel privado. No requiere registro de clientes ni pasarela de pagos. Inventario, compras, proveedores, órdenes de trabajo y ERP pertenecen a etapas posteriores.
+
+Este repositorio contiene el backend. Los [montajes de Express](../src/routes/index.ts) confirman salud, autenticación, motocicletas públicas y administrativas, y productos administrativos. El alcance de negocio por sí solo no demuestra que existan endpoints para los demás servicios. Angular Standalone y el posible uso de Firebase Storage figuran en [AGENTS.md](../AGENTS.md) como contexto del proyecto.
+
+## Guía de lectura y mantenimiento
+
+| Pregunta | Documento que se actualiza al cambiar la respuesta |
+|---|---|
+| ¿Dónde vive cada responsabilidad? | [Arquitectura y convenciones](ARCHITECTURE.md) |
+| ¿Qué está disponible y qué falta aprobar? | [Fases y criterios de salida](ROADMAP.md) |
+| ¿Qué guarda cada modelo y qué protege PostgreSQL? | [Base de datos](DATABASE.md) |
+| ¿Qué puede invocar un cliente? | [Contrato HTTP y permisos por operación](API.md) |
+| ¿Cómo se protege una operación y qué riesgos siguen abiertos? | [Seguridad](SECURITY.md) |
+| ¿Qué se verificó, cuándo y con qué límites? | [Historial de desarrollo](DEVELOPMENT_LOG.md) |
+
+Al cambiar el comportamiento, actualizar el documento correspondiente en la misma entrega y añadir evidencia al historial. Conservar los resultados históricos con fecha. Si el código y una regla prevista difieren, documentar ambos hasta verificar la corrección. Los routers, esquemas, servicios y migraciones son la referencia del comportamiento implementado.
+
+## Entorno de trabajo
+
+- Revisar [package.json](../package.json), [package-lock.json](../package-lock.json) y [tsconfig.json](../tsconfig.json). La auditoría usó Node.js 24.19.0. Es una versión observada, no un mínimo declarado.
+- En un entorno nuevo, `npm ci` instala las dependencias fijadas. Revisar la configuración con [env.ts](../src/config/env.ts) y la plantilla `.env.example` sin copiar valores privados a la documentación. Modificar `.env` requiere autorización explícita.
+- `npm run dev` inicia el servidor con recarga. `npm run build` compila a `dist/` y `npm start` ejecuta `dist/server.js`. El servidor intenta autenticar la conexión a PostgreSQL al arrancar.
+- `npm run typecheck` comprueba `src/`, `npm run lint` revisa `src/` y `npm test` ejecuta Vitest. Antes de pruebas persistentes comprobar el destino según [DATABASE.md](DATABASE.md).
+- Mantener el código, los identificadores, los comentarios técnicos y los mensajes de commit en inglés. Informar en español. No hacer commit ni push sin autorización.

@@ -1,3 +1,5 @@
+import { auditService } from '../../audit/audit.service';
+import type { ProductActor } from '../shared/product-audit';
 
 import {
     Op,
@@ -238,7 +240,8 @@ export class ProductIdentifierService {
 
     async create(
         productId: string,
-        input: CreateProductIdentifierInput
+        input: CreateProductIdentifierInput,
+        actor: ProductActor
     ): Promise<ProductIdentifier> {
 
         try {
@@ -266,16 +269,15 @@ export class ProductIdentifierService {
                     const isPrimary =
                         input.isPrimary ?? false;
 
-                    if (isPrimary) {
-
-                        await this.clearPrimary(
+                    const previousPrimaryId = isPrimary
+                        ? await this.clearPrimary(
                             productId,
                             input.identifierType,
                             transaction
-                        );
-                    }
+                        )
+                        : null;
 
-                    return ProductIdentifier.create({
+                    const saved = await ProductIdentifier.create({
 
                         productId,
 
@@ -294,6 +296,20 @@ export class ProductIdentifierService {
                     }, {
                         transaction,
                     });
+
+                    await auditService.log({
+                        ...actor,
+                        action: 'PRODUCT_IDENTIFIER_CREATED',
+                        entity: 'PRODUCT_IDENTIFIER',
+                        entityId: saved.id,
+                        metadata: {
+                            productId,
+                            identifierType: saved.identifierType,
+                            isPrimary: saved.isPrimary,
+                            previousPrimaryId,
+                        },
+                    }, transaction);
+                    return saved;
                 }
             );
 
@@ -309,7 +325,8 @@ export class ProductIdentifierService {
     async update(
         productId: string,
         identifierId: string,
-        input: UpdateProductIdentifierInput
+        input: UpdateProductIdentifierInput,
+        actor: ProductActor
     ): Promise<ProductIdentifier> {
 
         try {
@@ -360,21 +377,20 @@ export class ProductIdentifierService {
                     // PRIMARY IDENTIFIER
                     // ========================================
 
-                    if (isPrimary) {
-
-                        await this.clearPrimary(
+                    const previousPrimaryId = isPrimary
+                        ? await this.clearPrimary(
                             productId,
                             identifierType,
                             transaction,
                             identifierId
-                        );
-                    }
+                        )
+                        : null;
 
                     // ========================================
                     // UPDATE
                     // ========================================
 
-                    return identifier.update({
+                    const saved = await identifier.update({
 
                         identifierType,
 
@@ -392,6 +408,20 @@ export class ProductIdentifierService {
                     }, {
                         transaction,
                     });
+
+                    await auditService.log({
+                        ...actor,
+                        action: 'PRODUCT_IDENTIFIER_UPDATED',
+                        entity: 'PRODUCT_IDENTIFIER',
+                        entityId: saved.id,
+                        metadata: {
+                            productId,
+                            identifierType: saved.identifierType,
+                            isPrimary: saved.isPrimary,
+                            previousPrimaryId,
+                        },
+                    }, transaction);
+                    return saved;
                 }
             );
 
@@ -406,7 +436,8 @@ export class ProductIdentifierService {
 
     async delete(
         productId: string,
-        identifierId: string
+        identifierId: string,
+        actor: ProductActor
     ): Promise<void> {
 
         await sequelize.transaction(
@@ -427,6 +458,13 @@ export class ProductIdentifierService {
                 await identifier.destroy({
                     transaction,
                 });
+                await auditService.log({
+                    ...actor,
+                    action: 'PRODUCT_IDENTIFIER_DELETED',
+                    entity: 'PRODUCT_IDENTIFIER',
+                    entityId: identifierId,
+                    metadata: { productId, identifierType: identifier.identifierType, isPrimary: identifier.isPrimary },
+                }, transaction);
             }
         );
     }
@@ -540,7 +578,7 @@ export class ProductIdentifierService {
         identifierType: IdentifierType,
         transaction: Transaction,
         excludeId?: string
-    ): Promise<void> {
+    ): Promise<string | null> {
 
         const where: WhereOptions<
             InferAttributes<ProductIdentifier>
@@ -560,16 +598,11 @@ export class ProductIdentifierService {
             };
         }
 
-        await ProductIdentifier.update({
-
-            isPrimary: false,
-
-        }, {
-
-            where,
-
-            transaction,
-        });
+        const [, displaced] = await ProductIdentifier.update(
+            { isPrimary: false },
+            { where, transaction, returning: ['id'] }
+        );
+        return displaced[0]?.id ?? null;
     }
 
     // ========================================

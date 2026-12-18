@@ -1,3 +1,4 @@
+import { productActor } from '../shared/product-audit';
 
 import type {
     Request,
@@ -122,7 +123,8 @@ export class ProductIdentifierController {
             const identifier =
                 await productIdentifierService.create(
                     productId,
-                    input
+                    input,
+                    productActor(req)
                 );
 
             res.status(201).json({
@@ -166,7 +168,8 @@ export class ProductIdentifierController {
                 await productIdentifierService.update(
                     productId,
                     identifierId,
-                    input
+                    input,
+                    productActor(req)
                 );
 
             res.status(200).json({
@@ -204,7 +207,8 @@ export class ProductIdentifierController {
 
             await productIdentifierService.delete(
                 productId,
-                identifierId
+                identifierId,
+                productActor(req)
             );
 
             res.status(200).json({
