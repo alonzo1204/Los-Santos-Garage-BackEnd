@@ -1,4 +1,20 @@
-# Resultados de autorización 1 · 17 de diciembre de 2026
+# Autorización 2 · Preflight de solo lectura en b51a641
+
+| Comprobación ejecutada | Resultado |
+|---|---|
+| `Get-Content` y `Select-String` sobre AGENTS, guía, DATABASE, SECURITY y cuatro archivos de handoff | Requisitos revisados antes de intervenir |
+| `git status --short --branch` y `git log -1 --format=%H` | main sin cambios iniciales, HEAD `b51a64187a7c0b06262b03ec20bf0cecd72db375` |
+| `initdb.exe --version`, `pg_ctl.exe --version`, `psql.exe --version` desde el directorio bin de PostgreSQL 18 | Los tres devolvieron 18.4 |
+| `node --version`, `$PSVersionTable.PSVersion`, `Test-Path -LiteralPath node_modules` | Node 24.19.0, PowerShell 5.1, directorio de dependencias presente. No se certificó el lockfile instalado |
+| `WindowsIdentity.GetCurrent()` y `WindowsPrincipal.IsInRole` | Cuenta local, no elevada, distinta de SYSTEM. No se acreditó uso exclusivo para integración |
+| `IPGlobalProperties.GetActiveTcpListeners()` | Sin escuchas TCP en 55432 al observar. Dos entradas en 5432. Sin conexión a esos puertos. No se comprobó política de salida ni se reservó el puerto |
+| `Join-Path`, `Test-Path` y comparación de rutas | `%LOCALAPPDATA%\LSG-Integration-PG18` inexistente y fuera del repositorio para esta cuenta. Recalcular en la sesión dedicada. ACL exclusivas pendientes |
+| `CultureInfo.GetCultureInfo('es-PE')` y `TextInfo.ANSICodePage` | Spanish (Peru), 1252. No demuestra todavía la aceptación del literal por initdb ni los valores efectivos del clúster |
+| Filtro de nombres con `Get-ChildItem Env:` y `Test-Path -LiteralPath .env` | Cero coincidencias entre las variables sensibles revisadas. Archivo privado presente. No se leyó su contenido |
+
+**Resultado:** requisito de aislamiento de archivos incumplido. Se detuvo antes de configurar o crear recursos. No se ejecutaron SQL, conexiones de diagnóstico, migraciones, seeders ni pruebas. No hubo comprobación posterior porque no se creó ninguna instancia. Las escuchas de 5432 no permiten inferir el estado de sus datos.
+
+## Resultados anteriores · Autorización 1 · 17 de diciembre de 2026
 
 [Estado](CURRENT_STATUS.md) · [Implementación](LATEST_IMPLEMENTATION.md) · [Revisión](PENDING_REVIEW.md)
 

@@ -1,4 +1,10 @@
-# LOS SANTOS GARAGE · 17 de diciembre de 2026
+# LOS SANTOS GARAGE · Autorización 2 · Preflight detenido
+
+**Fase 4.3.2.4 abierta.** Se concedió exclusivamente la autorización 2. El checkout de `b51a641` contiene un archivo privado de entorno. Se comprobó su existencia sin abrirlo. La [guía](../INTEGRATION_TEST_SETUP.md) exige un checkout aislado sin archivos privados. La dedicación de la cuenta y el aislamiento de red tampoco están acreditados.
+
+No se inició el aprovisionamiento ni se contactó PostgreSQL. No se crearon instancia, directorio, base, roles ni servicio. No se solicitaron contraseñas. La autorización 3 no procede aún. Ver [preflight](TEST_RESULTS.md) y [acciones pendientes](PENDING_REVIEW.md).
+
+## Antecedente · Autorización 1 · 17 de diciembre de 2026
 
 **4.3.2.4 — Integration & Security abierta.** Alternativa B aprobada. La autorización 1 cubrió código, configuración versionada, pruebas y documentación. Trabajo local sobre `5239cb2`, sin commit ni push. Product Listings sigue pendiente.
 

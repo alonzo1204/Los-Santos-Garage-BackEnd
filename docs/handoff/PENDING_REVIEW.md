@@ -1,4 +1,12 @@
-# Revisión pendiente · 17 de diciembre de 2026
+# Autorización 2 concedida · Intervención pendiente
+
+El preflight se detuvo por un archivo privado presente en el checkout. **No eliminar, mover ni editar el archivo original.** El propietario debe facilitar una sesión local dedicada no elevada y la ruta de un checkout de confianza sin archivos privados, y confirmar la política de aislamiento de red respecto a 5432 y otros servidores. No enviar credenciales por chat. No se autorizaron cambios de cuentas ni del firewall.
+
+Repetir el preflight completo en ese contexto, incluida la revisión del commit, directorio y permisos exclusivos, puerto, configuración regional y ausencia de secretos heredados. Presentar resultados antes de continuar. Los bloques de la [sección 2](../INTEGRATION_TEST_SETUP.md) son para después de superar el preflight. Si no se dispone de entrada interactiva segura, el propietario deberá introducir las tres contraseñas independientes en la consola local con los prompts de initdb y psql, y confirmar la ejecución sin revelar valores.
+
+Antes de solicitar la autorización 3, verificar en solo lectura la identidad del clúster nuevo, directorio, escucha, versión, esquema, propietario, roles, privilegios efectivos, HBA, UTF8, configuración regional, cero tablas y ausencia de la base de reserva. Comprobar separación de 5432 sin intervenir allí. No conceder permisos de tablas ni ejecutar migraciones en esta etapa.
+
+## Plan anterior · 17 de diciembre de 2026
 
 **Autorización 1 implementada.** Las instrucciones operativas vigentes están en [INTEGRATION_TEST_SETUP.md](../INTEGRATION_TEST_SETUP.md). No usar los comandos del handoff histórico de `5239cb2`. Cambiaron la variable privada de integración, los scripts de CLI, los permisos y el destino autorizado.
 

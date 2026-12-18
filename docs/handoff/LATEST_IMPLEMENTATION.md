@@ -1,4 +1,10 @@
-# Autorización 1 · Cambios sobre 5239cb2
+# Autorización 2 · Sin cambios de infraestructura
+
+En `b51a641` se inspeccionaron los requisitos y el host de Windows. La presencia de un archivo privado en el checkout impidió continuar. Solo se actualizaron los cuatro archivos de este directorio. No se modificaron código, configuración, archivos privados, políticas de Windows, instancias ni datos. No se ejecutaron initdb, pg_ctl ni psql con acciones distintas de mostrar la versión.
+
+Los resultados de la inspección están en [TEST_RESULTS.md](TEST_RESULTS.md). La última implementación de código sigue siendo la siguiente.
+
+## Autorización 1 · Cambios sobre 5239cb2
 
 **17 de diciembre de 2026** · [Estado](CURRENT_STATUS.md) · [Resultados](TEST_RESULTS.md)
 
