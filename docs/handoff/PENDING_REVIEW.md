@@ -1,3 +1,12 @@
+# Decisión pendiente · 17 de diciembre de 2026
+
+1. Comprobar virtualización en Administrador de tareas, soporte SLAT del procesador y requisitos de [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/). Si se confirman, el propietario puede instalar WSL con wsl --install --no-distribution, reiniciar, actualizar con wsl --update y verificar versión y estado. Instalar Docker Desktop con backend WSL 2 y contenedores Linux. Validar docker version, docker compose version y docker info sin descargar imágenes.
+2. Acordar que localhost será interno al conjunto de integración. Si se exige acceso desde Windows, reevaluar antes de implementar. Verificar ausencia de rutas al host y al exterior, sin acceso a 5432, sin privilegios de red, sin directorios privados. El operador de Docker es de confianza. Mantener cuenta dedicada y ACL hasta aprobar y demostrar controles equivalentes.
+3. Spanish_Peru.1252 de Windows no es portable. Evaluar es_PE.UTF-8 generado en Debian, comprobar locale -a, UTF8, proveedor, datcollate, datctype y versiones. Probar orden, mayúsculas, ñ, acentos, Unicode compuesto/descompuesto, SKU, slug e identificadores. No asumir equivalencia ni aceptar fallback. Si la equivalencia Windows exacta es obligatoria, conservar entorno Windows aislado. [Locales de PostgreSQL](https://www.postgresql.org/docs/18/locale.html).
+4. Aprobar cambios en AGENTS.md y docs/INTEGRATION_TEST_SETUP.md junto al diseño. Añadir pruebas negativas para identidad, privilegios, inventario, secretos, interrupciones y aislamiento. Validar el arranque sin confiar solo en pg_isready. No reutilizar automáticamente la aprobación nativa para recursos Docker. Separar aprovisionamiento, autorización 3 de migraciones y autorización de pruebas con limpieza.
+
+## Historial
+
 # Autorización 2 concedida · Intervención pendiente
 
 El preflight se detuvo por un archivo privado presente en el checkout. **No eliminar, mover ni editar el archivo original.** El propietario debe facilitar una sesión local dedicada no elevada y la ruta de un checkout de confianza sin archivos privados, y confirmar la política de aislamiento de red respecto a 5432 y otros servidores. No enviar credenciales por chat. No se autorizaron cambios de cuentas ni del firewall.

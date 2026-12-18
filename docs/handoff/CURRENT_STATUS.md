@@ -1,3 +1,13 @@
+# 4.3.2.4 abierta · Evaluación Docker Compose · 17 de diciembre de 2026
+
+En main (cdff693), Docker y WSL 2 no están operativos. Aprovisionamiento nativo aún bloqueado por aislamiento de cuenta, archivos y red. El clon independiente preparado en la sesión anterior no acredita esos controles. Sus notas locales siguen separadas. Esta evaluación actualiza solo los cuatro handoffs del repositorio principal.
+
+Recomendamos evaluar Compose Linux con loopback compartido y sin publicación al host. Requiere verificar virtualización, aceptar el perfil regional y aprobar el cambio de procedimiento antes de aprovisionar. Sin instancia creada en esta tarea. Histórico de 111 pruebas aprobadas y 17 físicas pendientes. Product Listings sigue pendiente.
+
+[Diseño](LATEST_IMPLEMENTATION.md) · [Evidencia](TEST_RESULTS.md) · [Decisiones](PENDING_REVIEW.md)
+
+## Historial
+
 # LOS SANTOS GARAGE · Autorización 2 · Preflight detenido
 
 **Fase 4.3.2.4 abierta.** Se concedió exclusivamente la autorización 2. El checkout de `b51a641` contiene un archivo privado de entorno. Se comprobó su existencia sin abrirlo. La [guía](../INTEGRATION_TEST_SETUP.md) exige un checkout aislado sin archivos privados. La dedicación de la cuenta y el aislamiento de red tampoco están acreditados.

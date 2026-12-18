@@ -1,3 +1,13 @@
+# Diagnóstico del host · 17 de diciembre de 2026
+
+- git status -sb y git rev-parse --short HEAD confirmaron main limpio en cdff693 antes de documentar.
+- Get-Command para docker, docker-compose y dockerd sin resultados. Test-Path negativo en rutas habituales consultadas. Get-Service y Get-Process sin coincidencias Docker. GetFiles sobre tuberías locales sin docker_engine ni dockerDesktopLinuxEngine. CLI, Compose y versión de Engine no disponibles para consulta. Sin evidencia de motor local activo.
+- wsl.exe --version devolvió 1 y --status devolvió 50. Ambos informan WSL sin instalar. GetActiveTcpListeners mostró cero escuchas TCP en 55432 en ese momento.
+- Get-CimInstance detectó Windows 11 Home Single Language x64 build 26200. Consulta CIM restringida denegada y repetida con permiso de lectura en el host. 12 GiB, HypervisorPresent=True, VirtualizationFirmwareEnabled=False y SecondLevelAddressTranslationExtensions=False. No inferir capacidad WSL 2 solo del hipervisor. Validar firmware y CPU.
+- Revisión estática de código y documentación. No se instaló software, descargaron imágenes, iniciaron contenedores ni contactó PostgreSQL. Sin ejecución de pruebas, build, migraciones o seeders. No hay evidencia funcional de Docker, locale Linux o conectividad entre contenedores.
+
+## Historial
+
 # Autorización 2 · Preflight de solo lectura en b51a641
 
 | Comprobación ejecutada | Resultado |

@@ -1,3 +1,14 @@
+# Diseño propuesto, sin implementación · 17 de diciembre de 2026
+
+- Futuro compose.integration.yaml con proyecto exclusivo, servicio db PostgreSQL 18 Debian fijado por digest, network_mode: none, sin ports. Escucha exclusiva en 127.0.0.1:55432. Volumen nombrado exclusivo en /var/lib/postgresql para PG18. Rechazar volúmenes ajenos o inicialización parcial. Sin borrado automático.
+- Migrador y runner bajo perfiles explícitos, network_mode: service:db. Comparten solo el espacio de red necesario para loopback. El localhost de Windows queda fuera. Un bridge con hostname db o publicar 55432 hacia 5432 incumpliría src/config/test-target.cjs, que contrasta configuración e inet_server_addr/port reales. Validar este diseño en Docker Desktop antes de adoptarlo.
+- Healthcheck pg_isready por TCP en el destino exacto con base y rol explícitos, seguido de validación autenticada independiente. No confundir disponibilidad con identidad. Bootstrap separado en docker/integration/ con initdb, SCRAM y HBA restrictivo incluso para sockets. Solo lsg_it_admin administra, lsg_it_migrator tiene USAGE y CREATE en public, lsg_it_runner solo USAGE. Revocar PUBLIC según la guía. No crear lsg_disabled ni otorgar permisos de negocio en esta etapa.
+- Futuro docker/integration/Dockerfile con Node 24 Linux, npm ci desde lock revisado, usuario sin privilegios y contexto mínimo exportado de Git por lista permitida. Añadir .dockerignore defensivo. Sin montaje del checkout, perfiles, socket Docker, datos de PostgreSQL ni secretos del administrador en Node. Desactivar lectura implícita de .env por Compose desde un directorio limpio y entorno permitido. Credenciales distintas por proceso mediante entrada privada sin eco, sin argumentos, YAML ni variables de configuración persistidas en Docker. Mantener LSG_IT_PASSWORD únicamente en el proceso correspondiente.
+- Conservar raíz de trabajo, .sequelizerc, package.json, src/config/db-command.cjs, test-target.cjs y test-schema.cjs. Mantener db:integration:migrate, db:integration:status y test:postgres en etapas autorizadas. Ocho migraciones exactas, historial, 19 tablas finales y permisos por rol. Persistir .lsg-runs en volumen separado vinculado al clúster para tests/integration/fixtures.ts. Mantener bloqueo y parada ante manifiesto pendiente.
+- Referencias de diseño [red Compose](https://docs.docker.com/compose/how-tos/networking/) e [imagen PostgreSQL](https://github.com/docker-library/docs/blob/master/postgres/README.md).
+
+## Historial
+
 # Autorización 2 · Sin cambios de infraestructura
 
 En `b51a641` se inspeccionaron los requisitos y el host de Windows. La presencia de un archivo privado en el checkout impidió continuar. Solo se actualizaron los cuatro archivos de este directorio. No se modificaron código, configuración, archivos privados, políticas de Windows, instancias ni datos. No se ejecutaron initdb, pg_ctl ni psql con acciones distintas de mostrar la versión.
