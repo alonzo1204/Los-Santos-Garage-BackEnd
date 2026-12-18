@@ -16,7 +16,9 @@ export const sequelize = new Sequelize(
     host: env.DB_HOST,
     port: env.DB_PORT,
     dialect: 'postgres',
-    hooks: env.NODE_ENV === 'test' ? testHooks(process.env) : {},
+    hooks: env.NODE_ENV !== 'test' ? {} : process.env.LSG_OFFLINE === '1'
+      ? { beforeConnect() { throw new Error('Test database connection blocked'); } }
+      : testHooks(process.env, 'runner'),
 
     logging: false,
 
@@ -35,7 +37,9 @@ export const sequelize = new Sequelize(
       freezeTableName: true,
     },
 
-    dialectOptions: env.DB_SSL
+    dialectOptions: env.NODE_ENV === 'test'
+      ? { statement_timeout: 10000, lock_timeout: 8000, connectionTimeoutMillis: 5000 }
+      : env.DB_SSL
       ? {
           ssl: {
             require: true,

@@ -86,18 +86,20 @@ Keep controllers thin and business logic in services.
 Development database:
 lsg_development
 
-Documented test database target:
-lsg-test
+Never connect to or modify lsg-test. Never use port 5432,
+development or production for integration. Keep npm test offline
+and run npm run typecheck:tests as well as the main typecheck.
 
-The application and CLI default DB_TEST_NAME to lsg-test.
-Never use development or production as a test database.
-npm test must remain isolated from PostgreSQL. Run npm run
-typecheck:tests as well as the main typecheck.
-Persistent tests require explicit approval and an isolated
-local lsg-test on port 5432 with the expected public schema.
-Read docs/DATABASE.md first. Do not run migrations or persistent
-tests against a schema with unidentified tables. Never store
-LSG_ALLOW_TEST_DB in .env or bypass the destination checks.
+Read docs/INTEGRATION_TEST_SETUP.md before any integration work.
+Only 127.0.0.1:55432/lsg_integration_test is approved by design.
+Use a separate PostgreSQL 18 cluster, lsg_it_admin for provisioning,
+lsg_it_migrator for migrations and lsg_it_runner for tests.
+lsg_disabled must never exist. Use process-only credentials.
+Never load private .env files, reuse application credentials, use
+raw CLI overrides or bypass src/config/test-target.cjs in integration.
+Obtain separate approvals for provisioning, migrations and persistent
+tests including fixture cleanup. Reject unknown objects or residues.
+Never delete unverified rows or discard an unresolved .lsg-runs manifest.
 
 Application database role:
 lsg_app
@@ -208,6 +210,7 @@ During implementation:
 After implementation:
 
 1. Run npm run typecheck.
+   Also run npm run typecheck:tests and npm run lint.
 2. Run npm run build.
 3. Run relevant available tests.
 4. Review the complete diff.

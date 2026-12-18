@@ -1,6 +1,8 @@
 import { randomBytes, randomUUID } from 'node:crypto';
 import { afterAll, beforeAll, expect, it } from 'vitest';
-import { ForeignKeyConstraintError, QueryTypes, UniqueConstraintError } from 'sequelize';
+import { ForeignKeyConstraintError, UniqueConstraintError, type Model, type ModelStatic } from 'sequelize';
+import { beginRun, endRun, independent, reader, runId } from './fixtures';
+import { requireTarget } from '../../src/config/test-target.cjs';
 import request from 'supertest';
 import app from '../../src/app';
 import { env } from '../../src/config/env';
@@ -12,43 +14,23 @@ import {
   Product, ProductBrand, Category, ProductIdentifier,
 } from '../../src/database/models';
 
-const roleId = randomUUID();
+const roleId = runId;
 const userId = randomUUID();
 const sessionId = randomUUID();
-const brandIds: string[] = [];
-const categoryIds: string[] = [];
-const createdPermissions: string[] = [];
-let ready = false;
 const root = env.API_PREFIX + '/admin/products';
 const headers = () => ({ Authorization: 'Bearer ' + generateAccessToken(userId, sessionId) });
 const patch = (path: string, data: object) => request(app).patch(root + path).set(headers()).send(data);
 const post = (path: string, data: object) => request(app).post(root + path).set(headers()).send(data);
 
 beforeAll(async () => {
-  if (env.NODE_ENV !== 'test' || env.DB_TEST_NAME !== 'lsg-test' ||
-      process.env.LSG_ALLOW_TEST_DB !== 'lsg-test') throw new Error('Persistent tests blocked');
+  requireTarget(process.env, 'runner');
   initializeModels(sequelize);
-  // The connection hooks check every physical connection before it enters the pool.
-  await sequelize.authenticate();
-  const required = Object.values(sequelize.models).map(model => model.tableName);
-  const allowed = new Set([...required, 'sequelize_meta', 'sequelize_data']);
-  const tables = await sequelize.query<{ name: string }>(
-    "SELECT relname AS name FROM pg_catalog.pg_class WHERE relnamespace = 'public'::regnamespace AND relkind IN ('r','p')",
-    { type: QueryTypes.SELECT }
-  );
-  if (tables.some(table => !allowed.has(table.name))) throw new Error('Unrecognized tables in test database');
-  for (const name of required) {
-    if (!tables.some(table => table.name === name)) throw new Error('Missing test table: ' + name);
-  }
+  await beginRun();
   await sequelize.transaction(async transaction => {
     await Role.create({ id: roleId, code: roleId, name: roleId }, { transaction });
     for (const code of [PERMISSIONS.PRODUCTS_CREATE, PERMISSIONS.PRODUCTS_UPDATE,
       PERMISSIONS.PRODUCTS_DELETE, PERMISSIONS.CATEGORIES_MANAGE]) {
-      let permission = await Permission.findOne({ where: { code }, transaction });
-      if (!permission) {
-        permission = await Permission.create({ code, module: code.split('.')[0], name: code }, { transaction });
-        createdPermissions.push(permission.id);
-      }
+      const permission = await Permission.create({ code, module: code.split('.')[0], name: code }, { transaction });
       await RolePermission.create({ roleId, permissionId: permission.id }, { transaction });
     }
     await User.create({
@@ -60,28 +42,11 @@ beforeAll(async () => {
       expiresAt: new Date(Date.now() + 600000),
     }, { transaction });
   });
-  ready = true;
 });
 
 afterAll(async () => {
   try {
-    if (!ready) return;
-    await sequelize.transaction(async transaction => {
-      await AuditLog.destroy({ where: { userId }, transaction });
-      // Each category was created by this suite with a fresh UUID.
-      if (categoryIds.length) {
-        await Product.destroy({ where: { categoryId: categoryIds }, transaction });
-        await Category.destroy({ where: { id: categoryIds }, transaction });
-      }
-      if (brandIds.length) await ProductBrand.destroy({ where: { id: brandIds }, transaction });
-      await AuthSession.destroy({ where: { id: sessionId }, transaction });
-      await User.destroy({ where: { id: userId }, transaction });
-      await RolePermission.destroy({ where: { roleId }, transaction });
-      await Role.destroy({ where: { id: roleId }, transaction });
-      if (createdPermissions.length) {
-        await Permission.destroy({ where: { id: createdPermissions }, transaction });
-      }
-    });
+    await endRun();
   } finally {
     await sequelize.close();
   }
@@ -89,9 +54,7 @@ afterAll(async () => {
 
 async function fixture() {
   const brand = await ProductBrand.create({ name: randomUUID(), slug: randomUUID() });
-  brandIds.push(brand.id);
   const category = await Category.create({ name: randomUUID(), slug: randomUUID() });
-  categoryIds.push(category.id);
   return { brandId: brand.id, categoryId: category.id, name: 'Test', sku: randomUUID().toUpperCase() };
 }
 
@@ -117,31 +80,40 @@ it('enforces case-insensitive SKU, unique slug and foreign keys in PostgreSQL', 
   await post('', input).expect(409);
 });
 
-// Hold the first transaction until the second owns a separate pool connection.
-async function race(first: request.Test, second: request.Test) {
-  const transactions = new Set<unknown>();
+// Synchronize immediately before both locking reads on the same entity.
+async function race(model: ModelStatic<Model>, first: request.Test, second: request.Test) {
+  const pids = new Set<number>();
+  const xids = new Set<string>();
   let release!: () => void;
   const gate = new Promise<void>(resolve => { release = resolve; });
   let expired = false;
   const timeout = setTimeout(() => { expired = true; release(); }, 5000);
-  let overlapped = false;
-  sequelize.addHook('beforeQuery', 'fixtureBarrier', async options => {
-    if (!options.transaction || transactions.size >= 2) return;
-    transactions.add(options.transaction);
-    if (transactions.size === 2) {
-      overlapped = !expired;
+  model.addHook('beforeFind', 'fixtureBarrier', async options => {
+    if (!options.lock || !options.transaction || pids.size >= 2) return;
+    const { pid, xid } = await independent(options.transaction);
+    if (pids.has(pid) || xids.has(xid)) throw new Error('Transactions must be independent');
+    pids.add(pid);
+    xids.add(xid);
+    if (pids.size === 2) {
+      clearTimeout(timeout);
       release();
     }
     await gate;
+    if (expired) throw new Error('Locking reads did not overlap');
   });
   try {
-    const results = await Promise.all([first, second]);
-    expect(overlapped).toBe(true);
-    return results;
+    const results = await Promise.allSettled([first, second].map(req => req.timeout({ deadline: 30000 })));
+    expect(expired).toBe(false);
+    expect(pids.size).toBe(2);
+    expect(xids.size).toBe(2);
+    return results.map(result => {
+      if (result.status === 'rejected') throw result.reason;
+      return result.value;
+    });
   } finally {
     clearTimeout(timeout);
     release();
-    sequelize.removeHook('beforeQuery', 'fixtureBarrier');
+    model.removeHook('beforeFind', 'fixtureBarrier');
   }
 }
 
@@ -151,11 +123,25 @@ it('rejects normalized duplicates and serializes concurrent promotions by produc
   const create = (value: string) => post(path, { identifierType: 'OEM', value });
   const a = await create('ab-12').expect(201);
   await create('AB 12').expect(409);
+  await expect(ProductIdentifier.create({
+    productId, identifierType: 'OEM', value: 'AB 12', normalizedValue: 'AB12',
+  })).rejects.toMatchObject({ parent: { code: '23505', constraint: 'uq_product_identifier' } });
   const b = await create('B2').expect(201);
   await post(path, { identifierType: 'MPN', value: 'AB12', isPrimary: true }).expect(201);
   const promote = (id: string) => patch(path + '/' + id, { isPrimary: true });
-  const responses = await race(promote(a.body.data.id), promote(b.body.data.id));
+  const responses = await race(Product, promote(a.body.data.id), promote(b.body.data.id));
   expect(responses.map(r => r.status)).toEqual([200, 200]);
+  const winner = await ProductIdentifier.findOne({
+    where: { productId, identifierType: 'OEM', isPrimary: true }, transaction: reader(),
+  });
+  expect([a.body.data.id, b.body.data.id]).toContain(winner?.id);
+  expect(await AuditLog.count({
+    where: { userId, action: 'PRODUCT_IDENTIFIER_UPDATED', entityId: [a.body.data.id, b.body.data.id] },
+    transaction: reader(),
+  })).toBe(2);
+  await expect(ProductIdentifier.create({
+    productId, identifierType: 'OEM', value: 'C3', normalizedValue: 'C3', isPrimary: true,
+  })).rejects.toMatchObject({ parent: { code: '23505', constraint: 'uq_product_primary_identifier' } });
   const where = { productId, isPrimary: true };
   expect(await ProductIdentifier.count({ where: { ...where, identifierType: 'OEM' } })).toBe(1);
   expect(await ProductIdentifier.count({ where: { ...where, identifierType: 'MPN' } })).toBe(1);
@@ -169,39 +155,39 @@ for (const resource of ['brands', 'categories']) {
     const draft = operation === 'reactivate'
       ? await Product.create({ ...input, isActive: false, slug: randomUUID() }) : null;
     const write = draft ? patch('/' + draft.id + '/status', { isActive: true }) : post('', input);
-    const results = await race(write, patch('/' + resource + '/' + id + '/status', { isActive: false }));
+    const results = await race(brands ? ProductBrand : Category, write, patch('/' + resource + '/' + id + '/status', { isActive: false }));
     expect(results.filter(r => r.status === 409)).toHaveLength(1);
-    expect(results.some(r => [200, 201].includes(r.status))).toBe(true);
+    const [productResponse, parentResponse] = results;
+    const productWon = productResponse.status !== 409;
+    expect(productResponse.status).toBe(productWon ? (draft ? 200 : 201) : 409);
+    expect(parentResponse.status).toBe(productWon ? 409 : 200);
+    const conflict = productWon ? parentResponse : productResponse;
+    expect(['CONCURRENT_MODIFICATION', 'CATEGORY_CONCURRENT_UPDATE',
+      brands ? 'PRODUCT_BRAND_INACTIVE' : 'CATEGORY_INACTIVE',
+      brands ? 'PRODUCT_BRAND_HAS_ACTIVE_PRODUCTS' : 'CATEGORY_HAS_ACTIVE_PRODUCTS',
+    ]).toContain(conflict.body.code);
     const parent = brands ? await ProductBrand.findByPk(id) : await Category.findByPk(id);
     const active = await Product.count({ where: { categoryId: input.categoryId, isActive: true } });
-    expect(parent?.isActive).toBe(active === 1);
+    expect(active).toBe(productWon ? 1 : 0);
+    expect(parent?.isActive).toBe(productWon);
+    expect(await AuditLog.count({ where: { userId, entityId: id }, transaction: reader() }))
+      .toBe(productWon ? 0 : 1);
+    const saved = await Product.findOne({ where: { sku: input.sku } });
+    if (productWon || draft) expect(saved).toMatchObject({
+      categoryId: input.categoryId, brandId: input.brandId, isActive: productWon,
+    });
+    else expect(saved).toBeNull();
   });
 }
 
 it('returns HTTP 409 when serializable product edits share an old snapshot', async () => {
   const { id } = await product();
-  let release!: () => void;
-  const gate = new Promise<void>(resolve => { release = resolve; });
-  const timeout = setTimeout(release, 5000);
-  let snapshots = 0;
-  Product.addHook('beforeFind', 'snapshotBarrier', async options => {
-    if (!options.lock || !options.transaction) return;
-    await sequelize.query('SELECT id FROM products WHERE id = $1', {
-      bind: [id], transaction: options.transaction,
-    });
-    if (++snapshots === 2) release();
-    await gate;
-  });
-  try {
-    const responses = await Promise.all(['First', 'Second'].map(name => patch('/' + id, { name })));
-    expect(snapshots).toBe(2);
-    expect(responses.map(r => r.status).sort()).toEqual([200, 409]);
-    expect(responses.find(r => r.status === 409)?.body.code).toBe('CONCURRENT_MODIFICATION');
-  } finally {
-    clearTimeout(timeout);
-    release();
-    Product.removeHook('beforeFind', 'snapshotBarrier');
-  }
+  const responses = await race(Product, patch('/' + id, { name: 'First' }), patch('/' + id, { name: 'Second' }));
+  expect(responses.map(r => r.status).sort()).toEqual([200, 409]);
+  expect(responses.find(r => r.status === 409)?.body.code).toBe('CONCURRENT_MODIFICATION');
+  const winner = responses[0].status === 200 ? 'First' : 'Second';
+  expect((await Product.findByPk(id, { transaction: reader() }))?.name).toBe(winner);
+  expect(await AuditLog.count({ where: { userId, entityId: id } })).toBe(1);
 });
 
 it('rolls back edits, primary replacement and deletion when audit persistence fails', async () => {
@@ -211,22 +197,84 @@ it('rolls back edits, primary replacement and deletion when audit persistence fa
   const other = await post(path, { identifierType: 'OEM', value: 'Y' }).expect(201);
   const url = root + path + '/' + primary.body.data.id;
   const remove = () => request(app).delete(url).set(headers());
-  const count = () => AuditLog.count({ where: { userId } });
+  const transaction = reader();
+  const count = () => AuditLog.count({ where: { userId }, transaction });
   const before = await count();
-  AuditLog.addHook('beforeCreate', 'auditFailure', () => { throw new Error('Injected failure'); });
-  try {
-    await patch('/' + id, { name: 'Changed' }).expect(500);
-    await patch(path + '/' + other.body.data.id, { isPrimary: true }).expect(500);
-    await remove().expect(500);
-  } finally {
-    AuditLog.removeHook('beforeCreate', 'auditFailure');
-  }
-  expect((await Product.findByPk(id))?.name).toBe(name);
-  expect((await ProductIdentifier.findByPk(primary.body.data.id))?.isPrimary).toBe(true);
-  expect((await ProductIdentifier.findByPk(other.body.data.id))?.isPrimary).toBe(false);
+  await failAudit('PRODUCT_UPDATED', () => patch('/' + id, { name: 'Changed' }), id);
+  await failAudit('PRODUCT_IDENTIFIER_UPDATED',
+    () => patch(path + '/' + other.body.data.id, { isPrimary: true }), other.body.data.id);
+  await failAudit('PRODUCT_IDENTIFIER_DELETED', remove, primary.body.data.id);
+  expect((await Product.findByPk(id, { transaction }))?.name).toBe(name);
+  expect((await ProductIdentifier.findByPk(primary.body.data.id, { transaction }))?.isPrimary).toBe(true);
+  expect((await ProductIdentifier.findByPk(other.body.data.id, { transaction }))?.isPrimary).toBe(false);
   expect(await count()).toBe(before);
   await remove().expect(200);
-  expect(await ProductIdentifier.findByPk(primary.body.data.id)).toBeNull();
-  expect((await ProductIdentifier.findByPk(other.body.data.id))?.isPrimary).toBe(false);
+  expect(await ProductIdentifier.findByPk(primary.body.data.id, { transaction })).toBeNull();
+  expect((await ProductIdentifier.findByPk(other.body.data.id, { transaction }))?.isPrimary).toBe(false);
   expect(await count()).toBe(before + 1);
 });
+
+async function failAudit(action: string, send: () => request.Test, entityId?: string) {
+  let attempted: { id: string; entityId: string | null } | undefined;
+  AuditLog.addHook('afterCreate', 'auditFailure', async (event, options) => {
+    const { id, entityId: affected, userId: actor, action: recorded } = event.get();
+    if (actor !== userId || recorded !== action ||
+        (entityId && affected !== entityId) || !options.transaction) return;
+    await independent(options.transaction);
+    attempted = { id, entityId: affected };
+    throw new Error('Injected failure after audit insertion');
+  });
+  try {
+    const response = await send().expect(500);
+    expect(response.body.code).toBe('AUDIT_WRITE_FAILED');
+  } finally {
+    AuditLog.removeHook('afterCreate', 'auditFailure');
+  }
+  if (!attempted?.entityId) throw new Error('Audit hook was not reached inside a separate transaction');
+  expect(await AuditLog.findByPk(attempted.id, { transaction: reader() })).toBeNull();
+  return attempted.entityId;
+}
+
+for (const resource of ['brands', 'categories']) {
+  const brand = resource === 'brands';
+  const entity = brand ? 'PRODUCT_BRAND' : 'CATEGORY';
+  const path = '/' + resource;
+  const observe = (id: string) => brand
+    ? ProductBrand.findByPk(id, { transaction: reader() })
+    : Category.findByPk(id, { transaction: reader() });
+
+  it.each(brand ? ['create', 'edit', 'activate', 'deactivate']
+    : ['create', 'edit', 'activate', 'deactivate', 'reparent'])(
+    'verifies ' + resource + ' rollback and commit for %s', async operation => {
+      const create = operation === 'create';
+      const transition = operation === 'activate' || operation === 'deactivate';
+      const name = randomUUID();
+      const seed = create ? null : await post(path, {
+        name, isActive: operation !== 'activate',
+      }).expect(201);
+      const id = seed?.body.data.id;
+      const original = id ? (await observe(id))?.toJSON() : null;
+      if (!create) expect(original).toBeTruthy();
+      const change = transition ? { isActive: operation === 'activate' }
+        : operation === 'reparent' ? { parentId: (await fixture()).categoryId }
+        : { name: create ? name : randomUUID() };
+      const send = () => create ? post(path, change)
+        : patch(path + '/' + id + (transition ? '/status' : ''), change);
+      const suffix = create ? 'CREATED' : transition
+        ? operation === 'activate' ? 'ACTIVATED' : 'DEACTIVATED' : 'UPDATED';
+      const action = entity + '_' + suffix;
+      const count = () => AuditLog.count({ where: { userId, entity }, transaction: reader() });
+      const before = await count();
+      const failedId = await failAudit(action, send, id);
+      expect((await observe(failedId))?.toJSON() ?? null).toEqual(original);
+      expect(await count()).toBe(before);
+      const result = await send().expect(create ? 201 : 200);
+      const savedId = result.body.data.id;
+      expect((await observe(savedId))?.toJSON()).toMatchObject(change);
+      expect(await AuditLog.count({
+        where: { userId, entity, entityId: savedId, action }, transaction: reader(),
+      })).toBe(1);
+      if (transition) await send().expect(200);
+      expect(await count()).toBe(before + 1);
+    });
+}

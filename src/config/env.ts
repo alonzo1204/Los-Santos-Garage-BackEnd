@@ -1,8 +1,11 @@
-import { testDatabase } from './test-target.cjs';
+import { target, integrationRequested, requireTarget, assertApplicationTarget } from './test-target.cjs';
 import dotenv from 'dotenv';
 import { z } from 'zod';
 
-dotenv.config();
+const testing = integrationRequested(process.env);
+if (!testing) dotenv.config();
+const offline = process.env.VITEST && process.env.LSG_OFFLINE === '1';
+if (testing && !offline) requireTarget(process.env, 'runner');
 
 export const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
@@ -21,7 +24,7 @@ export const envSchema = z.object({
 
   DB_NAME: z.string().min(1),
 
-  DB_TEST_NAME: z.string().default(testDatabase),
+  DB_TEST_NAME: z.string().default(target.database),
 
   DB_USER: z.string().min(1),
 
@@ -89,7 +92,10 @@ export const envSchema = z.object({
   { path: ['AUTH_COOKIE_SECURE'], message: 'Secure cookies required in production or with SameSite=None' }
 );
 
-const result = envSchema.safeParse(process.env);
+const result = envSchema.safeParse(testing && !offline
+  ? { ...process.env, DB_PASSWORD: process.env.LSG_IT_PASSWORD }
+  : process.env);
+if (!testing) assertApplicationTarget(process.env);
 
 if (!result.success) {
   console.error('Invalid environment variables:', result.error.flatten().fieldErrors);

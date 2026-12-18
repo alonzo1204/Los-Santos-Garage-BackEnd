@@ -1,5 +1,12 @@
-const { testDatabase, testHooks } = require('./test-target.cjs');
-require('dotenv').config();
+const { target, testHooks, checkCli, assertApplicationTarget } = require('./test-target.cjs');
+const integration = checkCli(process.argv.slice(2), process.env);
+if (integration && require.main?.filename !== require.resolve('./db-command.cjs')) {
+  throw new Error('Use the guarded integration scripts');
+}
+if (!integration) {
+  require('dotenv').config();
+  assertApplicationTarget(process.env);
+}
 
 const baseConfig = {
   username: process.env.DB_USER,
@@ -27,18 +34,14 @@ const baseConfig = {
       : {},
 };
 
-module.exports = {
-  development: {
-    ...baseConfig,
-  },
-
+module.exports = integration ? {
   test: {
     ...baseConfig,
-    database: process.env.DB_TEST_NAME ?? testDatabase,
-    hooks: testHooks(process.env),
+    database: target.database,
+    password: process.env.LSG_IT_PASSWORD,
+    hooks: testHooks(process.env, 'migrator'),
   },
-
-  production: {
-    ...baseConfig,
-  },
+} : {
+  development: { ...baseConfig },
+  production: { ...baseConfig },
 };

@@ -24,7 +24,7 @@
 
 ## Plan propuesto para 4.3.2.4
 
-**17 de diciembre de 2026.** Pasaron 75 pruebas no persistentes, ambos chequeos TypeScript, build y lint. RBAC de categorías y auditoría transaccional de marcas y categorías implementados. Los ocho casos persistentes están preparados y no ejecutados. La [inspección del destino](DATABASE.md) detectó 13 tablas no identificadas. Fase abierta.
+**17 de diciembre de 2026.** Autorización 1 de la alternativa B implementada. Pasaron 111 pruebas sin PostgreSQL, ambos chequeos TypeScript, build y lint. La [suite persistente](../tests/integration/products.postgres.test.ts) contiene 17 casos preparados sin ejecución. Siguen pendientes aprovisionamiento, migraciones y pruebas reales en el [nuevo clúster](INTEGRATION_TEST_SETUP.md). Se excluye definitivamente lsg-test.
 
 - [x] **4.3.2.4.1 — Entorno.** Lint CommonJS, nombre de pruebas, controles de destino y tipos de tests implementados. La disponibilidad de la base se valida por separado.
 - [x] **4.3.2.4.2 — RBAC.** Separar permisos de categorías, acordar la política de desactivación y probar combinaciones parciales (LSG-003, 007).
@@ -32,7 +32,7 @@
 - [ ] **4.3.2.4.4 — Auditoría.** Cuatro submódulos cubiertos en pruebas simuladas. Falta observar el rollback real.
 - [ ] **4.3.2.4.5 — Validación y errores.** Cubrir 413, sanitización, cookies y duplicación de esquemas y slugs (LSG-009, 013, 014, 015).
 - [ ] **4.3.2.4.6 — Pruebas de productos.** Cubrir Zod, rutas, roles, errores, pertenencia de códigos y auditoría (LSG-005).
-- [ ] **4.3.2.4.7 — Integración PostgreSQL.** En un entorno de pruebas autorizado, verificar asociaciones, SKU, ciclos, duplicados, transacciones, rollback y cambios concurrentes del identificador principal.
+- [ ] **4.3.2.4.7 — Integración PostgreSQL.** Obtener autorizaciones por etapa. Verificar en 127.0.0.1:55432 el esquema, permisos mínimos, unicidad, concurrencia de sesiones independientes, rollback, cambios de padre y limpieza selectiva. Conservar el manifiesto ante interrupciones.
 - [ ] **4.3.2.4.8 — Revisión final.** Revisar diff, contratos, permisos y documentación. Registrar resultados actuales de typecheck, build, lint y tests. Cerrar solo con evidencia de los criterios anteriores.
 
 ## Decisiones pendientes y deuda técnica

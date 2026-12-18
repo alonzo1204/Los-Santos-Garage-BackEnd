@@ -12,6 +12,10 @@
 4. [El middleware Bearer](../src/middlewares/auth.middleware.ts) verifica que sesión y usuario coincidan, que la sesión siga vigente y que usuario y rol estén activos. Carga permisos del rol desde la base. [requirePermissions](../src/middlewares/permission.middleware.ts) exige todos los permisos solicitados.
 5. [CSRF](../src/middlewares/csrf.middleware.ts) rechaza peticiones marcadas como cross-site, orígenes presentes fuera de la lista y ausencia del encabezado de cliente esperado. [Las rutas](../src/modules/auth/auth.routes.ts) comparten un limitador de 10 solicitudes por 15 minutos para login y cambio de contraseña. Renovación admite 30 por minuto.
 
+## Aislamiento de PostgreSQL
+
+El [control común](../src/config/test-target.cjs) rechaza la aplicación como destino de pruebas, impide conexiones de integración por 5432 y compara identidad, esquema y privilegios reales con la política aprobada. La [CLI protegida](../src/config/db-command.cjs) restringe argumentos y comprueba archivos. Usar solo los scripts de [aprovisionamiento](INTEGRATION_TEST_SETUP.md). Estas garantías presuponen un checkout confiable y una cuenta aislada. La aplicación no controla herramientas externas ni puede detectar que una persona haya copiado manualmente una contraseña entre entornos. Aplicar también separación de secretos, HBA y red.
+
 ## Roles y permisos
 
 La [lista tipada](../src/shared/constants/permissions.ts) define códigos. Los seeders de [permisos](../seeders/20261126155657-default-permissions.js) y [asignaciones](../seeders/20261126155905-default-role-permissions.js) establecen la configuración inicial. Las asignaciones persistidas determinan el acceso efectivo. Un código registrado no demuestra que exista un endpoint.

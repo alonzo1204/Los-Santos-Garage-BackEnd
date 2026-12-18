@@ -1,16 +1,10 @@
-# Estado actual · Diagnóstico PostgreSQL
+# LOS SANTOS GARAGE · 17 de diciembre de 2026
 
-**17 de diciembre de 2026 · Commit inspeccionado `c5b32f3` · 4.3.2.4 — Integration & Security abierta**
+**4.3.2.4 — Integration & Security abierta.** Alternativa B aprobada. La autorización 1 cubrió código, configuración versionada, pruebas y documentación. Trabajo local sobre `5239cb2`, sin commit ni push. Product Listings sigue pendiente.
 
-**No usar `lsg-test` para migraciones ni pruebas.** Es una base existente en el clúster local 5432, propiedad de `lsg_app`. Contiene 13 tablas de `postgres` con estadísticas positivas, relaciones de eventos, sorteos y suscripciones y cero coincidencias exactas con las 19 tablas de LSG. No apareció `lsg_test`. Los nombres sugieren otra aplicación. La procedencia y finalidad exactas siguen sin confirmar.
+- Desarrollo permanece en `lsg_development` por 5432. Está prohibido usar o modificar `lsg-test`. En el diagnóstico anterior se identificaron 13 tablas incompatibles, probablemente de una aplicación de eventos. Su origen exacto se desconoce.
+- Destino futuro exclusivo: `lsg_integration_test` en 127.0.0.1:55432 con PostgreSQL 18. No se creó instancia, base ni roles. No se contactó PostgreSQL en esta entrega.
+- Aprobadas 111 pruebas sin PostgreSQL. Preparados 17 casos persistentes, sin ejecución. No se puede afirmar que la integración física esté validada.
+- Siguiente decisión: aprobar por separado el aprovisionamiento descrito en la [guía para Windows](../INTEGRATION_TEST_SETUP.md).
 
-La base `lsg_development` presenta las 19 tablas y los dos historiales previstos. Comparte con `lsg-test` el rol propietario. Ninguna de las dos es un destino aceptable para la suite persistente.
-
-**Propuesta B, pendiente de aprobación:** reservar `lsg_integration_test` en un segundo clúster PostgreSQL local, limitado a 127.0.0.1:55432, con roles independientes. La configuración de `c5b32f3` todavía admite como destino de prueba `lsg-test` en 5432. El control de tablas desconocidas de Vitest no protege por sí solo la CLI de migraciones. No ejecutar ninguno de esos flujos en el estado actual.
-
-- [Diagnóstico, permisos y contraste de esquemas](TEST_RESULTS.md)
-- [Implementación vigente y revisión de pruebas](LATEST_IMPLEMENTATION.md)
-- [Alternativas, autorizaciones y comandos propuestos](PENDING_REVIEW.md)
-- [Reglas](../../AGENTS.md) · [Base de datos](../DATABASE.md) · [Roadmap](../ROADMAP.md)
-
-Esta entrega solo modifica los cuatro documentos de handoff en el árbol local. No se modificaron código, configuración, bases ni datos. Sin commit ni push. Product Listings continúa pendiente.
+[Cambios](LATEST_IMPLEMENTATION.md) · [Evidencia](TEST_RESULTS.md) · [Autorizaciones](PENDING_REVIEW.md) · [Roadmap](../ROADMAP.md) · [Reglas](../../AGENTS.md)

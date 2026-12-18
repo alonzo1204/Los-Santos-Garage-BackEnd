@@ -4,6 +4,14 @@
 
 Mantener las entradas en orden cronológico inverso. Registrar fecha, alcance, evidencia, decisiones, limitaciones y pendientes. Distinguir pruebas ejecutadas en la entrega de resultados históricos. Evitar datos personales, credenciales y volcados de configuración.
 
+## 2026-12-17 — Alternativa B, autorización 1
+
+Sobre `5239cb2` se implementó el aislamiento de integración para PostgreSQL 18 en 127.0.0.1:55432. La instancia no se creó. Se reservaron roles independientes y credenciales de proceso. La CLI de integración restringe argumentos y valida las ocho migraciones. Vitest normal bloquea PostgreSQL. Se preparó el [procedimiento de Windows](INTEGRATION_TEST_SETUP.md).
+
+La suite persistente incorpora UUID, manifiesto local, exclusión, barreras de bloqueos con PID y XID, validación directa de índices y fallo controlado después de insertar eventos. Se añadieron nueve casos físicos de marcas y categorías para un total de 17 casos sin ejecutar. Los resultados reales de persistencia, la concurrencia y el rollback siguen pendientes.
+
+Aprobados typecheck, typecheck:tests, build, lint y 111 pruebas no persistentes en siete archivos. Se corrigieron errores de tipado en los hooks y el reconocimiento de __dirname en CommonJS. No se accedió a PostgreSQL ni se modificó .env. Pendientes las autorizaciones 2 a 4. [Archivos](handoff/LATEST_IMPLEMENTATION.md) · [Verificación](handoff/TEST_RESULTS.md).
+
 ## 2026-12-17 — 4.3.2.4, categorías, auditoría y aislamiento
 
 Se separaron los permisos de categorías sin modificar catálogo, marcas ni identificadores. Las escrituras de marcas y categorías comparten transacción con AuditService. Las actualizaciones bloquean la fila antes de determinar la transición. Se exige Secure en producción y para SameSite=None. Se ajustaron ESLint CommonJS, la comprobación de tipos de pruebas y las configuraciones independientes de Vitest. [Archivos y decisiones](handoff/LATEST_IMPLEMENTATION.md).

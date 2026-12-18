@@ -12,7 +12,7 @@ El backend es un monolito modular en Node.js y TypeScript con Express 5, Sequeli
 4. [routes/index.ts](../src/routes/index.ts) separa accesos públicos y administrativos. Las rutas protegidas verifican sesión y permisos antes de delegar al controlador.
 5. El controlador interpreta parámetros, cuerpo y consulta con los esquemas del recurso. El servicio resuelve reglas de negocio y persistencia. [error.middleware.ts](../src/middlewares/error.middleware.ts) traduce excepciones a HTTP.
 
-**Implicación para pruebas:** importar `app` permite usar Supertest sin iniciar el servidor. Una prueba que consulta productos debe preparar explícitamente los modelos que inicializa el arranque y comprobar que la base sea de pruebas.
+**Pruebas.** Importar `app` permite usar Supertest sin arrancar el servidor. El perfil normal bloquea las conexiones antes de abrir el socket y genera configuración efímera. El [perfil PostgreSQL](../vitest.postgres.config.mts) usa exclusivamente variables de proceso, inicializa modelos y valida cada conexión. El [gestor de fixtures](../tests/integration/fixtures.ts) reserva una transacción observadora READ COMMITTED y un bloqueo consultivo. Las solicitudes usan otras sesiones, identificadas por PID y XID. Véase [integración](INTEGRATION_TEST_SETUP.md).
 
 ## Mapa de responsabilidades
 
