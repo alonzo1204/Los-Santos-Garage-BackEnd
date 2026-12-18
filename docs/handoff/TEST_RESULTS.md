@@ -1,3 +1,28 @@
+# Prompt 9 · 18 de diciembre de 2026
+
+**Reportado por el operador.** Prompt 8.3 produjo PASS lsg_it_admin, PASS lsg_it_migrator y PASS lsg_it_runner. Confirmó claves nuevas, diferentes entre sí e independientes de desarrollo. Estos resultados respaldan base vacía sin historial y privilegios iniciales del migrador en esa ejecución. Codex no autenticó esos roles.
+
+**Ejecutado por Codex.** git status, rev-parse y diff entre 8dad4c8 y 0bb8f77. Principal limpio al inicio, mismo origin, diferencias publicadas exclusivamente documentales. Clon 8dad4c8 con cambios locales solo en AGENTS.md y guía, coincidentes con principal. Inventario de ocho archivos idéntico a files de test-schema.cjs. Sin archivos privados, variables prohibidas ni manifiestos detectados según filtros. Sesión sin elevar. Get-NetTCPConnection y Get-Process, PID y directorio de postmaster.pid confirmaron una escucha 127.0.0.1:55432, PostgreSQL 18.4 ready en el directorio autorizado. HBA en disco coincide con guía.
+
+En principal pasaron npm.cmd run typecheck, npm.cmd run typecheck:tests, npm.cmd run lint y npm.cmd run build. Bloque interactivo validado sintácticamente con ScriptBlock.Create, sin ejecución. git diff --check salió 0 con avisos LF/CRLF. Las 111 pruebas no persistentes son históricas. No se ejecutaron pruebas físicas.
+
+**Pendiente de evidencia actual.** Validar nuevamente la base vacía al iniciar la ventana. Codex no ejecutó migrate, status, SQL, GRANT ni NOLOGIN. Inventario esperado por migración, sin aplicación confirmada:
+
+| Fecha e identificador | Tablas previstas |
+|---|---|
+| 20261125160506 | roles |
+| 20261125160910 | users |
+| 20261126155013 | permissions |
+| 20261126155025 | role_permissions |
+| 20261126155029 | auth_sessions |
+| 20261126155034 | audit_logs |
+| 20261126200734 | motorcycle_brands, motorcycle_segments, motorcycle_models, motorcycle_generations, motorcycle_variants |
+| 20261127121444 | product_brands, categories, products, product_identifiers, product_listings, product_images, product_attributes, product_compatibilities |
+
+La CLI debe añadir solo sequelize_meta. Validación física, índices y permisos finales pendientes.
+
+## Historial
+
 # Prompt 8.3 · Evidencia del 18 de diciembre de 2026
 
 **Aprobado en Windows.** Get-NetTCPConnection, Get-Process, postgres --version, PG_VERSION y postmaster.pid coinciden en PostgreSQL 18.4, un listener 127.0.0.1:55432, PID del binario esperado, estado ready y directorio LSG-Integration-PG18 sin redirección. Get-Acl mostró propietario actual, herencia bloqueada y tres concesiones de control total heredables dentro del conjunto operador, SYSTEM y administradores. Cuatro líneas activas de pg_hba.conf idénticas en orden a la guía, archivo sin redirección. Tres directivas previstas presentes en postgresql.conf. Aún falta verificar configuración efectiva, interpretación HBA y credenciales por SQL.

@@ -1,3 +1,9 @@
+# Prompt 9 · 18 de diciembre de 2026 · NOT READY FOR PROMPT 10
+
+Prompt 8.3 cerrado con evidencia reportada por el operador y controles locales previos. El operador confirmó las tres condiciones de independencia de credenciales. Fase 4.3.2.4 abierta. Autorizada la migración de integración y los permisos previstos. [Ejecución interactiva pendiente](PENDING_REVIEW.md). Sin evidencia de migraciones aplicadas, permisos finales ni NOLOGIN. No iniciar pruebas persistentes ni Product Listings.
+
+## Historial
+
 # Prompt 8.3 · 18 de diciembre de 2026 · NOT READY FOR PROMPT 9
 
 Fase 4.3.2.4 abierta. El operador informa haber corregido la configuración manual. Se comprobó que PostgreSQL 18.4 está activo solo en 127.0.0.1:55432 para este clúster y que el directorio corresponde al previsto. La [validación autenticada](PENDING_REVIEW.md) sigue pendiente. Sin autorización para migrar, probar persistencia ni avanzar a Product Listings.

@@ -1,3 +1,11 @@
+# Prompt 9 · Preparación · 18 de diciembre de 2026
+
+Revisados AGENTS.md, guía, documentación de contexto, arquitectura, base, seguridad, roadmap y handoffs, package.json, .sequelizerc, src/config/{db-command,test-target,test-schema,sequelize}.cjs y las ocho migraciones. No se identificó contradicción que requiera cambiar código. El clon conserva la revisión funcional aprobada. No hubo sincronización, cambios de lógica ni escrituras SQL.
+
+Se incorporó en PENDING_REVIEW.md un procedimiento para el operador que repite la validación autenticada previa y usa exclusivamente los dos scripts protegidos en orden. Separa la inspección de la transacción de privilegios. Si falla una migración, detenerse sin revertir ni reintentar. El modelo local sigue confiando en el operador y el código, sin bloqueo de red ni separación de cuentas.
+
+## Historial
+
 # Prompt 8.3 · Auditoría de solo lectura · 18 de diciembre de 2026
 
 Solo se actualizaron los cuatro handoffs del repositorio principal. Se agregó un bloque manual en PENDING_REVIEW.md para tres sesiones psql sin guardar contraseñas. Verifica los permisos directos sobre public en postgres por ACL, distinguiéndolos del USAGE heredado de PUBLIC. Las otras dos sesiones verifican permisos efectivos en lsg_integration_test.
