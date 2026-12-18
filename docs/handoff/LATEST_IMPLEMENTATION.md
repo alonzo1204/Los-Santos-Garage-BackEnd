@@ -1,3 +1,9 @@
+# Prompt 9.1 · 18 de diciembre de 2026 · Solo documentación
+
+Se compararon las ocho migraciones, src/config/test-schema.cjs y la sección 3 de docs/INTEGRATION_TEST_SETUP.md. El procedimiento en PENDING_REVIEW.md comienza en modo de lectura y requiere revisión expresa de los CHECK e índices. La segunda sesión administrativa comprueba de nuevo la estructura bajo bloqueo, aplica solo los GRANT previstos y NOLOGIN, comprueba permisos efectivos antes del COMMIT y exige luego una nueva conexión de runner. Cualquier discrepancia detiene el procedimiento. Sin cambios en código funcional ni migraciones.
+
+## Historial · No ejecutar estos bloques
+
 # Prompt 9 · Preparación · 18 de diciembre de 2026
 
 Revisados AGENTS.md, guía, documentación de contexto, arquitectura, base, seguridad, roadmap y handoffs, package.json, .sequelizerc, src/config/{db-command,test-target,test-schema,sequelize}.cjs y las ocho migraciones. No se identificó contradicción que requiera cambiar código. El clon conserva la revisión funcional aprobada. No hubo sincronización, cambios de lógica ni escrituras SQL.

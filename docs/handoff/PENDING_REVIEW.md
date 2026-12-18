@@ -1,3 +1,241 @@
+# Prompt 9.1 · Único procedimiento vigente · 18 de diciembre de 2026
+
+Usar Windows PowerShell 5.1 local sin elevar ni transcripción, con powershell.exe -NoProfile. No ejecutar los bloques históricos, migrate ni status. Copiar el bloque completo como unidad. Introducir cada contraseña únicamente en la consola privada de psql. Mantener una ventana exclusiva sin actividad paralela.
+
+1. La primera sesión de administrador usa solo lectura. Exigir PASS_SCHEMA, los ocho nombres y revisar las 28 expresiones y los siete índices contra la referencia debajo. El control automático comprueba nombres y tablas de CHECK, no equivalencia semántica. Si hay dudas pulsar Enter y enviar solo los metadatos para revisión. Sin PASS_SCHEMA no continuar.
+2. Solo si se aprueba la comparación escribir APLICAR. Volver a autenticar al administrador. Se bloquean las 20 tablas sin espera, se comprueban otra vez el esquema y la coincidencia de definiciones, y se verifican privilegios dentro de la transacción. Un fallo SQL anterior al COMMIT aborta la transacción al cerrarse la conexión. Ante error, desconexión o resultado incierto detenerse y comprobar el estado antes de reintentar.
+3. Tras COMMIT OK introducir la clave del runner. Exigir PASS_RUNNER y PASS_ACL. Si falla, los permisos pueden estar confirmados. No repetir la transacción. Comunicar los marcadores y la revisión de CHECK e índices sin contraseñas, rutas ni capturas sensibles. No ejecutar pruebas.
+
+```powershell
+& {
+$ErrorActionPreference = 'Stop'
+$bin = 'C:\Program Files\PostgreSQL\18\bin'
+$data = Join-Path $env:LOCALAPPDATA 'LSG-Integration-PG18'
+Set-Location (Join-Path $env:LOCALAPPDATA 'LSG-Integration-Tests')
+if (([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { throw 'Use a non-elevated console' }
+if ([Environment]::GetEnvironmentVariables().Keys | Where-Object { $_ -match '^(PG|DB_|DATABASE_URL|LSG_|NODE_OPTIONS|NODE_PATH)' }) { throw 'Use a clean session' }
+if (Test-Path "$env:APPDATA\postgresql\pgpass.conf") { throw 'Unexpected pgpass' }
+if ((Test-Path .lsg-runs) -and (Get-ChildItem .lsg-runs -Force)) { throw 'Review journal' }
+function Invoke-LsgReview([string]$role,[string]$sql) {
+  $l = @(Get-NetTCPConnection -State Listen | Where-Object LocalPort -eq 55432)
+  $p = Get-Content -LiteralPath "$data\postmaster.pid"
+  if ($l.Count -ne 1 -or $l[0].LocalAddress -ne '127.0.0.1' -or $p[0] -ne $l[0].OwningProcess -or
+      $p[1].Replace('/','\') -ne $data -or $p[7].Trim() -ne 'ready' -or
+      (Get-Process -Id $l[0].OwningProcess).Path -ne "$bin\postgres.exe") { throw 'Unexpected server' }
+  Write-Host "Autenticar $role"
+  $out = & "$bin\psql.exe" -X -W -q -A -t -v ON_ERROR_STOP=1 -h 127.0.0.1 -p 55432 -U $role -d lsg_integration_test -c $sql
+  if ($LASTEXITCODE -ne 0) { throw 'STOP. Check state before any retry.' }
+  $out
+}
+$schema = @'
+WITH spec(t,nn,opt) AS (VALUES
+ ('roles','id name code is_active created_at updated_at','description'),
+ ('users','id role_id first_name last_name email password_hash is_active created_at updated_at','phone last_login_at'),
+ ('permissions','id code name module created_at updated_at','description'),
+ ('role_permissions','role_id permission_id created_at updated_at',''),
+ ('auth_sessions','id user_id token_hash expires_at created_at updated_at','ip_address user_agent revoked_at last_used_at'),
+ ('audit_logs','id action created_at','user_id entity entity_id metadata ip_address user_agent'),
+ ('motorcycle_brands','id name slug is_featured sort_order is_active created_at updated_at','country_code logo_url website_url description'),
+ ('motorcycle_segments','id name slug is_active created_at updated_at','description'),
+ ('motorcycle_models','id brand_id name slug is_active created_at updated_at','segment_id description image_url'),
+ ('motorcycle_generations','id model_id name slug year_from is_active created_at updated_at','manufacturer_code year_to description image_url'),
+ ('motorcycle_variants','id generation_id name slug fuel_type market year_from specifications is_active created_at updated_at','manufacturer_code engine_code displacement_cc cylinder_count transmission_type has_abs year_to description image_url'),
+ ('product_brands','id name slug is_active created_at updated_at','country_code logo_url website_url description'),
+ ('categories','id name slug sort_order is_active created_at updated_at','parent_id description image_url'),
+ ('products','id category_id sku name slug product_type compatibility_type condition unit_of_measure is_active created_at updated_at','brand_id description internal_notes weight_grams length_mm width_mm height_mm'),
+ ('product_identifiers','id product_id identifier_type value normalized_value is_primary created_at updated_at','manufacturer'),
+ ('product_listings','id product_id title currency price_on_request availability status is_featured sort_order created_at updated_at','short_description description regular_price sale_price seo_title seo_description published_at'),
+ ('product_images','id product_id url is_primary sort_order is_active created_at updated_at','storage_path alt_text'),
+ ('product_compatibilities','id product_id variant_id year_from fitment_type verification_status is_active created_at updated_at','year_to source_reference notes verified_at'),
+ ('product_attributes','id product_id attribute_key label value sort_order is_public created_at updated_at','unit'),('sequelize_meta','name','')),
+cols AS (SELECT t,unnest(string_to_array(nn,' ')) col,true req FROM spec UNION ALL SELECT t,unnest(string_to_array(opt,' ')),false FROM spec),
+actual AS (SELECT c.relname::text t,a.attname::text col,a.attnotnull req FROM pg_class c JOIN pg_attribute a ON c.oid=a.attrelid
+ WHERE c.relnamespace='public'::regnamespace AND c.relkind='r' AND a.attnum>0 AND NOT a.attisdropped),
+keys AS (SELECT c.*,r.relname::text t, array_to_string(ARRAY(SELECT a.attname FROM unnest(c.conkey) WITH ORDINALITY k(num,pos)
+ JOIN pg_attribute a ON a.attrelid=c.conrelid AND a.attnum=k.num ORDER BY k.pos),',') fields
+ FROM pg_constraint c JOIN pg_class r ON r.oid=c.conrelid WHERE r.relnamespace='public'::regnamespace),
+ix AS (SELECT t.relname tab,x.relname idx,i.indisunique,
+ regexp_replace(array_to_string(ARRAY(SELECT pg_get_indexdef(i.indexrelid,k,true) FROM generate_series(1,i.indnkeyatts::int) k ORDER BY k),','),'::text|[()[:space:]]','','g') fields,
+ regexp_replace(coalesce(pg_get_expr(i.indpred,i.indrelid),''),'[()[:space:]]','','g') pred
+ FROM pg_index i JOIN pg_class t ON t.oid=i.indrelid JOIN pg_class x ON x.oid=i.indexrelid WHERE t.relnamespace='public'::regnamespace),
+checks AS (SELECT
+ (current_database()='lsg_integration_test' AND current_user=session_user
+ AND inet_server_addr()=inet '127.0.0.1' AND inet_server_port()=55432
+ AND current_setting('server_version_num')='180004'
+ AND NOT EXISTS (SELECT FROM pg_database WHERE datname='lsg_disabled')
+ AND EXISTS (SELECT FROM pg_database WHERE datname=current_database() AND pg_get_userbyid(datdba)='lsg_it_admin'
+ AND datcollate='Spanish_Peru.1252' AND datctype='Spanish_Peru.1252' AND datlocprovider='c' AND pg_encoding_to_char(encoding)='UTF8') AND current_user='lsg_it_admin' AND current_setting('listen_addresses')='127.0.0.1'
+ AND NOT EXISTS (SELECT FROM pg_stat_activity WHERE usename='lsg_it_migrator')
+ AND NOT EXISTS (SELECT FROM pg_namespace WHERE has_schema_privilege('lsg_it_runner',oid,'CREATE'))
+ AND NOT EXISTS (SELECT FROM pg_auth_members WHERE member IN ('lsg_it_runner'::regrole,'lsg_it_migrator'::regrole))
+ AND lower(replace(current_setting('data_directory'),chr(92),'/'))=lower('__DATA__')) destination,
+ (SELECT count(*)=20 AND bool_and(n.nspname='public' AND c.relkind='r' AND NOT c.relrowsecurity AND pg_get_userbyid(c.relowner)='lsg_it_migrator'
+ AND c.relname::text IN (SELECT t FROM spec)) FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
+ WHERE n.nspname !~ '^pg_' AND n.nspname<>'information_schema' AND c.relkind IN ('r','p','m','v','S','f')) inventory,
+ (SELECT array_agg(name::text ORDER BY name)=ARRAY['20261125160506-create-roles.js','20261125160910-create-users.js','20261126155013-create-permissions.js','20261126155025-create-role-permissions.js','20261126155029-create-auth-sessions.js','20261126155034-create-audit-logs.js','20261126200734-create-motorcycle-catalog.js','20261127121444-create-product-management.js']::text[] FROM public.sequelize_meta) history,
+ NOT EXISTS (SELECT FROM cols FULL JOIN actual USING(t,col,req) WHERE cols.t IS NULL OR actual.t IS NULL) columns_nn,
+ (SELECT count(*)=20 AND bool_and(fields=CASE t WHEN 'role_permissions' THEN 'role_id,permission_id' WHEN 'sequelize_meta' THEN 'name' ELSE 'id' END) FROM keys WHERE contype='p') pk,
+ (SELECT count(*)=18 AND count(DISTINCT (t,fields))=18 AND bool_and((t||':'||fields||':'||p.relname||':'||k.confupdtype::text||':'||k.confdeltype::text)=ANY(ARRAY['users:role_id:roles:c:r','role_permissions:role_id:roles:c:c','role_permissions:permission_id:permissions:c:c','auth_sessions:user_id:users:a:c','audit_logs:user_id:users:a:n','motorcycle_models:brand_id:motorcycle_brands:c:r','motorcycle_models:segment_id:motorcycle_segments:c:r','motorcycle_generations:model_id:motorcycle_models:c:r','motorcycle_variants:generation_id:motorcycle_generations:c:r','categories:parent_id:categories:c:r','products:brand_id:product_brands:c:r','products:category_id:categories:c:r','product_identifiers:product_id:products:c:c','product_listings:product_id:products:c:r','product_images:product_id:products:c:c','product_compatibilities:product_id:products:c:c','product_compatibilities:variant_id:motorcycle_variants:c:r','product_attributes:product_id:products:c:c']::text[])
+ AND p.relnamespace='public'::regnamespace AND cardinality(k.confkey)=1 AND a.attname='id') FROM keys k JOIN pg_class p ON p.oid=k.confrelid
+ JOIN pg_attribute a ON a.attrelid=p.oid AND a.attnum=k.confkey[1] WHERE contype='f') fk,
+ (SELECT count(*)=16 AND count(DISTINCT(t,fields))=16 AND bool_and((t||':'||fields)=ANY(ARRAY['roles:code','users:email','permissions:code','auth_sessions:token_hash','motorcycle_brands:slug','motorcycle_segments:slug','product_brands:slug','categories:slug','products:sku','products:slug','product_listings:product_id','motorcycle_models:brand_id,slug','motorcycle_generations:model_id,slug','motorcycle_variants:generation_id,slug,market','product_identifiers:product_id,identifier_type,normalized_value','product_attributes:product_id,attribute_key']::text[])) FROM keys WHERE contype='u' AND t<>'sequelize_meta') unique_keys,
+ (SELECT count(*)=28 AND count(DISTINCT conname)=28 AND bool_and((t||':'||conname)=ANY(ARRAY['users:chk_users_email_lowercase','motorcycle_generations:chk_generation_years','motorcycle_variants:chk_variant_years','motorcycle_variants:chk_variant_displacement','motorcycle_variants:chk_variant_cylinders','motorcycle_variants:chk_variant_fuel','motorcycle_brands:chk_brand_sort_order','categories:chk_category_parent','categories:chk_category_sort_order','products:chk_product_type','products:chk_product_compatibility_type','products:chk_product_condition','products:chk_product_unit','products:chk_product_dimensions','product_identifiers:chk_identifier_type','product_listings:chk_listing_currency','product_listings:chk_listing_prices','product_listings:chk_listing_price_on_request','product_listings:chk_listing_status','product_listings:chk_listing_publish','product_listings:chk_listing_availability','product_listings:chk_listing_sort_order','product_images:chk_image_sort_order','product_compatibilities:chk_compatibility_years','product_compatibilities:chk_fitment_type','product_compatibilities:chk_verification_status','product_compatibilities:chk_compatibility_verified','product_attributes:chk_attribute_sort_order']::text[])) FROM keys WHERE contype='c') check_names,
+ NOT EXISTS (SELECT FROM keys WHERE NOT convalidated OR NOT conenforced) enforced,
+ NOT EXISTS (SELECT FROM pg_index i JOIN pg_class t ON t.oid=i.indrelid WHERE t.relnamespace='public'::regnamespace AND NOT (indisvalid AND indisready AND indislive)) valid_indexes,
+ (SELECT count(*)=5 FROM ix WHERE indisunique AND (tab::text,idx::text,fields,pred) IN
+ (('products','products_sku_key','sku',''),('products','products_slug_key','slug',''),('products','uq_products_sku_ci','uppersku',''),
+ ('product_identifiers','uq_product_identifier','product_id,identifier_type,normalized_value',''),
+ ('product_identifiers','uq_product_primary_identifier','product_id,identifier_type','is_primary=true'))) critical,
+ (NOT EXISTS (SELECT FROM public.roles) AND
+ NOT EXISTS (SELECT FROM public.users) AND
+ NOT EXISTS (SELECT FROM public.permissions) AND
+ NOT EXISTS (SELECT FROM public.role_permissions) AND
+ NOT EXISTS (SELECT FROM public.auth_sessions) AND
+ NOT EXISTS (SELECT FROM public.audit_logs) AND
+ NOT EXISTS (SELECT FROM public.motorcycle_brands) AND
+ NOT EXISTS (SELECT FROM public.motorcycle_segments) AND
+ NOT EXISTS (SELECT FROM public.motorcycle_models) AND
+ NOT EXISTS (SELECT FROM public.motorcycle_generations) AND
+ NOT EXISTS (SELECT FROM public.motorcycle_variants) AND
+ NOT EXISTS (SELECT FROM public.product_brands) AND
+ NOT EXISTS (SELECT FROM public.categories) AND
+ NOT EXISTS (SELECT FROM public.products) AND
+ NOT EXISTS (SELECT FROM public.product_identifiers) AND
+ NOT EXISTS (SELECT FROM public.product_listings) AND
+ NOT EXISTS (SELECT FROM public.product_images) AND
+ NOT EXISTS (SELECT FROM public.product_compatibilities) AND
+ NOT EXISTS (SELECT FROM public.product_attributes)) empty_tables)
+SELECT CASE WHEN destination IS TRUE AND inventory IS TRUE AND history IS TRUE AND columns_nn IS TRUE AND pk IS TRUE AND fk IS TRUE AND unique_keys IS TRUE AND check_names IS TRUE AND enforced IS TRUE AND valid_indexes IS TRUE AND critical IS TRUE AND empty_tables IS TRUE
+ THEN 'PASS_SCHEMA' ELSE row_to_json(checks)::text END FROM checks;
+'@
+$schema = $schema.Replace('__DATA__',$data.Replace('\','/').Replace("'","''"))
+$acl = @'
+WITH policy AS (SELECT c.oid, c.relname,
+ c.relname IN ('roles','permissions','users','role_permissions','audit_logs','auth_sessions','products','product_identifiers','product_brands','categories') AS fixture,
+ c.relname IN ('products','product_identifiers','product_brands','categories') AS editable
+ FROM pg_class c WHERE c.relnamespace='public'::regnamespace AND c.relkind='r'),
+rights AS (SELECT p.*,fixture OR relname='sequelize_meta' AS fullread FROM policy p),
+matrix AS (SELECT r.relname,
+ has_table_privilege('lsg_it_runner',r.oid,'SELECT')=fullread
+ AND has_table_privilege('lsg_it_runner',r.oid,'INSERT')=fixture
+ AND has_table_privilege('lsg_it_runner',r.oid,'DELETE')=fixture
+ AND has_table_privilege('lsg_it_runner',r.oid,'UPDATE')=editable
+ AND NOT has_table_privilege('lsg_it_runner',r.oid,'TRUNCATE,REFERENCES,TRIGGER,MAINTAIN')
+ AND NOT has_table_privilege('lsg_it_runner',r.oid,'SELECT WITH GRANT OPTION,INSERT WITH GRANT OPTION,DELETE WITH GRANT OPTION,UPDATE WITH GRANT OPTION')
+ AND (SELECT bool_and(has_column_privilege('lsg_it_runner',r.oid,a.attnum,'SELECT')=(fullread OR a.attname='id')
+ AND has_column_privilege('lsg_it_runner',r.oid,a.attnum,'INSERT')=fixture
+ AND has_column_privilege('lsg_it_runner',r.oid,a.attnum,'UPDATE')=editable
+ AND NOT has_column_privilege('lsg_it_runner',r.oid,a.attnum,'REFERENCES,SELECT WITH GRANT OPTION,INSERT WITH GRANT OPTION,UPDATE WITH GRANT OPTION'))
+ FROM pg_attribute a WHERE a.attrelid=r.oid AND a.attnum>0 AND NOT a.attisdropped) AS ok FROM rights r)
+SELECT CASE WHEN (SELECT count(*)=20 AND count(*) FILTER (WHERE ok)=20 FROM matrix)
+ AND (SELECT count(*)=3 AND count(*) FILTER (WHERE rolcanlogin=(rolname<>'lsg_it_migrator')
+ AND CASE WHEN rolname='lsg_it_admin' THEN rolsuper ELSE
+ NOT (rolsuper OR rolcreatedb OR rolcreaterole OR rolinherit OR rolreplication OR rolbypassrls)
+ AND has_database_privilege(oid,current_database(),'CONNECT')
+ AND NOT has_database_privilege(oid,current_database(),'CREATE,TEMP')
+ AND has_schema_privilege(oid,'public','USAGE')
+ AND has_schema_privilege(oid,'public','CREATE')=(rolname='lsg_it_migrator') END)=3
+ FROM pg_roles WHERE rolname IN ('lsg_it_admin','lsg_it_migrator','lsg_it_runner'))
+ AND NOT EXISTS (SELECT FROM pg_namespace WHERE has_schema_privilege('lsg_it_runner',oid,'CREATE'))
+ AND NOT EXISTS (SELECT FROM pg_auth_members m JOIN pg_roles u ON u.oid=m.member WHERE u.rolname IN ('lsg_it_runner','lsg_it_migrator','lsg_it_admin'))
+ AND NOT EXISTS (SELECT FROM pg_class c WHERE c.relowner='lsg_it_runner'::regrole)
+ AND NOT EXISTS (SELECT FROM pg_stat_activity WHERE usename='lsg_it_migrator')
+ THEN 'PASS_ACL' ELSE 'STOP_ACL' END;
+'@
+$details = @'
+SELECT name FROM public.sequelize_meta ORDER BY name;
+SELECT conrelid::regclass,conname,pg_get_constraintdef(oid) FROM pg_constraint
+WHERE connamespace='public'::regnamespace AND contype='c' ORDER BY conname;
+SELECT indexname,indexdef FROM pg_indexes WHERE schemaname='public' AND indexname IN
+ ('uq_products_sku_ci','products_sku_key','products_slug_key','uq_product_identifier','uq_product_primary_identifier','uq_product_primary_image','uq_product_fitment') ORDER BY indexname;
+'@
+$fingerprint = "SELECT md5(string_agg(def,'|' ORDER BY def)) FROM (
+ SELECT conname::text||':'||pg_get_constraintdef(oid) AS def FROM pg_constraint WHERE connamespace='public'::regnamespace
+ UNION ALL SELECT indexdef FROM pg_indexes WHERE schemaname='public') snapshot"
+$report = @(Invoke-LsgReview 'lsg_it_admin' "BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY; SET LOCAL search_path=pg_catalog,public; $schema $fingerprint; $details ROLLBACK;")
+$report | Select-Object -First 1 | Write-Host
+$report | Select-Object -Skip 2 | ForEach-Object { Write-Host $_ }
+if ($report[0] -cne 'PASS_SCHEMA' -or $report[1] -cnotmatch '^[a-f0-9]{32}$') { throw 'STOP schema' }
+$choice = Read-Host 'Enter para detenerse. Solo tras comparar CHECK e indices, escribir APLICAR'
+if ($choice -cne 'APLICAR') { return }
+$grants = @'
+GRANT SELECT ON public.sequelize_meta TO lsg_it_runner;
+GRANT SELECT (id) ON public.motorcycle_brands, public.motorcycle_segments,
+  public.motorcycle_models, public.motorcycle_generations, public.motorcycle_variants,
+  public.product_listings, public.product_images, public.product_attributes,
+  public.product_compatibilities TO lsg_it_runner;
+GRANT SELECT, INSERT, DELETE ON public.roles, public.permissions, public.role_permissions,
+  public.users, public.auth_sessions, public.audit_logs TO lsg_it_runner;
+GRANT SELECT, INSERT, UPDATE, DELETE ON public.products, public.product_identifiers,
+  public.product_brands, public.categories TO lsg_it_runner;
+ALTER ROLE lsg_it_migrator NOLOGIN;
+'@
+$guard = "SELECT 1 / CASE WHEN result='PASS_SCHEMA' THEN 1 ELSE 0 END FROM (" + $schema.TrimEnd().TrimEnd(';') + ") AS s(result);"
+$verify = "SELECT 1 / CASE WHEN result='PASS_ACL' THEN 1 ELSE 0 END FROM (" + $acl.TrimEnd().TrimEnd(';') + ") AS a(result);"
+$lock = 'LOCK TABLE public.roles,public.users,public.permissions,public.role_permissions,public.auth_sessions,public.audit_logs,public.motorcycle_brands,public.motorcycle_segments,public.motorcycle_models,public.motorcycle_generations,public.motorcycle_variants,public.product_brands,public.categories,public.products,public.product_identifiers,public.product_listings,public.product_images,public.product_compatibilities,public.product_attributes,public.sequelize_meta IN SHARE MODE NOWAIT;'
+$tx = "BEGIN; SET LOCAL search_path=pg_catalog,public; SET LOCAL lock_timeout='5s'; $lock $guard $grants $verify COMMIT;"
+$done = @(Invoke-LsgReview 'lsg_it_admin' $tx)
+if (($done -join ',') -cne '1,1') { throw 'STOP. Verify transaction state.' }
+Write-Host 'COMMIT OK. No repetir la transaccion.'
+$runner = @'
+BEGIN READ ONLY;
+SELECT CASE WHEN current_database()='lsg_integration_test' AND current_user=session_user
+ AND inet_server_addr()=inet '127.0.0.1' AND inet_server_port()=55432
+ AND current_setting('server_version_num')='180004'
+ AND NOT EXISTS (SELECT FROM pg_database WHERE datname='lsg_disabled')
+ AND EXISTS (SELECT FROM pg_database WHERE datname=current_database() AND pg_get_userbyid(datdba)='lsg_it_admin'
+ AND datcollate='Spanish_Peru.1252' AND datctype='Spanish_Peru.1252' AND datlocprovider='c' AND pg_encoding_to_char(encoding)='UTF8')
+ AND current_user='lsg_it_runner' AND current_schema()='public' AND current_schemas(false)=ARRAY['public']::name[]
+ AND current_setting('search_path')='public' AND (SELECT count(*) FROM public.sequelize_meta)=8
+ THEN 'PASS_RUNNER' ELSE 'STOP_RUNNER' END;
+'@
+$final = @(Invoke-LsgReview 'lsg_it_runner' "$runner $acl ROLLBACK;")
+if (($final -join ',') -cne 'PASS_RUNNER,PASS_ACL') { throw 'STOP. Grants committed. Review runner.' }
+$final
+}
+```
+
+### Referencia para revisar antes de APLICAR
+
+Comparar por nombre y significado. PostgreSQL puede expandir BETWEEN o IN, agregar conversiones de tipo y paréntesis. Ante cualquier diferencia semántica parar. Los cinco índices de test-schema.cjs deben ser únicos y válidos con SKU, slug, UPPER(sku), la terna de identificador y el par producto/tipo filtrado por is_primary. Verificar también uq_product_primary_image en product_images(product_id) con is_primary e is_active verdaderos y uq_product_fitment en product_compatibilities(product_id, variant_id, year_from, COALESCE(year_to,9999)).
+
+```text
+chk_attribute_sort_order (sort_order >= 0)
+chk_brand_sort_order (sort_order >= 0)
+chk_category_parent (parent_id IS NULL OR parent_id <> id)
+chk_category_sort_order (sort_order >= 0)
+chk_compatibility_verified ( verification_status <> 'VERIFIED' OR verified_at IS NOT NULL )
+chk_compatibility_years ( year_from BETWEEN 1885 AND 2100 AND ( year_to IS NULL OR year_to BETWEEN year_from AND 2100 ) )
+chk_fitment_type ( fitment_type IN ( 'DIRECT', 'REQUIRES_MODIFICATION' ) )
+chk_generation_years ( year_from BETWEEN 1885 AND 2100 AND ( year_to IS NULL OR year_to BETWEEN year_from AND 2100 ) )
+chk_identifier_type ( identifier_type IN ( 'OEM', 'MPN', 'EAN', 'UPC', 'BARCODE', 'ALTERNATIVE' ) )
+chk_image_sort_order (sort_order >= 0)
+chk_listing_availability ( availability IN ( 'IN_STOCK', 'LOW_STOCK', 'OUT_OF_STOCK', 'ON_REQUEST', 'PREORDER' ) )
+chk_listing_currency (currency IN ('PEN', 'USD'))
+chk_listing_price_on_request ( NOT price_on_request OR ( regular_price IS NULL AND sale_price IS NULL ) )
+chk_listing_prices ( (regular_price IS NULL OR regular_price > 0) AND ( sale_price IS NULL OR ( regular_price IS NOT NULL AND sale_price > 0 AND sale_price < regular_price ) ) )
+chk_listing_publish ( status <> 'PUBLISHED' OR ( published_at IS NOT NULL AND ( price_on_request = true OR regular_price IS NOT NULL ) ) )
+chk_listing_sort_order (sort_order >= 0)
+chk_listing_status ( status IN ( 'DRAFT', 'PUBLISHED', 'ARCHIVED' ) )
+chk_product_compatibility_type ( compatibility_type IN ( 'UNIVERSAL', 'SPECIFIC', 'UNVERIFIED' ) )
+chk_product_condition ( condition IN ( 'NEW', 'USED', 'REFURBISHED' ) )
+chk_product_dimensions ( (weight_grams IS NULL OR weight_grams > 0) AND (length_mm IS NULL OR length_mm > 0) AND (width_mm IS NULL OR width_mm > 0) AND (height_mm IS NULL OR height_mm > 0) )
+chk_product_type ( product_type IN ( 'PART', 'CONSUMABLE', 'ACCESSORY', 'TOOL' ) )
+chk_product_unit ( unit_of_measure IN ( 'UNIT', 'PAIR', 'SET', 'KIT', 'LITER', 'METER', 'KILOGRAM' ) )
+chk_users_email_lowercase (email = LOWER(email))
+chk_variant_cylinders ( cylinder_count IS NULL OR cylinder_count BETWEEN 1 AND 16 )
+chk_variant_displacement ( displacement_cc IS NULL OR displacement_cc > 0 )
+chk_variant_fuel ( fuel_type IN ( 'GASOLINE', 'ELECTRIC', 'HYBRID', 'DIESEL', 'OTHER' ) )
+chk_variant_years ( year_from BETWEEN 1885 AND 2100 AND ( year_to IS NULL OR year_to BETWEEN year_from AND 2100 ) )
+chk_verification_status ( verification_status IN ( 'PENDING', 'VERIFIED', 'REJECTED' ) )
+```
+
+**Matriz esperada, pendiente de verificación.** Administrador con LOGIN y superusuario del clúster. Migrador propietario de tablas, NOLOGIN, sin sesiones activas. Runner con LOGIN y USAGE, sin membresías, elevación, CREATE, TEMP, TRUNCATE ni delegación. Solo SELECT en sequelize_meta, SELECT(id) en nueve tablas de referencia, SELECT/INSERT/DELETE en seis tablas de fixtures y esas tres operaciones más UPDATE en los cuatro recursos editables indicados en el bloque. El control usa privilegios efectivos de catálogo sin intentar DDL ni DML de prueba.
+
+Referencias de [restricciones PostgreSQL 18](https://www.postgresql.org/docs/18/catalog-pg-constraint.html) y [privilegios efectivos](https://www.postgresql.org/docs/18/functions-info.html).
+
+## Historial · No ejecutar estos bloques
+
 # Prompt 9 · Ventana de migración · 18 de diciembre de 2026
 
 En el repositorio principal, copiar el primer bloque completo en una sesión nueva de Windows PowerShell 5.1 abierta con powershell.exe -NoProfile, sin elevar y sin transcripción. Solo para el estado previo a la primera migración. Este bloque integra la revalidación 8.3 y la sección 3 de la guía hasta abrir psql de administración. No ejecutar los bloques históricos. Introducir las claves únicamente en sus prompts privados. Si hay error o STOP, no reintentar ni ejecutar status, undo, GRANT o recuperación. Conservar la última migración confirmada y el error sin secretos.

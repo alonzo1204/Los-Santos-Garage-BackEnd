@@ -1,3 +1,15 @@
+# Prompt 9.1 · 18 de diciembre de 2026
+
+**Reportado.** El operador ejecutó migraciones e inspección, sin aportar la salida. No se certifican ocho aplicaciones exitosas por ese solo informe.
+
+**Comprobado por Codex.** Principal inicialmente limpio en 63c9494. Clon independiente en 8dad4c8 con cambios documentales en AGENTS.md y guía. La diferencia publicada es documental. Get-NetTCPConnection, Get-Process y postmaster.pid confirmaron una escucha 127.0.0.1:55432, binario 18.4, PID y directorio previstos en estado ready. Revisión estática de las ocho migraciones mediante lectura y análisis de sintaxis de createTable sin invocar up. En las 19 tablas se esperan 19 PK (compuesta en role_permissions), 18 FK, 16 UNIQUE, 28 CHECK y 144 columnas obligatorias. Se añade sequelize_meta con PK name. El inventario por migración figura debajo.
+
+**Procedimiento documental.** Se corrigió un error de sintaxis del borrador. ScriptBlock.Create pasó, se verificó un único COMMIT y coincidencia de GRANT y NOLOGIN con la guía. Con respuestas simuladas en memoria y sin psql, el rechazo de esquema y la cancelación se detuvieron en la primera llamada, el fallo transaccional en la segunda y la ruta completa llegó a la tercera. git diff --check salió 0 con avisos LF/CRLF. Estas simulaciones no validan SQL ni permisos físicos.
+
+**Pendiente.** SQL real de estructura y conteos, índices válidos, expresiones CHECK, matriz de permisos, NOLOGIN y login efectivo del runner. Codex no ejecutó SQL, migraciones ni pruebas persistentes. Los resultados de 8.3 y los controles estáticos del Prompt 9 son históricos.
+
+## Historial · No ejecutar estos bloques
+
 # Prompt 9 · 18 de diciembre de 2026
 
 **Reportado por el operador.** Prompt 8.3 produjo PASS lsg_it_admin, PASS lsg_it_migrator y PASS lsg_it_runner. Confirmó claves nuevas, diferentes entre sí e independientes de desarrollo. Estos resultados respaldan base vacía sin historial y privilegios iniciales del migrador en esa ejecución. Codex no autenticó esos roles.

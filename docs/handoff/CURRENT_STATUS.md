@@ -1,3 +1,9 @@
+# Prompt 9.1 · 18 de diciembre de 2026 · NOT READY FOR PROMPT 10
+
+Fase 4.3.2.4 abierta. El operador informa haber ejecutado las migraciones y la inspección del Prompt 9. No se adjuntaron los resultados detallados. No repetir las migraciones ni el procedimiento anterior. Utilizar solo el [procedimiento 9.1](PENDING_REVIEW.md). Faltan evidencia de estructura, privilegios finales y autenticación del runner.
+
+## Historial · No ejecutar estos bloques
+
 # Prompt 9 · 18 de diciembre de 2026 · NOT READY FOR PROMPT 10
 
 Prompt 8.3 cerrado con evidencia reportada por el operador y controles locales previos. El operador confirmó las tres condiciones de independencia de credenciales. Fase 4.3.2.4 abierta. Autorizada la migración de integración y los permisos previstos. [Ejecución interactiva pendiente](PENDING_REVIEW.md). Sin evidencia de migraciones aplicadas, permisos finales ni NOLOGIN. No iniciar pruebas persistentes ni Product Listings.
