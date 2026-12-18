@@ -95,6 +95,13 @@ Only 127.0.0.1:55432/lsg_integration_test is approved by design.
 Use a separate PostgreSQL 18 cluster, lsg_it_admin for provisioning,
 lsg_it_migrator for migrations and lsg_it_runner for tests.
 lsg_disabled must never exist. Use process-only credentials.
+For local Windows integration the owner approved a trusted, non-elevated
+local operator using the existing account and a separate trusted checkout.
+Require a clean process, private data ACLs, independent secrets, loopback
+only, restrictive SCRAM HBA and unchanged fail-closed guards. A separate
+Windows account and global network policy are optional in this model.
+Same-user code can access development files and other network endpoints.
+This is not OS or network isolation. Never run untrusted code here.
 Never load private .env files, reuse application credentials, use
 raw CLI overrides or bypass src/config/test-target.cjs in integration.
 Obtain separate approvals for provisioning, migrations and persistent

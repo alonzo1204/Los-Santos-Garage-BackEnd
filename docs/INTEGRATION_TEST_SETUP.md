@@ -1,6 +1,6 @@
 # Integración aislada en Windows · PostgreSQL 18
 
-**Solo se autorizó la implementación del código. Esta guía no autoriza crear infraestructura, ejecutar migraciones ni ejecutar pruebas persistentes.** Los comandos son para etapas posteriores, en orden y con aprobaciones separadas. Se verificaron contra los archivos del repositorio, sin ejecutar PostgreSQL. Detenerse ante cualquier discrepancia.
+**Modelo local aprobado por el propietario para la autorización 2.** Solo infraestructura. Migraciones y pruebas persistentes requieren autorizaciones separadas. Detenerse ante cualquier error o discrepancia. No reinicializar directorios con residuos.
 
 ## 1. Arquitectura y requisitos
 
@@ -11,7 +11,7 @@
 | Integración | 127.0.0.1:55432, lsg_integration_test, esquema public | Instancia independiente. Único destino de esta guía |
 | Reserva | lsg_disabled | Debe permanecer inexistente |
 
-Usar Windows, PowerShell, PostgreSQL 18 con initdb, pg_ctl y psql, Node.js 24 y dependencias del lockfile ya instaladas. Abrir una sesión **no elevada** con cuenta local dedicada, permisos exclusivos sobre el directorio de datos y un checkout de confianza sin archivos de entorno privados. No heredar credenciales de desarrollo o producción, variables PG de conexión, DATABASE_URL ni DB_PASSWORD. Utilizar secretos independientes. Restringir por política de red el acceso del proceso de pruebas a otros servidores y al puerto 5432. La política de la aplicación no sustituye al aislamiento del sistema operativo.
+Usar Windows PowerShell 5.1 sin elevar, PostgreSQL 18 y Node 24 con dependencias verificadas. Se acepta la cuenta local actual del operador de confianza con checkout independiente LSG-Integration-Tests, código revisado, proceso limpio, datos con ACL privada y tres contraseñas nuevas distintas. No se exige cuenta adicional ni firewall global. La misma cuenta puede leer archivos de desarrollo, alterar los datos del clúster y alcanzar otros servidores o 5432 fuera del flujo validado. La separación de carpetas, HBA y validadores no aíslan el sistema operativo ni bloquean tráfico saliente. Nunca ejecutar código ajeno ni acceder a desarrollo durante la integración.
 
 [La política](../src/config/test-target.cjs) valida destino, contraseña exclusiva de proceso, identidad de sesión y usuario, propietarios, versión, ruta de búsqueda y privilegios. [El inventario](../src/config/test-schema.cjs) exige que el migrador vea una base vacía o un prefijo exacto y coherente de las ocho migraciones. El ejecutor requiere todas, 19 tablas de negocio vacías, sequelize_meta, permisos acotados, índices críticos y restricciones. No se admite sequelize_data ni se necesitan seeders.
 
@@ -19,14 +19,36 @@ No llamar directamente a sequelize-cli, npx ni binarios alternativos. Los [scrip
 
 ## 2. Aprobación de infraestructura · una sola vez
 
-Ejecutar desde la raíz del backend. Conservar la sesión para los siguientes pasos autorizados. Cada bloque SQL se usa en la consola interactiva psql indicada. El primer bloque **solo** puede escribir la configuración del directorio nuevo. Si existe o falla la inicialización, detenerse y revisar. Nunca redirigir al directorio del servicio de desarrollo.
+Abrir Windows PowerShell local sin perfil ni transcripción. El propietario ejecuta el primer bloque en consola interactiva, después los bloques de psql por separado. El directorio vacío se preparó previamente con herencia desactivada para operador, SYSTEM y administradores. Si falta o no coincide, parar. No enviar contraseñas, capturas ni historiales. Usar una contraseña nueva para initdb y repetirla al acceder como administrador. No copiar esta clave a Node.
 
 ```powershell
 $ErrorActionPreference = 'Stop'
 $bin = 'C:\Program Files\PostgreSQL\18\bin'
 $data = Join-Path $env:LOCALAPPDATA 'LSG-Integration-PG18'
-if (Test-Path -LiteralPath $data) { throw 'Existing directory' }
-if (Get-NetTCPConnection -State Listen | Where-Object LocalPort -eq 55432) { throw 'Port in use' }
+$root = Join-Path $env:LOCALAPPDATA 'LSG-Integration-Tests'
+Set-Location -LiteralPath $root
+$id = [Security.Principal.WindowsIdentity]::GetCurrent()
+if ($env:USERDOMAIN -ne $env:COMPUTERNAME -or ([Security.Principal.WindowsPrincipal]$id).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { throw 'Unexpected user' }
+if (Get-ChildItem Env: | Where-Object Name -Match '^(PG|DB_|LSG_|DATABASE_URL|NODE_OPTIONS|NODE_PATH|JWT|AWS_|.*PASSWORD|.*SECRET|.*TOKEN)') { throw 'Use a clean session' }
+if (Test-Path "$env:APPDATA\postgresql\pgpass.conf") { throw 'Unexpected password file' }
+if (Get-ChildItem -Force -File -Recurse | Where-Object { $_.Name -match '^\.env($|\.)' -and $_.Name -ne '.env.example' }) { throw 'Private environment' }
+if ((Get-Item -Force $root).Attributes -band [IO.FileAttributes]::ReparsePoint) { throw 'Unexpected checkout link' }
+$head = git rev-parse HEAD
+if ($LASTEXITCODE -or $head -ne '8dad4c83e81cd36fa4390132c6df80c418c52077') { throw 'Review checkout revision' }
+$changes = git status --porcelain --untracked-files=all
+if ($LASTEXITCODE -or ($changes | Where-Object { $_ -notmatch '^ M (AGENTS\.md|docs/INTEGRATION_TEST_SETUP\.md)$' })) { throw 'Unexpected changes' }
+$dir = Get-Item -LiteralPath $data -Force
+if (!$dir.PSIsContainer -or ($dir.Attributes -band [IO.FileAttributes]::ReparsePoint) -or (Get-ChildItem -LiteralPath $data -Force)) { throw 'Expected empty private directory' }
+$acl = Get-Acl -LiteralPath $data
+$sid = [Security.Principal.SecurityIdentifier]
+$allowed = @($id.User.Value,'S-1-5-18','S-1-5-32-544')
+if (!$acl.AreAccessRulesProtected -or $acl.GetOwner($sid) -ne $id.User -or $acl.Access.Count -ne 3) { throw 'Unexpected ACL' }
+foreach ($rule in $acl.Access) {
+  $who = $rule.IdentityReference.Translate($sid).Value
+  if ($who -notin $allowed -or $rule.AccessControlType -ne 'Allow' -or $rule.FileSystemRights -ne 'FullControl' -or [int]$rule.InheritanceFlags -ne 3 -or [int]$rule.PropagationFlags -ne 0) { throw 'Unexpected access' }
+  $allowed = @($allowed | Where-Object { $_ -ne $who })
+}
+if ([Net.NetworkInformation.IPGlobalProperties]::GetIPGlobalProperties().GetActiveTcpListeners() | Where-Object Port -eq 55432) { throw 'Port in use' }
 & "$bin\initdb.exe" -D $data -U lsg_it_admin -W -A scram-sha-256 -E UTF8 --locale=Spanish_Peru.1252
 if ($LASTEXITCODE -ne 0) { throw 'initdb failed' }
 @'
@@ -50,10 +72,15 @@ En psql verificar primero el directorio, el administrador, la dirección y el pu
 
 ```sql
 SELECT current_database(), current_user, inet_server_addr(), inet_server_port(), current_setting('data_directory');
+SHOW server_version;
+SHOW listen_addresses;
+SHOW password_encryption;
+SELECT datname, pg_encoding_to_char(encoding), datlocprovider, datcollate, datctype FROM pg_database ORDER BY 1;
+SELECT rule_number,type,database,user_name,address,netmask,auth_method FROM pg_hba_file_rules ORDER BY rule_number;
 SELECT line_number, error FROM pg_hba_file_rules WHERE error IS NOT NULL;
 ```
 
-Solo si las comprobaciones son correctas y no hay errores HBA, en esa sesión psql:
+Exigir postgres, lsg_it_admin, directorio recién inicializado, 127.0.0.1 como única escucha, 55432, versión 18, SCRAM, UTF8, proveedor c y Spanish_Peru.1252. Solo postgres y plantillas, exactamente las cuatro reglas anteriores en orden y cero errores HBA. Ante discrepancia salir con `\q`. Solo si todo coincide, ejecutar línea a línea en esa sesión. Esperar a que termine cada `\password` antes de pegar más líneas. Usar claves diferentes y detenerse ante cualquier error.
 
 ```sql
 CREATE ROLE lsg_it_migrator LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT NOREPLICATION NOBYPASSRLS;
@@ -73,11 +100,25 @@ SELECT current_database(), current_schema(), current_user, inet_server_addr(), i
 SELECT pg_encoding_to_char(encoding), datlocprovider, datcollate, datctype
 FROM pg_database WHERE datname = current_database();
 SELECT count(*) FROM pg_class WHERE relnamespace='public'::regnamespace AND relkind IN ('r','p');
+SELECT datname, pg_get_userbyid(datdba) AS owner FROM pg_database ORDER BY 1;
+SELECT rolname, rolcanlogin, rolsuper, rolcreatedb, rolcreaterole, rolinherit, rolreplication, rolbypassrls,
+  EXISTS (SELECT FROM pg_auth_members WHERE member=r.oid) AS memberships,
+  has_database_privilege(r.oid,current_database(),'CONNECT') AS connect_ok,
+  has_database_privilege(r.oid,current_database(),'CREATE,TEMP') AS db_extra,
+  has_schema_privilege(r.oid,'public','USAGE') AS usage_ok,
+  has_schema_privilege(r.oid,'public','CREATE') AS schema_create
+FROM pg_roles r WHERE rolname !~ '^pg_' ORDER BY 1;
+SELECT count(*) AS unexpected_tables FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
+WHERE n.nspname !~ '^pg_' AND n.nspname <> 'information_schema' AND c.relkind IN ('r','p','f');
+SELECT count(*) AS scram_logins FROM pg_authid WHERE rolname IN ('lsg_it_admin','lsg_it_migrator','lsg_it_runner')
+AND rolpassword LIKE 'SCRAM-SHA-256$%';
 \q
 ```
 
 Esperar cero tablas, UTF8, proveedor c y ambos valores regionales `Spanish_Peru.1252`, como en desarrollo. Detenerse si el sistema no admite esa configuración. Ver [initdb](https://www.postgresql.org/docs/18/app-initdb.html) y [psql](https://www.postgresql.org/docs/18/app-psql.html).
 
+
+Exigir base de integración propiedad de lsg_it_admin, sin lsg_disabled, cero tablas, tres logins SCRAM y solo administrador como superusuario. Migrador y runner sin atributos elevados, herencia, membresías ni CREATE/TEMP de base. Ambos con CONNECT y USAGE, solo migrador con CREATE de esquema. Sin permisos de tablas. No continuar a la sección 3 sin revisión y autorización expresa.
 
 ## 3. Aprobación de migraciones · exclusivamente con el migrador
 

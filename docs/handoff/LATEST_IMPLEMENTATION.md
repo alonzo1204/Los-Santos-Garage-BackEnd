@@ -1,3 +1,11 @@
+# Preparación nativa · 17 de diciembre de 2026
+
+- LSG-Integration-Tests avanzó de cdff693 a 8dad4c8 mediante fast-forward. Se preservaron las cuatro notas locales anteriores con copias verificadas en .git/handoff-cdff693-local del clon. El cambio publicado solo afectaba handoffs.
+- AGENTS.md y docs/INTEGRATION_TEST_SETUP.md reflejan la aprobación expresa. Copias locales idénticas en el clon, sin commit. Se conservan src/config/test-target.cjs, src/config/test-schema.cjs y la separación de etapas.
+- Se creó únicamente el directorio vacío %LOCALAPPDATA%\LSG-Integration-PG18 con ACL protegida desde su creación. Se documentaron controles previos, comandos interactivos y consultas posteriores. Sin cambios en el servicio existente, archivos de entorno, firewall ni cuentas.
+
+## Historial
+
 # Diseño propuesto, sin implementación · 17 de diciembre de 2026
 
 - Futuro compose.integration.yaml con proyecto exclusivo, servicio db PostgreSQL 18 Debian fijado por digest, network_mode: none, sin ports. Escucha exclusiva en 127.0.0.1:55432. Volumen nombrado exclusivo en /var/lib/postgresql para PG18. Rechazar volúmenes ajenos o inicialización parcial. Sin borrado automático.

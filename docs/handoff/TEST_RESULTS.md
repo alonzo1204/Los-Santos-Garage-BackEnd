@@ -1,3 +1,15 @@
+# Validación nativa · 17 de diciembre de 2026
+
+- git status -sb, git rev-parse, git ls-remote y git diff --name-status confirmaron origin común y main publicado en 8dad4c8. Se ejecutó git fetch, se preservaron las cuatro notas con hashes verificados y se aplicaron git restore --worktree limitado a ellas y git merge --ff-only. Después se sincronizaron únicamente guía y AGENTS.md.
+- Node confirmó coincidencia exacta de los ocho nombres ordenados en migrations con files de src/config/test-schema.cjs. git diff --check sin errores, con avisos LF/CRLF.
+- Get-ChildItem con filtros dio cero archivos privados de entorno o .npmrc, cero variables sensibles según nombres y sin pgpass.conf estándar. No se examinaron otros almacenes ni contenidos privados.
+- Node 24.19.0, npm ls --all correcto. Instalación previa con npm ci --ignore-scripts. Las 396 entradas instaladas coinciden en versión e integridad declarada con package-lock.json. Carga de bcrypt y transformación esbuild correctas. Sin reinstalación.
+- WindowsIdentity y WindowsPrincipal confirmaron operador local sin elevar. Get-Acl mostró propiedad y control total del operador en checkout, node_modules y directorio padre, con lectura y ejecución heredadas adicionales. DirectoryInfo.Create con ACL protegida creó el destino previamente inexistente. Get-Acl confirmó solo operador, SYSTEM y administradores con control total heredable, sin herencia externa. Cero entradas.
+- GetActiveTcpListeners sin escucha 55432. postgres, initdb, pg_ctl y psql --version devolvieron 18.4. CultureInfo es-PE ANSI 1252. Locale del servidor pendiente. Se analizaron seis bloques PowerShell y se ejecutó con éxito solo el preflight anterior a initdb.
+- Sin conexión PostgreSQL, SQL, migraciones, seeders, pruebas persistentes ni verificación posterior. No se ejecutó la suite de aplicación en este trabajo documental y operativo.
+
+## Historial
+
 # Diagnóstico del host · 17 de diciembre de 2026
 
 - git status -sb y git rev-parse --short HEAD confirmaron main limpio en cdff693 antes de documentar.

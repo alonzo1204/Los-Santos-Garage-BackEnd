@@ -1,3 +1,11 @@
+# Intervención local pendiente · 17 de diciembre de 2026
+
+1. Modelo aprobado para operador y código de confianza. Otros procesos del mismo usuario pueden leer archivos de desarrollo, modificar datos o contactar 5432 y otras redes. No hay aislamiento completo. Se prohíbe usar esos destinos en integración. Detenerse ante entorno contaminado, código desconocido o residuos.
+2. El propietario debe ejecutar únicamente la [sección 2](../INTEGRATION_TEST_SETUP.md) con consola privada sin elevar, tres claves distintas y sin compartirlas. Si hay fallo, detenerse y conservar el estado parcial. No repetir initdb.
+3. Antes de solicitar autorización 3 revisar identidad, directorio, versión 18, escucha exclusiva 127.0.0.1:55432, UTF8, Spanish_Peru.1252, SCRAM, HBA, propietarios, privilegios, cero tablas y ausencia de lsg_disabled. Verificar los ocho archivos contra src/config/test-schema.cjs, sin ejecutar status anticipadamente. Las pruebas físicas y su limpieza requieren autorización posterior independiente.
+
+## Historial
+
 # Decisión pendiente · 17 de diciembre de 2026
 
 1. Comprobar virtualización en Administrador de tareas, soporte SLAT del procesador y requisitos de [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/). Si se confirman, el propietario puede instalar WSL con wsl --install --no-distribution, reiniciar, actualizar con wsl --update y verificar versión y estado. Instalar Docker Desktop con backend WSL 2 y contenedores Linux. Validar docker version, docker compose version y docker info sin descargar imágenes.

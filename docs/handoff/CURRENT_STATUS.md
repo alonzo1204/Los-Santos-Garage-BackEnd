@@ -1,3 +1,9 @@
+# 4.3.2.4 abierta · Modelo local aprobado · 17 de diciembre de 2026
+
+Autorización 2 en curso sobre 8dad4c8. El propietario aceptó el uso de la cuenta Windows local actual sin elevar y los riesgos documentados. Docker y WSL no son requisitos. Clon independiente actualizado, preflight previo a initdb aprobado y directorio de datos vacío protegido. Falta la entrada privada del propietario en la [sección 2](../INTEGRATION_TEST_SETUP.md). Sin clúster inicializado, base ni roles creados por esta tarea. No pasar a migraciones ni Product Listings. Siguen pendientes 17 casos físicos, con 111 pruebas no persistentes aprobadas anteriormente.
+
+## Historial
+
 # 4.3.2.4 abierta · Evaluación Docker Compose · 17 de diciembre de 2026
 
 En main (cdff693), Docker y WSL 2 no están operativos. Aprovisionamiento nativo aún bloqueado por aislamiento de cuenta, archivos y red. El clon independiente preparado en la sesión anterior no acredita esos controles. Sus notas locales siguen separadas. Esta evaluación actualiza solo los cuatro handoffs del repositorio principal.
