@@ -1,3 +1,11 @@
+# Prompt 8.3 · Auditoría de solo lectura · 18 de diciembre de 2026
+
+Solo se actualizaron los cuatro handoffs del repositorio principal. Se agregó un bloque manual en PENDING_REVIEW.md para tres sesiones psql sin guardar contraseñas. Verifica los permisos directos sobre public en postgres por ACL, distinguiéndolos del USAGE heredado de PUBLIC. Las otras dos sesiones verifican permisos efectivos en lsg_integration_test.
+
+El operador reportó errores previos de confirmación de claves, concesiones en postgres y una parada. El reinicio es compatible con el estado observado. Las correcciones de credenciales y permisos no se dan por comprobadas. No hubo conexiones a bases, cambios de infraestructura, SQL, migraciones, seeders ni pruebas por parte de Codex.
+
+## Historial
+
 # Preparación nativa · 17 de diciembre de 2026
 
 - LSG-Integration-Tests avanzó de cdff693 a 8dad4c8 mediante fast-forward. Se preservaron las cuatro notas locales anteriores con copias verificadas en .git/handoff-cdff693-local del clon. El cambio publicado solo afectaba handoffs.

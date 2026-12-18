@@ -1,3 +1,13 @@
+# Prompt 8.3 · Evidencia del 18 de diciembre de 2026
+
+**Aprobado en Windows.** Get-NetTCPConnection, Get-Process, postgres --version, PG_VERSION y postmaster.pid coinciden en PostgreSQL 18.4, un listener 127.0.0.1:55432, PID del binario esperado, estado ready y directorio LSG-Integration-PG18 sin redirección. Get-Acl mostró propietario actual, herencia bloqueada y tres concesiones de control total heredables dentro del conjunto operador, SYSTEM y administradores. Cuatro líneas activas de pg_hba.conf idénticas en orden a la guía, archivo sin redirección. Tres directivas previstas presentes en postgresql.conf. Aún falta verificar configuración efectiva, interpretación HBA y credenciales por SQL.
+
+**Checkout.** git status, rev-parse, rev-list y diff mostraron principal limpio al inicio en 739498f y clon separado en 8dad4c8 con mismo origin, un commit documental detrás. Solo AGENTS.md y la guía modificados localmente en el clon, coincidentes con el principal. src/config/test-target.cjs, test-schema.cjs y db-command.cjs coinciden al normalizar CRLF. La revisión estática confirmó destino fijo, identidad, roles, argumentos, historial e inventario protegidos. Sin manifiesto activo. Operador local sin elevar. Cero coincidencias de archivos privados y nombres de variables sensibles según filtros, sin pgpass.conf estándar. Sin uso de credenciales en esta auditoría. La independencia de las claves exige confirmación del operador.
+
+**Fallos y pendientes.** Sin fallo confirmado en comprobaciones locales. No se verificaron por SQL bases, propietarios, locale, tablas, historial, HBA, SCRAM, roles, permisos ni search_path. La rutina manual solo se comprobó sintácticamente en PowerShell. Las 111 pruebas aprobadas son históricas. No se repitieron ni se ejecutaron los 17 casos físicos.
+
+## Historial
+
 # Validación nativa · 17 de diciembre de 2026
 
 - git status -sb, git rev-parse, git ls-remote y git diff --name-status confirmaron origin común y main publicado en 8dad4c8. Se ejecutó git fetch, se preservaron las cuatro notas con hashes verificados y se aplicaron git restore --worktree limitado a ellas y git merge --ff-only. Después se sincronizaron únicamente guía y AGENTS.md.

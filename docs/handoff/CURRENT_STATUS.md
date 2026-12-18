@@ -1,3 +1,9 @@
+# Prompt 8.3 · 18 de diciembre de 2026 · NOT READY FOR PROMPT 9
+
+Fase 4.3.2.4 abierta. El operador informa haber corregido la configuración manual. Se comprobó que PostgreSQL 18.4 está activo solo en 127.0.0.1:55432 para este clúster y que el directorio corresponde al previsto. La [validación autenticada](PENDING_REVIEW.md) sigue pendiente. Sin autorización para migrar, probar persistencia ni avanzar a Product Listings.
+
+## Historial
+
 # 4.3.2.4 abierta · Modelo local aprobado · 17 de diciembre de 2026
 
 Autorización 2 en curso sobre 8dad4c8. El propietario aceptó el uso de la cuenta Windows local actual sin elevar y los riesgos documentados. Docker y WSL no son requisitos. Clon independiente actualizado, preflight previo a initdb aprobado y directorio de datos vacío protegido. Falta la entrada privada del propietario en la [sección 2](../INTEGRATION_TEST_SETUP.md). Sin clúster inicializado, base ni roles creados por esta tarea. No pasar a migraciones ni Product Listings. Siguen pendientes 17 casos físicos, con 111 pruebas no persistentes aprobadas anteriormente.
