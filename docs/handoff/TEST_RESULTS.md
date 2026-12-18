@@ -1,3 +1,14 @@
+# Prompts 10 y 11 · 18 de diciembre de 2026
+
+git diff --check terminó con código 0 y avisos de conversión LF/CRLF.
+
+- Operador, Prompt 9.1: PASS_SCHEMA, COMMIT OK, PASS_RUNNER y PASS_ACL. Infraestructura, ocho migraciones y permisos aceptados. No se repitió la preparación.
+- Codex, preflight local: principal 57df1a1 y clon 8dad4c8 con diferencias documentales únicamente. Una escucha 127.0.0.1:55432, PostgreSQL 18.4 ready, PID, ejecutable y directorio coincidentes. Cero coincidencias de archivos privados y variables filtradas, sin pgpass estándar ni manifiesto activo antes de la corrida.
+- Codex, regresión nueva: npm.cmd test en modo offline con puerto 1, 111/111 en 7 archivos, 12,03 s. npm.cmd run typecheck, typecheck:tests, lint y build terminaron con código 0. Sintaxis del procedimiento revisada con ScriptBlock.Create y node --check.
+- Sin resultados físicos recibidos todavía. Los 17 casos incluyen unicidad y FK, promoción concurrente, cuatro carreras con padres, edición serializable, rollback de catálogo e identificadores y nueve casos de auditoría de marcas y categorías. No inferir éxito ni limpieza por ausencia previa del manifiesto.
+
+## Historial
+
 # Prompt 9.1 · 18 de diciembre de 2026
 
 **Reportado.** El operador ejecutó migraciones e inspección, sin aportar la salida. No se certifican ocho aplicaciones exitosas por ese solo informe.

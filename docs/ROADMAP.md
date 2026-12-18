@@ -24,7 +24,9 @@
 
 ## Plan propuesto para 4.3.2.4
 
-**17 de diciembre de 2026.** Autorización 1 de la alternativa B implementada. Pasaron 111 pruebas sin PostgreSQL, ambos chequeos TypeScript, build y lint. La [suite persistente](../tests/integration/products.postgres.test.ts) contiene 17 casos preparados sin ejecución. Siguen pendientes aprovisionamiento, migraciones y pruebas reales en el [nuevo clúster](INTEGRATION_TEST_SETUP.md). Se excluye definitivamente lsg-test.
+**18 de diciembre de 2026.** Infraestructura, migraciones y permisos completados según los resultados 9.1 del operador. Regresión de 111 pruebas offline, typecheck, typecheck:tests, lint y build aprobados. El cierre requiere 17 casos físicos aprobados y confirmación de limpieza e invariantes posteriores. Ver [procedimiento](handoff/PENDING_REVIEW.md).
+
+Para 4.3.3 conservar el modelo y esquema de Product Listings, separar los permisos comerciales y definir contratos de precio, moneda, disponibilidad y publicación antes de implementar. Pendiente de cierre 4.3.2.4 y autorización.
 
 - [x] **4.3.2.4.1 — Entorno.** Lint CommonJS, nombre de pruebas, controles de destino y tipos de tests implementados. La disponibilidad de la base se valida por separado.
 - [x] **4.3.2.4.2 — RBAC.** Separar permisos de categorías, acordar la política de desactivación y probar combinaciones parciales (LSG-003, 007).
@@ -36,6 +38,8 @@
 - [ ] **4.3.2.4.8 — Revisión final.** Revisar diff, contratos, permisos y documentación. Registrar resultados actuales de typecheck, build, lint y tests. Cerrar solo con evidencia de los criterios anteriores.
 
 ## Decisiones pendientes y deuda técnica
+
+- Seguimiento no bloqueante: probar la redacción de errores anidados de Sequelize en el logger. No se observó exposición en esta corrida. El aislamiento local depende de un operador de confianza.
 
 - Se adoptó el rechazo con 409 al desactivar marcas o categorías con productos activos. Verificar esta política bajo concurrencia real.
 - Se permite cero o un principal por producto y tipo. Eliminar el principal no promueve otro automáticamente.

@@ -1,3 +1,9 @@
+# Prompts 10 y 11 · 18 de diciembre de 2026 · PHASE 4.3.2.4 BLOCKED
+
+Preparación cerrada por evidencia del operador en 9.1. Pruebas persistentes y limpieza autorizadas en el destino exclusivo. Pasaron 111 pruebas offline y controles estáticos. Falta resultado de [la ejecución interactiva](PENDING_REVIEW.md) y comparación posterior. No repetir migraciones ni permisos. Product Listings pendiente.
+
+## Historial
+
 # Prompt 9.1 · 18 de diciembre de 2026 · NOT READY FOR PROMPT 10
 
 Fase 4.3.2.4 abierta. El operador informa haber ejecutado las migraciones y la inspección del Prompt 9. No se adjuntaron los resultados detallados. No repetir las migraciones ni el procedimiento anterior. Utilizar solo el [procedimiento 9.1](PENDING_REVIEW.md). Faltan evidencia de estructura, privilegios finales y autenticación del runner.

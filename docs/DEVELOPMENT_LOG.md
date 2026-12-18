@@ -1,5 +1,9 @@
 # Historial de desarrollo
 
+## 18 de diciembre de 2026 · Fase 4.3.2.4
+
+El operador confirmó los cuatro marcadores de 9.1. Se revisaron RBAC, validación, integridad, auditoría, concurrencia y limpieza. Regresión nueva de 111 pruebas offline aprobadas y controles estáticos correctos. Pruebas reales autorizadas, pendientes de evidencia interactiva y comprobación posterior. [Estado técnico](handoff/TEST_RESULTS.md). Sin cambios funcionales ni inicio de Product Listings.
+
 [Contexto](PROJECT_CONTEXT.md) · [Hoja de ruta](ROADMAP.md)
 
 Mantener las entradas en orden cronológico inverso. Registrar fecha, alcance, evidencia, decisiones, limitaciones y pendientes. Distinguir pruebas ejecutadas en la entrega de resultados históricos. Evitar datos personales, credenciales y volcados de configuración.

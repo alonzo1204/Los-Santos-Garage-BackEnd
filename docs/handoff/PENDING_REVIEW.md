@@ -1,3 +1,111 @@
+# Prompt 10 + 11 · Ejecución autorizada · 18 de diciembre de 2026
+
+Usar una ventana exclusiva, Windows PowerShell 5.1 sin elevar, sin perfil ni transcripción. Copiar este único bloque completo. Introducir solo la clave del runner en el prompt privado. Confirmar 17 passed sin omisiones además de PASS_PREFLIGHT y PASS_CLEAN PASS_HISTORY PASS_SCHEMA_ACL. Comparación de metadatos y permisos visibles al runner. Si hay error, detenerse, conservar el manifiesto y seguir la [sección 5](../INTEGRATION_TEST_SETUP.md). No reenviar secretos ni volcar variables o registros. No repetir preparación ni migraciones.
+
+```powershell
+& {
+$ErrorActionPreference='Stop'
+Set-Location (Join-Path $env:LOCALAPPDATA 'LSG-Integration-Tests')
+if (([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { throw 'Use a non-elevated console' }
+if ([Environment]::GetEnvironmentVariables().Keys | Where-Object { $_ -match '^(DB_|PG|NODE_ENV|NODE_OPTIONS|NODE_PATH|LOG_LEVEL|LSG_|JWT|DATABASE_URL|AWS_|.*SECRET|.*TOKEN|.*PASSWORD)' }) { throw 'Use a clean console' }
+if ((Test-Path "$env:APPDATA\postgresql\pgpass.conf") -or (Get-ChildItem -File -Force -Recurse | Where-Object Name -match '^(\.env(?!\.example$)($|\.)|\.npmrc$|pgpass.conf$|\.pgpass$|\.pg_service.conf$)')) { throw 'Private configuration' }
+$head=git rev-parse HEAD
+if ($LASTEXITCODE -or $head -ne '8dad4c83e81cd36fa4390132c6df80c418c52077') { throw 'Review revision' }
+$changes=git status --porcelain --untracked-files=all
+if ($LASTEXITCODE -or ($changes | Where-Object { $_ -notmatch '^ M (AGENTS\.md|docs/INTEGRATION_TEST_SETUP\.md)$' })) { throw 'Review changes' }
+function Confirm-LsgInstance {
+  if (Test-Path '.lsg-runs\active.jsonl') { throw 'STOP active manifest. See section 5.' }
+  $data=Join-Path $env:LOCALAPPDATA 'LSG-Integration-PG18'
+  $p=Get-Content "$data\postmaster.pid"
+  $l=@(Get-NetTCPConnection -State Listen | Where-Object LocalPort -eq 55432)
+  if ($l.Count -ne 1 -or $l[0].LocalAddress -ne '127.0.0.1' -or $l[0].OwningProcess -ne [int]$p[0] -or $p[1].Replace('/','\') -ne $data -or $p[7].Trim() -ne 'ready') { throw 'STOP server' }
+  $proc=Get-Process -Id $l[0].OwningProcess
+  if ($proc.Path -ne 'C:\Program Files\PostgreSQL\18\bin\postgres.exe' -or $proc.FileVersion -ne '18.4') { throw 'STOP binary' }
+}
+function Get-LsgArchive {
+  if (Test-Path .lsg-runs) { Get-ChildItem .lsg-runs -File -Filter '*.jsonl' | Select-Object -ExpandProperty Name }
+}
+$check=@'
+const env=process.env, policy=require('./src/config/test-target.cjs'), t=policy.target;
+const cfg={host:t.host,port:t.port,database:t.database,username:t.runner,password:env.LSG_IT_PASSWORD};
+const hooks=policy.testHooks(env,'runner');
+async function audit(){
+  hooks.beforeConnect(cfg);
+  const c=new (require('pg').Client)({...cfg,user:t.runner,ssl:false,connectionTimeoutMillis:5000});
+  await c.connect();
+  try {
+    await c.query('BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY');
+    await hooks.afterConnect(c);
+    const q=async sql=>(await c.query(sql)).rows;
+    const [v]=await q("SELECT current_setting('server_version_num')='180004' AND NOT EXISTS (SELECT FROM pg_database WHERE datname='lsg_disabled') AND EXISTS (SELECT FROM pg_roles WHERE rolname='lsg_it_migrator' AND NOT rolcanlogin) AS ok");
+    if(!v.ok) throw Error();
+    const tables=await q("SELECT tablename FROM pg_tables WHERE schemaname='public' AND tablename<>'sequelize_meta' ORDER BY 1");
+    if(tables.length!==19) throw Error();
+    for(const {tablename:n} of tables){
+      if(!/^[a-z_]+$/.test(n)) throw Error();
+      const key=n==='role_permissions'?'role_id':'id';
+      if((await q('SELECT 1 FROM (SELECT '+key+' FROM public.'+n+' LIMIT 1) z')).length) throw Error();
+    }
+    const state=[];
+    for(const sql of [
+      "SELECT name FROM public.sequelize_meta ORDER BY name",
+      "SELECT relname,relkind,relowner,relacl FROM pg_class WHERE relnamespace='public'::regnamespace ORDER BY 1",
+      "SELECT attrelid,attname,atttypid,atttypmod,attnotnull,attacl FROM pg_attribute JOIN pg_class ON attrelid=pg_class.oid WHERE relnamespace='public'::regnamespace AND attnum>0 ORDER BY attrelid,attnum",
+      "SELECT conname,conrelid,convalidated,pg_get_constraintdef(oid) FROM pg_constraint WHERE connamespace='public'::regnamespace ORDER BY conrelid,conname",
+      "SELECT indexdef FROM pg_indexes WHERE schemaname='public' ORDER BY indexname",
+      "SELECT table_name,column_name,privilege_type,is_grantable FROM information_schema.column_privileges WHERE table_schema='public' AND grantee=current_user ORDER BY 1,2,3,4",
+      "SELECT table_name,privilege_type,is_grantable FROM information_schema.table_privileges WHERE table_schema='public' AND grantee=current_user ORDER BY 1,2,3"
+    ]) state.push(await q(sql));
+    await c.query('ROLLBACK');
+    console.log(require('crypto').createHash('sha256').update(JSON.stringify(state)).digest('hex'));
+  } finally { await c.end(); }
+}
+audit().catch(e=>{console.error('STOP read-only check',/^[A-Z0-9]{5}$/.test(e.code)?e.code:'guard');process.exitCode=1});
+'@
+function Get-LsgState {
+  Confirm-LsgInstance
+  $state=$check | node
+  if ($LASTEXITCODE -or $state -notmatch '^[0-9a-f]{64}$') { throw 'STOP physical validation' }
+  return $state
+}
+Confirm-LsgInstance
+$old=@(Get-LsgArchive)
+try {
+  $env:NODE_ENV='test'
+  $env:DB_HOST='127.0.0.1'
+  $env:DB_PORT='55432'
+  $env:DB_NAME='lsg_disabled'
+  $env:DB_TEST_NAME='lsg_integration_test'
+  $env:DB_SSL='false'
+  $env:LOG_LEVEL='silent'
+  $env:DB_USER='lsg_it_runner'
+  $env:LSG_IT_PASSWORD=[Net.NetworkCredential]::new('',(Read-Host 'Runner' -AsSecureString)).Password
+  $bytes=New-Object byte[] 64
+  $rng=[Security.Cryptography.RandomNumberGenerator]::Create()
+  try { $rng.GetBytes($bytes); $env:JWT_SECRET=[Convert]::ToBase64String($bytes) }
+  finally { $rng.Dispose(); [Array]::Clear($bytes,0,$bytes.Length) }
+  $env:LSG_ALLOW_TEST_DB='lsg_integration_test'
+  $before=Get-LsgState
+  Write-Host 'PASS_PREFLIGHT'
+  npm.cmd run test:postgres
+  $code=$LASTEXITCODE
+  Confirm-LsgInstance
+  if ($code -ne 0) { throw 'STOP test failure. No retry.' }
+  $new=@(Get-LsgArchive | Where-Object { $_ -notin $old })
+  if ($new.Count -ne 1 -or (Get-Content (Join-Path .lsg-runs $new[0]) -Tail 1 | ConvertFrom-Json).event -ne 'clean') { throw 'STOP journal' }
+  $after=Get-LsgState
+  if ($before -cne $after) { throw 'STOP schema, history or ACL changed' }
+  Write-Host 'PASS_CLEAN PASS_HISTORY PASS_SCHEMA_ACL'
+} finally {
+  foreach ($k in 'LSG_IT_PASSWORD','JWT_SECRET','LSG_ALLOW_TEST_DB','DB_USER','NODE_ENV','DB_HOST','DB_PORT','DB_NAME','DB_TEST_NAME','DB_SSL','LOG_LEVEL') {
+    [Environment]::SetEnvironmentVariable($k,$null,'Process')
+  }
+}
+}
+```
+
+## Historial · No ejecutar instrucciones anteriores
+
 # Prompt 9.1 · Único procedimiento vigente · 18 de diciembre de 2026
 
 Usar Windows PowerShell 5.1 local sin elevar ni transcripción, con powershell.exe -NoProfile. No ejecutar los bloques históricos, migrate ni status. Copiar el bloque completo como unidad. Introducir cada contraseña únicamente en la consola privada de psql. Mantener una ventana exclusiva sin actividad paralela.

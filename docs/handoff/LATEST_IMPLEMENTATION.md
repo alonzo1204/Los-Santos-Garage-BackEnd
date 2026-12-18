@@ -1,3 +1,11 @@
+# Prompts 10 y 11 · 18 de diciembre de 2026
+
+Sin cambios funcionales. El bloque único de PENDING_REVIEW.md utiliza la sección 4 de la guía, el perfil vitest.postgres.config.mts y npm.cmd run test:postgres en el checkout independiente. Las lecturas previas y posteriores reutilizan test-target.cjs y test-schema.cjs, comprueban 19 tablas vacías y comparan historial, metadatos e información de permisos visible al runner. El manifiesto se archiva solo tras limpieza en tests/integration/fixtures.ts.
+
+Revisión enfocada en src/modules/products/product.admin.routes.ts, catalog/product.schema.ts, servicios de catálogo, marcas, categorías e identificadores y src/middlewares/error.middleware.ts. Permisos diferenciados, PATCH sin isActive, auditoría transaccional, bloqueos y respuesta 409 para conflictos. La inspección estática no demuestra el comportamiento concurrente en PostgreSQL. No se observaron secretos en las salidas revisadas.
+
+## Historial
+
 # Prompt 9.1 · 18 de diciembre de 2026 · Solo documentación
 
 Se compararon las ocho migraciones, src/config/test-schema.cjs y la sección 3 de docs/INTEGRATION_TEST_SETUP.md. El procedimiento en PENDING_REVIEW.md comienza en modo de lectura y requiere revisión expresa de los CHECK e índices. La segunda sesión administrativa comprueba de nuevo la estructura bajo bloqueo, aplica solo los GRANT previstos y NOLOGIN, comprueba permisos efectivos antes del COMMIT y exige luego una nueva conexión de runner. Cualquier discrepancia detiene el procedimiento. Sin cambios en código funcional ni migraciones.
