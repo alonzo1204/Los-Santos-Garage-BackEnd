@@ -1,0 +1,11 @@
+# Presentación de desarrollo
+
+1. Abrir el backend en Windows, desde la raíz y con la configuración local autorizada. No cambiar el entorno de integración. Ejecutar `npm.cmd run catalog:report` y `npm.cmd run catalog:plan`. Ya se importó la muestra. No repetir importaciones.
+2. Ejecutar `npm.cmd run build` y `npm.cmd run catalog:smoke`. La prueba monta Express localmente con Supertest y usa PostgreSQL de desarrollo en lectura. Para una sesión interactiva persistente usar `npm.cmd start` y el puerto configurado. No iniciar una segunda copia en un puerto ocupado.
+3. Conectar Angular a la URL base configurada. Verificar que el origen exacto esté permitido. Para imágenes relativas resolver contra el origen del backend. La UI debe consultar la API y no incorporar UUID o precios de muestra. Mostrar el aviso DEMO y aclarar que precios, disponibilidad y fotos son simulados.
+4. Abrir GET /api/v1/public/products/featured. Buscar Parabrisas, LSG-DEMO-KAW-001 y 99994-2008. Revisar /api/v1/public/products/lsg-demo-kaw-001, su galería de dos ilustraciones, un atributo público y tres intervalos documentados. La referencia muestra USD 50.00 regular y USD 42.50 efectivo en la muestra original.
+5. Seleccionar Kawasaki → Ninja 500 → generación US → variante ABS → 2025 cargando los ID con /public/motorcycles. Filtrar /public/products con variantId y year. Cambiar a 2023 y confirmar que desaparece el parabrisas. Muchas denominaciones vPIC todavía no tienen ficha técnica. No ofrecer selección de variante cuando no haya datos.
+6. Filtrar por currency=PEN y sortBy=price_asc, buscar promociones con onSale=true, mostrar cotización y paginar. Los 8 borradores no se publican. WhatsApp solo con número empresarial autorizado y confirmación del usuario.
+7. Smoke opcional con cuenta propia en PowerShell sin transcripción: `powershell.exe -NoProfile -File .\scripts\catalog\login-smoke.ps1`. Introducir correo y clave solo en la consola. Crea una sesión normal y auditoría, consulta /auth/me y solicita logout. No compartir la salida de autenticación. No está incluido en el smoke de lectura.
+
+Evidencia y límites en [handoff](handoff/TEST_RESULTS.md). Véanse [Angular Admin](ADMIN_FRONTEND_API_CONTRACT.md) y [tienda](FRONTEND_API_CONTRACT.md).

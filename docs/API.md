@@ -186,3 +186,15 @@ GET admite page 1–10000 y limit 1–100 (por defecto 1 y 20), variantId UUID, 
 GET bajo `/public/products` para raíz, /featured, /categories, /brands, /:slug, /:slug/compatibilities y /:slug/related. Alias /by-slug/:slug para nombres reservados. Sin autenticación. [Contrato Angular completo](FRONTEND_API_CONTRACT.md) y [Postman](postman/Public-Products.postman_collection.json).
 
 El [servicio](../src/modules/products/public/public-product.service.ts) selecciona publicaciones vigentes y padres activos. Filtra con EXISTS antes de paginar. Con motocicleta solo devuelve coincidencias verificadas actuales y, si se pide includeUniversal=true, universales diferenciados. Para ordenar o filtrar importes se exige currency. La API no envía mensajes de WhatsApp.
+
+## MVP · archivos y catálogo de presentación
+
+[Contrato completo Angular Admin](ADMIN_FRONTEND_API_CONTRACT.md). Bajo /admin/products/:productId/images:
+
+| Método y recurso | Cuerpo y permisos |
+|---|---|
+| POST /upload?ext=png | Binario original image/png o formato compatible, 5 MiB, products.create. Devuelve 201 con imagen secundaria |
+| GET /orphans | cursor opcional, products.read y products.delete. data con objectId y next |
+| DELETE /orphans/:objectId | products.delete, sin referencias, más de 24 h. Devuelve data con objectId |
+
+Las restricciones HTTPS de POST manual siguen vigentes. El prefijo lsg-managed está reservado al servidor. DELETE de imagen administrada puede responder con cleanupPending y object. GET /public/media/:uuid.webp entrega objetos visibles bajo control del servidor. GET /public/demo-images/:filename solo funciona en desarrollo. Véase [Storage](FIREBASE_STORAGE_SETUP.md). Las rutas públicas de catálogo mantienen sus DTO, con soporte de URL relativa de imagen.

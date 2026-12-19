@@ -1,0 +1,1234 @@
+{
+  "motorcycle_brands": [
+    {
+      "name": "AJP",
+      "slug": "ajp"
+    },
+    {
+      "name": "AKT",
+      "slug": "akt"
+    },
+    {
+      "name": "Aprilia",
+      "slug": "aprilia"
+    },
+    {
+      "name": "Arch Motorcycle",
+      "slug": "arch-motorcycle"
+    },
+    {
+      "name": "Ariel",
+      "slug": "ariel"
+    },
+    {
+      "name": "Auteco",
+      "slug": "auteco"
+    },
+    {
+      "name": "Bajaj",
+      "slug": "bajaj"
+    },
+    {
+      "name": "Benda",
+      "slug": "benda"
+    },
+    {
+      "name": "Benelli",
+      "slug": "benelli"
+    },
+    {
+      "name": "Beta",
+      "slug": "beta"
+    },
+    {
+      "name": "Bimota",
+      "slug": "bimota"
+    },
+    {
+      "name": "BMW Motorrad",
+      "slug": "bmw-motorrad"
+    },
+    {
+      "name": "Brixton",
+      "slug": "brixton"
+    },
+    {
+      "name": "BSA",
+      "slug": "bsa"
+    },
+    {
+      "name": "CFMOTO",
+      "slug": "cfmoto"
+    },
+    {
+      "name": "Corven",
+      "slug": "corven"
+    },
+    {
+      "name": "Cyclone",
+      "slug": "cyclone"
+    },
+    {
+      "name": "Daelim",
+      "slug": "daelim"
+    },
+    {
+      "name": "Derbi",
+      "slug": "derbi"
+    },
+    {
+      "name": "Ducati",
+      "slug": "ducati"
+    },
+    {
+      "name": "Energica",
+      "slug": "energica"
+    },
+    {
+      "name": "Fantic",
+      "slug": "fantic"
+    },
+    {
+      "name": "GasGas",
+      "slug": "gasgas"
+    },
+    {
+      "name": "Gilera",
+      "slug": "gilera"
+    },
+    {
+      "name": "Harley-Davidson",
+      "slug": "harley-davidson"
+    },
+    {
+      "name": "Hero",
+      "slug": "hero"
+    },
+    {
+      "name": "Honda",
+      "slug": "honda"
+    },
+    {
+      "name": "Husqvarna",
+      "slug": "husqvarna"
+    },
+    {
+      "name": "Hyosung",
+      "slug": "hyosung"
+    },
+    {
+      "name": "Indian Motorcycle",
+      "slug": "indian-motorcycle"
+    },
+    {
+      "name": "Italika",
+      "slug": "italika"
+    },
+    {
+      "name": "Jawa",
+      "slug": "jawa"
+    },
+    {
+      "name": "Jettor",
+      "slug": "jettor"
+    },
+    {
+      "name": "Kawasaki",
+      "slug": "kawasaki"
+    },
+    {
+      "name": "Keeway",
+      "slug": "keeway"
+    },
+    {
+      "name": "Kove",
+      "slug": "kove"
+    },
+    {
+      "name": "KTM",
+      "slug": "ktm"
+    },
+    {
+      "name": "Kymco",
+      "slug": "kymco"
+    },
+    {
+      "name": "Lifan",
+      "slug": "lifan"
+    },
+    {
+      "name": "LiveWire",
+      "slug": "livewire"
+    },
+    {
+      "name": "Loncin",
+      "slug": "loncin"
+    },
+    {
+      "name": "Malaguti",
+      "slug": "malaguti"
+    },
+    {
+      "name": "Mash",
+      "slug": "mash"
+    },
+    {
+      "name": "Mavila",
+      "slug": "mavila"
+    },
+    {
+      "name": "Montesa",
+      "slug": "montesa"
+    },
+    {
+      "name": "Moto Guzzi",
+      "slug": "moto-guzzi"
+    },
+    {
+      "name": "Moto Morini",
+      "slug": "moto-morini"
+    },
+    {
+      "name": "Motomel",
+      "slug": "motomel"
+    },
+    {
+      "name": "Mutt Motorcycles",
+      "slug": "mutt-motorcycles"
+    },
+    {
+      "name": "MV Agusta",
+      "slug": "mv-agusta"
+    },
+    {
+      "name": "Nexus",
+      "slug": "nexus"
+    },
+    {
+      "name": "NIU",
+      "slug": "niu"
+    },
+    {
+      "name": "Norton",
+      "slug": "norton"
+    },
+    {
+      "name": "PGO",
+      "slug": "pgo"
+    },
+    {
+      "name": "Piaggio",
+      "slug": "piaggio"
+    },
+    {
+      "name": "QJMotor",
+      "slug": "qjmotor"
+    },
+    {
+      "name": "Rieju",
+      "slug": "rieju"
+    },
+    {
+      "name": "Ronco",
+      "slug": "ronco"
+    },
+    {
+      "name": "Royal Enfield",
+      "slug": "royal-enfield"
+    },
+    {
+      "name": "RTM",
+      "slug": "rtm"
+    },
+    {
+      "name": "Sherco",
+      "slug": "sherco"
+    },
+    {
+      "name": "Ssenda",
+      "slug": "ssenda"
+    },
+    {
+      "name": "Super Soco",
+      "slug": "super-soco"
+    },
+    {
+      "name": "Sur-Ron",
+      "slug": "sur-ron"
+    },
+    {
+      "name": "Suzuki",
+      "slug": "suzuki"
+    },
+    {
+      "name": "SWM",
+      "slug": "swm"
+    },
+    {
+      "name": "SYM",
+      "slug": "sym"
+    },
+    {
+      "name": "Talaria",
+      "slug": "talaria"
+    },
+    {
+      "name": "TM Racing",
+      "slug": "tm-racing"
+    },
+    {
+      "name": "Triumph",
+      "slug": "triumph"
+    },
+    {
+      "name": "TVS",
+      "slug": "tvs"
+    },
+    {
+      "name": "Ural",
+      "slug": "ural"
+    },
+    {
+      "name": "Vespa",
+      "slug": "vespa"
+    },
+    {
+      "name": "Voge",
+      "slug": "voge"
+    },
+    {
+      "name": "Wanxin",
+      "slug": "wanxin"
+    },
+    {
+      "name": "Yadea",
+      "slug": "yadea"
+    },
+    {
+      "name": "Yamaha",
+      "slug": "yamaha"
+    },
+    {
+      "name": "Zero Motorcycles",
+      "slug": "zero-motorcycles"
+    },
+    {
+      "name": "Zongshen",
+      "slug": "zongshen"
+    },
+    {
+      "name": "Zontes",
+      "slug": "zontes"
+    }
+  ],
+  "motorcycle_segments": [
+    {
+      "name": "Adventure",
+      "slug": "adventure"
+    },
+    {
+      "name": "Cafe Racer",
+      "slug": "cafe-racer"
+    },
+    {
+      "name": "Classic",
+      "slug": "classic"
+    },
+    {
+      "name": "Commuter",
+      "slug": "commuter"
+    },
+    {
+      "name": "Cruiser",
+      "slug": "cruiser"
+    },
+    {
+      "name": "Custom",
+      "slug": "custom"
+    },
+    {
+      "name": "Dual Sport",
+      "slug": "dual-sport"
+    },
+    {
+      "name": "Enduro",
+      "slug": "enduro"
+    },
+    {
+      "name": "Hyper Naked",
+      "slug": "hyper-naked"
+    },
+    {
+      "name": "Maxi Scooter",
+      "slug": "maxi-scooter"
+    },
+    {
+      "name": "Mini Moto",
+      "slug": "mini-moto"
+    },
+    {
+      "name": "Motocross",
+      "slug": "motocross"
+    },
+    {
+      "name": "Naked",
+      "slug": "naked"
+    },
+    {
+      "name": "Other",
+      "slug": "other"
+    },
+    {
+      "name": "Retro",
+      "slug": "retro"
+    },
+    {
+      "name": "Scooter",
+      "slug": "scooter"
+    },
+    {
+      "name": "Scrambler",
+      "slug": "scrambler"
+    },
+    {
+      "name": "Sport",
+      "slug": "sport"
+    },
+    {
+      "name": "Sport Touring",
+      "slug": "sport-touring"
+    },
+    {
+      "name": "Superbike",
+      "slug": "superbike"
+    },
+    {
+      "name": "Supermoto",
+      "slug": "supermoto"
+    },
+    {
+      "name": "Supersport",
+      "slug": "supersport"
+    },
+    {
+      "name": "Touring",
+      "slug": "touring"
+    },
+    {
+      "name": "Trial",
+      "slug": "trial"
+    },
+    {
+      "name": "Underbone",
+      "slug": "underbone"
+    }
+  ],
+  "product_brands": [
+    {
+      "name": "Accossato",
+      "slug": "accossato"
+    },
+    {
+      "name": "AFAM",
+      "slug": "afam"
+    },
+    {
+      "name": "Akrapovic",
+      "slug": "akrapovic"
+    },
+    {
+      "name": "Andreani",
+      "slug": "andreani"
+    },
+    {
+      "name": "Aprilia",
+      "slug": "aprilia"
+    },
+    {
+      "name": "aRacer",
+      "slug": "aracer"
+    },
+    {
+      "name": "Arrow",
+      "slug": "arrow"
+    },
+    {
+      "name": "Athena",
+      "slug": "athena"
+    },
+    {
+      "name": "Austin Racing",
+      "slug": "austin-racing"
+    },
+    {
+      "name": "Autel",
+      "slug": "autel"
+    },
+    {
+      "name": "Bajaj",
+      "slug": "bajaj"
+    },
+    {
+      "name": "Bel-Ray",
+      "slug": "bel-ray"
+    },
+    {
+      "name": "Beta Tools",
+      "slug": "beta-tools"
+    },
+    {
+      "name": "BMC",
+      "slug": "bmc"
+    },
+    {
+      "name": "BMW Motorrad",
+      "slug": "bmw-motorrad"
+    },
+    {
+      "name": "Bonamici Racing",
+      "slug": "bonamici-racing"
+    },
+    {
+      "name": "Bosch",
+      "slug": "bosch"
+    },
+    {
+      "name": "Braking",
+      "slug": "braking"
+    },
+    {
+      "name": "Brembo",
+      "slug": "brembo"
+    },
+    {
+      "name": "Bridgestone",
+      "slug": "bridgestone"
+    },
+    {
+      "name": "Castrol",
+      "slug": "castrol"
+    },
+    {
+      "name": "CFMOTO",
+      "slug": "cfmoto"
+    },
+    {
+      "name": "Cometic",
+      "slug": "cometic"
+    },
+    {
+      "name": "Continental",
+      "slug": "continental"
+    },
+    {
+      "name": "Denso",
+      "slug": "denso"
+    },
+    {
+      "name": "DID",
+      "slug": "did"
+    },
+    {
+      "name": "DNA Filters",
+      "slug": "dna-filters"
+    },
+    {
+      "name": "Domino",
+      "slug": "domino"
+    },
+    {
+      "name": "Ducati",
+      "slug": "ducati"
+    },
+    {
+      "name": "Dunlop",
+      "slug": "dunlop"
+    },
+    {
+      "name": "Dynojet",
+      "slug": "dynojet"
+    },
+    {
+      "name": "EBC Brakes",
+      "slug": "ebc-brakes"
+    },
+    {
+      "name": "EK Chain",
+      "slug": "ek-chain"
+    },
+    {
+      "name": "Electrosport",
+      "slug": "electrosport"
+    },
+    {
+      "name": "Evotech Performance",
+      "slug": "evotech-performance"
+    },
+    {
+      "name": "FT ECU",
+      "slug": "ft-ecu"
+    },
+    {
+      "name": "Galfer",
+      "slug": "galfer"
+    },
+    {
+      "name": "GB Racing",
+      "slug": "gb-racing"
+    },
+    {
+      "name": "Gilles Tooling",
+      "slug": "gilles-tooling"
+    },
+    {
+      "name": "Goodridge",
+      "slug": "goodridge"
+    },
+    {
+      "name": "HealTech",
+      "slug": "healtech"
+    },
+    {
+      "name": "HEL Performance",
+      "slug": "hel-performance"
+    },
+    {
+      "name": "Hiflofiltro",
+      "slug": "hiflofiltro"
+    },
+    {
+      "name": "HM Quickshifter",
+      "slug": "hm-quickshifter"
+    },
+    {
+      "name": "Honda",
+      "slug": "honda"
+    },
+    {
+      "name": "Hot Cams",
+      "slug": "hot-cams"
+    },
+    {
+      "name": "Hyperpro",
+      "slug": "hyperpro"
+    },
+    {
+      "name": "Ipone",
+      "slug": "ipone"
+    },
+    {
+      "name": "JE Pistons",
+      "slug": "je-pistons"
+    },
+    {
+      "name": "JT Sprockets",
+      "slug": "jt-sprockets"
+    },
+    {
+      "name": "K&N",
+      "slug": "k-n"
+    },
+    {
+      "name": "K-Tech",
+      "slug": "k-tech"
+    },
+    {
+      "name": "Kawasaki",
+      "slug": "kawasaki"
+    },
+    {
+      "name": "KTM",
+      "slug": "ktm"
+    },
+    {
+      "name": "KYB",
+      "slug": "kyb"
+    },
+    {
+      "name": "Launch",
+      "slug": "launch"
+    },
+    {
+      "name": "LeoVince",
+      "slug": "leovince"
+    },
+    {
+      "name": "LighTech",
+      "slug": "lightech"
+    },
+    {
+      "name": "Liqui Moly",
+      "slug": "liqui-moly"
+    },
+    {
+      "name": "Maxima",
+      "slug": "maxima"
+    },
+    {
+      "name": "Maxxis",
+      "slug": "maxxis"
+    },
+    {
+      "name": "Metzeler",
+      "slug": "metzeler"
+    },
+    {
+      "name": "Michelin",
+      "slug": "michelin"
+    },
+    {
+      "name": "Mivv",
+      "slug": "mivv"
+    },
+    {
+      "name": "Mobil",
+      "slug": "mobil"
+    },
+    {
+      "name": "Motion Pro",
+      "slug": "motion-pro"
+    },
+    {
+      "name": "Motobatt",
+      "slug": "motobatt"
+    },
+    {
+      "name": "Motul",
+      "slug": "motul"
+    },
+    {
+      "name": "NGK",
+      "slug": "ngk"
+    },
+    {
+      "name": "Nissin",
+      "slug": "nissin"
+    },
+    {
+      "name": "Öhlins",
+      "slug": "ohlins"
+    },
+    {
+      "name": "Park Tool",
+      "slug": "park-tool"
+    },
+    {
+      "name": "Pirelli",
+      "slug": "pirelli"
+    },
+    {
+      "name": "ProX",
+      "slug": "prox"
+    },
+    {
+      "name": "Puig",
+      "slug": "puig"
+    },
+    {
+      "name": "Putoline",
+      "slug": "putoline"
+    },
+    {
+      "name": "Quad Lock",
+      "slug": "quad-lock"
+    },
+    {
+      "name": "R&G Racing",
+      "slug": "r-g-racing"
+    },
+    {
+      "name": "Rapid Bike",
+      "slug": "rapid-bike"
+    },
+    {
+      "name": "Renthal",
+      "slug": "renthal"
+    },
+    {
+      "name": "Repsol",
+      "slug": "repsol"
+    },
+    {
+      "name": "Rizoma",
+      "slug": "rizoma"
+    },
+    {
+      "name": "RK",
+      "slug": "rk"
+    },
+    {
+      "name": "SBS",
+      "slug": "sbs"
+    },
+    {
+      "name": "SC-Project",
+      "slug": "sc-project"
+    },
+    {
+      "name": "Shell",
+      "slug": "shell"
+    },
+    {
+      "name": "Shindengen",
+      "slug": "shindengen"
+    },
+    {
+      "name": "Shorai",
+      "slug": "shorai"
+    },
+    {
+      "name": "Showa",
+      "slug": "showa"
+    },
+    {
+      "name": "Snap-on",
+      "slug": "snap-on"
+    },
+    {
+      "name": "Sprint Filter",
+      "slug": "sprint-filter"
+    },
+    {
+      "name": "Sunstar",
+      "slug": "sunstar"
+    },
+    {
+      "name": "Supersprox",
+      "slug": "supersprox"
+    },
+    {
+      "name": "Suzuki",
+      "slug": "suzuki"
+    },
+    {
+      "name": "T-Rex Racing",
+      "slug": "t-rex-racing"
+    },
+    {
+      "name": "Teng Tools",
+      "slug": "teng-tools"
+    },
+    {
+      "name": "Termignoni",
+      "slug": "termignoni"
+    },
+    {
+      "name": "Texa",
+      "slug": "texa"
+    },
+    {
+      "name": "Tokico",
+      "slug": "tokico"
+    },
+    {
+      "name": "Translogic",
+      "slug": "translogic"
+    },
+    {
+      "name": "Triumph",
+      "slug": "triumph"
+    },
+    {
+      "name": "TVS",
+      "slug": "tvs"
+    },
+    {
+      "name": "Two Brothers Racing",
+      "slug": "two-brothers-racing"
+    },
+    {
+      "name": "Vandemon",
+      "slug": "vandemon"
+    },
+    {
+      "name": "Vertex",
+      "slug": "vertex"
+    },
+    {
+      "name": "Vortex",
+      "slug": "vortex"
+    },
+    {
+      "name": "Vortex Racing",
+      "slug": "vortex-racing"
+    },
+    {
+      "name": "Wiseco",
+      "slug": "wiseco"
+    },
+    {
+      "name": "Woolich Racing",
+      "slug": "woolich-racing"
+    },
+    {
+      "name": "WP Suspension",
+      "slug": "wp-suspension"
+    },
+    {
+      "name": "Yamaha",
+      "slug": "yamaha"
+    },
+    {
+      "name": "Yoshimura",
+      "slug": "yoshimura"
+    },
+    {
+      "name": "YSS",
+      "slug": "yss"
+    },
+    {
+      "name": "Yuasa",
+      "slug": "yuasa"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Carrocería y accesorios",
+      "slug": "carroceria-y-accesorios"
+    },
+    {
+      "name": "Accesorios de carbono",
+      "slug": "carroceria-y-accesorios-accesorios-de-carbono"
+    },
+    {
+      "name": "Carenados",
+      "slug": "carroceria-y-accesorios-carenados"
+    },
+    {
+      "name": "Espejos",
+      "slug": "carroceria-y-accesorios-espejos"
+    },
+    {
+      "name": "Estriberas",
+      "slug": "carroceria-y-accesorios-estriberas"
+    },
+    {
+      "name": "Iluminación",
+      "slug": "carroceria-y-accesorios-iluminacion"
+    },
+    {
+      "name": "Manetas",
+      "slug": "carroceria-y-accesorios-manetas"
+    },
+    {
+      "name": "Manillares",
+      "slug": "carroceria-y-accesorios-manillares"
+    },
+    {
+      "name": "Protectores de motor",
+      "slug": "carroceria-y-accesorios-protectores-de-motor"
+    },
+    {
+      "name": "Sliders",
+      "slug": "carroceria-y-accesorios-sliders"
+    },
+    {
+      "name": "Catalinas",
+      "slug": "catalinas"
+    },
+    {
+      "name": "Electrónica y performance",
+      "slug": "electronica-y-performance"
+    },
+    {
+      "name": "Controladores electrónicos",
+      "slug": "electronica-y-performance-controladores-electronicos"
+    },
+    {
+      "name": "ECU",
+      "slug": "electronica-y-performance-ecu"
+    },
+    {
+      "name": "Módulos de encendido",
+      "slug": "electronica-y-performance-modulos-de-encendido"
+    },
+    {
+      "name": "Módulos de inyección",
+      "slug": "electronica-y-performance-modulos-de-inyeccion"
+    },
+    {
+      "name": "Quickshifters",
+      "slug": "electronica-y-performance-quickshifters"
+    },
+    {
+      "name": "Sensores de performance",
+      "slug": "electronica-y-performance-sensores-de-performance"
+    },
+    {
+      "name": "Escape",
+      "slug": "escape"
+    },
+    {
+      "name": "Accesorios de escape",
+      "slug": "escape-accesorios-de-escape"
+    },
+    {
+      "name": "Colectores",
+      "slug": "escape-colectores"
+    },
+    {
+      "name": "Silenciadores",
+      "slug": "escape-silenciadores"
+    },
+    {
+      "name": "Sistemas completos",
+      "slug": "escape-sistemas-completos"
+    },
+    {
+      "name": "Filtros",
+      "slug": "filtros"
+    },
+    {
+      "name": "Filtros de aceite",
+      "slug": "filtros-filtros-de-aceite"
+    },
+    {
+      "name": "Filtros de aire",
+      "slug": "filtros-filtros-de-aire"
+    },
+    {
+      "name": "Filtros de combustible",
+      "slug": "filtros-filtros-de-combustible"
+    },
+    {
+      "name": "Frenos",
+      "slug": "frenos"
+    },
+    {
+      "name": "Bombas de freno",
+      "slug": "frenos-bombas-de-freno"
+    },
+    {
+      "name": "Cálipers",
+      "slug": "frenos-calipers"
+    },
+    {
+      "name": "Discos de freno",
+      "slug": "frenos-discos-de-freno"
+    },
+    {
+      "name": "Kits de reparación de frenos",
+      "slug": "frenos-kits-de-reparacion-de-frenos"
+    },
+    {
+      "name": "Mangueras de freno",
+      "slug": "frenos-mangueras-de-freno"
+    },
+    {
+      "name": "Pastillas de freno",
+      "slug": "frenos-pastillas-de-freno"
+    },
+    {
+      "name": "Herramientas",
+      "slug": "herramientas"
+    },
+    {
+      "name": "Caballetes",
+      "slug": "herramientas-caballetes"
+    },
+    {
+      "name": "Herramientas de diagnóstico",
+      "slug": "herramientas-herramientas-de-diagnostico"
+    },
+    {
+      "name": "Herramientas especializadas",
+      "slug": "herramientas-herramientas-especializadas"
+    },
+    {
+      "name": "Herramientas manuales",
+      "slug": "herramientas-herramientas-manuales"
+    },
+    {
+      "name": "Torquímetros",
+      "slug": "herramientas-torquimetros"
+    },
+    {
+      "name": "Lubricantes y fluidos",
+      "slug": "lubricantes-y-fluidos"
+    },
+    {
+      "name": "Aceites de motor",
+      "slug": "lubricantes-y-fluidos-aceites-de-motor"
+    },
+    {
+      "name": "Aceites de suspensión",
+      "slug": "lubricantes-y-fluidos-aceites-de-suspension"
+    },
+    {
+      "name": "Limpiadores",
+      "slug": "lubricantes-y-fluidos-limpiadores"
+    },
+    {
+      "name": "Líquidos de frenos",
+      "slug": "lubricantes-y-fluidos-liquidos-de-frenos"
+    },
+    {
+      "name": "Lubricantes de cadena",
+      "slug": "lubricantes-y-fluidos-lubricantes-de-cadena"
+    },
+    {
+      "name": "Refrigerantes",
+      "slug": "lubricantes-y-fluidos-refrigerantes"
+    },
+    {
+      "name": "Motor",
+      "slug": "motor"
+    },
+    {
+      "name": "Árboles de levas",
+      "slug": "motor-arboles-de-levas"
+    },
+    {
+      "name": "Bombas de aceite",
+      "slug": "motor-bombas-de-aceite"
+    },
+    {
+      "name": "Cigüeñales",
+      "slug": "motor-ciguenales"
+    },
+    {
+      "name": "Cilindros",
+      "slug": "motor-cilindros"
+    },
+    {
+      "name": "Juntas y empaques",
+      "slug": "motor-juntas-y-empaques"
+    },
+    {
+      "name": "Pistones",
+      "slug": "motor-pistones"
+    },
+    {
+      "name": "Rodamientos de motor",
+      "slug": "motor-rodamientos-de-motor"
+    },
+    {
+      "name": "Válvulas",
+      "slug": "motor-valvulas"
+    },
+    {
+      "name": "Neumáticos y ruedas",
+      "slug": "neumaticos-y-ruedas"
+    },
+    {
+      "name": "Aros",
+      "slug": "neumaticos-y-ruedas-aros"
+    },
+    {
+      "name": "Neumáticos",
+      "slug": "neumaticos-y-ruedas-neumaticos"
+    },
+    {
+      "name": "Rodamientos de rueda",
+      "slug": "neumaticos-y-ruedas-rodamientos-de-rueda"
+    },
+    {
+      "name": "Sensores TPMS",
+      "slug": "neumaticos-y-ruedas-sensores-tpms"
+    },
+    {
+      "name": "Válvulas de neumáticos",
+      "slug": "neumaticos-y-ruedas-valvulas-de-neumaticos"
+    },
+    {
+      "name": "Sistema eléctrico",
+      "slug": "sistema-electrico"
+    },
+    {
+      "name": "Arneses eléctricos",
+      "slug": "sistema-electrico-arneses-electricos"
+    },
+    {
+      "name": "Baterías",
+      "slug": "sistema-electrico-baterias"
+    },
+    {
+      "name": "Bobinas de encendido",
+      "slug": "sistema-electrico-bobinas-de-encendido"
+    },
+    {
+      "name": "Bujías",
+      "slug": "sistema-electrico-bujias"
+    },
+    {
+      "name": "Estatores",
+      "slug": "sistema-electrico-estatores"
+    },
+    {
+      "name": "Motores de arranque",
+      "slug": "sistema-electrico-motores-de-arranque"
+    },
+    {
+      "name": "Reguladores",
+      "slug": "sistema-electrico-reguladores"
+    },
+    {
+      "name": "Relés y fusibles",
+      "slug": "sistema-electrico-reles-y-fusibles"
+    },
+    {
+      "name": "Sensores",
+      "slug": "sistema-electrico-sensores"
+    },
+    {
+      "name": "Suspensión y dirección",
+      "slug": "suspension-y-direccion"
+    },
+    {
+      "name": "Amortiguadores",
+      "slug": "suspension-y-direccion-amortiguadores"
+    },
+    {
+      "name": "Amortiguadores de dirección",
+      "slug": "suspension-y-direccion-amortiguadores-de-direccion"
+    },
+    {
+      "name": "Barras de suspensión",
+      "slug": "suspension-y-direccion-barras-de-suspension"
+    },
+    {
+      "name": "Resortes",
+      "slug": "suspension-y-direccion-resortes"
+    },
+    {
+      "name": "Retenes de suspensión",
+      "slug": "suspension-y-direccion-retenes-de-suspension"
+    },
+    {
+      "name": "Rodamientos de dirección",
+      "slug": "suspension-y-direccion-rodamientos-de-direccion"
+    },
+    {
+      "name": "Transmisión",
+      "slug": "transmision"
+    },
+    {
+      "name": "Cadenas",
+      "slug": "transmision-cadenas"
+    },
+    {
+      "name": "Campanas de embrague",
+      "slug": "transmision-campanas-de-embrague"
+    },
+    {
+      "name": "Catalinas",
+      "slug": "transmision-catalinas"
+    },
+    {
+      "name": "Componentes de caja de cambios",
+      "slug": "transmision-componentes-de-caja-de-cambios"
+    },
+    {
+      "name": "Discos de embrague",
+      "slug": "transmision-discos-de-embrague"
+    },
+    {
+      "name": "Kits de arrastre",
+      "slug": "transmision-kits-de-arrastre"
+    },
+    {
+      "name": "Piñones",
+      "slug": "transmision-pinones"
+    }
+  ]
+}

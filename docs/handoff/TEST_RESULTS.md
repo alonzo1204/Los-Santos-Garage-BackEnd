@@ -1,3 +1,15 @@
+# Prompt 17 · Backend MVP · 19 de diciembre de 2026
+
+Línea base anterior del 19 de diciembre: 311 offline y 31/31 PostgreSQL reportadas por el operador. Codex encontró dos manifiestos archivados y comprobó que el más reciente termina en clean con UUID coincidente. No repitió la infraestructura ni la suite física.
+
+Prompt 17: npm.cmd test dio 340/340 en 13 archivos, incluidos [importador](../../tests/catalog-import.test.ts) e [imágenes](../../tests/product-media.test.ts). Pasaron npm.cmd run typecheck, typecheck:tests, lint, build y git diff --check. Se corrigió una interpolación SQL mal generada detectada en la primera compilación. npm.cmd audit --omit=dev terminó con cero alertas frente a seis iniciales. El almacenamiento remoto y el rollback se probaron con dobles. No se borraron registros reales.
+
+npm.cmd run catalog:validate, :report y :plan confirmaron 109 productos demo, 109 SKU y slugs únicos, cero precios o publicaciones inválidas, cero imágenes principales faltantes o duplicadas, 3 intervalos verificados y 0 restricciones sin validar. Repetición del plan en lectura con 0 altas, 1352 coincidencias y 0 conflictos. Las copias privadas anterior y posterior pasaron lectura pg_restore sin restauración. Hash inicial cotejado y manifiesto de 1045 altas sin archivos pendientes.
+
+[Smoke local](../../scripts/catalog/smoke.cjs) contra desarrollo mediante Supertest sobre el build compilado: cinco recursos de motos, padres, listado, páginas distintas, destacados, facetas, SKU, nombre, MPN, año, detalle, relacionados, compatibilidades, promoción, dos WebP y rechazo sin sesión correctos. Ejecución separada real de login, perfil y logout con configuración privada del operador dio PASS login/me/logout. No se probó el navegador Angular ni un bucket real.
+
+---
+
 # 4.3.7 · Final Integration & Security · 19 de diciembre de 2026
 
 El [caso de regresión](../../tests/public-candidates.test.ts) reprodujo un universal para una variante ausente (1 en vez de 0). Tras corregirlo, npm.cmd test en modo test con loopback y puerto 1 pasó 311/311 en 12 archivos. Pasaron npm.cmd run typecheck, typecheck:tests, lint, build y git diff --check. Verificación de sintaxis de PowerShell y node --check del snapshot aprobadas.

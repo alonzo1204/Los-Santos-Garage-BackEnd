@@ -1,3 +1,11 @@
+# Prompt 17 · Backend MVP · 19 de diciembre de 2026
+
+[CLI](../../scripts/catalog/cli.cjs) y [dataset](../../data/catalog/manifest.json) con protección por destino, huella, backup, plan, importación serializable, reporte y rollback selectivo. Dos autorizaciones separadas del propietario. Registro de 4 permisos y 8 vínculos seguido de 1045 altas, 307 coincidencias preservadas y 0 conflictos. [Totales por tabla](../DATABASE.md). Fuente vPIC para nombres y fabricante para la ficha Ninja 500 US. El catálogo técnico sigue siendo parcial.
+
+[Storage](../../src/modules/products/images/storage.ts) y [rutas](../../src/modules/products/images/media.routes.ts) con RBAC, WebP, claves de servidor, lectura privada mediada y limpieza de huérfanos. Compatibilidad con URL relativa para [Angular](../FRONTEND_API_CONTRACT.md). Ver [contrato administrativo](../ADMIN_FRONTEND_API_CONTRACT.md). Se añadieron sharp y @google-cloud/storage y se fijó uuid 11.1.1 tras la auditoría de dependencias. Sin claves remotas ni recursos provisionados.
+
+---
+
 # 4.3.7 · Final Integration & Security · 19 de diciembre de 2026
 
 El clon avanzó desde 8dad4c8 tras verificar y respaldar las dos modificaciones documentales idénticas a 739498f. Sin cambios de migraciones ni lockfile. Se copiaron seis archivos funcionales y de pruebas y cuatro [archivos operativos](../integration), verificados por hash. El clon no sustituye los handoffs del repositorio principal.

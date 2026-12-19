@@ -56,7 +56,7 @@ La rotación de renovación sustituye el hash actual. No se comprobó detección
 
 ## Publicaciones comerciales · 4.3.3
 
-El [router](../src/modules/products/listings/product-listing.routes.ts) autentica cada solicitud. Se conserva listings.read. El [seeder nuevo](../seeders/20261218120000-listing-permissions.js) prepara listings.create, listings.update, listings.publish y listings.archive. Requiere ejecución autorizada y asignación explícita a roles. No reejecutar seeders históricos para asignar permisos. listings.manage y products.* no conceden acceso implícito. Los permisos de edición permiten cambiar precio y disponibilidad de publicaciones vigentes, no su estado.
+El [router](../src/modules/products/listings/product-listing.routes.ts) autentica cada solicitud. Se conserva listings.read. El [seeder nuevo](../seeders/20261218120000-listing-permissions.js) prepara listings.create, listings.update, listings.publish y listings.archive. Registro equivalente aplicado en desarrollo con aprobación del propietario. No reejecutar seeders históricos para asignar permisos. listings.manage y products.* no conceden acceso implícito. Los permisos de edición permiten cambiar precio y disponibilidad de publicaciones vigentes, no su estado.
 
 Las escrituras usan SERIALIZABLE. El producto se bloquea antes del listing y se verifican marca y categoría bajo lectura compartida al publicar. La desactivación técnica consulta el listing publicado bajo el mismo bloqueo de producto. Los conflictos requieren releer el estado antes de reintentar. La auditoría comparte transacción, registra actor, acción, identificadores y nombres de campos, sin copiar textos comerciales ni credenciales. Una edición combinada registra un evento, con prioridad para precio y luego disponibilidad. El contrato público de 4.3.6 filtra PUBLISHED y producto, categoría y marca opcional activos en la consulta.
 
@@ -64,7 +64,7 @@ Las escrituras usan SERIALIZABLE. El producto se bloquea antes del listing y se 
 
 Son datos del catálogo técnico y reutilizan products.read/create/update/delete. Los permisos comerciales no conceden estos accesos. Crear directamente una principal requiere también actualización. Desactivar exige borrado y la edición general no permite alterar el estado. El padre se bloquea primero con FOR UPDATE, luego el recurso se busca por las dos claves. READ COMMITTED permite observar al escritor previo tras esperar el bloqueo. La restricción parcial de la principal y la clave compuesta de atributo permanecen como última garantía en PostgreSQL.
 
-La auditoría de ambos recursos comparte la transacción y registra claves, campos y cambios de estado, incluido el ID desplazado. No copia URL, rutas ni valores JSON. Un cambio redundante no genera evento. Las referencias a Firebase no otorgan derechos sobre objetos. No se cargan secretos ni se contacta almacenamiento. La API pública futura deberá filtrar isActive=true en imágenes e isPublic=true en atributos y excluir storagePath. Las rutas actuales son administrativas. La suite física conjunta exige [aprobación de permisos específica](INTEGRATION_TEST_SETUP.md).
+La auditoría de ambos recursos comparte la transacción y registra claves, campos y cambios de estado, incluido el ID desplazado. No copia URL, rutas ni valores JSON. Un cambio redundante no genera evento. Las referencias a Firebase no otorgan derechos sobre objetos. El adaptador de [Storage](FIREBASE_STORAGE_SETUP.md) gestiona exclusivamente su prefijo privado. La API pública filtra imágenes activas y atributos públicos y excluye storagePath.
 
 ## 4.3.5 · Compatibilidades
 
@@ -72,7 +72,7 @@ La auditoría de ambos recursos comparte la transacción y registra claves, camp
 
 La [ampliación propuesta](INTEGRATION_TEST_SETUP.md) permite al runner modificar updated_at en cinco tablas de motos para los bloqueos. Limitarla al clúster sintético exclusivo. No conceder DDL ni delegación.
 
-Firebase Storage sigue pendiente. El esquema actual admite alt=media y rechaza parámetros de descarga con token. Validar URLs reales y evitar guardar enlaces con secretos. Diseñar subida Angular mediada por backend que compruebe JWT LSG, permiso y pertenencia del producto antes de autorizar objeto, tamaño y tipo. No usar JWT LSG directamente como credencial Firebase. Restringir también reemplazo y eliminación, impedir escritura pública y excluir storagePath de respuestas públicas.
+[Firebase Storage](FIREBASE_STORAGE_SETUP.md) tiene código y pruebas con dobles. La activación y la verificación del bucket real siguen pendientes.
 
 ## Catálogo anónimo · 4.3.6
 
@@ -82,17 +82,18 @@ Solo GET de consulta. Se aplica la lista CORS existente y el límite compartido 
 
 ## 4.3.7 · Revisión local del 19 de diciembre de 2026
 
-**Bloqueantes de cierre.** Falta demostrar con el operador la matriz efectiva, los 31 casos y la limpieza del [procedimiento](INTEGRATION_TEST_SETUP.md). El [guard](../src/config/test-target.cjs) ahora exige 18.4 exacto. Cualquier actualización requiere revisar primero la versión permitida. No habilitar el migrador ni compartir credenciales de administración. La cuenta Windows de confianza no impide por sí misma otros accesos.
+**Cierre de línea base.** Operador confirma las tres etapas y 31/31. El manifiesto termina en clean. No repetir los GRANT. El [guard](../src/config/test-target.cjs) ahora exige 18.4 exacto. Cualquier actualización requiere revisar primero la versión permitida. No habilitar el migrador ni compartir credenciales de administración. La cuenta Windows de confianza no impide por sí misma otros accesos.
 
 **Controles revisados en código.** [Autenticación](../src/middlewares/auth.middleware.ts) verifica JWT, sesión y usuario activo. [Permisos](../src/middlewares/permission.middleware.ts) exige todos los códigos. Los [listings](../src/modules/products/listings/product-listing.routes.ts) diferencian editar, publicar y archivar. Se conservan transacciones de auditoría, bloqueos y pruebas de carreras y rollback. La ejecución concurrente real está pendiente. [Express](../src/app.ts) mantiene CORS por origen, límite compartido de 300 solicitudes por 15 minutos y cuerpos de 1 MB. La [consulta pública](../src/modules/products/public/public-product.service.ts) enlaza valores, fija las expresiones de orden y limita páginas. El DTO excluye rutas de almacenamiento y notas privadas. Se corrigió la inclusión de universales con selección inexistente, inactiva o fuera de rango.
 
 **Registros.** [Pino](../src/config/logger.ts) redacta Authorization, cookies y campos configurados. El manejador de errores antes enviaba el objeto completo, que puede contener parámetros y SQL del driver. Ahora registra categoría del fallo, id de solicitud, método y ruta. La regresión comprueba respuesta y argumentos del logger. No introducir secretos en rutas o consultas. Pendiente revisar trazas de proxy y transportes de producción, coste de consultas y límites distribuidos si se escala.
 
-### Registro comercial separado · no autorizado
+### Registro comercial autorizado · 19 de diciembre de 2026
 
-El [seeder específico](../seeders/20261218120000-listing-permissions.js) registra listings.create, listings.update, listings.publish y listings.archive dentro de una transacción con ON CONFLICT(code) DO NOTHING. No asigna roles y down rechaza la reversión indiscriminada. Los roles se identificaron en [definiciones históricas](../seeders/20261125161314-default-roles.js) y [asignaciones iniciales](../seeders/20261126155905-default-role-permissions.js), sin consultar desarrollo. No presuponer que estén presentes en una base concreta.
+Se inspeccionó desarrollo en lectura. Con respaldo verificado y autorización separada se registraron listings.create, listings.update, listings.publish y listings.archive exclusivamente para ADMIN y SUPER_ADMIN, ocho vínculos en total. [Procedimiento](CATALOG_DATA_IMPORT.md). SALES conserva listings.read y el código histórico listings.manage sin escritura granular. INVENTORY conserva listings.read. No se modificaron cuentas ni contraseñas.
 
-1. Solicitar autorización independiente para inspeccionar el destino comercial. Revisar roles activos, códigos, módulo, vínculos y responsables. Confirmar listings.read y que los códigos preexistentes pertenecen a listings. Detenerse si hay discrepancias.
-2. Tras autorizar registro, usar únicamente el método up del archivo citado con el QueryInterface del destino comercial verificado, en una herramienta revisada y acotada a ese archivo. El CLI protegido actual no admite db:seed --seed. No saltar la validación ni usar db:seed:all. Verificar que existen exactamente los cuatro códigos y que no cambiaron asignaciones.
-3. Tras aprobar la matriz nominal, asignar en otra transacción con claves de rol y permiso verificadas. Propuesta mínima: ADMIN responsable de catálogo con lectura y los cuatro códigos, SALES solo lectura salvo autorización de creación y edición, INVENTORY solo lectura, SUPER_ADMIN solo por política explícita de emergencia. No inferir permisos desde listings.manage. Verificar diferencias exactas antes de confirmar y probar 403 con perfiles sin permiso. No aplicar en el clúster sintético.
-4. Antes de producción resolver Storage privado y URLs de descarga, autorización de subida y borrado, CORS y proxy, contacto de WhatsApp, variables y secretos de Railway, integración Angular y smoke tests.
+### Revisión MVP
+
+El [importador](../scripts/catalog/cli.cjs) usa destino local cerrado, variables de conexión del proyecto, comprobación de identidad y manifiestos privados. No conectar producción a lsg_development. NODE_ENV=production rechaza ese nombre de base. El catálogo público excluye SKU LSG-DEMO- fuera de desarrollo. La [subida](../src/modules/products/images/media.routes.ts) usa JWT y RBAC, validación binaria, WebP, generación de nombres y ACL del bucket. Ningún navegador recibe credenciales de servicio. No asumir que CORS sustituye autorización. Validar límites efectivos y proxies antes del despliegue.
+
+npm audit --omit=dev inicialmente informó seis alertas moderadas asociadas a uuid. Se fijó la versión CommonJS 11.1.1 por override y se repitió la auditoría con cero alertas de producción. Mantener el seguimiento del lockfile.

@@ -6,7 +6,7 @@
 
 **Alternativa B aprobada para implementación.** Desarrollo continúa en `lsg_development` por 5432. No usar `lsg-test`. El diagnóstico del 17 de diciembre de 2026 detectó 13 tablas de otro propietario con estadísticas positivas y cero coincidencias exactas con los modelos de LSG. El nombre con guion bajo `lsg_test` tampoco es un destino válido.
 
-El único destino de integración permitido es `lsg_integration_test` en 127.0.0.1:55432, clúster independiente PostgreSQL 18. `lsg_disabled` queda reservado como destino inexistente. No se ha creado infraestructura. Seguir la [guía de aprovisionamiento](INTEGRATION_TEST_SETUP.md) con autorizaciones independientes.
+El único destino de integración permitido es `lsg_integration_test` en 127.0.0.1:55432, clúster independiente PostgreSQL 18. `lsg_disabled` queda reservado como destino inexistente. Instancia aprovisionada. El propietario confirmó la ejecución de integración de 31 casos. Seguir la [guía de aprovisionamiento](INTEGRATION_TEST_SETUP.md) con autorizaciones independientes.
 
 [La política](../src/config/test-target.cjs) y [el inventario](../src/config/test-schema.cjs) verifican conexión, propietario, privilegios, tablas, historial y restricciones críticas. El migrador acepta solo un prefijo coherente de las ocho migraciones. El runner exige todas, sin sequelize_data ni seeders y con las 19 tablas de negocio vacías. Los historiales de desarrollo descritos más abajo no se copian.
 
@@ -55,7 +55,7 @@ La [migración de motocicletas](../migrations/20261126200734-create-motorcycle-c
 | Compatibilidad | `uq_product_fitment` combina producto, variante, año inicial y año final con `COALESCE(year_to, 9999)`. No impide todos los intervalos solapados |
 | Atributos | `uq_product_attribute_key` protege la combinación de producto y clave |
 | Jerarquía | CHECK impide autorreferencia directa. El [servicio de categorías](../src/modules/products/categories/category.service.ts) recorre ancestros para detectar ciclos más largos |
-| Estado de referencias | Las FK de marca y categoría usan ON DELETE RESTRICT. Los servicios validan activación y rechazan desactivar padres con productos activos. Falta comprobar concurrencia real |
+| Estado de referencias | Las FK de marca y categoría usan ON DELETE RESTRICT. Los servicios validan activación y rechazan desactivar padres con productos activos. La corrida del operador incluyó concurrencia |
 
 La migración define borrado en cascada desde producto hacia identificadores, imágenes, compatibilidades y atributos. La referencia de listing utiliza la restricción predeterminada de la función de claves foráneas. La API de productos desactiva el registro y no ejecuta esas cascadas. El [servicio de identificadores](../src/modules/products/identifiers/product-identifier.service.ts) sí elimina físicamente códigos y bloquea el producto dentro de la transacción.
 
@@ -63,4 +63,39 @@ La migración define borrado en cascada desde producto hacia identificadores, im
 
 Las [ocho migraciones](../migrations) crean roles, usuarios, permisos, asignaciones, sesiones, auditoría, motocicletas y productos. Los [siete seeders históricos](../seeders) cargan roles, permisos, asignaciones, segmentos y marcas de motocicletas, categorías y marcas de productos. Usan transacciones y `ON CONFLICT DO NOTHING`. Un conflicto omite la inserción y no actualiza automáticamente la fila existente. Para cambiar datos desplegados preparar un cambio versionado y autorizado.
 
-La fase 4.3.3 reutiliza product_listings sin DDL. El [octavo seeder](../seeders/20261218120000-listing-permissions.js) registra cuatro permisos comerciales adicionales de forma idempotente. Sin ejecución ni asignación automática de roles.
+La fase 4.3.3 reutiliza product_listings sin DDL. El [octavo seeder](../seeders/20261218120000-listing-permissions.js) registra cuatro permisos comerciales adicionales de forma idempotente. El Prompt 17 aplicó el registro equivalente y asignaciones autorizadas sin ejecutar el seeder.
+
+## Auditoría de desarrollo · 19 de diciembre de 2026
+
+Destino 127.0.0.1:5432/lsg_development verificado en solo lectura. PostgreSQL 18.4, public, ocho nombres exactos en sequelize_meta, siete entradas en sequelize_data. El trabajo comercial estuvo separado de la integración. [Procedimiento y fuentes](CATALOG_DATA_IMPORT.md).
+
+| Tabla | Antes | Altas de catálogo | Después |
+|---|---:|---:|---:|
+| motorcycle_brands | 80 | 4 | 84 |
+| motorcycle_segments | 25 | 1 | 26 |
+| motorcycle_models | 1 | 373 | 374 |
+| motorcycle_generations | 1 | 1 | 2 |
+| motorcycle_variants | 2 | 3 | 5 |
+| product_brands | 114 | 5 | 119 |
+| categories | 87 | 0 | 87 |
+| products | 1 | 109 | 110 |
+| product_identifiers | 4 | 1 | 5 |
+| product_listings | 0 | 109 | 109 |
+| product_images | 0 | 218 | 218 |
+| product_attributes | 0 | 218 | 218 |
+| product_compatibilities | 0 | 3 | 3 |
+
+Al inicio había 4 roles, 38 permisos, 97 vínculos, 1 usuario, 27 sesiones y 34 auditorías. La operación de autorización separada añadió 4 permisos y 8 vínculos. Las cifras iniciales de sesiones y auditoría preceden al smoke de login. Sin cambios de esquema. Backup inicial y posterior de desarrollo en ubicación privada del operador, ambos legibles. El manifiesto externo conserva 1045 claves y sus versiones. No guardar dumps, perfiles o manifiestos privados en Git.
+
+| Tabla | Antes | Después del smoke |
+|---|---:|---:|
+| roles | 4 | 4 |
+| permissions | 38 | 42 |
+| role_permissions | 97 | 105 |
+| users | 1 | 1 |
+| auth_sessions | 27 | 28 |
+| audit_logs | 34 | 36 |
+| sequelize_meta | 8 | 8 |
+| sequelize_data | 7 | 7 |
+
+El conteo de sesiones incluye las revocadas. El incremento de una sesión y dos entradas de auditoría coincide con el login y logout de comprobación.

@@ -199,3 +199,9 @@ GET /api/v1/public/products/cadena-520
 ```
 
 Angular arma el mensaje con title, sku, slug o URL canónica del frontend, currency y effectivePrice o “precio a consultar”. Añadir la moto y el año seleccionados desde el estado del selector. No atribuir verificación sin comprobar match o la ruta de compatibilidades. Usar solo el número internacional autorizado por configuración, en dígitos. Ocultar la acción si falta. Construir https://wa.me/ seguido del número y ?text= con encodeURIComponent del mensaje, y abrir únicamente al pulsar. El backend no envía mensajes ni procesa pagos.
+
+## Imágenes, moneda y presentación · Prompt 17
+
+Photo.url admite HTTPS autorizado o una ruta relativa al origen de la API que empieza por /api/v1/public/media/ o, solo en desarrollo, /api/v1/public/demo-images/. Resolver con `new URL(photo.url, apiBase).href` usando base absoluta. No agregar Bearer a imágenes externas, ni almacenar parámetros de descarga. Para placeholder null usar un recurso local. Las ilustraciones DEMO son provisionales. Las publicaciones LSG-DEMO- usan precios y disponibilidad simulados. No comunicar existencias reales.
+
+El selector de moto debe consultar listas por padre. Si un modelo no tiene generación documentada, mostrar ese estado sin elegir una variante de otro modelo. Usar la selección Kawasaki, Ninja 500, US, 2025 para la [presentación](DEMO_PRESENTATION.md). El número de WhatsApp aún debe configurarse de forma autorizada. [Contrato privado](ADMIN_FRONTEND_API_CONTRACT.md).

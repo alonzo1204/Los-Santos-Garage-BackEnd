@@ -1,3 +1,4 @@
+import { objectKey, objectUrl, removeObject } from './storage';
 import { Op, type Transaction } from 'sequelize';
 import { ProductImage } from '../../../database/models';
 import type { ProductActor } from '../shared/product-audit';
@@ -44,6 +45,9 @@ export const imageService = {
   update(productId: string, id: string, input: UpdateProductImageInput, actor: ProductActor) {
     return writeChild(productId, async transaction => {
       const row = await owned(productId, id, transaction);
+      if (row.storagePath?.startsWith('lsg-managed/') && ('url' in input || 'storagePath' in input)) {
+        throw new ProductServiceError(409, 'MANAGED_IMAGE', 'Upload a replacement instead');
+      }
       row.set(input);
       const fields = row.changed();
       if (fields) {
@@ -79,12 +83,21 @@ export const imageService = {
     });
   },
 
-  remove(productId: string, id: string, actor: ProductActor) {
-    return writeChild(productId, async transaction => {
+  async remove(productId: string, id: string, actor: ProductActor) {
+    const object = await writeChild(productId, async transaction => {
       const row = await owned(productId, id, transaction);
+      const key = row.storagePath?.startsWith('lsg-managed/') ? row.storagePath.split('/').pop()!.split('.')[0] : null;
+      if (key !== null && (row.storagePath !== objectKey(productId, key) || row.url !== objectUrl(key))) {
+        throw new ProductServiceError(409, 'INVALID_OWNER', 'Object ownership mismatch');
+      }
       await row.destroy({ transaction });
-      await auditChild(actor, transaction, 'PRODUCT_IMAGE', row, 'DELETED', { wasPrimary: row.isPrimary });
-      return { id, productId };
+      await auditChild(actor, transaction, 'PRODUCT_IMAGE', row, 'DELETED', { wasPrimary: row.isPrimary, object: key });
+      return key;
     });
+    if (object) {
+      try { await removeObject(productId, object); }
+      catch { return { id, productId, cleanupPending: true, object }; }
+    }
+    return { id, productId };
   },
 };

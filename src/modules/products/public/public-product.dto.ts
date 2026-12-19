@@ -1,3 +1,4 @@
+import { env } from '../../../config/env';
 import { createProductImageSchema } from '../images/product-image.schema';
 import type { View } from './public-product.service';
 
@@ -10,7 +11,10 @@ function taxonomy(row: Row) {
   return pick(row, ['id', 'name', 'slug']);
 }
 function image(row: Row | null) {
-  if (!row || !createProductImageSchema.safeParse({ url: row.url }).success) return null;
+  if (!row || typeof row.url !== 'string') return null;
+  const local = /^\/api\/v1\/public\/media\/[a-f0-9-]{36}\.webp$/.test(row.url) ||
+    (env.NODE_ENV === 'development' && /^\/api\/v1\/public\/demo-images\/lsg-demo-[a-z0-9-]+\.webp$/.test(row.url));
+  if (!local && !createProductImageSchema.safeParse({ url: row.url }).success) return null;
   return pick(row, ['url', 'altText']);
 }
 function fitment(row: Row) {

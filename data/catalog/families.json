@@ -1,0 +1,362 @@
+[
+  {
+    "code": "F10",
+    "category": "escape-sistemas-completos",
+    "name": "Sistema de escape",
+    "options": [
+      "Deportivo",
+      "Ruta",
+      "Competición"
+    ]
+  },
+  {
+    "code": "F11",
+    "category": "escape-silenciadores",
+    "name": "Silenciador slip-on",
+    "options": [
+      "Corto",
+      "Ovalado",
+      "Cónico"
+    ]
+  },
+  {
+    "code": "F12",
+    "category": "frenos-pastillas-de-freno",
+    "name": "Pastillas de freno",
+    "options": [
+      "Delanteras",
+      "Traseras",
+      "De pista"
+    ]
+  },
+  {
+    "code": "F13",
+    "category": "frenos-discos-de-freno",
+    "name": "Disco de freno",
+    "options": [
+      "Delantero",
+      "Trasero",
+      "Flotante"
+    ]
+  },
+  {
+    "code": "F14",
+    "category": "frenos-bombas-de-freno",
+    "name": "Bomba de freno",
+    "options": [
+      "Radial",
+      "Axial",
+      "Trasera"
+    ]
+  },
+  {
+    "code": "F15",
+    "category": "frenos-mangueras-de-freno",
+    "name": "Línea de freno",
+    "options": [
+      "Delantera",
+      "Trasera",
+      "Kit doble"
+    ]
+  },
+  {
+    "code": "F16",
+    "category": "transmision-cadenas",
+    "name": "Cadena de transmisión",
+    "options": [
+      "520",
+      "525",
+      "530"
+    ]
+  },
+  {
+    "code": "F17",
+    "category": "transmision-pinones",
+    "name": "Piñón de salida",
+    "options": [
+      "14 dientes",
+      "15 dientes",
+      "16 dientes"
+    ]
+  },
+  {
+    "code": "F18",
+    "category": "transmision-catalinas",
+    "name": "Corona de transmisión",
+    "options": [
+      "42 dientes",
+      "44 dientes",
+      "46 dientes"
+    ]
+  },
+  {
+    "code": "F19",
+    "category": "transmision-discos-de-embrague",
+    "name": "Discos de embrague",
+    "options": [
+      "Fricción",
+      "Separadores",
+      "Kit mixto"
+    ]
+  },
+  {
+    "code": "F20",
+    "category": "suspension-y-direccion-amortiguadores",
+    "name": "Amortiguador trasero",
+    "options": [
+      "Urbano",
+      "Deportivo",
+      "Viaje"
+    ]
+  },
+  {
+    "code": "F21",
+    "category": "suspension-y-direccion-amortiguadores-de-direccion",
+    "name": "Amortiguador de dirección",
+    "options": [
+      "Lineal",
+      "Rotativo",
+      "Kit de montaje"
+    ]
+  },
+  {
+    "code": "F22",
+    "category": "filtros-filtros-de-aire",
+    "name": "Filtro de aire",
+    "options": [
+      "Panel",
+      "Cónico",
+      "Espuma"
+    ]
+  },
+  {
+    "code": "F23",
+    "category": "filtros-filtros-de-aceite",
+    "name": "Filtro de aceite",
+    "options": [
+      "Cartucho",
+      "Roscado",
+      "Kit de servicio"
+    ]
+  },
+  {
+    "code": "F24",
+    "category": "electronica-y-performance-quickshifters",
+    "name": "Quickshifter",
+    "options": [
+      "Ascendente",
+      "Bidireccional",
+      "Sensor"
+    ]
+  },
+  {
+    "code": "F25",
+    "category": "carroceria-y-accesorios-protectores-de-motor",
+    "name": "Protección de motor",
+    "options": [
+      "Tapa de embrague",
+      "Tapa de alternador",
+      "Cárter"
+    ]
+  },
+  {
+    "code": "F26",
+    "category": "carroceria-y-accesorios-sliders",
+    "name": "Sliders",
+    "options": [
+      "Chasis",
+      "Eje delantero",
+      "Eje trasero"
+    ]
+  },
+  {
+    "code": "F27",
+    "category": "carroceria-y-accesorios-estriberas",
+    "name": "Estriberas",
+    "options": [
+      "Racing",
+      "Trail",
+      "Pasajero"
+    ]
+  },
+  {
+    "code": "F28",
+    "category": "carroceria-y-accesorios-manillares",
+    "name": "Manillar",
+    "options": [
+      "Clip-on",
+      "Alto",
+      "Plano"
+    ]
+  },
+  {
+    "code": "F29",
+    "category": "carroceria-y-accesorios-manetas",
+    "name": "Manetas",
+    "options": [
+      "Cortas",
+      "Plegables",
+      "Extensibles"
+    ]
+  },
+  {
+    "code": "F30",
+    "category": "sistema-electrico-baterias",
+    "name": "Batería",
+    "options": [
+      "AGM",
+      "Convencional",
+      "Totalmente sellada"
+    ]
+  },
+  {
+    "code": "F31",
+    "category": "sistema-electrico-bujias",
+    "name": "Bujía",
+    "options": [
+      "Estándar",
+      "Iridio",
+      "Platino"
+    ]
+  },
+  {
+    "code": "F32",
+    "category": "lubricantes-y-fluidos-aceites-de-motor",
+    "name": "Aceite de motor",
+    "options": [
+      "10W-40",
+      "10W-50",
+      "15W-50"
+    ]
+  },
+  {
+    "code": "F33",
+    "category": "lubricantes-y-fluidos-aceites-de-suspension",
+    "name": "Aceite de horquilla",
+    "options": [
+      "5W",
+      "10W",
+      "15W"
+    ]
+  },
+  {
+    "code": "F34",
+    "category": "lubricantes-y-fluidos-lubricantes-de-cadena",
+    "name": "Lubricante de cadena",
+    "options": [
+      "Ruta",
+      "Off-road",
+      "Cera"
+    ]
+  },
+  {
+    "code": "F35",
+    "category": "lubricantes-y-fluidos-limpiadores",
+    "name": "Limpiador",
+    "options": [
+      "Frenos",
+      "Cadena",
+      "Visor"
+    ]
+  },
+  {
+    "code": "F36",
+    "category": "neumaticos-y-ruedas-neumaticos",
+    "name": "Neumático",
+    "options": [
+      "Sport",
+      "Turismo",
+      "Mixto"
+    ]
+  },
+  {
+    "code": "F37",
+    "category": "neumaticos-y-ruedas-valvulas-de-neumaticos",
+    "name": "Válvula de neumático",
+    "options": [
+      "Recta",
+      "Angular",
+      "Corta"
+    ]
+  },
+  {
+    "code": "F38",
+    "category": "carroceria-y-accesorios-accesorios-de-carbono",
+    "name": "Accesorio de carbono",
+    "options": [
+      "Guardabarros",
+      "Cubrecadena",
+      "Protector de depósito"
+    ]
+  },
+  {
+    "code": "F39",
+    "category": "carroceria-y-accesorios-carenados",
+    "name": "Carenado",
+    "options": [
+      "Frontal",
+      "Lateral",
+      "Quilla"
+    ]
+  },
+  {
+    "code": "F40",
+    "category": "carroceria-y-accesorios-iluminacion",
+    "name": "Iluminación",
+    "options": [
+      "Faro auxiliar",
+      "Direccionales",
+      "Luz trasera"
+    ]
+  },
+  {
+    "code": "F41",
+    "category": "carroceria-y-accesorios-espejos",
+    "name": "Espejos",
+    "options": [
+      "Extremo de manillar",
+      "Carenado",
+      "Manillar"
+    ]
+  },
+  {
+    "code": "F42",
+    "category": "herramientas-herramientas-manuales",
+    "name": "Herramienta de taller",
+    "options": [
+      "Juego de llaves",
+      "Pinza de precisión",
+      "Llave para filtro"
+    ]
+  },
+  {
+    "code": "F43",
+    "category": "herramientas-caballetes",
+    "name": "Caballete",
+    "options": [
+      "Delantero",
+      "Trasero",
+      "Central"
+    ]
+  },
+  {
+    "code": "F44",
+    "category": "motor-juntas-y-empaques",
+    "name": "Empaque",
+    "options": [
+      "Tapa de válvulas",
+      "Culata",
+      "Base de cilindro"
+    ]
+  },
+  {
+    "code": "F45",
+    "category": "motor-arboles-de-levas",
+    "name": "Árbol de levas",
+    "options": [
+      "Admisión",
+      "Escape",
+      "Kit deportivo"
+    ]
+  }
+]

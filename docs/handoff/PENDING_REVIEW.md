@@ -1,3 +1,12 @@
+# Prompt 17 · Backend MVP · 19 de diciembre de 2026
+
+1. Activar [bucket privado](../FIREBASE_STORAGE_SETUP.md) con ADC, permisos mínimos y staging autorizado. Faltan comprobación real de altas, lectura pública condicionada, bajas y manejo de huérfanos. Evitar URLs firmadas permanentes.
+2. Revisar la [muestra](../CATALOG_DATA_IMPORT.md) antes de uso comercial. 374 modelos, dos generaciones y cinco variantes totales. No inferir especificaciones peruanas de denominaciones estadounidenses. Reemplazar ilustraciones por fotos autorizadas y validar precios y compatibilidades antes de publicar.
+3. [Producción](../PRODUCTION_DEPLOYMENT.md): confirmar dominios, CORS, cookies, proxy, WhatsApp, backups restaurables, secretos y Railway. Probar Angular y revalidar el build actual en infraestructura aislada bajo aprobación independiente. La suite histórica no cubre los nuevos cambios. No repetir permisos del runner, importación ni seeders.
+4. Mantener fuera de Git backups, credenciales y manifiestos de filas. Los scripts de recuperación requieren autorización y revisión de dependencias. El directorio de la instancia de integración no se modificó.
+
+---
+
 # 4.3.7 · Final Integration & Security · 19 de diciembre de 2026
 
 Solicitar al operador [Inspect](../INTEGRATION_TEST_SETUP.md) en consola segura y revisar el marcador. Después exigir consentimiento expreso para los dos GRANT de [una sola transacción](../integration/permissions.sql) y para TEST-31. La [verificación SQL](../integration/check.sql) y la [comparación posterior](../integration/snapshot.cjs) aún requieren ejecución real. Ante fallo detenerse y conservar el manifiesto. No repetir una transacción de resultado incierto.

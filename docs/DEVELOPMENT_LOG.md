@@ -1,5 +1,11 @@
 # Historial de desarrollo
 
+## Prompt 17 · 19 de diciembre de 2026
+
+4.3.7 cerrada para el commit anterior con confirmación del operador (31/31 físicas) y manifiesto archivado clean verificado localmente. [Auditoría de desarrollo](DATABASE.md), backup privado comprobado y dos aprobaciones explícitas. Cuatro permisos registrados y asignados a dos roles. La carga añadió 1045 registros sin cambiar filas existentes y la repetición en lectura no propuso más altas. Segunda copia privada legible. No se ejecutó rollback sobre el catálogo.
+
+Se añadió almacenamiento mediado por backend, procesamiento de imágenes y guía de operación. [Pruebas actuales](handoff/TEST_RESULTS.md): 340 offline, controles estáticos, build, smoke HTTP público y autenticación administrativa real aprobados. Sin prueba remota de Storage ni despliegue. La aplicación Angular no se modificó.
+
 ## 4.3.7 · 19 de diciembre de 2026 · BLOCKED
 
 Checkout actualizado a f3592c2 con respaldo documental y revisión local adicional. Preflight local correcto para PostgreSQL 18.4. Se corrigieron el filtro universal sobre una moto inválida y el registro de errores internos. Guard de versión exacta, 311/311 offline y 31 casos PostgreSQL preparados. [Resultados](handoff/TEST_RESULTS.md) y [procedimiento interactivo](INTEGRATION_TEST_SETUP.md). Sin cambios SQL ni resultados físicos actuales. El registro comercial de Listings requiere aprobación independiente.

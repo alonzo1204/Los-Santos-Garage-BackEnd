@@ -175,24 +175,27 @@ Implemented in code, pending full integration verification:
 
 Current phase:
 
-4.3.7 - Final Integration and Security (BLOCKED pending physical evidence)
+4.3.7 completed for the 31-case baseline. Current work: MVP demo and deployment readiness.
 
 Categories require categories.read or categories.manage.
 4.3.2.4 completed with 111 offline and 17 operator-reported PostgreSQL tests.
 Listings require listings.read/create/update/publish/archive as appropriate.
 Do not treat listings.manage or products.* as commercial write privileges.
 Unpublish or archive before deactivating a published product.
-Listing permission assignments and physical validation remain pending.
-Images and attributes use products.*. Do not fetch or delete remote files.
+Development only: ADMIN and SUPER_ADMIN received the four granular listing write permissions.
+Images and attributes use products.*. Never fetch or delete arbitrary external URLs.
+Only the managed storage adapter may mutate owned objects with authorization.
+Keep demo imports local to lsg_development with a verified backup, a dry run,
+explicit approval and private manifests. Never import demos into integration or production.
 Compatibility verification requires products.update and motorcycles.manage.
 Keep anonymous product reads allowlisted and synchronized with docs/FRONTEND_API_CONTRACT.md.
-The 31-case integration suite requires separate approval for the runner
-privilege change in section 3.1 of docs/INTEGRATION_TEST_SETUP.md.
+The operator reported 31/31 physical passes. Do not replay the grants.
+Require separate authorization and reviewed hashes for future integration runs.
 See docs/ROADMAP.md for evidence and proposed exit criteria.
 Models and schemas for future features do not imply that
 their API routes are available.
 
-Do not close 4.3.7 without physical results and post-run cleanup evidence.
+Do not attribute the historical physical run to newer storage or import changes.
 
 Verify the actual repository before marking any
 phase as completed.

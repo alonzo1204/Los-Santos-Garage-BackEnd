@@ -148,6 +148,7 @@ describe('test database isolation', () => {
 
   it('preserves development and blocks reserved databases outside integration', () => {
     assertApplicationTarget({ NODE_ENV: 'development', DB_NAME: 'lsg_development', DB_PORT: '5432' });
+    expect(() => assertApplicationTarget({ NODE_ENV: 'production', DB_NAME: 'lsg_development' })).toThrow();
     for (const DB_NAME of ['lsg-test', 'lsg_test', target.fallback, target.database]) {
       expect(() => assertApplicationTarget({ DB_NAME })).toThrow();
     }

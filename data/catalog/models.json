@@ -1,0 +1,2246 @@
+[
+  {
+    "brand": "kawasaki",
+    "name": "Ninja ZX-6R",
+    "slug": "ninja-zx-6r",
+    "vpic": 3173
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KLR650",
+    "slug": "klr650",
+    "vpic": 3180
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Ninja ZX-10R",
+    "slug": "ninja-zx-10r",
+    "vpic": 3197
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Vulcan 900",
+    "slug": "vulcan-900",
+    "vpic": 3202
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Vulcan 1700",
+    "slug": "vulcan-1700",
+    "vpic": 3300
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Ninja ZX-14R",
+    "slug": "ninja-zx-14r",
+    "vpic": 3387
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Ninja 650",
+    "slug": "ninja-650",
+    "vpic": 3391
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Ninja H2",
+    "slug": "ninja-h2",
+    "vpic": 3403
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Vulcan S",
+    "slug": "vulcan-s",
+    "vpic": 3404
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Versys 650",
+    "slug": "versys-650",
+    "vpic": 3405
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KX85",
+    "slug": "kx85",
+    "vpic": 10658
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KX65",
+    "slug": "kx65",
+    "vpic": 12793
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KX450",
+    "slug": "kx450",
+    "vpic": 12798
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KX250",
+    "slug": "kx250",
+    "vpic": 12951
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KLX300R",
+    "slug": "klx300r",
+    "vpic": 12952
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Eliminator",
+    "slug": "eliminator",
+    "vpic": 13051
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Z650",
+    "slug": "z650",
+    "vpic": 13103
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Z125 PRO",
+    "slug": "z125-pro",
+    "vpic": 13104
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Versys-X 300",
+    "slug": "versys-x-300",
+    "vpic": 14357
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Z900",
+    "slug": "z900",
+    "vpic": 15084
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Z900RS",
+    "slug": "z900rs",
+    "vpic": 18203
+  },
+  {
+    "brand": "kawasaki",
+    "name": "W800",
+    "slug": "w800",
+    "vpic": 27592
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KLX230",
+    "slug": "klx230",
+    "vpic": 27594
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Z H2",
+    "slug": "z-h2",
+    "vpic": 27595
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KLX300",
+    "slug": "klx300",
+    "vpic": 31420
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Ninja ZX-4R",
+    "slug": "ninja-zx-4r",
+    "vpic": 32644
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Z500",
+    "slug": "z500",
+    "vpic": 34074
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Ninja 500",
+    "slug": "ninja-500",
+    "vpic": 34077
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Ninja 7",
+    "slug": "ninja-7",
+    "vpic": 34078
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Z e-1",
+    "slug": "z-e-1",
+    "vpic": 34080
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Ninja e-1",
+    "slug": "ninja-e-1",
+    "vpic": 34081
+  },
+  {
+    "brand": "kawasaki",
+    "name": "W230",
+    "slug": "w230",
+    "vpic": 35332
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KX112",
+    "slug": "kx112",
+    "vpic": 36365
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KLX110R",
+    "slug": "klx110r",
+    "vpic": 37247
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KLX300SM",
+    "slug": "klx300sm",
+    "vpic": 37275
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Versys 1100",
+    "slug": "versys-1100",
+    "vpic": 37548
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Ninja 1100SX",
+    "slug": "ninja-1100sx",
+    "vpic": 37624
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KX450X",
+    "slug": "kx450x",
+    "vpic": 37883
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KX450SR",
+    "slug": "kx450sr",
+    "vpic": 37884
+  },
+  {
+    "brand": "kawasaki",
+    "name": "KX250X",
+    "slug": "kx250x",
+    "vpic": 37891
+  },
+  {
+    "brand": "kawasaki",
+    "name": "Z7 Hybrid",
+    "slug": "z7-hybrid",
+    "vpic": 38098
+  },
+  {
+    "brand": "honda",
+    "name": "Gold Wing",
+    "slug": "gold-wing",
+    "vpic": 3249
+  },
+  {
+    "brand": "honda",
+    "name": "Metropolitan",
+    "slug": "metropolitan",
+    "vpic": 3252
+  },
+  {
+    "brand": "honda",
+    "name": "NPS50 (Ruckus)",
+    "slug": "nps50-ruckus",
+    "vpic": 3253
+  },
+  {
+    "brand": "honda",
+    "name": "Transalp",
+    "slug": "transalp",
+    "vpic": 3777
+  },
+  {
+    "brand": "honda",
+    "name": "NC750X",
+    "slug": "nc750x",
+    "vpic": 11819
+  },
+  {
+    "brand": "honda",
+    "name": "VT750 (Shadow Phantom 750)",
+    "slug": "vt750-shadow-phantom-750",
+    "vpic": 12132
+  },
+  {
+    "brand": "honda",
+    "name": "Nighthawk 750",
+    "slug": "nighthawk-750",
+    "vpic": 12554
+  },
+  {
+    "brand": "honda",
+    "name": "Trail125",
+    "slug": "trail125",
+    "vpic": 27942
+  },
+  {
+    "brand": "honda",
+    "name": "CRF300L",
+    "slug": "crf300l",
+    "vpic": 28626
+  },
+  {
+    "brand": "honda",
+    "name": "Monkey",
+    "slug": "monkey",
+    "vpic": 28850
+  },
+  {
+    "brand": "honda",
+    "name": "Navi",
+    "slug": "navi",
+    "vpic": 29509
+  },
+  {
+    "brand": "honda",
+    "name": "PCX",
+    "slug": "pcx",
+    "vpic": 29619
+  },
+  {
+    "brand": "honda",
+    "name": "XR150L",
+    "slug": "xr150l",
+    "vpic": 31564
+  },
+  {
+    "brand": "honda",
+    "name": "SCL500",
+    "slug": "scl500",
+    "vpic": 32079
+  },
+  {
+    "brand": "honda",
+    "name": "ADV160",
+    "slug": "adv160",
+    "vpic": 32124
+  },
+  {
+    "brand": "honda",
+    "name": "CRF125F",
+    "slug": "crf125f",
+    "vpic": 33279
+  },
+  {
+    "brand": "honda",
+    "name": "CRF150R",
+    "slug": "crf150r",
+    "vpic": 33282
+  },
+  {
+    "brand": "honda",
+    "name": "CRF250R",
+    "slug": "crf250r",
+    "vpic": 33286
+  },
+  {
+    "brand": "honda",
+    "name": "CRF50F",
+    "slug": "crf50f",
+    "vpic": 33288
+  },
+  {
+    "brand": "honda",
+    "name": "CRF110F",
+    "slug": "crf110f",
+    "vpic": 33289
+  },
+  {
+    "brand": "honda",
+    "name": "CRF450R",
+    "slug": "crf450r",
+    "vpic": 33290
+  },
+  {
+    "brand": "honda",
+    "name": "CRF250F",
+    "slug": "crf250f",
+    "vpic": 33293
+  },
+  {
+    "brand": "honda",
+    "name": "XR650L",
+    "slug": "xr650l",
+    "vpic": 33499
+  },
+  {
+    "brand": "honda",
+    "name": "CBR600RR",
+    "slug": "cbr600rr",
+    "vpic": 33503
+  },
+  {
+    "brand": "honda",
+    "name": "CBR500R",
+    "slug": "cbr500r",
+    "vpic": 33505
+  },
+  {
+    "brand": "honda",
+    "name": "CB500F",
+    "slug": "cb500f",
+    "vpic": 33508
+  },
+  {
+    "brand": "honda",
+    "name": "CBR1000RR",
+    "slug": "cbr1000rr",
+    "vpic": 33515
+  },
+  {
+    "brand": "honda",
+    "name": "CB300F",
+    "slug": "cb300f",
+    "vpic": 33526
+  },
+  {
+    "brand": "honda",
+    "name": "CB300R",
+    "slug": "cb300r",
+    "vpic": 33535
+  },
+  {
+    "brand": "honda",
+    "name": "CBR650R",
+    "slug": "cbr650r",
+    "vpic": 33536
+  },
+  {
+    "brand": "honda",
+    "name": "CB650R",
+    "slug": "cb650r",
+    "vpic": 33537
+  },
+  {
+    "brand": "honda",
+    "name": "NX500",
+    "slug": "nx500",
+    "vpic": 34007
+  },
+  {
+    "brand": "honda",
+    "name": "DAX 125",
+    "slug": "dax-125",
+    "vpic": 35111
+  },
+  {
+    "brand": "honda",
+    "name": "Africa Twin",
+    "slug": "africa-twin",
+    "vpic": 35229
+  },
+  {
+    "brand": "honda",
+    "name": "Fury",
+    "slug": "fury",
+    "vpic": 35230
+  },
+  {
+    "brand": "honda",
+    "name": "NT1100",
+    "slug": "nt1100",
+    "vpic": 35732
+  },
+  {
+    "brand": "honda",
+    "name": "Giorno",
+    "slug": "giorno",
+    "vpic": 36706
+  },
+  {
+    "brand": "honda",
+    "name": "Rebel 1100",
+    "slug": "rebel-1100",
+    "vpic": 36952
+  },
+  {
+    "brand": "honda",
+    "name": "Rebel 300",
+    "slug": "rebel-300",
+    "vpic": 36953
+  },
+  {
+    "brand": "honda",
+    "name": "Rebel 500",
+    "slug": "rebel-500",
+    "vpic": 36954
+  },
+  {
+    "brand": "honda",
+    "name": "Gold Wing Tour",
+    "slug": "gold-wing-tour",
+    "vpic": 37126
+  },
+  {
+    "brand": "honda",
+    "name": "Grom",
+    "slug": "grom",
+    "vpic": 37127
+  },
+  {
+    "brand": "honda",
+    "name": "Africa Twin Adventure Sports",
+    "slug": "africa-twin-adventure-sports",
+    "vpic": 37132
+  },
+  {
+    "brand": "honda",
+    "name": "CB1000 Hornet",
+    "slug": "cb1000-hornet",
+    "vpic": 37996
+  },
+  {
+    "brand": "yamaha",
+    "name": "Zuma 125",
+    "slug": "zuma-125",
+    "vpic": 2893
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZF-R1",
+    "slug": "yzf-r1",
+    "vpic": 3214
+  },
+  {
+    "brand": "yamaha",
+    "name": "XT250",
+    "slug": "xt250",
+    "vpic": 3315
+  },
+  {
+    "brand": "yamaha",
+    "name": "WR450F",
+    "slug": "wr450f",
+    "vpic": 3376
+  },
+  {
+    "brand": "yamaha",
+    "name": "TT-R110",
+    "slug": "tt-r110",
+    "vpic": 3381
+  },
+  {
+    "brand": "yamaha",
+    "name": "PW50",
+    "slug": "pw50",
+    "vpic": 3383
+  },
+  {
+    "brand": "yamaha",
+    "name": "TT-R50",
+    "slug": "tt-r50",
+    "vpic": 11629
+  },
+  {
+    "brand": "yamaha",
+    "name": "TT-R125",
+    "slug": "tt-r125",
+    "vpic": 11631
+  },
+  {
+    "brand": "yamaha",
+    "name": "TT-R230",
+    "slug": "tt-r230",
+    "vpic": 11635
+  },
+  {
+    "brand": "yamaha",
+    "name": "WR250F",
+    "slug": "wr250f",
+    "vpic": 11636
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZ85",
+    "slug": "yz85",
+    "vpic": 11641
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZ125",
+    "slug": "yz125",
+    "vpic": 11642
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZ250",
+    "slug": "yz250",
+    "vpic": 11643
+  },
+  {
+    "brand": "yamaha",
+    "name": "TW200",
+    "slug": "tw200",
+    "vpic": 12740
+  },
+  {
+    "brand": "yamaha",
+    "name": "XSR900",
+    "slug": "xsr900",
+    "vpic": 28329
+  },
+  {
+    "brand": "yamaha",
+    "name": "MT-09",
+    "slug": "mt-09",
+    "vpic": 28330
+  },
+  {
+    "brand": "yamaha",
+    "name": "XSR700",
+    "slug": "xsr700",
+    "vpic": 28331
+  },
+  {
+    "brand": "yamaha",
+    "name": "MT-07",
+    "slug": "mt-07",
+    "vpic": 28332
+  },
+  {
+    "brand": "yamaha",
+    "name": "MT-03",
+    "slug": "mt-03",
+    "vpic": 28991
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZ65",
+    "slug": "yz65",
+    "vpic": 29255
+  },
+  {
+    "brand": "yamaha",
+    "name": "Tracer 9",
+    "slug": "tracer-9",
+    "vpic": 29667
+  },
+  {
+    "brand": "yamaha",
+    "name": "Tenere 700",
+    "slug": "tenere-700",
+    "vpic": 29671
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZF-R3",
+    "slug": "yzf-r3",
+    "vpic": 30328
+  },
+  {
+    "brand": "yamaha",
+    "name": "MT-10",
+    "slug": "mt-10",
+    "vpic": 30330
+  },
+  {
+    "brand": "yamaha",
+    "name": "Bolt",
+    "slug": "bolt",
+    "vpic": 30900
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZ450FX",
+    "slug": "yz450fx",
+    "vpic": 31128
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZ450F",
+    "slug": "yz450f",
+    "vpic": 31129
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZ250F",
+    "slug": "yz250f",
+    "vpic": 31772
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZ250X",
+    "slug": "yz250x",
+    "vpic": 31773
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZ250FX",
+    "slug": "yz250fx",
+    "vpic": 31774
+  },
+  {
+    "brand": "yamaha",
+    "name": "XMAX",
+    "slug": "xmax",
+    "vpic": 36348
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZF-R9",
+    "slug": "yzf-r9",
+    "vpic": 36355
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZF-R7",
+    "slug": "yzf-r7",
+    "vpic": 36357
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZF-R1M",
+    "slug": "yzf-r1m",
+    "vpic": 36359
+  },
+  {
+    "brand": "yamaha",
+    "name": "YZF600W",
+    "slug": "yzf600w",
+    "vpic": 38036
+  },
+  {
+    "brand": "suzuki",
+    "name": "DR-Z125L",
+    "slug": "dr-z125l",
+    "vpic": 3187
+  },
+  {
+    "brand": "suzuki",
+    "name": "RM85",
+    "slug": "rm85",
+    "vpic": 3191
+  },
+  {
+    "brand": "suzuki",
+    "name": "GSX-S1000",
+    "slug": "gsx-s1000",
+    "vpic": 10246
+  },
+  {
+    "brand": "suzuki",
+    "name": "SV650",
+    "slug": "sv650",
+    "vpic": 10296
+  },
+  {
+    "brand": "suzuki",
+    "name": "GSX-R1000R",
+    "slug": "gsx-r1000r",
+    "vpic": 12766
+  },
+  {
+    "brand": "suzuki",
+    "name": "RM-Z250",
+    "slug": "rm-z250",
+    "vpic": 13155
+  },
+  {
+    "brand": "suzuki",
+    "name": "RM-Z450",
+    "slug": "rm-z450",
+    "vpic": 13156
+  },
+  {
+    "brand": "suzuki",
+    "name": "DR-Z400S",
+    "slug": "dr-z400s",
+    "vpic": 13157
+  },
+  {
+    "brand": "suzuki",
+    "name": "GSX-R600",
+    "slug": "gsx-r600",
+    "vpic": 13162
+  },
+  {
+    "brand": "suzuki",
+    "name": "GSX-R750",
+    "slug": "gsx-r750",
+    "vpic": 13163
+  },
+  {
+    "brand": "suzuki",
+    "name": "GSX-R1000",
+    "slug": "gsx-r1000",
+    "vpic": 13179
+  },
+  {
+    "brand": "suzuki",
+    "name": "DR650S",
+    "slug": "dr650s",
+    "vpic": 14594
+  },
+  {
+    "brand": "suzuki",
+    "name": "GSX250R",
+    "slug": "gsx250r",
+    "vpic": 18900
+  },
+  {
+    "brand": "suzuki",
+    "name": "Burgman 400",
+    "slug": "burgman-400",
+    "vpic": 26277
+  },
+  {
+    "brand": "suzuki",
+    "name": "DR-Z400SM",
+    "slug": "dr-z400sm",
+    "vpic": 27299
+  },
+  {
+    "brand": "suzuki",
+    "name": "V-Strom 1050",
+    "slug": "v-strom-1050",
+    "vpic": 27303
+  },
+  {
+    "brand": "suzuki",
+    "name": "V-Strom 650",
+    "slug": "v-strom-650",
+    "vpic": 27458
+  },
+  {
+    "brand": "suzuki",
+    "name": "DR-Z50",
+    "slug": "dr-z50",
+    "vpic": 30390
+  },
+  {
+    "brand": "suzuki",
+    "name": "Hayabusa",
+    "slug": "hayabusa",
+    "vpic": 30574
+  },
+  {
+    "brand": "suzuki",
+    "name": "V-Strom 800DE",
+    "slug": "v-strom-800de",
+    "vpic": 31489
+  },
+  {
+    "brand": "suzuki",
+    "name": "GSX-8S",
+    "slug": "gsx-8s",
+    "vpic": 31490
+  },
+  {
+    "brand": "suzuki",
+    "name": "V-Strom 800",
+    "slug": "v-strom-800",
+    "vpic": 33171
+  },
+  {
+    "brand": "suzuki",
+    "name": "GSX-8R",
+    "slug": "gsx-8r",
+    "vpic": 33295
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "F 800 GS",
+    "slug": "f-800-gs",
+    "vpic": 1739
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "S 1000 RR",
+    "slug": "s-1000-rr",
+    "vpic": 1742
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "K 1600 GT",
+    "slug": "k-1600-gt",
+    "vpic": 1752
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "K 1600 GTL",
+    "slug": "k-1600-gtl",
+    "vpic": 1753
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "S 1000 R",
+    "slug": "s-1000-r",
+    "vpic": 1759
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "S 1000 XR",
+    "slug": "s-1000-xr",
+    "vpic": 10045
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "G 310 R",
+    "slug": "g-310-r",
+    "vpic": 26611
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "G 310 GS",
+    "slug": "g-310-gs",
+    "vpic": 26612
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "C 400 GT",
+    "slug": "c-400-gt",
+    "vpic": 26613
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "K 1600 B",
+    "slug": "k-1600-b",
+    "vpic": 26636
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "R 18 Classic",
+    "slug": "r-18-classic",
+    "vpic": 28092
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "R 18",
+    "slug": "r-18",
+    "vpic": 28093
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "CE 04",
+    "slug": "ce-04",
+    "vpic": 29435
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "CE 02",
+    "slug": "ce-02",
+    "vpic": 33564
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "R 18 Roctane",
+    "slug": "r-18-roctane",
+    "vpic": 33565
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "R 18 B",
+    "slug": "r-18-b",
+    "vpic": 33566
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "R 18 Transcontinental",
+    "slug": "r-18-transcontinental",
+    "vpic": 33567
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "F 900 GS",
+    "slug": "f-900-gs",
+    "vpic": 33568
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "F 900 GS Adventure",
+    "slug": "f-900-gs-adventure",
+    "vpic": 33569
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "F 900 R",
+    "slug": "f-900-r",
+    "vpic": 33570
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "F 900 XR",
+    "slug": "f-900-xr",
+    "vpic": 33571
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "M 1000 XR",
+    "slug": "m-1000-xr",
+    "vpic": 33572
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "M 1000 R",
+    "slug": "m-1000-r",
+    "vpic": 33573
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "R 1300 GS",
+    "slug": "r-1300-gs",
+    "vpic": 33576
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "R 12",
+    "slug": "r-12",
+    "vpic": 33577
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "R 12 nineT",
+    "slug": "r-12-ninet",
+    "vpic": 33578
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "F 900 GS-P",
+    "slug": "f-900-gs-p",
+    "vpic": 35419
+  },
+  {
+    "brand": "bmw-motorrad",
+    "name": "R 1300 GS Adventure",
+    "slug": "r-1300-gs-adventure",
+    "vpic": 35420
+  },
+  {
+    "brand": "ducati",
+    "name": "Monster",
+    "slug": "monster",
+    "vpic": 2927
+  },
+  {
+    "brand": "ducati",
+    "name": "Panigale V4",
+    "slug": "panigale-v4",
+    "vpic": 24748
+  },
+  {
+    "brand": "ducati",
+    "name": "Multistrada",
+    "slug": "multistrada",
+    "vpic": 27945
+  },
+  {
+    "brand": "ducati",
+    "name": "Hypermotard",
+    "slug": "hypermotard",
+    "vpic": 27946
+  },
+  {
+    "brand": "ducati",
+    "name": "Streetfighter",
+    "slug": "streetfighter",
+    "vpic": 27948
+  },
+  {
+    "brand": "ducati",
+    "name": "Scrambler",
+    "slug": "scrambler",
+    "vpic": 27950
+  },
+  {
+    "brand": "ducati",
+    "name": "SuperSport",
+    "slug": "supersport",
+    "vpic": 27951
+  },
+  {
+    "brand": "ducati",
+    "name": "Desert X",
+    "slug": "desert-x",
+    "vpic": 30751
+  },
+  {
+    "brand": "ducati",
+    "name": "Panigale V2",
+    "slug": "panigale-v2",
+    "vpic": 38298
+  },
+  {
+    "brand": "ktm",
+    "name": "FREERIDE",
+    "slug": "freeride",
+    "vpic": 13485
+  },
+  {
+    "brand": "ktm",
+    "name": "Super Duke R",
+    "slug": "super-duke-r",
+    "vpic": 13486
+  },
+  {
+    "brand": "ktm",
+    "name": "Super Adventure",
+    "slug": "super-adventure",
+    "vpic": 13487
+  },
+  {
+    "brand": "ktm",
+    "name": "1090 Adventure",
+    "slug": "1090-adventure",
+    "vpic": 18885
+  },
+  {
+    "brand": "ktm",
+    "name": "Super Duke GT",
+    "slug": "super-duke-gt",
+    "vpic": 18886
+  },
+  {
+    "brand": "ktm",
+    "name": "1190 Adventure",
+    "slug": "1190-adventure",
+    "vpic": 19154
+  },
+  {
+    "brand": "ktm",
+    "name": "690 Enduro",
+    "slug": "690-enduro",
+    "vpic": 26521
+  },
+  {
+    "brand": "ktm",
+    "name": "690 SMC",
+    "slug": "690-smc",
+    "vpic": 26522
+  },
+  {
+    "brand": "ktm",
+    "name": "690 Duke",
+    "slug": "690-duke",
+    "vpic": 26523
+  },
+  {
+    "brand": "ktm",
+    "name": "790 Duke",
+    "slug": "790-duke",
+    "vpic": 26529
+  },
+  {
+    "brand": "ktm",
+    "name": "790 Adventure",
+    "slug": "790-adventure",
+    "vpic": 26530
+  },
+  {
+    "brand": "ktm",
+    "name": "990 Duke",
+    "slug": "990-duke",
+    "vpic": 32639
+  },
+  {
+    "brand": "ktm",
+    "name": "990 RC R",
+    "slug": "990-rc-r",
+    "vpic": 35449
+  },
+  {
+    "brand": "triumph",
+    "name": "Daytona 660",
+    "slug": "daytona-660",
+    "vpic": 34792
+  },
+  {
+    "brand": "triumph",
+    "name": "Bobber TFC",
+    "slug": "bobber-tfc",
+    "vpic": 35288
+  },
+  {
+    "brand": "triumph",
+    "name": "TF250-X",
+    "slug": "tf250-x",
+    "vpic": 36401
+  },
+  {
+    "brand": "triumph",
+    "name": "TF450-RC Edition",
+    "slug": "tf450-rc-edition",
+    "vpic": 36402
+  },
+  {
+    "brand": "triumph",
+    "name": "Tiger Sport 660",
+    "slug": "tiger-sport-660",
+    "vpic": 38174
+  },
+  {
+    "brand": "triumph",
+    "name": "Tiger Sport 800",
+    "slug": "tiger-sport-800",
+    "vpic": 38175
+  },
+  {
+    "brand": "triumph",
+    "name": "Tiger 850 Sport",
+    "slug": "tiger-850-sport",
+    "vpic": 38176
+  },
+  {
+    "brand": "triumph",
+    "name": "Trident 660",
+    "slug": "trident-660",
+    "vpic": 38177
+  },
+  {
+    "brand": "triumph",
+    "name": "Speed Twin 1200",
+    "slug": "speed-twin-1200",
+    "vpic": 38179
+  },
+  {
+    "brand": "triumph",
+    "name": "Speed Twin 900",
+    "slug": "speed-twin-900",
+    "vpic": 38180
+  },
+  {
+    "brand": "triumph",
+    "name": "Speed 400",
+    "slug": "speed-400",
+    "vpic": 38182
+  },
+  {
+    "brand": "triumph",
+    "name": "Scrambler 400 X",
+    "slug": "scrambler-400-x",
+    "vpic": 38183
+  },
+  {
+    "brand": "triumph",
+    "name": "Scrambler 1200 X",
+    "slug": "scrambler-1200-x",
+    "vpic": 38185
+  },
+  {
+    "brand": "triumph",
+    "name": "Scrambler 1200 XE",
+    "slug": "scrambler-1200-xe",
+    "vpic": 38186
+  },
+  {
+    "brand": "triumph",
+    "name": "Scrambler 900",
+    "slug": "scrambler-900",
+    "vpic": 38187
+  },
+  {
+    "brand": "triumph",
+    "name": "Street Triple R",
+    "slug": "street-triple-r",
+    "vpic": 38188
+  },
+  {
+    "brand": "triumph",
+    "name": "Street Triple RS",
+    "slug": "street-triple-rs",
+    "vpic": 38189
+  },
+  {
+    "brand": "triumph",
+    "name": "Bonneville T100",
+    "slug": "bonneville-t100",
+    "vpic": 38191
+  },
+  {
+    "brand": "triumph",
+    "name": "Bonneville T120",
+    "slug": "bonneville-t120",
+    "vpic": 38192
+  },
+  {
+    "brand": "triumph",
+    "name": "Bonneville Speedmaster",
+    "slug": "bonneville-speedmaster",
+    "vpic": 38193
+  },
+  {
+    "brand": "triumph",
+    "name": "Bonneville Bobber",
+    "slug": "bonneville-bobber",
+    "vpic": 38194
+  },
+  {
+    "brand": "triumph",
+    "name": "Thruxton RS",
+    "slug": "thruxton-rs",
+    "vpic": 38199
+  },
+  {
+    "brand": "triumph",
+    "name": "Speed Triple 1200 RS",
+    "slug": "speed-triple-1200-rs",
+    "vpic": 38200
+  },
+  {
+    "brand": "triumph",
+    "name": "Speed Triple 1200 RR",
+    "slug": "speed-triple-1200-rr",
+    "vpic": 38201
+  },
+  {
+    "brand": "triumph",
+    "name": "Speed Triple 1200 RX",
+    "slug": "speed-triple-1200-rx",
+    "vpic": 38202
+  },
+  {
+    "brand": "triumph",
+    "name": "Tiger 1200 GT",
+    "slug": "tiger-1200-gt",
+    "vpic": 38203
+  },
+  {
+    "brand": "triumph",
+    "name": "Tiger 900 GT",
+    "slug": "tiger-900-gt",
+    "vpic": 38205
+  },
+  {
+    "brand": "triumph",
+    "name": "Tiger 900 Rally",
+    "slug": "tiger-900-rally",
+    "vpic": 38206
+  },
+  {
+    "brand": "triumph",
+    "name": "Tiger 1200 Rally",
+    "slug": "tiger-1200-rally",
+    "vpic": 38207
+  },
+  {
+    "brand": "cfmoto",
+    "name": "Papio",
+    "slug": "papio",
+    "vpic": 31927
+  },
+  {
+    "brand": "cfmoto",
+    "name": "300NK",
+    "slug": "300nk",
+    "vpic": 31928
+  },
+  {
+    "brand": "cfmoto",
+    "name": "300SS",
+    "slug": "300ss",
+    "vpic": 31929
+  },
+  {
+    "brand": "cfmoto",
+    "name": "450SS",
+    "slug": "450ss",
+    "vpic": 31930
+  },
+  {
+    "brand": "cfmoto",
+    "name": "650NK",
+    "slug": "650nk",
+    "vpic": 31931
+  },
+  {
+    "brand": "cfmoto",
+    "name": "650 ADVentura",
+    "slug": "650-adventura",
+    "vpic": 31932
+  },
+  {
+    "brand": "cfmoto",
+    "name": "700CL-X",
+    "slug": "700cl-x",
+    "vpic": 31933
+  },
+  {
+    "brand": "cfmoto",
+    "name": "IBEX 800",
+    "slug": "ibex-800",
+    "vpic": 31934
+  },
+  {
+    "brand": "cfmoto",
+    "name": "450NK",
+    "slug": "450nk",
+    "vpic": 36103
+  },
+  {
+    "brand": "cfmoto",
+    "name": "450CL",
+    "slug": "450cl",
+    "vpic": 36105
+  },
+  {
+    "brand": "cfmoto",
+    "name": "675SS",
+    "slug": "675ss",
+    "vpic": 36106
+  },
+  {
+    "brand": "cfmoto",
+    "name": "675NK",
+    "slug": "675nk",
+    "vpic": 36107
+  },
+  {
+    "brand": "cfmoto",
+    "name": "800NK",
+    "slug": "800nk",
+    "vpic": 36108
+  },
+  {
+    "brand": "aprilia",
+    "name": "SR 50",
+    "slug": "sr-50",
+    "vpic": 4021
+  },
+  {
+    "brand": "aprilia",
+    "name": "RSV4",
+    "slug": "rsv4",
+    "vpic": 10391
+  },
+  {
+    "brand": "aprilia",
+    "name": "Tuono",
+    "slug": "tuono",
+    "vpic": 10394
+  },
+  {
+    "brand": "aprilia",
+    "name": "Tuareg",
+    "slug": "tuareg",
+    "vpic": 30426
+  },
+  {
+    "brand": "aprilia",
+    "name": "RS 457",
+    "slug": "rs-457",
+    "vpic": 35158
+  },
+  {
+    "brand": "aprilia",
+    "name": "RS 660",
+    "slug": "rs-660",
+    "vpic": 35159
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Himalayan 411",
+    "slug": "himalayan-411",
+    "vpic": 25881
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "INT 650",
+    "slug": "int-650",
+    "vpic": 25882
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Classic 350",
+    "slug": "classic-350",
+    "vpic": 28035
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Meteor 350",
+    "slug": "meteor-350",
+    "vpic": 28037
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Super Meteor 650",
+    "slug": "super-meteor-650",
+    "vpic": 36597
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Shotgun 650",
+    "slug": "shotgun-650",
+    "vpic": 36598
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "INT Bear 650",
+    "slug": "int-bear-650",
+    "vpic": 36599
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Scram 411",
+    "slug": "scram-411",
+    "vpic": 36600
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Hunter 350",
+    "slug": "hunter-350",
+    "vpic": 36601
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Goan Classic 350",
+    "slug": "goan-classic-350",
+    "vpic": 36602
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Guerrilla 450",
+    "slug": "guerrilla-450",
+    "vpic": 38432
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Himalayan 450",
+    "slug": "himalayan-450",
+    "vpic": 38433
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Bullet 350",
+    "slug": "bullet-350",
+    "vpic": 38434
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Bullet 650",
+    "slug": "bullet-650",
+    "vpic": 38435
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Classic 650",
+    "slug": "classic-650",
+    "vpic": 38436
+  },
+  {
+    "brand": "royal-enfield",
+    "name": "Continental GT 650",
+    "slug": "continental-gt-650",
+    "vpic": 38439
+  },
+  {
+    "brand": "husqvarna",
+    "name": "TE 250",
+    "slug": "te-250",
+    "vpic": 5225
+  },
+  {
+    "brand": "husqvarna",
+    "name": "TE 310",
+    "slug": "te-310",
+    "vpic": 5226
+  },
+  {
+    "brand": "husqvarna",
+    "name": "TE 450",
+    "slug": "te-450",
+    "vpic": 5227
+  },
+  {
+    "brand": "husqvarna",
+    "name": "SM 450 R",
+    "slug": "sm-450-r",
+    "vpic": 5228
+  },
+  {
+    "brand": "husqvarna",
+    "name": "SM 510 R",
+    "slug": "sm-510-r",
+    "vpic": 5229
+  },
+  {
+    "brand": "husqvarna",
+    "name": "TE 510",
+    "slug": "te-510",
+    "vpic": 5233
+  },
+  {
+    "brand": "husqvarna",
+    "name": "TE 630",
+    "slug": "te-630",
+    "vpic": 5241
+  },
+  {
+    "brand": "husqvarna",
+    "name": "SM 630",
+    "slug": "sm-630",
+    "vpic": 5242
+  },
+  {
+    "brand": "husqvarna",
+    "name": "TE 449",
+    "slug": "te-449",
+    "vpic": 10420
+  },
+  {
+    "brand": "husqvarna",
+    "name": "TE 511",
+    "slug": "te-511",
+    "vpic": 10421
+  },
+  {
+    "brand": "husqvarna",
+    "name": "SMR 449",
+    "slug": "smr-449",
+    "vpic": 10422
+  },
+  {
+    "brand": "husqvarna",
+    "name": "SMR 511",
+    "slug": "smr-511",
+    "vpic": 10423
+  },
+  {
+    "brand": "husqvarna",
+    "name": "701 Supermoto",
+    "slug": "701-supermoto",
+    "vpic": 26533
+  },
+  {
+    "brand": "husqvarna",
+    "name": "Vitpilen 701",
+    "slug": "vitpilen-701",
+    "vpic": 26536
+  },
+  {
+    "brand": "husqvarna",
+    "name": "Svartpilen 701",
+    "slug": "svartpilen-701",
+    "vpic": 26537
+  },
+  {
+    "brand": "husqvarna",
+    "name": "701 Enduro",
+    "slug": "701-enduro",
+    "vpic": 29360
+  },
+  {
+    "brand": "husqvarna",
+    "name": "Norden 901",
+    "slug": "norden-901",
+    "vpic": 33722
+  },
+  {
+    "brand": "husqvarna",
+    "name": "Pioneer",
+    "slug": "pioneer",
+    "vpic": 34754
+  },
+  {
+    "brand": "husqvarna",
+    "name": "WR 300",
+    "slug": "wr-300",
+    "vpic": 35321
+  },
+  {
+    "brand": "husqvarna",
+    "name": "Vektorr",
+    "slug": "vektorr",
+    "vpic": 35406
+  },
+  {
+    "brand": "mv-agusta",
+    "name": "Turismo Veloce",
+    "slug": "turismo-veloce",
+    "vpic": 32021
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Fat Boy",
+    "slug": "fat-boy",
+    "vpic": 8502
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Breakout",
+    "slug": "breakout",
+    "vpic": 8506
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Police Road King",
+    "slug": "police-road-king",
+    "vpic": 8507
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Street Glide",
+    "slug": "street-glide",
+    "vpic": 8515
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "CVO Street Glide",
+    "slug": "cvo-street-glide",
+    "vpic": 8525
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Nightster",
+    "slug": "nightster",
+    "vpic": 11330
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "CVO Road Glide",
+    "slug": "cvo-road-glide",
+    "vpic": 11424
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Police Electra Glide",
+    "slug": "police-electra-glide",
+    "vpic": 12627
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Pan America",
+    "slug": "pan-america",
+    "vpic": 28728
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Harley-Davidson X350RA",
+    "slug": "harley-davidson-x350ra",
+    "vpic": 31380
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Police Road Glide",
+    "slug": "police-road-glide",
+    "vpic": 33559
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Road Glide",
+    "slug": "road-glide",
+    "vpic": 36067
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Street Glide Ultra",
+    "slug": "street-glide-ultra",
+    "vpic": 36544
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Road King Special",
+    "slug": "road-king-special",
+    "vpic": 36545
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "CVO Road Glide ST",
+    "slug": "cvo-road-glide-st",
+    "vpic": 36546
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "CVO Road Glide RR",
+    "slug": "cvo-road-glide-rr",
+    "vpic": 36547
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Low Rider S",
+    "slug": "low-rider-s",
+    "vpic": 36548
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Low Rider ST",
+    "slug": "low-rider-st",
+    "vpic": 36549
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Heritage Classic",
+    "slug": "heritage-classic",
+    "vpic": 36551
+  },
+  {
+    "brand": "harley-davidson",
+    "name": "Street Bob",
+    "slug": "street-bob",
+    "vpic": 36552
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Chief",
+    "slug": "chief",
+    "vpic": 6049
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Chief Dark Horse",
+    "slug": "chief-dark-horse",
+    "vpic": 11914
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Springfield",
+    "slug": "springfield",
+    "vpic": 11916
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Chieftain Dark Horse",
+    "slug": "chieftain-dark-horse",
+    "vpic": 11917
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Roadmaster",
+    "slug": "roadmaster",
+    "vpic": 14785
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Chieftain Limited",
+    "slug": "chieftain-limited",
+    "vpic": 14786
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Springfield Dark Horse",
+    "slug": "springfield-dark-horse",
+    "vpic": 18948
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Roadmaster Elite",
+    "slug": "roadmaster-elite",
+    "vpic": 18954
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Scout Bobber",
+    "slug": "scout-bobber",
+    "vpic": 18956
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Sport Chief",
+    "slug": "sport-chief",
+    "vpic": 21625
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Roadmaster Dark Horse",
+    "slug": "roadmaster-dark-horse",
+    "vpic": 26252
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Challenger",
+    "slug": "challenger",
+    "vpic": 27654
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Super Chief",
+    "slug": "super-chief",
+    "vpic": 28454
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Chief Bobber",
+    "slug": "chief-bobber",
+    "vpic": 28455
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Pursuit",
+    "slug": "pursuit",
+    "vpic": 29586
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Roadmaster Limited",
+    "slug": "roadmaster-limited",
+    "vpic": 29626
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Indian Challenger Dark Horse",
+    "slug": "indian-challenger-dark-horse",
+    "vpic": 29628
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Indian Challenger Limited",
+    "slug": "indian-challenger-limited",
+    "vpic": 29629
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Indian Challenger Elite",
+    "slug": "indian-challenger-elite",
+    "vpic": 30790
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Indian Pursuit Dark Horse",
+    "slug": "indian-pursuit-dark-horse",
+    "vpic": 30791
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Indian Pursuit Limited",
+    "slug": "indian-pursuit-limited",
+    "vpic": 30793
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Chief Bobber Dark Horse",
+    "slug": "chief-bobber-dark-horse",
+    "vpic": 31085
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Chieftain",
+    "slug": "chieftain",
+    "vpic": 32653
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Super Chief Limited",
+    "slug": "super-chief-limited",
+    "vpic": 32654
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Scout Classic",
+    "slug": "scout-classic",
+    "vpic": 33942
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Sport Scout",
+    "slug": "sport-scout",
+    "vpic": 33943
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "101 Scout",
+    "slug": "101-scout",
+    "vpic": 33944
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Super Scout",
+    "slug": "super-scout",
+    "vpic": 33945
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Scout Sixty Bobber",
+    "slug": "scout-sixty-bobber",
+    "vpic": 35241
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Sport Scout Sixty",
+    "slug": "sport-scout-sixty",
+    "vpic": 35242
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Scout Sixty Classic",
+    "slug": "scout-sixty-classic",
+    "vpic": 35243
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Chieftain PowerPlus",
+    "slug": "chieftain-powerplus",
+    "vpic": 36470
+  },
+  {
+    "brand": "indian-motorcycle",
+    "name": "Roadmaster PowerPlus",
+    "slug": "roadmaster-powerplus",
+    "vpic": 36471
+  },
+  {
+    "brand": "benelli",
+    "name": "Caffenero",
+    "slug": "caffenero",
+    "vpic": 10557
+  },
+  {
+    "brand": "benelli",
+    "name": "Zafferano",
+    "slug": "zafferano",
+    "vpic": 10558
+  },
+  {
+    "brand": "benelli",
+    "name": "302",
+    "slug": "302",
+    "vpic": 17625
+  },
+  {
+    "brand": "benelli",
+    "name": "TRK",
+    "slug": "trk",
+    "vpic": 28200
+  },
+  {
+    "brand": "benelli",
+    "name": "TNT",
+    "slug": "tnt",
+    "vpic": 29792
+  },
+  {
+    "brand": "benelli",
+    "name": "VZ",
+    "slug": "vz",
+    "vpic": 29794
+  },
+  {
+    "brand": "benelli",
+    "name": "Leoncino",
+    "slug": "leoncino",
+    "vpic": 29806
+  },
+  {
+    "brand": "benelli",
+    "name": "Panarea",
+    "slug": "panarea",
+    "vpic": 29808
+  },
+  {
+    "brand": "benelli",
+    "name": "Imperiale",
+    "slug": "imperiale",
+    "vpic": 29809
+  },
+  {
+    "brand": "benelli",
+    "name": "Tornado",
+    "slug": "tornado",
+    "vpic": 36171
+  },
+  {
+    "brand": "moto-guzzi",
+    "name": "V7 Stone",
+    "slug": "v7-stone",
+    "vpic": 13419
+  },
+  {
+    "brand": "moto-guzzi",
+    "name": "V7 Special",
+    "slug": "v7-special",
+    "vpic": 13421
+  },
+  {
+    "brand": "moto-guzzi",
+    "name": "V9 Bobber",
+    "slug": "v9-bobber",
+    "vpic": 27916
+  },
+  {
+    "brand": "moto-guzzi",
+    "name": "V85 TT",
+    "slug": "v85-tt",
+    "vpic": 33249
+  },
+  {
+    "brand": "moto-guzzi",
+    "name": "V100",
+    "slug": "v100",
+    "vpic": 33250
+  },
+  {
+    "brand": "moto-guzzi",
+    "name": "Stelvio",
+    "slug": "stelvio",
+    "vpic": 34099
+  },
+  {
+    "brand": "vespa",
+    "name": "946",
+    "slug": "946",
+    "vpic": 28120
+  },
+  {
+    "brand": "vespa",
+    "name": "Elettrica",
+    "slug": "elettrica",
+    "vpic": 28511
+  },
+  {
+    "brand": "gasgas",
+    "name": "ES 700",
+    "slug": "es-700",
+    "vpic": 29711
+  },
+  {
+    "brand": "gasgas",
+    "name": "SM 700",
+    "slug": "sm-700",
+    "vpic": 29712
+  },
+  {
+    "brand": "kymco",
+    "name": "People",
+    "slug": "people",
+    "vpic": 5548
+  },
+  {
+    "brand": "kymco",
+    "name": "Agility City",
+    "slug": "agility-city",
+    "vpic": 5558
+  },
+  {
+    "brand": "kymco",
+    "name": "Downtown",
+    "slug": "downtown",
+    "vpic": 5560
+  },
+  {
+    "brand": "kymco",
+    "name": "Agility",
+    "slug": "agility",
+    "vpic": 5576
+  },
+  {
+    "brand": "kymco",
+    "name": "Super 8",
+    "slug": "super-8",
+    "vpic": 11321
+  },
+  {
+    "brand": "kymco",
+    "name": "K-Pipe",
+    "slug": "k-pipe",
+    "vpic": 11322
+  },
+  {
+    "brand": "kymco",
+    "name": "X-Town",
+    "slug": "x-town",
+    "vpic": 28823
+  },
+  {
+    "brand": "kymco",
+    "name": "Like",
+    "slug": "like",
+    "vpic": 28824
+  },
+  {
+    "brand": "kymco",
+    "name": "AK 550i",
+    "slug": "ak-550i",
+    "vpic": 35268
+  },
+  {
+    "brand": "beta",
+    "name": "RS",
+    "slug": "rs",
+    "vpic": 25791
+  },
+  {
+    "brand": "beta",
+    "name": "RR",
+    "slug": "rr",
+    "vpic": 26127
+  },
+  {
+    "brand": "beta",
+    "name": "Xtrainer",
+    "slug": "xtrainer",
+    "vpic": 26129
+  },
+  {
+    "brand": "beta",
+    "name": "Evo",
+    "slug": "evo",
+    "vpic": 26134
+  },
+  {
+    "brand": "beta",
+    "name": "RX",
+    "slug": "rx",
+    "vpic": 31693
+  },
+  {
+    "brand": "beta",
+    "name": "Alp",
+    "slug": "alp",
+    "vpic": 36514
+  },
+  {
+    "brand": "zero-motorcycles",
+    "name": "S",
+    "slug": "s",
+    "vpic": 13378
+  },
+  {
+    "brand": "zero-motorcycles",
+    "name": "DS",
+    "slug": "ds",
+    "vpic": 13394
+  },
+  {
+    "brand": "zero-motorcycles",
+    "name": "X",
+    "slug": "x",
+    "vpic": 13401
+  },
+  {
+    "brand": "zero-motorcycles",
+    "name": "SR",
+    "slug": "sr",
+    "vpic": 14714
+  },
+  {
+    "brand": "zero-motorcycles",
+    "name": "FXE",
+    "slug": "fxe",
+    "vpic": 28971
+  },
+  {
+    "brand": "zero-motorcycles",
+    "name": "DSR",
+    "slug": "dsr",
+    "vpic": 32530
+  },
+  {
+    "brand": "zero-motorcycles",
+    "name": "XE",
+    "slug": "xe",
+    "vpic": 36481
+  },
+  {
+    "brand": "zero-motorcycles",
+    "name": "XB",
+    "slug": "xb",
+    "vpic": 36482
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "consulted": "2026-12-19",
+  "market": "US",
+  "scope": "NHTSA vPIC MY2025 model labels only, not manufacturing dates or Peru availability. Existing active taxonomy from LSG development. Generic demonstration specifications simulated.",
+  "sources": {
+    "kawasaki": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2025/vehicletype/motorcycle?format=json",
+    "honda": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Honda/modelyear/2025/vehicletype/motorcycle?format=json",
+    "yamaha": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Yamaha/modelyear/2025/vehicletype/motorcycle?format=json",
+    "suzuki": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Suzuki/modelyear/2025/vehicletype/motorcycle?format=json",
+    "bmw-motorrad": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/BMW/modelyear/2025/vehicletype/motorcycle?format=json",
+    "ducati": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Ducati/modelyear/2025/vehicletype/motorcycle?format=json",
+    "ktm": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/KTM/modelyear/2025/vehicletype/motorcycle?format=json",
+    "triumph": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Triumph/modelyear/2025/vehicletype/motorcycle?format=json",
+    "cfmoto": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/CFMOTO/modelyear/2025/vehicletype/motorcycle?format=json",
+    "aprilia": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Aprilia/modelyear/2025/vehicletype/motorcycle?format=json",
+    "royal-enfield": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Royal%20Enfield/modelyear/2025/vehicletype/motorcycle?format=json",
+    "husqvarna": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Husqvarna/modelyear/2025/vehicletype/motorcycle?format=json",
+    "mv-agusta": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/MV%20Agusta/modelyear/2025/vehicletype/motorcycle?format=json",
+    "harley-davidson": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Harley-Davidson/modelyear/2025/vehicletype/motorcycle?format=json",
+    "indian-motorcycle": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Indian/modelyear/2025/vehicletype/motorcycle?format=json",
+    "benelli": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Benelli/modelyear/2025/vehicletype/motorcycle?format=json",
+    "moto-guzzi": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Moto%20Guzzi/modelyear/2025/vehicletype/motorcycle?format=json",
+    "vespa": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Vespa/modelyear/2025/vehicletype/motorcycle?format=json",
+    "gasgas": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/GasGas/modelyear/2025/vehicletype/motorcycle?format=json",
+    "kymco": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kymco/modelyear/2025/vehicletype/motorcycle?format=json",
+    "beta": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Beta/modelyear/2025/vehicletype/motorcycle?format=json",
+    "zero-motorcycles": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Zero%20Motorcycles/modelyear/2025/vehicletype/motorcycle?format=json"
+  },
+  "generation": "https://content2.kawasaki.com/ContentStorage/KMC/PressReleases/765/2055db99-775c-4aed-977e-01e12a0a1c8e.pdf",
+  "accessory": "https://www.kawasaki.com/en-us/shop/vehicle-accessories/none/999942008/tall-windshield-clear"
+}

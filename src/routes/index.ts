@@ -33,6 +33,7 @@ import productAdminRoutes
     from '../modules/products/product.admin.routes';
 
 import publicProducts from '../modules/products/public/public-product.routes';
+import { mediaRouter } from '../modules/products/images/media.routes';
 
 const router = Router();
 
@@ -53,6 +54,7 @@ router.use('/auth', authRoutes);
 // ========================================
 
 router.use('/public/products', publicProducts);
+router.use('/public', mediaRouter);
 router.use(
     '/public/motorcycles',
     motorcyclePublicRoutes

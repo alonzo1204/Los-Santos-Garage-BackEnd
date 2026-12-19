@@ -2,6 +2,8 @@
 
 **Modelo local aprobado por el propietario para la autorización 2.** Solo infraestructura. Migraciones y pruebas persistentes requieren autorizaciones separadas. Detenerse ante cualquier error o discrepancia. No reinicializar directorios con residuos.
 
+**Estado del 19 de diciembre de 2026.** El operador confirmó Inspect, Permissions y Tests con 31/31 y se verificó el manifiesto archivado con clean. No repetir los permisos ni el preflight que exige la matriz antigua. El script fija la revisión histórica. Una ejecución nueva requiere autorización, sincronización, instalación desde el lockfile actualizado y revisión de hashes. El trabajo del catálogo de presentación se realizó en desarrollo sin transferir muestras al clúster aislado.
+
 ## 1. Arquitectura y requisitos
 
 | Entorno | Destino | Política |
@@ -182,7 +184,7 @@ SELECT has_schema_privilege('lsg_it_runner','public','CREATE') AS must_be_false,
 
 El runner solo recibe SELECT de id en las nueve tablas no modificadas para detectar residuos y dependencias antes de borrar. Las otras diez admiten lectura, inserción y borrado de datos sintéticos. Solo las cuatro editables permiten UPDATE. No conceder TEMP, TRUNCATE ni CREATE al runner. Las restricciones de acceso del esquema y las reglas HBA se limitan al clúster dedicado. El migrador queda sin login después del paso anterior. Si necesita otra ventana, pedir autorización al DBA. No ejecutar semillas, undo ni cambios automáticos sobre tablas desconocidas.
 
-### 3.1 Ventana de integración 4.3.7 · pendiente del operador
+### 3.1 Ventana de integración 4.3.7 · histórica y completada
 
 No repetir las secciones históricas 2 ni 3. Usar una consola Windows PowerShell sin elevar, sin perfil, sin transcripción y sin secretos heredados. Cuenta local de confianza, clúster dedicado y ventana sin otros escritores. El clon debe estar en f3592c2 con los cambios locales revisados del Prompt 16. Los hashes de [run.ps1](integration/run.ps1) fijan esa revisión. Al publicar una revisión posterior, revisar y actualizar explícitamente los hashes y el commit antes de otra corrida. No desactivar comprobaciones.
 

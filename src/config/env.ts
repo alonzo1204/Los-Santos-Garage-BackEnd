@@ -10,6 +10,8 @@ if (testing && !offline) requireTarget(process.env, 'runner');
 export const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
 
+  FIREBASE_STORAGE_BUCKET: z.string().regex(/^[a-z0-9][a-z0-9.-]{1,61}[a-z0-9]$/).optional(),
+  TRUST_PROXY_HOPS: z.enum(['0','1']).default('0'),
   PORT: z.coerce.number().int().min(1).max(65535).default(3000),
 
   APP_NAME: z.string().default('LOS SANTOS GARAGE'),

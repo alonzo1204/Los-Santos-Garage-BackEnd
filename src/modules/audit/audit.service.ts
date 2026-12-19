@@ -26,13 +26,13 @@ class AuditService {
         ipAddress: input.ipAddress ?? null,
         userAgent: input.userAgent ?? null,
       }, { transaction });
-    } catch (error) {
+    } catch {
       if (transaction) {
         logger.error({ action: input.action }, 'Transactional audit write failed');
         throw new AppError(500, 'Unable to record administrative action', 'AUDIT_WRITE_FAILED');
       }
       logger.error(
-        { err: error, action: input.action },
+        { action: input.action },
         'Failed to create audit log'
       );
     }

@@ -1,3 +1,4 @@
+import { env } from '../../../config/env';
 import { publicDto } from './public-product.dto';
 import { QueryTypes } from 'sequelize';
 import { sequelize } from '../../../config/database';
@@ -9,7 +10,7 @@ import type { CatalogQuery } from './public-product.schema';
 export type View = 'catalog' | 'featured' | 'brands' | 'categories' | 'detail' | 'compatibilities' | 'related';
 
 // Only fixed SQL fragments are composed. All request values go through PostgreSQL binds.
-function visible(detail: boolean) {
+export function visible(detail: boolean) {
   // Avoid materializing long descriptions for every row when counting a catalog page.
   return `SELECT p.id, p.slug, p.sku, p.name AS technical, p.product_type, p.compatibility_type,
   p.category_id, c.name AS category, c.slug AS category_slug,
@@ -22,6 +23,7 @@ function visible(detail: boolean) {
   JOIN public.categories c ON c.id=p.category_id AND c.is_active
   LEFT JOIN public.product_brands b ON b.id=p.brand_id
   WHERE p.is_active AND (p.brand_id IS NULL OR b.is_active)
+    ${env.NODE_ENV === 'development' ? '' : "AND upper(p.sku) NOT LIKE 'LSG-DEMO-%'"}
     AND l.status='PUBLISHED' AND l.published_at IS NOT NULL AND length(trim(l.title))>0
     AND l.currency IN ('PEN','USD') AND l.availability IN ('IN_STOCK','LOW_STOCK','OUT_OF_STOCK','ON_REQUEST','PREORDER')
     AND ((l.price_on_request AND l.regular_price IS NULL AND l.sale_price IS NULL)
@@ -42,7 +44,9 @@ const fitDto = `jsonb_build_object('variantId',f.variant_id,'variant',f.variant,
 const fitOrder = 'f.variant_id,f.starts,f.ends,f.id';
 const image = `jsonb_build_object('url',i.url,'altText',i.alt_text)`;
 const images = `FROM public.product_images i WHERE i.product_id=r.id AND i.is_active
-  AND i.url ~* '^https://[^/@?#[:space:]]+(/[^?#[:space:]]*)?([?]alt=media)?$'
+  AND (i.url ~* '^https://[^/@?#[:space:]]+(/[^?#[:space:]]*)?([?]alt=media)?$'
+    OR i.url ~ '^/api/v1/public/media/[a-f0-9-]{36}[.]webp$'
+    ${env.NODE_ENV === 'development' ? "OR i.url ~ '^/api/v1/public/demo-images/lsg-demo-[a-z0-9-]+[.]webp$'" : ''})
   AND position(chr(92) in i.url)=0 ORDER BY i.is_primary DESC,i.sort_order,i.created_at,i.id`;
 
 function card(detail: boolean, selected: boolean) {

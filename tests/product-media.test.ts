@@ -1,3 +1,5 @@
+import sharp from 'sharp';
+import { encodeImage, objectKey, objectUrl, objects, readObject, removeObject, upload } from '../src/modules/products/images/storage';
 import { randomUUID } from 'node:crypto';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import request from 'supertest';
@@ -60,6 +62,35 @@ let db: ReturnType<typeof setup>;
 beforeEach(() => {
   permissions = ['products.create', 'products.update', 'products.read', 'products.delete'];
   db = setup();
+});
+
+it('lists only unreferenced owned keys and never returns private paths', async () => {
+  const free=randomUUID();
+  const linked=objectKey(productId,id);
+  db.img.storagePath=linked;
+  vi.spyOn(objects,'candidates').mockResolvedValue({items:[
+    { object:id, storagePath:linked }, { object:free, storagePath:objectKey(productId,free) }],next:null});
+  vi.spyOn(ProductImage,'findAll').mockResolvedValue([db.img]);
+  const result=await get(images+'/orphans').expect(200);
+  expect(result.body).toEqual({success:true,data:[{objectId:free}],next:null});
+});
+it('does not remove managed bytes if transactional audit fails', async () => {
+  db.img.storagePath=objectKey(productId,id);
+  db.img.url=objectUrl(id);
+  db.audit.mockRejectedValue(new Error('audit failure'));
+  const del=vi.spyOn(objects,'remove');
+  await remove(image).expect(500);
+  expect(db.rollback).toHaveBeenCalledOnce();
+  expect(del).not.toHaveBeenCalled();
+});
+it('signals a retry after an unavailable storage delete without disclosing a path', async () => {
+  db.img.storagePath=objectKey(productId,id);
+  db.img.url=objectUrl(id);
+  vi.spyOn(objects,'inspect').mockRejectedValue(new Error('private details'));
+  const result=await remove(image).expect(200);
+  expect(db.commit).toHaveBeenCalledOnce();
+  expect(result.body.data).toMatchObject({cleanupPending:true,object:id});
+  expect(result.text).not.toMatch(/lsg-managed|private details/);
 });
 afterEach(() => vi.restoreAllMocks());
 
@@ -220,4 +251,74 @@ it('rolls back displaced primary when audit fails', async () => {
   expect(db.displace).toHaveBeenCalledOnce();
   expect(db.rollback).toHaveBeenCalledOnce();
   expect(db.commit).not.toHaveBeenCalled();
+});
+
+it.each(['jpeg', 'png', 'webp', 'avif'] as const)('decodes %s and strips input metadata', async format => {
+  const input = await sharp({ create: { width: 8, height: 4, channels: 3, background: '#222' } })
+    .toFormat(format).withExif({ IFD0: { Copyright: 'test marker' } }).toBuffer();
+  const result = await encodeImage(input, 'image/' + format, format);
+  const meta = await sharp(result).metadata();
+  expect(meta.format).toBe('webp');
+  expect(meta.exif).toBeUndefined();
+});
+it('rejects oversized, corrupt, mislabelled and vector files', async () => {
+  const bytes = await sharp({ create: { width: 5, height: 5, channels: 3, background: 'red' } }).png().toBuffer();
+  for (const invalid of [Buffer.alloc(5242881), Buffer.from('<svg/>'), bytes.subarray(0,12)]) {
+    await expect(encodeImage(invalid,'image/png','png')).rejects.toMatchObject({statusCode:400});
+  }
+  await expect(encodeImage(bytes,'image/jpeg','jpeg')).rejects.toThrow();
+  await expect(encodeImage(bytes,'image/png','jpg')).rejects.toThrow();
+});
+it('reserves managed keys and refuses traversal', () => {
+  expect(() => objectKey(productId,'../other')).toThrow();
+  expect(createProductImageSchema.safeParse({ ...photo, storagePath: objectKey(productId,id) }).success).toBe(false);
+});
+it('checks upload RBAC before calling the storage provider', async () => {
+  permissions=['products.read'];
+  const put = vi.spyOn(objects,'put');
+  await request(app).post(images+'/upload?ext=png').expect(401);
+  await post(images+'/upload?ext=png',{}).expect(403);
+  await remove(images+'/orphans/'+id).expect(403);
+  expect(put).not.toHaveBeenCalled();
+});
+it('uploads server-named WebP and audits creation only after confirmation', async () => {
+  const png=await sharp({create:{width:5,height:5,channels:3,background:'red'}}).png().toBuffer();
+  const put=vi.spyOn(objects,'put').mockResolvedValue(undefined);
+  vi.spyOn(objects,'inspect').mockImplementation(async()=>({generation:'1',size:put.mock.calls[0][2].length,created:1}));
+  await request(app).post(images+'/upload?ext=png').set('Authorization',auth).type('image/png').send(png).expect(201);
+  const [owner,key]=put.mock.calls[0];
+  expect(owner).toBe(productId);
+  expect(db.addImage.mock.calls[0][0]).toMatchObject({storagePath:objectKey(owner,key),url:objectUrl(key),isPrimary:false});
+  expect(db.audit).toHaveBeenCalledOnce();
+});
+it('does not disclose storage errors or accept an incomplete upload', async () => {
+  vi.spyOn(objects,'put').mockResolvedValue(undefined);
+  vi.spyOn(objects,'inspect').mockResolvedValueOnce({generation:'4',size:13,created:1}).mockRejectedValue(new Error('private'));
+  await expect(upload(productId,Buffer.from('x'))).rejects.toMatchObject({statusCode:503});
+  await expect(readObject(productId,id)).rejects.toMatchObject({code:'STORAGE_UNAVAILABLE'});
+  expect(db.addImage).not.toHaveBeenCalled();
+});
+it('does not delete another product object or detach it via patch', async () => {
+  db.img.storagePath=objectKey(randomUUID(),id);
+  db.img.url=objectUrl(id);
+  const del=vi.spyOn(objects,'remove');
+  await patch(image,{storagePath:null}).expect(409);
+  await remove(image).expect(409);
+  expect(del).not.toHaveBeenCalled();
+  expect(db.deleteImage).not.toHaveBeenCalled();
+});
+it('requires generation confirmation and a grace period for orphans', async () => {
+  const del=vi.spyOn(objects,'remove').mockResolvedValue(undefined);
+  vi.spyOn(objects,'inspect').mockResolvedValueOnce({generation:'4',size:100,created:Date.now()})
+    .mockResolvedValue({generation:'5',size:100,created:1});
+  await expect(removeObject(productId,id,true)).rejects.toThrow();
+  expect(del).not.toHaveBeenCalled();
+  await removeObject(productId,id,true);
+  expect(del).toHaveBeenCalledWith(productId,id,'5');
+});
+it('keeps referenced objects even with delete permission', async () => {
+  vi.spyOn(ProductImage,'count').mockResolvedValue(1);
+  const del=vi.spyOn(objects,'remove');
+  await remove(images+'/orphans/'+id).expect(409);
+  expect(del).not.toHaveBeenCalled();
 });

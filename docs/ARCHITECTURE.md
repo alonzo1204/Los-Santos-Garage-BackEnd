@@ -52,3 +52,9 @@ El producto representa identidad técnica. Los códigos externos son registros d
 ### Lecturas de productos para Angular
 
 El router público valida consultas con Zod. El servicio usa sequelize.query con parámetros y CTE PostgreSQL para compartir visibilidad, comprobar jerarquía y obtener total y página en una sentencia. Solo se proyectan las colecciones del detalle o de los productos paginados. El DTO aplica una segunda selección de campos. [Contrato](FRONTEND_API_CONTRACT.md).
+
+## Procesos adicionales del MVP
+
+- [Importación](CATALOG_DATA_IMPORT.md) mediante proceso Node independiente con pg, Zod y transacciones cerradas a desarrollo. Los manifiestos no viven en el código fuente.
+- [Medios](FIREBASE_STORAGE_SETUP.md) con sharp y cliente Google Cloud Storage bajo identidad del servidor. El catálogo conserva referencias estables. Las mutaciones SQL están auditadas y la gestión de objetos sin referencias se revisa por separado.
+- [Operaciones](PRODUCTION_DEPLOYMENT.md) y [contrato de administración](ADMIN_FRONTEND_API_CONTRACT.md).

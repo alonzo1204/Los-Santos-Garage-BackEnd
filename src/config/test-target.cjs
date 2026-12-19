@@ -12,6 +12,9 @@ function integrationRequested(env) {
 }
 
 function assertApplicationTarget(env) {
+  if (env.NODE_ENV === 'production' && env.DB_NAME === 'lsg_development') {
+    throw new Error('Development database forbidden in production');
+  }
   if (integrationRequested(env) || ['lsg-test', 'lsg_test', target.database, target.fallback].includes(env.DB_NAME)) {
     throw new Error('Reserved target in application configuration');
   }

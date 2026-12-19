@@ -1,6 +1,6 @@
 # Los Santos Garage · Contexto del backend
 
-**Fase actual 4.3.7 — Final Integration & Security · BLOCKED.** [API pública](FRONTEND_API_CONTRACT.md), catálogo, listings, imágenes, atributos y compatibilidades administrativos implementados. Pendientes activación comercial de 4.3.3 y validación física conjunta. [Hoja de ruta](ROADMAP.md).
+**Fase 4.3.7 cerrada para la línea base del Prompt 16.** La [demo local](DEMO_PRESENTATION.md) tiene 101 publicaciones de ejemplo y 8 borradores. El [contrato administrativo](ADMIN_FRONTEND_API_CONTRACT.md) complementa la [tienda](FRONTEND_API_CONTRACT.md). Storage remoto y despliegue permanecen pendientes. [Hoja de ruta](ROADMAP.md).
 
 ## Alcance del MVP
 

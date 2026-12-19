@@ -2,7 +2,7 @@
 
 [Contexto](PROJECT_CONTEXT.md) · [Historial](DEVELOPMENT_LOG.md) · [Riesgos](SECURITY.md)
 
-**4.3.7 — Final Integration & Security · BLOCKED.** Pendiente autenticación interactiva, aprobación de permisos y evidencia de la ejecución física.
+**4.3.7 COMPLETED · línea base del Prompt 16.** [Demo de desarrollo](DEMO_PRESENTATION.md) poblada. [Activación externa y despliegue](PRODUCTION_DEPLOYMENT.md) pendientes.
 
 ## Estado del repositorio
 
@@ -16,11 +16,11 @@
 | Product Catalog | [Servicio administrativo](../src/modules/products/catalog/product.service.ts) con estado separado, validación de padres, transacciones y auditoría | Verificar carrera nueva de desactivación frente a publicación |
 | Product Identifiers | [Servicio transaccional](../src/modules/products/identifiers/product-identifier.service.ts) con auditoría y seguimiento del principal desplazado | Mantener la regresión de concurrencia y borrado de principal |
 | 4.3.2.4 | COMPLETED · 128 pruebas entre dos ejecuciones | Mantener la regresión |
-| 4.3.3 Product Listings | [Servicio](../src/modules/products/listings/product-listing.service.ts), [HTTP](API.md) y 44 casos nuevos | Registro y asignación comercial, pruebas físicas |
-| 4.3.4 Product Images and Attributes | [Imágenes](../src/modules/products/images), [atributos](../src/modules/products/attributes) y 48 pruebas offline | Validación física conjunta |
-| 4.3.5 Product Compatibilities | [API administrativa](API.md), RBAC, auditoría y regresión offline | Aprobar permisos y ejecutar los 27 casos conjuntos |
-| 4.3.6 Public Product API | [Contrato Angular](FRONTEND_API_CONTRACT.md), siete operaciones y alias de detalle | Validar PostgreSQL, consumo Angular y configuración de despliegue |
-| 4.3.7 Final Integration and Security | Preflight local aprobado y 311 pruebas offline | [Ventana protegida](INTEGRATION_TEST_SETUP.md), 31 pruebas físicas, limpieza y revisión comercial |
+| 4.3.3 Product Listings | [Servicio](../src/modules/products/listings/product-listing.service.ts), [HTTP](API.md) y 44 casos nuevos | Revisar política por entorno antes de producción |
+| 4.3.4 Product Images and Attributes | [Imágenes](../src/modules/products/images), [atributos](../src/modules/products/attributes) y 48 pruebas offline | Validar adaptador de almacenamiento en staging |
+| 4.3.5 Product Compatibilities | [API administrativa](API.md), RBAC, auditoría y regresión offline | Ampliar evidencia por mercado y versión |
+| 4.3.6 Public Product API | [Contrato Angular](FRONTEND_API_CONTRACT.md), siete operaciones y alias de detalle | Consumo Angular y configuración de despliegue |
+| 4.3.7 Final Integration and Security | COMPLETED. Operador confirma Inspect, Permissions y Tests con 31/31. Manifiesto archivado clean comprobado | Revalidar próximas revisiones por separado |
 
 ## Cierre de 4.3.2.4 y avance de 4.3.3
 
@@ -46,3 +46,5 @@ La suite offline pasó 155 pruebas, incluidas 44 nuevas de listings. La [revisi�
 **4.3.6 · 19 de diciembre de 2026.** Revisión final del enrutamiento y la proyección SQL. 309/309 pruebas offline aprobadas. Pendiente la ejecución conjunta de 30 casos en PostgreSQL. Véase el [informe de verificación](handoff/TEST_RESULTS.md).
 
 **19 de diciembre de 2026 · 4.3.7 BLOCKED.** Base f3592c2 con correcciones locales. Ejecutar primero Inspect. Solicitar aprobaciones de ACL y pruebas antes de las fases correspondientes. La activación comercial requiere autorización aparte. Siguiente bloque sin iniciar: Storage seguro, CORS de producción, WhatsApp, variables y Railway, Angular y smoke tests.
+
+**19 de diciembre de 2026 · Prompt 17.** El cierre de la línea base suma 311 offline y 31 físicas reportadas. Se verificó el archivo de limpieza local. En la nueva revisión pasaron 340 offline y los smoke tests de desarrollo. [Importación](CATALOG_DATA_IMPORT.md) completada con 1045 altas y permisos comerciales asignados. Pendientes credenciales y prueba de [Storage](FIREBASE_STORAGE_SETUP.md), ampliación documental de modelos, Angular real, WhatsApp y despliegue autorizado. No se ha puesto en producción.

@@ -18,6 +18,7 @@ const imageUrl = z.string().trim().max(2048)
 
 // Relative object name only. Never interpret this as permission to delete an object.
 const storagePath = z.string().trim().min(1).max(1024)
+    .refine(value => !value.toLowerCase().startsWith('lsg-managed/'))
     .regex(/^[a-zA-Z0-9_-][a-zA-Z0-9_.-]*(?:\/[a-zA-Z0-9_-][a-zA-Z0-9_.-]*)*$/);
 
 const imageFields = z.object({

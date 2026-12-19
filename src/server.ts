@@ -137,9 +137,9 @@ const bootstrap = async (): Promise<void> => {
 
           process.exit(0);
 
-        } catch (shutdownError) {
+        } catch {
           logger.error(
-            { err: shutdownError },
+            { failure: 'shutdown' },
             'Shutdown error'
           );
 
@@ -158,9 +158,9 @@ const bootstrap = async (): Promise<void> => {
       () => shutdown('SIGTERM')
     );
 
-  } catch (error) {
+  } catch {
     logger.fatal(
-      { err: error },
+      { failure: 'startup' },
       'Failed to start application'
     );
 

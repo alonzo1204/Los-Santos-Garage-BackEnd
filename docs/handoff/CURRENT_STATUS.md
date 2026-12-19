@@ -1,3 +1,11 @@
+# Prompt 17 · Backend MVP · 19 de diciembre de 2026
+
+**4.3.7 COMPLETED para la línea base del Prompt 16.** El operador comunicó Inspect, Permissions y Tests correctos (31/31 PostgreSQL). Codex verificó el manifiesto archivado con evento clean e ID coincidente. Con 311 offline sumaron 342 casos históricos. Esta revisión tiene 340 offline y smoke de desarrollo independiente.
+
+[Presentación](../DEMO_PRESENTATION.md) preparada en lsg_development con 101 publicaciones demo y 8 borradores. Los cuatro permisos nuevos están asignados solo a ADMIN y SUPER_ADMIN. Cambios locales sobre 3e07753, sin commit ni push. Sin cambios de migraciones, frontend, integración o producción durante el Prompt 17. Pendientes activación y validación de Storage, WhatsApp y despliegue.
+
+---
+
 # 4.3.7 · Final Integration & Security · 19 de diciembre de 2026
 
 BLOCKED en autenticación interactiva del operador. Base principal y clon aislado en f3592c2, con cambios locales de esta fase sin publicar. [Procedimiento](../INTEGRATION_TEST_SETUP.md) desde Inspect. PASS_LOCAL_PREFLIGHT, 311/311 offline y 31 casos físicos preparados. Sin conexión SQL de Codex, cambios del clúster, seeders, migraciones, despliegue, commit ni push.
