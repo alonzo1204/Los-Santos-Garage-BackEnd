@@ -12,6 +12,7 @@ import { generateAccessToken } from '../../src/modules/auth/utils/token.util';
 import {
   initializeModels, AuditLog, Role, Permission, RolePermission, User, AuthSession,
   Product, ProductBrand, Category, ProductIdentifier, ProductListing, ProductImage, ProductAttribute,
+  ProductCompatibility, MotorcycleBrand, MotorcycleSegment, MotorcycleModel, MotorcycleGeneration, MotorcycleVariant,
 } from '../../src/database/models';
 
 const roleId = runId;
@@ -31,7 +32,7 @@ beforeAll(async () => {
     for (const code of [PERMISSIONS.PRODUCTS_CREATE, PERMISSIONS.PRODUCTS_UPDATE,
       PERMISSIONS.PRODUCTS_DELETE, PERMISSIONS.PRODUCTS_READ, PERMISSIONS.CATEGORIES_MANAGE,
       PERMISSIONS.LISTINGS_READ, PERMISSIONS.LISTINGS_CREATE, PERMISSIONS.LISTINGS_UPDATE,
-      PERMISSIONS.LISTINGS_PUBLISH, PERMISSIONS.LISTINGS_ARCHIVE]) {
+      PERMISSIONS.LISTINGS_PUBLISH, PERMISSIONS.LISTINGS_ARCHIVE, PERMISSIONS.MOTORCYCLES_MANAGE]) {
       const permission = await Permission.create({ code, module: code.split('.')[0], name: code }, { transaction });
       await RolePermission.create({ roleId, permissionId: permission.id }, { transaction });
     }
@@ -68,6 +69,67 @@ const getChild = (path: string) => request(app).get(root + path).set(headers());
 const removeChild = (path: string) => request(app).delete(root + path).set(headers());
 const imageInput = { url: 'https://example.invalid/part.jpg', storagePath: 'products/test/part.jpg' };
 const attributeInput = { attributeKey: 'Chain Pitch', label: 'Chain pitch', value: 525, isPublic: false };
+
+async function fitmentFixture() {
+  const named = () => ({ name: randomUUID(), slug: randomUUID() });
+  const brand = await MotorcycleBrand.create(named());
+  const segment = await MotorcycleSegment.create(named());
+  const model = await MotorcycleModel.create({ ...named(), brandId: brand.id, segmentId: segment.id });
+  const generation = await MotorcycleGeneration.create({ ...named(), modelId: model.id, yearFrom: 2017, yearTo: 2025 });
+  const variant = await MotorcycleVariant.create({ ...named(), generationId: generation.id, yearFrom: 2018, yearTo: 2024 });
+  const product = await Product.create({ ...await fixture(), slug: randomUUID(), compatibilityType: 'SPECIFIC' });
+  return {
+    productId: product.id, path: '/' + product.id + '/compatibilities',
+    input: { variantId: variant.id, yearFrom: 2018, yearTo: null },
+  };
+}
+
+it('enforces both fitment FKs and null-inclusive uniqueness under concurrency', async () => {
+  const { productId, path, input } = await fitmentFixture();
+  const results = await race(Product, post(path, input), post(path, input));
+  expect(results.map(r => r.status).sort()).toEqual([201, 409]);
+  const data = { productId, ...input };
+  await expect(ProductCompatibility.create(data)).rejects.toBeInstanceOf(UniqueConstraintError);
+  for (const field of ['variantId', 'productId']) {
+    await expect(ProductCompatibility.create({ ...data, [field]: randomUUID() })).rejects.toBeInstanceOf(ForeignKeyConstraintError);
+  }
+  expect(await ProductCompatibility.count({ where: { productId }, transaction: reader() })).toBe(1);
+});
+
+it('serializes conflicting fitment decisions and joins the motorcycle hierarchy', async () => {
+  const { productId, path, input } = await fitmentFixture();
+  const first = await post(path, input).expect(201);
+  const second = await post(path, { ...input, fitmentType: 'REQUIRES_MODIFICATION', yearFrom: 2020 }).expect(201);
+  const verify = (id: string) => patch(path + '/' + id + '/verification', { verificationStatus: 'VERIFIED' });
+  const results = await race(Product, verify(first.body.data.id), verify(second.body.data.id));
+  expect(results.map(r => r.status).sort()).toEqual([200, 409]);
+  const listed = await getChild(path).query({ verificationStatus: 'VERIFIED' }).expect(200);
+  expect(listed.body.pagination.total).toBe(1);
+  expect(listed.body.data[0].variant.generation.motorcycleModel.brand.isActive).toBe(true);
+  const winner = listed.body.data[0];
+  expect(winner.verifiedAt).toBeTruthy();
+  await verify(winner.id).expect(200);
+  expect(await AuditLog.count({ where: { entityId: winner.id, action: 'PRODUCT_COMPATIBILITY_VERIFICATION_CHANGED' },
+    transaction: reader() })).toBe(1);
+  await patch(path + '/' + winner.id, { sourceReference: 'Updated manual' }).expect(200);
+  const saved = await ProductCompatibility.findOne({ where: { id: winner.id, productId }, transaction: reader() });
+  expect(saved?.get()).toMatchObject({ verifiedAt: null, verificationStatus: 'PENDING' });
+});
+
+it('reverts fitment create, verification and delete on transactional audit failure', async () => {
+  const { path, input } = await fitmentFixture();
+  const failed = await failAudit('PRODUCT_COMPATIBILITY_CREATED', () => post(path, input));
+  expect(await ProductCompatibility.findByPk(failed, { transaction: reader() })).toBeNull();
+  const id = (await post(path, input).expect(201)).body.data.id;
+  const item = path + '/' + id;
+  await failAudit('PRODUCT_COMPATIBILITY_VERIFICATION_CHANGED',
+    () => patch(item + '/verification', { verificationStatus: 'VERIFIED' }), id);
+  await failAudit('PRODUCT_COMPATIBILITY_DELETED', () => removeChild(item), id);
+  expect((await ProductCompatibility.findByPk(id, { transaction: reader() }))?.get())
+    .toMatchObject({ verificationStatus: 'PENDING', verifiedAt: null });
+  await removeChild(item).expect(200);
+  expect(await ProductCompatibility.findByPk(id, { transaction: reader() })).toBeNull();
+});
 
 it('serializes duplicate listings, preserves decimal cents and searches by SKU', async () => {
   const { id: productId, sku } = await product();

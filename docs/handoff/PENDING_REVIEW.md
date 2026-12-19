@@ -1,3 +1,20 @@
+# 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
+
+Solicitar una autorización para sincronizar el checkout revisado, comprobar el destino exclusivo, aplicar la transacción de [sección 3.1](../INTEGRATION_TEST_SETUP.md) y ejecutar los 27 casos con limpieza selectiva y comprobación posterior. Detenerse ante discrepancias o manifiesto activo. Sin permisos aplicados ni acceso al clúster en esta entrega.
+
+Runner propuesto sobre public en lsg_integration_test exclusivamente.
+
+| Tablas | Privilegios efectivos esperados |
+|---|---|
+| products, product_brands, categories, product_identifiers, product_listings, product_images, product_attributes, product_compatibilities | SELECT, INSERT, UPDATE, DELETE |
+| motorcycle_brands, motorcycle_segments, motorcycle_models, motorcycle_generations, motorcycle_variants | SELECT, INSERT, DELETE y UPDATE solo de updated_at para FOR SHARE |
+| roles, role_permissions, permissions, users, auth_sessions, audit_logs | SELECT, INSERT, DELETE |
+| sequelize_meta | SELECT |
+
+Sin DDL, delegación, TEMP ni TRUNCATE. Revisar que el acceso a updated_at sea aceptable y verificar físicamente el índice de rango, las carreras y la limpieza. La validación positiva pública deberá reevaluar actividad y años. Revisar Firebase y habilitación comercial de Listings por separado. Ver [seguridad](../SECURITY.md).
+
+---
+
 # 4.3.4 · Revisión pendiente · 18 de diciembre de 2026
 
 1. Mantener pendiente la activación del seeder comercial de 4.3.3 y asignación explícita de permisos en el entorno de aplicación. Las imágenes y atributos no necesitan permisos nuevos.

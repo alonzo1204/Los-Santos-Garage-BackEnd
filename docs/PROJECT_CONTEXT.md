@@ -1,6 +1,6 @@
 # Los Santos Garage · Contexto del backend
 
-**Fase actual 4.3.4 — Product Images & Attributes.** Catálogo, listings, imágenes y atributos administrativos implementados. Pendientes activación comercial de 4.3.3 y validación física conjunta. [Hoja de ruta](ROADMAP.md).
+**Fase actual 4.3.5 — Product Compatibilities.** Catálogo, listings, imágenes, atributos y compatibilidades administrativos implementados. Pendientes activación comercial de 4.3.3 y validación física conjunta. [Hoja de ruta](ROADMAP.md).
 
 ## Alcance del MVP
 

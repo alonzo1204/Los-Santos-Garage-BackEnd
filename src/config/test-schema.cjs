@@ -11,9 +11,11 @@ const migrations = [
     'product_identifiers', 'product_listings', 'product_images', 'product_attributes', 'product_compatibilities'],
 ];
 const files = migrations.map(([file]) => file);
-const readInsertDelete = ['roles', 'permissions', 'users', 'role_permissions', 'audit_logs', 'auth_sessions'];
+const motorcycles = ['motorcycle_brands', 'motorcycle_segments', 'motorcycle_models',
+  'motorcycle_generations', 'motorcycle_variants'];
+const readInsertDelete = ['roles', 'permissions', 'users', 'role_permissions', 'audit_logs', 'auth_sessions', ...motorcycles];
 const editable = ['product_brands', 'products', 'categories', 'product_identifiers',
-  'product_listings', 'product_images', 'product_attributes'];
+  'product_listings', 'product_images', 'product_attributes', 'product_compatibilities'];
 
 function checkInventory(tables, history, runner, owner) {
   if (history.length > files.length || (runner && history.length !== files.length) ||
@@ -27,8 +29,8 @@ function checkInventory(tables, history, runner, owner) {
     if (runner) {
       const edit = editable.includes(table.name);
       const fixture = edit || readInsertDelete.includes(table.name);
-      const fullRead = fixture || table.name === 'sequelize_meta';
-      if (table.can_read !== fullRead || (!fullRead && !table.read_id_only) ||
+      const lockOnly = motorcycles.includes(table.name);
+      if (table.can_read !== true || table.timestamp_only !== lockOnly ||
           table.can_insert !== fixture || table.can_delete !== fixture ||
           table.can_update !== edit || table.excess !== false) {
         throw new Error('Unexpected integration table privileges');
@@ -41,14 +43,16 @@ function checkInventory(tables, history, runner, owner) {
 const inventorySql = `SELECT relname AS name, relkind AS kind, pg_get_userbyid(relowner) AS owner,
   relrowsecurity AS rls, has_table_privilege(oid,'SELECT') AS can_read,
   (ARRAY(SELECT attname FROM pg_attribute a WHERE a.attrelid=pg_class.oid AND a.attnum>0
-    AND NOT a.attisdropped AND has_column_privilege(pg_class.oid,a.attnum,'SELECT')) = ARRAY['id']::name[]) AS read_id_only,
+    AND NOT a.attisdropped AND has_column_privilege(pg_class.oid,a.attnum,'UPDATE')) = ARRAY['updated_at']::name[]) AS timestamp_only,
   has_any_column_privilege(oid,'INSERT') AS can_insert, has_table_privilege(oid,'DELETE') AS can_delete,
-  has_any_column_privilege(oid,'UPDATE') AS can_update,
+  has_table_privilege(oid,'UPDATE') AS can_update,
   (has_table_privilege(oid,'TRUNCATE,TRIGGER,REFERENCES,MAINTAIN') OR
    has_table_privilege(oid,'SELECT WITH GRANT OPTION,INSERT WITH GRANT OPTION,UPDATE WITH GRANT OPTION,DELETE WITH GRANT OPTION') OR
    has_any_column_privilege(oid,'SELECT WITH GRANT OPTION,INSERT WITH GRANT OPTION,UPDATE WITH GRANT OPTION') OR
    has_any_column_privilege(oid,'INSERT') <> has_table_privilege(oid,'INSERT') OR
-   has_any_column_privilege(oid,'UPDATE') <> has_table_privilege(oid,'UPDATE') OR
+   (has_any_column_privilege(oid,'UPDATE') AND NOT has_table_privilege(oid,'UPDATE')
+     AND relname NOT IN ('motorcycle_brands','motorcycle_segments','motorcycle_models',
+       'motorcycle_generations','motorcycle_variants')) OR
    has_any_column_privilege(oid,'REFERENCES') OR EXISTS (SELECT FROM pg_trigger tr
      WHERE tr.tgrelid=pg_class.oid AND NOT tr.tgisinternal)) AS excess
   FROM pg_class WHERE relnamespace='public'::regnamespace AND relkind IN ('r','p','v','m','f')`;
@@ -62,13 +66,16 @@ const indexes = {
   product_listings_product_id_key: ['product_listings', 'product_id', ''],
   uq_product_primary_image: ['product_images', 'product_id', 'is_primary=trueANDis_active=true'],
   uq_product_attribute_key: ['product_attributes', 'product_id,attribute_key', ''],
+  uq_product_fitment: ['product_compatibilities', 'product_id,variant_id,year_from,COALESCEyear_to,9999', ''],
 };
 
 function checkConstraints(keys, constraints) {
   for (const [name, [table, columns, predicate]] of Object.entries(indexes)) {
     const index = keys.find(row => row.name === name && row.table_name === table);
     const normalize = value => value.replace(/::text|[()\s]/g, '');
-    if (!index || normalize(index.columns) !== columns || normalize(index.predicate ?? '') !== predicate) {
+    const definition = name === 'uq_product_fitment'
+      ? index?.columns.replace(/(?:\(year_to\)|year_to)::integer/g, 'year_to') : index?.columns;
+    if (!definition || normalize(definition) !== columns || normalize(index.predicate ?? '') !== predicate) {
       throw new Error('Unexpected unique index: ' + name);
     }
   }
@@ -77,13 +84,16 @@ function checkConstraints(keys, constraints) {
     ['product_identifiers','product_id','products','c'], ['categories','parent_id','categories','r'],
     ['product_listings','product_id','products','r'], ['product_images','product_id','products','c'],
     ['product_attributes','product_id','products','c'],
+    ['product_compatibilities','product_id','products','c'],
+    ['product_compatibilities','variant_id','motorcycle_variants','r'],
   ];
   if (constraints.some(row => !row.valid) || required.some(([table, column, parent, action]) =>
     !constraints.some(row => row.kind === 'f' && row.table_name === table && row.column_name === column &&
       row.parent === parent && row.parent_column === 'id' && row.action === action && row.on_update === 'c')) ||
     !['chk_identifier_type', 'chk_category_parent', 'chk_product_type', 'chk_image_sort_order',
       'chk_attribute_sort_order', 'chk_listing_currency', 'chk_listing_prices', 'chk_listing_price_on_request',
-      'chk_listing_status', 'chk_listing_publish', 'chk_listing_availability', 'chk_listing_sort_order'].every(name =>
+      'chk_listing_status', 'chk_listing_publish', 'chk_listing_availability', 'chk_listing_sort_order',
+      'chk_compatibility_years', 'chk_fitment_type', 'chk_verification_status', 'chk_compatibility_verified'].every(name =>
       constraints.some(row => row.kind === 'c' && row.name === name))) {
     throw new Error('Unexpected integration constraints');
   }

@@ -1,3 +1,11 @@
+# 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
+
+npm.cmd test con NODE_ENV=test, DB_HOST=127.0.0.1, DB_PORT=1 y LOG_LEVEL=silent pasó 251/251 en 10 archivos. [Suite nueva](../../tests/product-compatibility.test.ts) con HTTP y dobles. [Seguridad](../../tests/config.security.test.ts) con matriz de permisos. Se corrigió TS2345 en la clave del doble de save y se repitieron las comprobaciones. npm.cmd run typecheck, typecheck:tests, lint y build aprobados. Postman validado estáticamente con Node (nueve solicitudes, cuerpos y scripts), sin enviar peticiones.
+
+[Suite física](../../tests/integration/products.postgres.test.ts) preparada con 24 casos anteriores y tres adicionales de unicidad, FK, carreras, revisión e invalidación y rollback de auditoría. Ninguno ejecutado en esta entrega. Los resultados históricos no prueban el esquema ni los permisos actuales.
+
+---
+
 # 4.3.4 · 18 de diciembre de 2026
 
 - npm.cmd test offline con puerto de descarte 1, 204/204 en 9 archivos, 5,02 s. Incluye 48 casos de tests/product-media.test.ts y uno adicional en tests/config.security.test.ts. HTTP con Supertest y dobles de Sequelize. Se comprobaron CRUD, pertenencia, acceso parcial, URLs, rutas de objeto, JSONB, orden, privacidad, conflictos y rollback simulado.

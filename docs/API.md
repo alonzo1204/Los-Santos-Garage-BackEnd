@@ -158,3 +158,31 @@ Solo una principal activa por producto. Elegir otra desplaza la anterior en la m
 La clave se recorta y normaliza a minúsculas con espacios, guiones y guiones bajos consecutivos reducidos a un guion bajo. El resultado debe empezar por letra ASCII y seguir snake_case alfanumérico (máximo 100). Así Chain Pitch y chain-pitch representan chain_pitch. label es obligatorio (1–150). unit es opcional y anulable (30). value es JSONB no nulo, texto de hasta 5000, número finito, booleano, arreglo u objeto. Se admiten hasta cuatro niveles de contenedores y 100 elementos por arreglo. isPublic es true por defecto. Ejemplo de PATCH para diámetro: `{"value":41,"unit":"mm","isPublic":true}`.
 
 POST responde 201. GET, PATCH y DELETE responden 200 con success y data. Listas añaden pagination. DELETE devuelve id y productId y elimina solo el registro asociado. Errores 400 de validación, 401/403 de acceso, 404 de producto o recurso ajeno, 409 por inactividad de la principal solicitada, duplicado o concurrencia, 500 ante fallo de auditoría con rollback.
+
+## 4.3.5 · Compatibilidades administrativas
+
+Base `/api/v1/admin/products/:productId/compatibilities` con JWT administrativo. [Postman](postman/Product-Compatibilities.postman_collection.json) usa accessToken local, productId y variantId de prueba. El ejemplo requiere una variante activa válida en 2020 y un producto SPECIFIC activo. Detenerse al primer error. La última solicitud borra la fila.
+
+| Método y sufijo | Permiso | Contrato |
+|---|---|---|
+| GET raíz | products.read | Incluye históricos y devuelve success, data y pagination |
+| POST raíz | products.create | 201 con data. Ejemplo `{"variantId":"<uuid>","yearFrom":2020,"yearTo":null}` |
+| PATCH /:compatibilityId | products.update | Uno o más de yearFrom, yearTo, fitmentType, sourceReference y notes |
+| PATCH /:compatibilityId/status | products.update para activar, products.delete para desactivar | Solo isActive booleano |
+| PATCH /:compatibilityId/verification | products.update y motorcycles.manage | verificationStatus obligatorio, sourceReference opcional |
+| DELETE /:compatibilityId | products.delete | Borrado físico explícito. data contiene productId e id |
+
+GET admite page 1–10000 y limit 1–100 (por defecto 1 y 20), variantId UUID, fitmentType, verificationStatus e isActive=true o false. Orden ascendente por variantId, yearFrom e id. Sequelize incluye variant → generation → motorcycleModel → brand y segment opcional sin consultas por fila. Las mutaciones salvo POST responden 200 con success y data. Errores 400 de entrada o años, 401 de autenticación, 403 de permisos, 404 por producto, variante o pertenencia y 409 por duplicado o conflicto de estado.
+
+[Modelo](../src/database/models/product-compatibility.model.ts) y [migración](../migrations/20261127121444-create-product-management.js) existentes. id, productId y variantId son UUID. Producto con borrado en cascada y variante restringida. yearFrom y yearTo son SMALLINT, fitmentType y verificationStatus VARCHAR(30), sourceReference y notes texto nullable (límites API 2000 y 5000), isActive booleano y verifiedAt nullable, createdAt y updatedAt fechas.
+
+- Alta PENDING con verifiedAt nulo, DIRECT e isActive true por defecto. Se admite REQUIRES_MODIFICATION y alta inactiva. Variante inmutable. Años inclusivos 1885–2100 dentro de variante y generación. yearTo omitido al crear o null deja el extremo abierto hasta el menor límite vigente de ambas.
+- uq_product_fitment reserva producto, variante e intervalo incluso inactivo, con COALESCE(year_to,9999). Pueden solaparse intervalos distintos. Dos activos VERIFIED de igual producto y variante con tipos contradictorios no pueden coincidir en ningún año.
+- Cambiar años, tipo o fuente en PATCH general reinicia PENDING y limpia verifiedAt. Notas conservan el dictamen. Una revisión explícita puede actualizar la fuente. Solo VERIFIED recibe fecha del servidor. PENDING y REJECTED la limpian. Repetir un estado sin cambios conserva fecha y auditoría.
+- SPECIFIC admite verificar con producto y fila activos. UNVERIFIED permite propuestas sin confirmación. UNIVERSAL no exige filas para publicar y bloquea altas, reactivaciones y cambios técnicos. No se reclasifica el producto. Crear, cambiar datos técnicos, reactivar o verificar requiere jerarquía activa incluido el segmento si existe. Desactivar conserva la decisión y las bajas de motos conservan el historial.
+
+## 4.3.6 · Contrato propuesto, sin rutas públicas
+
+Combinar motorcycleBrandId (distinto de brandId del producto), motorcycleModelId, generationId, variantId y year entero 1885–2100 sobre una misma rama. Rechazar filtros incoherentes. Usar EXISTS antes de paginar para evitar duplicar productos. Exigir producto y categoría activos, marca de producto activa si existe y listing PUBLISHED visible. Para SPECIFIC exigir fila activa VERIFIED con verifiedAt, jerarquía activa y año dentro de los tres intervalos. Revalidar al leer ante cambios posteriores del catálogo.
+
+Distinguir coincidencia VERIFIED con su fitmentType de UNIVERSAL sin exigir fila. Mostrar UNVERIFIED solo como desconocido en catálogo general, nunca como coincidencia positiva. Excluir filas inactivas, PENDING y REJECTED. Proyectar únicamente campos públicos sin notes, sourceReference, storagePath ni auditoría.

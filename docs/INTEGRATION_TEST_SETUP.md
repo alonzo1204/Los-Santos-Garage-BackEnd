@@ -182,9 +182,9 @@ SELECT has_schema_privilege('lsg_it_runner','public','CREATE') AS must_be_false,
 
 El runner solo recibe SELECT de id en las nueve tablas no modificadas para detectar residuos y dependencias antes de borrar. Las otras diez admiten lectura, inserción y borrado de datos sintéticos. Solo las cuatro editables permiten UPDATE. No conceder TEMP, TRUNCATE ni CREATE al runner. Las restricciones de acceso del esquema y las reglas HBA se limitan al clúster dedicado. El migrador queda sin login después del paso anterior. Si necesita otra ventana, pedir autorización al DBA. No ejecutar semillas, undo ni cambios automáticos sobre tablas desconocidas.
 
-### 3.1 Ampliación única propuesta para 4.3.3 y 4.3.4 · Pendiente de aprobación
+### 3.1 Ampliación única propuesta para 4.3.3 a 4.3.5 · Pendiente de aprobación
 
-No ejecutar durante Prompt 13. La sección 3 anterior documenta el aprovisionamiento inicial ya realizado. No repetir migraciones ni habilitar al migrador. Antes de aprobar, sincronizar de forma revisada el checkout independiente preservando las modificaciones locales. Comparar el historial exacto con las ocho migraciones y verificar la identidad del proceso, la ruta de datos, los permisos previos del Prompt 9.1, las 19 tablas vacías y la ausencia de manifiesto activo. Si falla alguna condición, detenerse. En una ventana exclusiva, solo tras autorización, usar psql -X -W como lsg_it_admin en 127.0.0.1:55432/lsg_integration_test. Ejecutar el bloque como unidad. La operación no incluye privilegios en producción o desarrollo, permisos de roles del backend ni seeders.
+No ejecutar durante Prompt 14. La sección 3 anterior documenta el aprovisionamiento inicial ya realizado. No repetir migraciones ni habilitar al migrador. Antes de aprobar, sincronizar de forma revisada el checkout independiente preservando las modificaciones locales. Comparar el historial exacto con las ocho migraciones y verificar la identidad del proceso, la ruta de datos, los permisos previos del Prompt 9.1, las 19 tablas vacías y la ausencia de manifiesto activo. Si falla alguna condición, detenerse. En una ventana exclusiva, solo tras autorización, usar psql -X -W como lsg_it_admin en 127.0.0.1:55432/lsg_integration_test. Ejecutar el bloque como unidad. La operación no incluye privilegios en producción o desarrollo, permisos de roles del backend ni seeders.
 
 ```sql
 \set ON_ERROR_STOP on
@@ -206,23 +206,35 @@ BEGIN
     OR (SELECT count(*) FROM public.sequelize_meta) <> 8
     OR (SELECT count(*) FROM pg_class WHERE relnamespace='public'::regnamespace
       AND relkind='r' AND relowner='lsg_it_migrator'::regrole
-      AND relname IN ('product_listings','product_images','product_attributes')
+      AND relname IN ('product_listings','product_images','product_attributes','product_compatibilities','motorcycle_brands','motorcycle_segments','motorcycle_models','motorcycle_generations','motorcycle_variants')
+      AND NOT has_any_column_privilege('lsg_it_runner',oid,'INSERT,UPDATE,REFERENCES,SELECT WITH GRANT OPTION')
+      AND NOT EXISTS (SELECT FROM pg_attribute a WHERE a.attrelid=pg_class.oid AND a.attnum>0
+        AND NOT a.attisdropped AND a.attname <> 'id' AND has_column_privilege('lsg_it_runner',pg_class.oid,a.attnum,'SELECT'))
       AND has_column_privilege('lsg_it_runner',oid,'id','SELECT')
-      AND NOT has_table_privilege('lsg_it_runner',oid,'SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER,MAINTAIN')) <> 3
+      AND NOT has_table_privilege('lsg_it_runner',oid,'SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER,MAINTAIN')) <> 9
   THEN RAISE EXCEPTION 'Unexpected integration target or privileges';
   END IF;
 END;
 $guard$;
 GRANT SELECT, INSERT, UPDATE, DELETE ON public.product_listings, public.product_images,
-  public.product_attributes TO lsg_it_runner;
+  public.product_attributes, public.product_compatibilities TO lsg_it_runner;
+GRANT SELECT, INSERT, DELETE, UPDATE (updated_at) ON public.motorcycle_brands,
+  public.motorcycle_segments, public.motorcycle_models, public.motorcycle_generations,
+  public.motorcycle_variants TO lsg_it_runner;
 DO $verify$
 BEGIN
   IF EXISTS (
-    SELECT FROM pg_class c CROSS JOIN unnest(ARRAY['SELECT','INSERT','UPDATE','DELETE']) p(privilege)
-    WHERE c.relnamespace='public'::regnamespace
-    AND c.relname IN ('product_listings','product_images','product_attributes')
-    AND (NOT has_table_privilege('lsg_it_runner',c.oid,p.privilege)
-      OR has_table_privilege('lsg_it_runner',c.oid,p.privilege || ' WITH GRANT OPTION'))
+    SELECT FROM pg_class c
+    WHERE c.relnamespace='public'::regnamespace AND c.relname IN ('product_listings','product_images','product_attributes','product_compatibilities','motorcycle_brands','motorcycle_segments','motorcycle_models','motorcycle_generations','motorcycle_variants')
+      AND (NOT has_table_privilege('lsg_it_runner',c.oid,'SELECT')
+        OR NOT has_table_privilege('lsg_it_runner',c.oid,'INSERT')
+        OR NOT has_table_privilege('lsg_it_runner',c.oid,'DELETE')
+        OR has_table_privilege('lsg_it_runner',c.oid,'UPDATE') <> (c.relname LIKE 'product%')
+        OR has_table_privilege('lsg_it_runner',c.oid,'TRUNCATE,TRIGGER,MAINTAIN,DELETE WITH GRANT OPTION')
+        OR has_any_column_privilege('lsg_it_runner',c.oid,'REFERENCES,SELECT WITH GRANT OPTION,INSERT WITH GRANT OPTION,UPDATE WITH GRANT OPTION')
+        OR (c.relname LIKE 'motorcycle%' AND ARRAY(
+          SELECT a.attname FROM pg_attribute a WHERE a.attrelid=c.oid AND a.attnum>0 AND NOT a.attisdropped
+            AND has_column_privilege('lsg_it_runner',c.oid,a.attnum,'UPDATE')) <> ARRAY['updated_at']::name[]))
   ) THEN RAISE EXCEPTION 'Runner permissions incomplete or delegable';
   END IF;
 END;
@@ -230,7 +242,7 @@ $verify$;
 COMMIT;
 ```
 
-Si se interrumpe antes de COMMIT, cerrar la sesión sin confirmar y revisar. Si se desconoce el resultado, inspeccionar antes de reintentar. Tras aprobación y aplicación, seis tablas conservan solo SELECT(id), seis son de lectura, inserción y borrado, siete son editables y sequelize_meta sigue en solo lectura. El borrado del listing se requiere para la limpieza selectiva del fixture antes de products, no hay DELETE comercial. No ejecutar el bloque histórico del Prompt 9.1 que presupone la matriz anterior. El control actualizado de test-schema.cjs rechaza la matriz anterior y permisos excesivos.
+Si se interrumpe antes de COMMIT, cerrar la sesión sin confirmar y revisar. Si se desconoce el resultado, inspeccionar antes de reintentar. Tras aprobación y aplicación, seis tablas de autenticación y auditoría mantienen SELECT, INSERT y DELETE. Las cinco de motos requieren además UPDATE solo en updated_at para [FOR SHARE](https://www.postgresql.org/docs/18/sql-select.html). Este permiso también permite escribir esa columna. Ocho tablas de producto son editables y sequelize_meta sigue en solo lectura. El borrado del listing se requiere para la limpieza selectiva del fixture antes de products, no hay DELETE comercial. No ejecutar el bloque histórico del Prompt 9.1 que presupone la matriz anterior. El control actualizado de test-schema.cjs rechaza la matriz anterior y permisos excesivos.
 
 ## 4. Aprobación de escrituras de prueba
 
@@ -275,7 +287,7 @@ try {
 
 `npm run test:postgres` usa el [perfil específico](../vitest.postgres.config.mts) y crea registros sintéticos de permisos, rol, usuario, sesión, marcas, categorías, productos, identificadores, listings, imágenes, atributos y auditoría. Las solicitudes confirman y revierten transacciones independientes. No ejecutar si no se autorizan tanto esos cambios como su limpieza selectiva. `npm test` queda separado, sin conexiones PostgreSQL.
 
-La suite ampliada espera 24 casos (17 originales y siete nuevos). Los permisos RBAC se crean como fixtures, sin el seeder comercial. Verificar al terminar el resumen sin omisiones, cero filas en las 19 tablas de negocio, ocho entradas exactas de historial, esquema y privilegios intactos, migrador sin login y manifiesto archivado con evento clean. El hook de fixtures registra las tres nuevas tablas con clave y fecha de creación. El borrado revisa primero la propiedad de todas las filas y elimina auditorías, imágenes, atributos, listings e identificadores antes del producto. No realizar llamadas Firebase.
+La suite ampliada espera 27 casos (17 originales, siete de listings y medios y tres de compatibilidad). Los permisos RBAC se crean como fixtures, sin el seeder comercial. Verificar al terminar el resumen sin omisiones, cero filas en las 19 tablas de negocio, ocho entradas exactas de historial, esquema y privilegios intactos, migrador sin login y manifiesto archivado con evento clean. El hook de fixtures registra los cuatro recursos y las cinco tablas de motos con clave y fecha de creación. El borrado revisa primero la propiedad de todas las filas y elimina auditorías, compatibilidades, imágenes, atributos, listings e identificadores antes del producto. Retirar variantes antes de generaciones, modelos, segmentos y marcas de motos. No realizar llamadas Firebase.
 
 ## 5. Interrupciones y recuperación
 

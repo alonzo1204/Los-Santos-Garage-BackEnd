@@ -6,8 +6,9 @@ import { sequelize } from '../../src/config/database';
 import { files } from '../../src/config/test-schema.cjs';
 
 const mutations = [
-  'audit_logs', 'product_images', 'product_attributes', 'product_listings',
+  'audit_logs', 'product_compatibilities', 'product_images', 'product_attributes', 'product_listings',
   'product_identifiers', 'products', 'categories', 'product_brands',
+  'motorcycle_variants', 'motorcycle_generations', 'motorcycle_models', 'motorcycle_segments', 'motorcycle_brands',
   'auth_sessions', 'users', 'role_permissions', 'roles', 'permissions',
 ];
 const directory = resolve('.lsg-runs');
@@ -119,8 +120,9 @@ export async function endRun() {
     await sequelize.query("SET LOCAL lock_timeout = '5s'", { transaction });
     await sequelize.query('LOCK TABLE ' + mutations.map(t => 'public."' + t + '"').join(', ') +
       ' IN SHARE ROW EXCLUSIVE MODE', { transaction });
-    // Lock the product parents before checking any cascading dependents.
+    // Lock the product and motorcycle parents before checking cascading dependents.
     await sequelize.query('SELECT id FROM public.products FOR UPDATE', { transaction });
+    await sequelize.query('SELECT id FROM public.motorcycle_variants FOR SHARE', { transaction });
     const rows = await inventory(true);
     for (const table of mutations) {
       const ids = rows.get(table)!;

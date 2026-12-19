@@ -1,5 +1,6 @@
 
 import { Router } from 'express';
+import { createCompatibilityRouter, type CompatibilityGuards } from './compatibilities/product-compatibility.routes';
 import { createImageRouter } from './images/product-image.routes';
 import { createAttributeRouter } from './attributes/product-attribute.routes';
 import { createListingRouter, type ListingGuards } from './listings/product-listing.routes';
@@ -64,6 +65,7 @@ export interface ProductAdminRouteGuards {
     categories: CategoryRouteGuards;
 
     catalog: ProductCatalogRouteGuards;
+    compatibilities: CompatibilityGuards;
 
     identifiers: ProductIdentifierRouteGuards;
 }
@@ -80,6 +82,7 @@ export const createProductAdminRouter = (
     router.use('/listings', createListingRouter(guards.listings));
     router.use('/:productId/images', createImageRouter(guards.catalog));
     router.use('/:productId/attributes', createAttributeRouter(guards.catalog));
+    router.use('/:productId/compatibilities', createCompatibilityRouter(guards.compatibilities));
 
     // ========================================
     // BRANDS

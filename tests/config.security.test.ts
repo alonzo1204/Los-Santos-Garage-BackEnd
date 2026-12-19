@@ -86,20 +86,21 @@ describe('test database isolation', () => {
   });
 
   it('requires exactly the consolidated runner permissions on the approved tables', () => {
-    const editable = ['product_listings', 'product_images', 'product_attributes', 'products',
+    const editable = ['product_listings', 'product_images', 'product_attributes', 'product_compatibilities', 'products',
       'product_identifiers', 'product_brands', 'categories'];
-    const fixtures = [...editable, 'roles', 'permissions', 'users', 'role_permissions', 'audit_logs', 'auth_sessions'];
-    const tables = [...fixtures, 'sequelize_meta', 'motorcycle_brands', 'motorcycle_segments',
-      'motorcycle_models', 'motorcycle_generations', 'motorcycle_variants', 'product_compatibilities']
+    const motorcycles = ['motorcycle_brands', 'motorcycle_segments', 'motorcycle_models',
+      'motorcycle_generations', 'motorcycle_variants'];
+    const fixtures = [...editable, 'roles', 'permissions', 'users', 'role_permissions', 'audit_logs', 'auth_sessions', ...motorcycles];
+    const tables = [...fixtures, 'sequelize_meta']
       .map(name => ({
         name, owner: target.migrator, kind: 'r', rls: false, excess: false,
         can_read: fixtures.includes(name) || name === 'sequelize_meta',
-        read_id_only: !fixtures.includes(name) && name !== 'sequelize_meta',
+        timestamp_only: motorcycles.includes(name),
         can_insert: fixtures.includes(name), can_delete: fixtures.includes(name), can_update: editable.includes(name),
       }));
     checkInventory(tables, files, true, target.migrator);
-    for (const name of editable.slice(0, 3)) {
-      for (const flag of ['can_read', 'can_insert', 'can_delete', 'can_update', 'excess'] as const) {
+    for (const name of [...editable.slice(0, 4), ...motorcycles]) {
+      for (const flag of ['can_read', 'can_insert', 'can_delete', 'can_update', 'timestamp_only', 'excess'] as const) {
         const wrong = tables.map(row => name === row.name ? { ...row, [flag]: !row[flag] } : row);
         expect(() => checkInventory(wrong, files, true, target.migrator)).toThrow();
       }
@@ -118,21 +119,26 @@ describe('test database isolation', () => {
       ['product_listings_product_id_key', 'product_listings', 'product_id'],
       ['uq_product_primary_image', 'product_images', 'product_id', '((is_primary = true) AND (is_active = true))'],
       ['uq_product_attribute_key', 'product_attributes', 'product_id,attribute_key'],
+      ['uq_product_fitment', 'product_compatibilities', 'product_id,variant_id,year_from,COALESCE(year_to, 9999)'],
     ].map(([name, table_name, columns, predicate]) => ({ name, table_name, columns, predicate }));
     const refs = [
       ['products','brand_id','product_brands','r'], ['products','category_id','categories','r'],
       ['product_identifiers','product_id','products','c'], ['categories','parent_id','categories','r'],
         ['product_listings','product_id','products','r'], ['product_images','product_id','products','c'],
         ['product_attributes','product_id','products','c'],
+          ['product_compatibilities','product_id','products','c'],
+          ['product_compatibilities','variant_id','motorcycle_variants','r'],
     ].map(([table_name, column_name, parent, action]) => ({
       table_name, column_name, parent, action, parent_column: 'id', kind: 'f', valid: true, on_update: 'c',
     }));
       const checks = ['chk_identifier_type', 'chk_category_parent', 'chk_product_type', 'chk_image_sort_order',
         'chk_attribute_sort_order', 'chk_listing_currency', 'chk_listing_prices', 'chk_listing_price_on_request',
-        'chk_listing_status', 'chk_listing_publish', 'chk_listing_availability', 'chk_listing_sort_order']
+          'chk_listing_status', 'chk_listing_publish', 'chk_listing_availability', 'chk_listing_sort_order',
+          'chk_compatibility_years','chk_fitment_type','chk_verification_status','chk_compatibility_verified']
       .map(name => ({ name, valid: true, kind: 'c' }));
     checkConstraints(indexes, [...refs, ...checks]);
       expect(() => checkConstraints(indexes.slice(0, -1), [...refs, ...checks])).toThrow();
+        expect(() => checkConstraints(indexes.filter(key => key.name !== 'uq_product_attribute_key'), [...refs, ...checks])).toThrow();
       expect(() => checkConstraints(indexes.map(index => index.name === 'uq_product_primary_image'
         ? { ...index, predicate: 'is_primary=true' } : index), [...refs, ...checks])).toThrow();
     expect(() => checkConstraints(indexes, [...refs.slice(1), ...checks])).toThrow();

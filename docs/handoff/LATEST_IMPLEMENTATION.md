@@ -1,3 +1,11 @@
+# 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
+
+[Módulo](../../src/modules/products/compatibilities) con servicio, controller, router y Zod. Montaje en product.routes.ts y product.admin.routes.ts. shared/product-child.ts bloquea el producto y entrega tipo y estado en la misma transacción. Decisiones de revisión con products.update y motorcycles.manage. Solo SPECIFIC activo verificable. Cambios técnicos o de fuente reinician la revisión. Las notas la conservan. El índice existente evita duplicados abiertos. Se bloquean dictámenes activos contradictorios. Ver [API y Postman](../API.md).
+
+[Guard](../../src/config/test-schema.cjs) ampliado con índice, FK, CHECK y privilegios. [Fixtures](../../tests/integration/fixtures.ts) registran los identificadores y fechas de las filas de compatibilidad y motos en manifiesto. Limpieza en orden inverso de dependencias. Sin migraciones nuevas.
+
+---
+
 # 4.3.4 · 18 de diciembre de 2026
 
 Diez endpoints bajo /admin/products/:productId. Reutilizan modelos, FK, índice parcial y restricción de clave existentes. Ver [router](../../src/modules/products/product.routes.ts), [imágenes](../../src/modules/products/images), [atributos](../../src/modules/products/attributes) y [bloqueo de producto](../../src/modules/products/shared/product-child.ts). Transacciones con auditoría, permisos products.*, orden determinista y controles de pertenencia. El backend no descarga, sube ni elimina archivos remotos. [API](../API.md) y [colección](../postman/Product-Images-Attributes.postman_collection.json).

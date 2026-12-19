@@ -1,3 +1,9 @@
+# 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
+
+4.3.5 implementada en el repositorio principal. Seis rutas administrativas y 251/251 pruebas offline. Validación PostgreSQL pendiente para 4.3.3–4.3.5. Los 17 casos aprobados por el operador pertenecen a 4.3.2.4. Se mantienen pendientes la asignación de permisos comerciales de Listings y Firebase. 4.3.6 solo tiene [contrato propuesto](../API.md).
+
+---
+
 # 4.3.4 · Product Images & Attributes · 18 de diciembre de 2026
 
 Implementación administrativa y regresión offline completas. 204/204 en nueve archivos. La validación física de 4.3.3 y 4.3.4 sigue pendiente. Se prepararon 24 casos conjuntos. No se han ampliado permisos, sincronizado el checkout ni ejecutado la suite física. Listings sigue pendiente de registro y asignación de permisos en el entorno de aplicación. [Próximas autorizaciones](PENDING_REVIEW.md). 4.3.5 no iniciada.

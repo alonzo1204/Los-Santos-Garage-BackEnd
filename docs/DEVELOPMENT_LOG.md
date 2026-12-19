@@ -1,5 +1,9 @@
 # Historial de desarrollo
 
+## 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
+
+Implementación administrativa de Product Compatibilities con seis operaciones, reglas de intervalos y revisión, RBAC existente y auditoría en transacción. [Contrato y Postman](API.md). Se conservan modelo y migraciones. Pasaron 251/251 offline, ambos chequeos TypeScript, lint y build. Se prepararon tres casos físicos adicionales y una [transacción de permisos](INTEGRATION_TEST_SETUP.md) para ejecutar los 27 en una ventana autorizada. No se aplicó SQL ni se inició la API pública.
+
 ## 18 de diciembre de 2026 · 4.3.4 Product Images & Attributes
 
 Implementados servicios, Zod, HTTP administrativo, auditoría, permisos de producto y colección Postman. Selección exclusiva de imagen principal bajo bloqueo, sin promoción al desactivar o borrar. Claves de atributo normalizadas por producto, valor JSONB y visibilidad. Pasaron 204 pruebas offline y controles estáticos. Se prepararon siete pruebas físicas adicionales y la transacción de permisos de [integración](INTEGRATION_TEST_SETUP.md), sin ejecutarlas. Persisten los pendientes comerciales de 4.3.3. No se inició 4.3.5.

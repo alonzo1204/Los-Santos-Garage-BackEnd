@@ -64,6 +64,10 @@ const router = createProductAdminRouter({
     },
 
     catalog: productGuards,
+    compatibilities: {
+        ...productGuards,
+        verify: requirePermissions(PERMISSIONS.PRODUCTS_UPDATE, PERMISSIONS.MOTORCYCLES_MANAGE),
+    },
 
     identifiers: productGuards,
 });
