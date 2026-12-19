@@ -37,7 +37,7 @@ La [lista tipada](../src/shared/constants/permissions.ts) define códigos. Los s
 
 El [catálogo](../src/modules/products/catalog/product.service.ts) registra `PRODUCT_CREATED`, `PRODUCT_UPDATED`, `PRODUCT_ACTIVATED` y `PRODUCT_DEACTIVATED`. Repetir el estado actual no genera otra transición. Se registran nombres de campos editados, no sus valores. Los [identificadores](../src/modules/products/identifiers/product-identifier.service.ts) registran `PRODUCT_IDENTIFIER_CREATED`, `PRODUCT_IDENTIFIER_UPDATED` y `PRODUCT_IDENTIFIER_DELETED`, con producto, tipo, condición de principal y, al sustituir uno, el ID desplazado.
 
-[Pino](../src/config/logger.ts) redacta cabeceras seleccionadas y determinados campos sensibles. Evitar volcar solicitudes, errores SQL con parámetros o modelos completos. No publicar `internalNotes`. La futura respuesta pública de productos debe seleccionar campos permitidos explícitamente. No guardar valores de credenciales, cookies o tokens en ejemplos, pruebas registradas, commits ni bitácoras. Mantener intactas las restricciones de [base de datos](DATABASE.md).
+[Pino](../src/config/logger.ts) redacta cabeceras seleccionadas y determinados campos sensibles. Evitar volcar solicitudes, errores SQL con parámetros o modelos completos. No publicar `internalNotes`. La respuesta pública de productos selecciona campos permitidos explícitamente. No guardar valores de credenciales, cookies o tokens en ejemplos, pruebas registradas, commits ni bitácoras. Mantener intactas las restricciones de [base de datos](DATABASE.md).
 
 ## Seguimiento de la auditoría
 
@@ -58,7 +58,7 @@ La rotación de renovación sustituye el hash actual. No se comprobó detección
 
 El [router](../src/modules/products/listings/product-listing.routes.ts) autentica cada solicitud. Se conserva listings.read. El [seeder nuevo](../seeders/20261218120000-listing-permissions.js) prepara listings.create, listings.update, listings.publish y listings.archive. Requiere ejecución autorizada y asignación explícita a roles. No reejecutar seeders históricos para asignar permisos. listings.manage y products.* no conceden acceso implícito. Los permisos de edición permiten cambiar precio y disponibilidad de publicaciones vigentes, no su estado.
 
-Las escrituras usan SERIALIZABLE. El producto se bloquea antes del listing y se verifican marca y categoría bajo lectura compartida al publicar. La desactivación técnica consulta el listing publicado bajo el mismo bloqueo de producto. Los conflictos requieren releer el estado antes de reintentar. La auditoría comparte transacción, registra actor, acción, identificadores y nombres de campos, sin copiar textos comerciales ni credenciales. Una edición combinada registra un evento, con prioridad para precio y luego disponibilidad. El contrato público futuro debe filtrar PUBLISHED y producto, categoría y marca opcional activos en la consulta. No existe endpoint público en esta fase.
+Las escrituras usan SERIALIZABLE. El producto se bloquea antes del listing y se verifican marca y categoría bajo lectura compartida al publicar. La desactivación técnica consulta el listing publicado bajo el mismo bloqueo de producto. Los conflictos requieren releer el estado antes de reintentar. La auditoría comparte transacción, registra actor, acción, identificadores y nombres de campos, sin copiar textos comerciales ni credenciales. Una edición combinada registra un evento, con prioridad para precio y luego disponibilidad. El contrato público de 4.3.6 filtra PUBLISHED y producto, categoría y marca opcional activos en la consulta.
 
 ## Imágenes y atributos · 4.3.4
 
@@ -73,3 +73,9 @@ La auditoría de ambos recursos comparte la transacción y registra claves, camp
 La [ampliación propuesta](INTEGRATION_TEST_SETUP.md) permite al runner modificar updated_at en cinco tablas de motos para los bloqueos. Limitarla al clúster sintético exclusivo. No conceder DDL ni delegación.
 
 Firebase Storage sigue pendiente. El esquema actual admite alt=media y rechaza parámetros de descarga con token. Validar URLs reales y evitar guardar enlaces con secretos. Diseñar subida Angular mediada por backend que compruebe JWT LSG, permiso y pertenencia del producto antes de autorizar objeto, tamaño y tipo. No usar JWT LSG directamente como credencial Firebase. Restringir también reemplazo y eliminación, impedir escritura pública y excluir storagePath de respuestas públicas.
+
+## Catálogo anónimo · 4.3.6
+
+Solo GET de consulta. Se aplica la lista CORS existente y el límite compartido de 300 solicitudes por IP cada 15 minutos. Sin cookies requeridas. [Consultas](../src/modules/products/public/public-product.service.ts) con valores enlazados y órdenes de lista cerrada. strpos interpreta los comodines como texto. SKU es público para cotización. OEM y MPN sirven para coincidencia exacta normalizada sin devolver sus valores. Nombre técnico solo para búsqueda. La presencia de coincidencias permite inferir referencias, revisar esta política antes de publicar.
+
+[DTO](../src/modules/products/public/public-product.dto.ts) excluye campos privados y filtra URLs de imágenes. Solo publicar contenido revisado en textos comerciales y valores JSON de atributos públicos. Renderizar sin HTML sin sanear. Verificar el origen Angular, el número de contacto autorizado, el proxy para límites por IP y la autorización de Storage antes del despliegue. No se habilitó escritura pública.

@@ -1,3 +1,17 @@
+# 4.3.6 · Revisión final local · 19 de diciembre de 2026
+
+npm.cmd test en modo test con loopback y puerto 1 pasó 309/309 en 12 archivos. Se añadieron seis [regresiones](../../tests/public-products.test.ts) sobre prioridad de rutas, slugs reservados y proyección del catálogo. Pasaron npm.cmd run typecheck, typecheck:tests, lint, build y git diff --check. Node validó los nueve ejemplos GET sin autenticación de [Postman](../postman/Public-Products.postman_collection.json) y cotejó catálogo y detalle con los JSON del contrato. Las pruebas offline usan dobles y SQLite en memoria, sin ejecutar consultas contra PostgreSQL ni peticiones Postman reales.
+
+---
+
+# 4.3.6 · Public Product API · 18 de diciembre de 2026
+
+npm.cmd test en modo test, host de loopback, puerto de descarte 1 y logs silenciosos pasó 303/303 en 12 archivos. Incluye 38 casos de [HTTP, DTO y consultas](../../tests/public-products.test.ts) con Sequelize simulado y 14 de [selección relacional](../../tests/public-candidates.test.ts) en memoria con node:sqlite sobre Node 24. Los últimos adaptan funciones y sintaxis de PostgreSQL para comprobar candidatos. No validan la proyección JSON ni el plan PostgreSQL. Al inicio fallaron dos entradas booleanas en pruebas Zod y el tipado de update en fixtures. Se corrigieron usando texto HTTP y save. Pasaron npm.cmd run typecheck, typecheck:tests, lint y build, y git diff --check. Se parsearon los nueve ejemplos Postman sin peticiones de red.
+
+[Suite PostgreSQL](../../tests/integration/products.postgres.test.ts) con 27 casos conservados y tres preparados para visibilidad y privacidad, precios e identificadores, y filtrado por moto. Sin ejecutar. No se extrapola el resultado físico histórico de 4.3.2.4.
+
+---
+
 # 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
 
 npm.cmd test con NODE_ENV=test, DB_HOST=127.0.0.1, DB_PORT=1 y LOG_LEVEL=silent pasó 251/251 en 10 archivos. [Suite nueva](../../tests/product-compatibility.test.ts) con HTTP y dobles. [Seguridad](../../tests/config.security.test.ts) con matriz de permisos. Se corrigió TS2345 en la clave del doble de save y se repitieron las comprobaciones. npm.cmd run typecheck, typecheck:tests, lint y build aprobados. Postman validado estáticamente con Node (nueve solicitudes, cuerpos y scripts), sin enviar peticiones.

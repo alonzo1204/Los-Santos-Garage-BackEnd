@@ -2,7 +2,7 @@
 
 [Contexto](PROJECT_CONTEXT.md) · [Historial](DEVELOPMENT_LOG.md) · [Riesgos](SECURITY.md)
 
-**4.3.5 — Product Compatibilities.** Implementación administrativa y regresión offline completas. Sigue pendiente habilitar permisos comerciales de 4.3.3 y validar 4.3.3 a 4.3.5 en PostgreSQL.
+**4.3.6 — Public Product API.** Implementación pública y regresión offline completas. Sigue pendiente habilitar permisos comerciales de 4.3.3 y validar 4.3.3 a 4.3.6 en PostgreSQL.
 
 ## Estado del repositorio
 
@@ -19,7 +19,7 @@
 | 4.3.3 Product Listings | [Servicio](../src/modules/products/listings/product-listing.service.ts), [HTTP](API.md) y 44 casos nuevos | Registro y asignación comercial, pruebas físicas |
 | 4.3.4 Product Images and Attributes | [Imágenes](../src/modules/products/images), [atributos](../src/modules/products/attributes) y 48 pruebas offline | Validación física conjunta |
 | 4.3.5 Product Compatibilities | [API administrativa](API.md), RBAC, auditoría y regresión offline | Aprobar permisos y ejecutar los 27 casos conjuntos |
-| 4.3.6 Public Product API | El [router](../src/routes/index.ts) solo monta productos administrativos | Diseñar respuesta pública sin campos internos y reglas de visibilidad |
+| 4.3.6 Public Product API | [Contrato Angular](FRONTEND_API_CONTRACT.md), siete operaciones y alias de detalle | Validar PostgreSQL, consumo Angular y configuración de despliegue |
 | 4.3.7 Final Integration and Security | Pendiente de las funciones anteriores | Verificar recorrido completo y seguridad final |
 
 ## Cierre de 4.3.2.4 y avance de 4.3.3
@@ -39,4 +39,8 @@ La suite offline pasó 155 pruebas, incluidas 44 nuevas de listings. La [revisi�
 
 **18 de diciembre de 2026 · 4.3.4.** 204 pruebas offline aprobadas. Se conservan los 17 casos físicos y se prepararon siete casos conjuntos. Pendientes aprobación de permisos mínimos, sincronización del clon y ejecución de los 24. Ver [handoff](handoff/PENDING_REVIEW.md).
 
-**4.3.5 · 18 de diciembre de 2026.** 251 pruebas offline aprobadas. Revisar [permisos y ejecución conjunta](INTEGRATION_TEST_SETUP.md) y validar limpieza antes del cierre físico. Firebase sigue pendiente. La fase 4.3.6 tiene contrato propuesto en API.md y requiere autorización independiente.
+**4.3.5 · 18 de diciembre de 2026.** 251 pruebas offline aprobadas. Revisar [permisos y ejecución conjunta](INTEGRATION_TEST_SETUP.md) y validar limpieza antes del cierre físico. Firebase sigue pendiente. En esta revisión se propuso el contrato público.
+
+**4.3.6 · 18 de diciembre de 2026.** 303 pruebas offline aprobadas. La suite física conserva los 27 casos y suma tres. Solicitar una ventana conjunta conforme a la [guía](INTEGRATION_TEST_SETUP.md). La fase 4.3.7 no ha comenzado.
+
+**4.3.6 · 19 de diciembre de 2026.** Revisión final del enrutamiento y la proyección SQL. 309/309 pruebas offline aprobadas. Pendiente la ejecución conjunta de 30 casos en PostgreSQL. Véase el [informe de verificación](handoff/TEST_RESULTS.md).

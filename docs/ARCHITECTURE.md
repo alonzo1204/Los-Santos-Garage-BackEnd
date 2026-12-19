@@ -24,7 +24,7 @@ El backend es un monolito modular en Node.js y TypeScript con Express 5, Sequeli
 | [modules/auth](../src/modules/auth) y [audit](../src/modules/audit) | Sesiones y registro de eventos |
 | [modules/health](../src/modules/health) | Estado del proceso y disponibilidad de PostgreSQL |
 | [modules/motorcycles](../src/modules/motorcycles) | Routers público y privado sobre cinco recursos configurables |
-| [modules/products](../src/modules/products) | Submódulos del catálogo y esquemas de funciones futuras |
+| [modules/products](../src/modules/products) | Catálogo administrativo y [lectura pública](../src/modules/products/public) separada |
 | [shared](../src/shared) | Permisos, AppError, tipos de Express y utilidades transversales |
 | [scripts](../src/scripts) | Utilidad administrativa de creación de usuario |
 | [migrations](../migrations) y [seeders](../seeders) | Evolución del esquema y carga inicial versionada |
@@ -48,3 +48,7 @@ El producto representa identidad técnica. Los códigos externos son registros d
 - Las categorías usan aislamiento serializable en creación y actualización. Los identificadores bloquean la fila del producto. El catálogo usa transacciones serializables, bloqueo de actualización del producto existente y bloqueos compartidos de las referencias validadas. La auditoría de productos e identificadores comparte la transacción de escritura. Véanse los [riesgos](SECURITY.md).
 - [ProductServiceError](../src/modules/products/shared/product-service.error.ts) extiende [AppError](../src/shared/errors/app-error.ts). Sus constructores usan distinto orden para código y mensaje. Conservar los códigos HTTP y de negocio al cambiar servicios.
 - Hay dos funciones de slug. [generateSlug](../src/shared/utils/slug.util.ts) normaliza texto y `generateProductSlug` también rechaza resultados vacíos. El catálogo genera el slug al crear y no lo recalcula automáticamente al editar nombre o SKU.
+
+### Lecturas de productos para Angular
+
+El router público valida consultas con Zod. El servicio usa sequelize.query con parámetros y CTE PostgreSQL para compartir visibilidad, comprobar jerarquía y obtener total y página en una sentencia. Solo se proyectan las colecciones del detalle o de los productos paginados. El DTO aplica una segunda selección de campos. [Contrato](FRONTEND_API_CONTRACT.md).

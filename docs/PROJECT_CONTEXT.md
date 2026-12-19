@@ -1,12 +1,12 @@
 # Los Santos Garage · Contexto del backend
 
-**Fase actual 4.3.5 — Product Compatibilities.** Catálogo, listings, imágenes, atributos y compatibilidades administrativos implementados. Pendientes activación comercial de 4.3.3 y validación física conjunta. [Hoja de ruta](ROADMAP.md).
+**Fase actual 4.3.6 — Public Product API.** [API pública](FRONTEND_API_CONTRACT.md), catálogo, listings, imágenes, atributos y compatibilidades administrativos implementados. Pendientes activación comercial de 4.3.3 y validación física conjunta. [Hoja de ruta](ROADMAP.md).
 
 ## Alcance del MVP
 
 Los Santos Garage atiende un taller multimarca y la venta de repuestos para motocicletas. El MVP previsto incluye catálogo público, detalle de productos, servicios de taller, reprogramación de ECU, contacto comercial por WhatsApp y panel privado. No requiere registro de clientes ni pasarela de pagos. Inventario, compras, proveedores, órdenes de trabajo y ERP pertenecen a etapas posteriores.
 
-Este repositorio contiene el backend. Los [montajes de Express](../src/routes/index.ts) confirman salud, autenticación, motocicletas públicas y administrativas, y productos administrativos. El alcance de negocio por sí solo no demuestra que existan endpoints para los demás servicios. Angular Standalone y el posible uso de Firebase Storage figuran en [AGENTS.md](../AGENTS.md) como contexto del proyecto.
+Este repositorio contiene el backend. Los [montajes de Express](../src/routes/index.ts) confirman salud, autenticación, motocicletas públicas y administrativas, y productos públicos y administrativos. El alcance de negocio por sí solo no demuestra que existan endpoints para los demás servicios. Angular Standalone y el posible uso de Firebase Storage figuran en [AGENTS.md](../AGENTS.md) como contexto del proyecto.
 
 ## Guía de lectura y mantenimiento
 

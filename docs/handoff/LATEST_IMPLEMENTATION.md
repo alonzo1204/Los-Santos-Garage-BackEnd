@@ -1,3 +1,15 @@
+# 4.3.6 · Revisión final local · 19 de diciembre de 2026
+
+En el [router](../../src/modules/products/public/public-product.routes.ts) las colecciones hijas tienen prioridad sobre el alias de detalle. Así se preservan /by-slug/related y /by-slug/compatibilities para el producto by-slug. El [servicio](../../src/modules/products/public/public-product.service.ts) excluye textos largos de detalle de las páginas de catálogo y proyecta items como un valor JSONB. Se conserva el contrato HTTP de listas y detalle. Ver [reglas para Angular](../FRONTEND_API_CONTRACT.md).
+
+---
+
+# 4.3.6 · Public Product API · 18 de diciembre de 2026
+
+[Montaje](../../src/routes/index.ts) y [rutas públicas](../../src/modules/products/public/public-product.routes.ts) anónimas. Siete operaciones y alias by-slug. [Servicio](../../src/modules/products/public/public-product.service.ts) con filtros enlazados, intersección de años y paginación previa a colecciones. [DTO](../../src/modules/products/public/public-product.dto.ts) con SKU público, precios en texto, imágenes activas y atributos públicos. OEM y MPN solo en búsqueda normalizada. Sin modificación del contrato administrativo. [Postman](../postman/Public-Products.postman_collection.json) incluye ejemplos sintéticos. Angular construye la consulta de WhatsApp con el número autorizado.
+
+---
+
 # 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
 
 [Módulo](../../src/modules/products/compatibilities) con servicio, controller, router y Zod. Montaje en product.routes.ts y product.admin.routes.ts. shared/product-child.ts bloquea el producto y entrega tipo y estado en la misma transacción. Decisiones de revisión con products.update y motorcycles.manage. Solo SPECIFIC activo verificable. Cambios técnicos o de fuente reinician la revisión. Las notas la conservan. El índice existente evita duplicados abiertos. Se bloquean dictámenes activos contradictorios. Ver [API y Postman](../API.md).

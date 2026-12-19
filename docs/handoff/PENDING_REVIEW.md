@@ -1,3 +1,17 @@
+# 4.3.6 · Revisión final local · 19 de diciembre de 2026
+
+La [suite física](../../tests/integration/products.postgres.test.ts) mantiene 30 casos preparados. Confirmar en la ventana autorizada que PostgreSQL devuelve items como lista JSON, también en páginas vacías, y verificar monedas, jerarquías, permisos y limpieza. Sigue vigente la [sección 3.1](../INTEGRATION_TEST_SETUP.md) sin nuevas concesiones. Antes del despliegue revisar integración Angular, CORS, WhatsApp, Listings y autorización de Firebase. No se inició 4.3.7.
+
+---
+
+# 4.3.6 · Public Product API · 18 de diciembre de 2026
+
+Solicitar una ventana autorizada para sincronizar el checkout, validar el destino, aplicar la [matriz de la sección 3.1](../INTEGRATION_TEST_SETUP.md) sin ampliaciones nuevas y ejecutar los 30 casos con manifiesto y limpieza selectiva. Revisar consultas, decimales, JSONB, ausencia de residuos y tiempos de búsqueda sobre datos representativos. No acceder a desarrollo.
+
+Antes del despliegue validar [contrato Angular](../FRONTEND_API_CONTRACT.md), CORS, límites detrás del proxy, SKU público y búsqueda OEM/MPN, contacto autorizado, permisos comerciales de Listings y URLs y subida segura de Firebase. La lectura pública no habilita escrituras. 4.3.7 no iniciada.
+
+---
+
 # 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
 
 Solicitar una autorización para sincronizar el checkout revisado, comprobar el destino exclusivo, aplicar la transacción de [sección 3.1](../INTEGRATION_TEST_SETUP.md) y ejecutar los 27 casos con limpieza selectiva y comprobación posterior. Detenerse ante discrepancias o manifiesto activo. Sin permisos aplicados ni acceso al clúster en esta entrega.

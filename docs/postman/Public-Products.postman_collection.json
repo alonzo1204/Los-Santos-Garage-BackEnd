@@ -1,0 +1,250 @@
+{
+  "info": {
+    "name": "LSG Public Product API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "noauth"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:3000/api/v1"
+    },
+    {
+      "key": "slug",
+      "value": "cadena-520"
+    },
+    {
+      "key": "variantId",
+      "value": "10000000-0000-4000-8000-000000000003"
+    }
+  ],
+  "item": [
+    {
+      "name": "Catalog",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/public/products?variantId={{variantId}}&year=2021&currency=PEN&sortBy=price_asc"
+      },
+      "response": [
+        {
+          "name": "Synthetic example",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/public/products?variantId={{variantId}}&year=2021&currency=PEN&sortBy=price_asc"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"10000000-0000-4000-8000-000000000001\",\n      \"slug\": \"cadena-520\",\n      \"sku\": \"CAD-520\",\n      \"title\": \"Cadena 520\",\n      \"productType\": \"PART\",\n      \"shortDescription\": \"120 eslabones\",\n      \"currency\": \"PEN\",\n      \"priceOnRequest\": false,\n      \"availability\": \"IN_STOCK\",\n      \"isFeatured\": true,\n      \"compatibilityType\": \"SPECIFIC\",\n      \"regularPrice\": \"150.00\",\n      \"salePrice\": \"130.00\",\n      \"effectivePrice\": \"130.00\",\n      \"category\": {\n        \"id\": \"10000000-0000-4000-8000-000000000002\",\n        \"name\": \"Transmisión\",\n        \"slug\": \"transmision\"\n      },\n      \"brand\": null,\n      \"image\": {\n        \"url\": \"https://example.invalid/chain.jpg\",\n        \"altText\": \"Cadena\"\n      },\n      \"match\": {\n        \"kind\": \"VERIFIED\",\n        \"fitmentTypes\": [\n          \"DIRECT\"\n        ]\n      }\n    }\n  ],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 1,\n    \"totalPages\": 1,\n    \"hasPreviousPage\": false,\n    \"hasNextPage\": false\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/public/products?search=CAD-520"
+      },
+      "response": [
+        {
+          "name": "Synthetic example",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/public/products?search=CAD-520"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"10000000-0000-4000-8000-000000000001\",\n      \"slug\": \"cadena-520\",\n      \"sku\": \"CAD-520\",\n      \"title\": \"Cadena 520\",\n      \"productType\": \"PART\",\n      \"shortDescription\": \"120 eslabones\",\n      \"currency\": \"PEN\",\n      \"priceOnRequest\": false,\n      \"availability\": \"IN_STOCK\",\n      \"isFeatured\": true,\n      \"compatibilityType\": \"SPECIFIC\",\n      \"regularPrice\": \"150.00\",\n      \"salePrice\": \"130.00\",\n      \"effectivePrice\": \"130.00\",\n      \"category\": {\n        \"id\": \"10000000-0000-4000-8000-000000000002\",\n        \"name\": \"Transmisión\",\n        \"slug\": \"transmision\"\n      },\n      \"brand\": null,\n      \"image\": {\n        \"url\": \"https://example.invalid/chain.jpg\",\n        \"altText\": \"Cadena\"\n      },\n      \"match\": null\n    }\n  ],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 1,\n    \"totalPages\": 1,\n    \"hasPreviousPage\": false,\n    \"hasNextPage\": false\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Featured",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/public/products/featured"
+      },
+      "response": [
+        {
+          "name": "Synthetic example",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/public/products/featured"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"10000000-0000-4000-8000-000000000001\",\n      \"slug\": \"cadena-520\",\n      \"sku\": \"CAD-520\",\n      \"title\": \"Cadena 520\",\n      \"productType\": \"PART\",\n      \"shortDescription\": \"120 eslabones\",\n      \"currency\": \"PEN\",\n      \"priceOnRequest\": false,\n      \"availability\": \"IN_STOCK\",\n      \"isFeatured\": true,\n      \"compatibilityType\": \"SPECIFIC\",\n      \"regularPrice\": \"150.00\",\n      \"salePrice\": \"130.00\",\n      \"effectivePrice\": \"130.00\",\n      \"category\": {\n        \"id\": \"10000000-0000-4000-8000-000000000002\",\n        \"name\": \"Transmisión\",\n        \"slug\": \"transmision\"\n      },\n      \"brand\": null,\n      \"image\": {\n        \"url\": \"https://example.invalid/chain.jpg\",\n        \"altText\": \"Cadena\"\n      },\n      \"match\": null\n    }\n  ],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 1,\n    \"totalPages\": 1,\n    \"hasPreviousPage\": false,\n    \"hasNextPage\": false\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Categories",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/public/products/categories"
+      },
+      "response": [
+        {
+          "name": "Synthetic example",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/public/products/categories"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"10000000-0000-4000-8000-000000000002\",\n      \"name\": \"Transmisión\",\n      \"slug\": \"transmision\"\n    }\n  ],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 1,\n    \"totalPages\": 1,\n    \"hasPreviousPage\": false,\n    \"hasNextPage\": false\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Brands",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/public/products/brands"
+      },
+      "response": [
+        {
+          "name": "Synthetic example",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/public/products/brands"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 0,\n    \"totalPages\": 0,\n    \"hasPreviousPage\": false,\n    \"hasNextPage\": false\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Detail",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/public/products/{{slug}}"
+      },
+      "response": [
+        {
+          "name": "Synthetic example",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/public/products/{{slug}}"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"10000000-0000-4000-8000-000000000001\",\n    \"slug\": \"cadena-520\",\n    \"sku\": \"CAD-520\",\n    \"title\": \"Cadena 520\",\n    \"productType\": \"PART\",\n    \"shortDescription\": \"120 eslabones\",\n    \"currency\": \"PEN\",\n    \"priceOnRequest\": false,\n    \"availability\": \"IN_STOCK\",\n    \"isFeatured\": true,\n    \"compatibilityType\": \"SPECIFIC\",\n    \"regularPrice\": \"150.00\",\n    \"salePrice\": \"130.00\",\n    \"effectivePrice\": \"130.00\",\n    \"category\": {\n      \"id\": \"10000000-0000-4000-8000-000000000002\",\n      \"name\": \"Transmisión\",\n      \"slug\": \"transmision\"\n    },\n    \"brand\": null,\n    \"image\": {\n      \"url\": \"https://example.invalid/chain.jpg\",\n      \"altText\": \"Cadena\"\n    },\n    \"match\": null,\n    \"description\": \"Cadena para transmisión\",\n    \"condition\": \"NEW\",\n    \"unitOfMeasure\": \"UNIT\",\n    \"seoTitle\": null,\n    \"seoDescription\": null,\n    \"images\": [\n      {\n        \"url\": \"https://example.invalid/chain.jpg\",\n        \"altText\": \"Cadena\"\n      }\n    ],\n    \"attributes\": [\n      {\n        \"key\": \"pitch\",\n        \"label\": \"Paso\",\n        \"value\": 520,\n        \"unit\": null\n      }\n    ],\n    \"compatibilities\": [\n      {\n        \"variantId\": \"10000000-0000-4000-8000-000000000003\",\n        \"variant\": \"Base\",\n        \"generationId\": \"10000000-0000-4000-8000-000000000004\",\n        \"generation\": \"Serie 1\",\n        \"motorcycleModelId\": \"10000000-0000-4000-8000-000000000005\",\n        \"motorcycleModel\": \"Modelo A\",\n        \"motorcycleBrandId\": \"10000000-0000-4000-8000-000000000006\",\n        \"motorcycleBrand\": \"Marca A\",\n        \"yearFrom\": 2018,\n        \"yearTo\": 2024,\n        \"fitmentType\": \"DIRECT\",\n        \"verificationStatus\": \"VERIFIED\"\n      }\n    ]\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Slug alias",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/public/products/by-slug/{{slug}}"
+      },
+      "response": [
+        {
+          "name": "Synthetic example",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/public/products/by-slug/{{slug}}"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"10000000-0000-4000-8000-000000000001\",\n    \"slug\": \"cadena-520\",\n    \"sku\": \"CAD-520\",\n    \"title\": \"Cadena 520\",\n    \"productType\": \"PART\",\n    \"shortDescription\": \"120 eslabones\",\n    \"currency\": \"PEN\",\n    \"priceOnRequest\": false,\n    \"availability\": \"IN_STOCK\",\n    \"isFeatured\": true,\n    \"compatibilityType\": \"SPECIFIC\",\n    \"regularPrice\": \"150.00\",\n    \"salePrice\": \"130.00\",\n    \"effectivePrice\": \"130.00\",\n    \"category\": {\n      \"id\": \"10000000-0000-4000-8000-000000000002\",\n      \"name\": \"Transmisión\",\n      \"slug\": \"transmision\"\n    },\n    \"brand\": null,\n    \"image\": {\n      \"url\": \"https://example.invalid/chain.jpg\",\n      \"altText\": \"Cadena\"\n    },\n    \"match\": null,\n    \"description\": \"Cadena para transmisión\",\n    \"condition\": \"NEW\",\n    \"unitOfMeasure\": \"UNIT\",\n    \"seoTitle\": null,\n    \"seoDescription\": null,\n    \"images\": [\n      {\n        \"url\": \"https://example.invalid/chain.jpg\",\n        \"altText\": \"Cadena\"\n      }\n    ],\n    \"attributes\": [\n      {\n        \"key\": \"pitch\",\n        \"label\": \"Paso\",\n        \"value\": 520,\n        \"unit\": null\n      }\n    ],\n    \"compatibilities\": [\n      {\n        \"variantId\": \"10000000-0000-4000-8000-000000000003\",\n        \"variant\": \"Base\",\n        \"generationId\": \"10000000-0000-4000-8000-000000000004\",\n        \"generation\": \"Serie 1\",\n        \"motorcycleModelId\": \"10000000-0000-4000-8000-000000000005\",\n        \"motorcycleModel\": \"Modelo A\",\n        \"motorcycleBrandId\": \"10000000-0000-4000-8000-000000000006\",\n        \"motorcycleBrand\": \"Marca A\",\n        \"yearFrom\": 2018,\n        \"yearTo\": 2024,\n        \"fitmentType\": \"DIRECT\",\n        \"verificationStatus\": \"VERIFIED\"\n      }\n    ]\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Compatibilities",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/public/products/{{slug}}/compatibilities"
+      },
+      "response": [
+        {
+          "name": "Synthetic example",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/public/products/{{slug}}/compatibilities"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"variantId\": \"10000000-0000-4000-8000-000000000003\",\n      \"variant\": \"Base\",\n      \"generationId\": \"10000000-0000-4000-8000-000000000004\",\n      \"generation\": \"Serie 1\",\n      \"motorcycleModelId\": \"10000000-0000-4000-8000-000000000005\",\n      \"motorcycleModel\": \"Modelo A\",\n      \"motorcycleBrandId\": \"10000000-0000-4000-8000-000000000006\",\n      \"motorcycleBrand\": \"Marca A\",\n      \"yearFrom\": 2018,\n      \"yearTo\": 2024,\n      \"fitmentType\": \"DIRECT\",\n      \"verificationStatus\": \"VERIFIED\"\n    }\n  ],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 1,\n    \"totalPages\": 1,\n    \"hasPreviousPage\": false,\n    \"hasNextPage\": false\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Related",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/public/products/{{slug}}/related"
+      },
+      "response": [
+        {
+          "name": "Synthetic example",
+          "originalRequest": {
+            "method": "GET",
+            "url": "{{baseUrl}}/public/products/{{slug}}/related"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"success\": true,\n  \"data\": [],\n  \"pagination\": {\n    \"page\": 1,\n    \"limit\": 6,\n    \"total\": 0,\n    \"totalPages\": 0,\n    \"hasPreviousPage\": false,\n    \"hasNextPage\": false\n  }\n}"
+        }
+      ]
+    }
+  ]
+}

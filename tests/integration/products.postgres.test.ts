@@ -61,6 +61,98 @@ async function fixture() {
   return { brandId: brand.id, categoryId: category.id, name: 'Test', sku: randomUUID().toUpperCase() };
 }
 
+const publicRoot = env.API_PREFIX + '/public/products';
+const browse = (suffix = '') => request(app).get(publicRoot + suffix);
+async function publishFixture(productId: string) {
+  return ProductListing.create({ productId, title: randomUUID(), status: 'PUBLISHED', publishedAt: new Date(),
+    currency: 'PEN', regularPrice: '120.50', salePrice: '99.90', availability: 'OUT_OF_STOCK', isFeatured: true });
+}
+
+it('enforces public visibility on every product surface and strips private data', async () => {
+  const p = await product();
+  const path = '/' + p.slug;
+  await p.update({ internalNotes: 'hidden-note' });
+  await browse(path).expect(404);
+  const listing = await publishFixture(p.id);
+  await ProductImage.create({ productId: p.id, ...imageInput });
+  await ProductImage.create({ productId: p.id, url: 'https://example.invalid/hidden.jpg', isActive: false });
+  await ProductAttribute.create({ productId: p.id, ...attributeInput, attributeKey: 'hidden' });
+  await ProductAttribute.create({ productId: p.id, ...attributeInput, attributeKey: 'pitch', isPublic: true });
+  const detail = (await browse(path).expect(200)).body.data;
+  expect(detail.images).toHaveLength(1);
+  expect(detail.image.url).toBe(imageInput.url);
+  expect(detail.attributes).toHaveLength(1);
+  expect(JSON.stringify(detail)).not.toMatch(/hidden|internalNotes|storagePath|products\/test/);
+  const category = await Category.findByPk(p.categoryId, { rejectOnEmpty: true });
+  const brand = await ProductBrand.findByPk(p.brandId!, { rejectOnEmpty: true });
+  for (const parent of [category, brand, p]) {
+    parent.isActive = false;
+    await parent.save();
+    await browse(path).expect(404);
+    await browse(path + '/related').expect(404);
+    await browse(path + '/compatibilities').expect(404);
+    expect((await browse('/featured').query({ categoryId: p.categoryId })).body.data).toEqual([]);
+    parent.isActive = true;
+    await parent.save();
+  }
+  for (const status of ['DRAFT', 'ARCHIVED'] as const) {
+    await listing.update({ status, publishedAt: null });
+    await browse(path).expect(404);
+  }
+});
+
+it('filters public prices and identifiers without duplicating pages or comparing currencies', async () => {
+  const p = await product();
+  await publishFixture(p.id);
+  const sibling = await Product.create({ ...await fixture(), categoryId: p.categoryId, slug: randomUUID() });
+  const listing = await publishFixture(sibling.id);
+  await listing.update({ regularPrice: null, salePrice: null, priceOnRequest: true });
+  const value = randomUUID();
+  for (const identifierType of ['OEM', 'MPN'] as const) {
+    await ProductIdentifier.create({ productId: p.id, identifierType, value, normalizedValue: value.replaceAll('-', '').toUpperCase() });
+  }
+  const filter = { categoryId: p.categoryId, currency: 'PEN', limit: 1, sortBy: 'price_desc' };
+  for (const search of [value, p.sku, sibling.sku]) {
+    expect((await browse().query({ ...filter, search }).expect(200)).body.pagination.total).toBe(1);
+  }
+  const first = (await browse().query(filter).expect(200)).body;
+  expect(first.pagination.total).toBe(2);
+  expect(first.data[0]).toMatchObject({ id: p.id, effectivePrice: '99.90', availability: 'OUT_OF_STOCK' });
+  expect((await browse().query({ ...filter, page: 2 })).body.data[0]).toMatchObject({ id: sibling.id, effectivePrice: null });
+  expect((await browse().query({ ...filter, currency: 'USD' })).body.pagination.total).toBe(0);
+  expect((await browse().query({ ...filter, maxPrice: '99.89' })).body.pagination.total).toBe(0);
+  expect((await browse('/' + p.slug + '/related')).body.data.map((r: Product) => r.id)).toEqual([sibling.id]);
+  for (const facet of ['/brands', '/categories']) await browse(facet).expect(200);
+});
+
+it('intersects motorcycle years and returns one product across multiple verified ranges', async () => {
+  const { productId, input } = await fitmentFixture();
+  const p = await Product.findByPk(productId, { rejectOnEmpty: true });
+  await publishFixture(productId);
+  const query = { variantId: input.variantId, year: 2021 };
+  for (const yearFrom of [2018, 2019]) {
+    const fit = await ProductCompatibility.create({ ...input, productId, yearFrom, notes: 'hidden' });
+    if (yearFrom === 2018) expect((await browse().query(query)).body.pagination.total).toBe(0);
+    await fit.update({ verificationStatus: 'VERIFIED', verifiedAt: new Date() });
+  }
+  const page = (await browse().query(query).expect(200)).body;
+  expect(page.pagination.total).toBe(1);
+  expect(page.data[0].match).toEqual({ kind: 'VERIFIED', fitmentTypes: ['DIRECT'] });
+  const path = '/' + p.slug + '/compatibilities';
+  const fits = (await browse(path).query(query).expect(200)).body.data;
+  expect(fits).toHaveLength(2);
+  expect(fits[0].yearTo).toBe(2024);
+  expect(JSON.stringify(fits)).not.toContain('hidden');
+  expect((await browse(path).query({ year: 2025 })).body.data).toEqual([]);
+  await browse().query({ ...query, generationId: randomUUID() }).expect(400);
+  await p.update({ compatibilityType: 'UNIVERSAL' });
+  expect((await browse().query(query)).body.data).toEqual([]);
+  expect((await browse().query({ ...query, includeUniversal: true, search: p.sku })).body.data[0].match)
+    .toEqual({ kind: 'UNIVERSAL' });
+  await p.update({ compatibilityType: 'UNVERIFIED' });
+  expect((await browse(path)).body.data).toEqual([]);
+});
+
 async function product() {
   return Product.create({ ...await fixture(), slug: randomUUID() });
 }

@@ -59,7 +59,7 @@ Base relativa `/admin/products`. Todas las operaciones exigen Bearer. En las tre
 | PATCH | `/:productId/identifiers/:identifierId` | `products.update` | Edición parcial |
 | DELETE | `/:productId/identifiers/:identifierId` | `products.delete` | Elimina físicamente el código y responde 200 |
 
-No se montan rutas públicas de productos, listings, imágenes, atributos ni compatibilidades. El PATCH general de producto rechaza `isActive` con 400 incluso si se combina con otros campos. POST conserva la opción de estado inicial bajo `products.create`. Véase [seguridad](SECURITY.md).
+El acceso público de productos se documenta en 4.3.6. El PATCH general de producto rechaza `isActive` con 400 incluso si se combina con otros campos. POST conserva la opción de estado inicial bajo `products.create`. Véase [seguridad](SECURITY.md).
 
 ### Cuerpos y filtros
 
@@ -181,8 +181,8 @@ GET admite page 1–10000 y limit 1–100 (por defecto 1 y 20), variantId UUID, 
 - Cambiar años, tipo o fuente en PATCH general reinicia PENDING y limpia verifiedAt. Notas conservan el dictamen. Una revisión explícita puede actualizar la fuente. Solo VERIFIED recibe fecha del servidor. PENDING y REJECTED la limpian. Repetir un estado sin cambios conserva fecha y auditoría.
 - SPECIFIC admite verificar con producto y fila activos. UNVERIFIED permite propuestas sin confirmación. UNIVERSAL no exige filas para publicar y bloquea altas, reactivaciones y cambios técnicos. No se reclasifica el producto. Crear, cambiar datos técnicos, reactivar o verificar requiere jerarquía activa incluido el segmento si existe. Desactivar conserva la decisión y las bajas de motos conservan el historial.
 
-## 4.3.6 · Contrato propuesto, sin rutas públicas
+## 4.3.6 · Catálogo público
 
-Combinar motorcycleBrandId (distinto de brandId del producto), motorcycleModelId, generationId, variantId y year entero 1885–2100 sobre una misma rama. Rechazar filtros incoherentes. Usar EXISTS antes de paginar para evitar duplicar productos. Exigir producto y categoría activos, marca de producto activa si existe y listing PUBLISHED visible. Para SPECIFIC exigir fila activa VERIFIED con verifiedAt, jerarquía activa y año dentro de los tres intervalos. Revalidar al leer ante cambios posteriores del catálogo.
+GET bajo `/public/products` para raíz, /featured, /categories, /brands, /:slug, /:slug/compatibilities y /:slug/related. Alias /by-slug/:slug para nombres reservados. Sin autenticación. [Contrato Angular completo](FRONTEND_API_CONTRACT.md) y [Postman](postman/Public-Products.postman_collection.json).
 
-Distinguir coincidencia VERIFIED con su fitmentType de UNIVERSAL sin exigir fila. Mostrar UNVERIFIED solo como desconocido en catálogo general, nunca como coincidencia positiva. Excluir filas inactivas, PENDING y REJECTED. Proyectar únicamente campos públicos sin notes, sourceReference, storagePath ni auditoría.
+El [servicio](../src/modules/products/public/public-product.service.ts) selecciona publicaciones vigentes y padres activos. Filtra con EXISTS antes de paginar. Con motocicleta solo devuelve coincidencias verificadas actuales y, si se pide includeUniversal=true, universales diferenciados. Para ordenar o filtrar importes se exige currency. La API no envía mensajes de WhatsApp.

@@ -32,6 +32,8 @@ import motorcyclePublicRoutes
 import productAdminRoutes
     from '../modules/products/product.admin.routes';
 
+import publicProducts from '../modules/products/public/public-product.routes';
+
 const router = Router();
 
 // ========================================
@@ -50,6 +52,7 @@ router.use('/auth', authRoutes);
 // PUBLIC API
 // ========================================
 
+router.use('/public/products', publicProducts);
 router.use(
     '/public/motorcycles',
     motorcyclePublicRoutes

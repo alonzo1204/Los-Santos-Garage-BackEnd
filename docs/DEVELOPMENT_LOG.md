@@ -1,5 +1,13 @@
 # Historial de desarrollo
 
+## 4.3.6 · 19 de diciembre de 2026
+
+Se corrigió el conflicto del alias by-slug con los recursos hijos, se redujeron columnas de listado y se explicitó la salida JSONB. Se agregaron seis pruebas. Ver [resultados y límites](handoff/TEST_RESULTS.md). Sin ejecución PostgreSQL ni cambios al frontend.
+
+## 4.3.6 · Public Product API · 18 de diciembre de 2026
+
+Implementación local de las siete operaciones GET públicas con alias de detalle, visibilidad común, DTOs, consultas por motocicleta y reglas monetarias. [Contrato Angular](FRONTEND_API_CONTRACT.md) y [ejemplos Postman](postman/Public-Products.postman_collection.json). Pasaron 303 pruebas offline, typecheck, typecheck:tests, lint, build y git diff --check. Se prepararon tres lecturas físicas con fixtures para una suite de 30, sin ejecución, cambios de permisos ni conexión a PostgreSQL. Pendientes integración Angular, Storage y autorización para la fase siguiente.
+
 ## 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
 
 Implementación administrativa de Product Compatibilities con seis operaciones, reglas de intervalos y revisión, RBAC existente y auditoría en transacción. [Contrato y Postman](API.md). Se conservan modelo y migraciones. Pasaron 251/251 offline, ambos chequeos TypeScript, lint y build. Se prepararon tres casos físicos adicionales y una [transacción de permisos](INTEGRATION_TEST_SETUP.md) para ejecutar los 27 en una ventana autorizada. No se aplicó SQL ni se inició la API pública.

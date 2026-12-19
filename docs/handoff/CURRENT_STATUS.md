@@ -1,3 +1,15 @@
+# 4.3.6 · Revisión final local · 19 de diciembre de 2026
+
+[API pública](../FRONTEND_API_CONTRACT.md) implementada localmente con 309/309 pruebas offline. Pendiente la corrida de 30 casos PostgreSQL bajo autorización separada. Sin cambios al frontend, permisos, migraciones, dependencias ni clúster. Sin commit ni push. 4.3.7 sigue sin iniciar.
+
+---
+
+# 4.3.6 · Public Product API · 18 de diciembre de 2026
+
+Implementación local del [catálogo público](../../src/modules/products/public) con [contrato Angular](../FRONTEND_API_CONTRACT.md). 303/303 offline. Pendientes validación conjunta PostgreSQL de 30 casos y consumo desde Angular. 4.3.7 requiere autorización. No se modificaron frontend, clúster, migraciones, permisos ni guards. Sin commit ni push.
+
+---
+
 # 4.3.5 · Product Compatibilities · 18 de diciembre de 2026
 
 4.3.5 implementada en el repositorio principal. Seis rutas administrativas y 251/251 pruebas offline. Validación PostgreSQL pendiente para 4.3.3–4.3.5. Los 17 casos aprobados por el operador pertenecen a 4.3.2.4. Se mantienen pendientes la asignación de permisos comerciales de Listings y Firebase. 4.3.6 solo tiene [contrato propuesto](../API.md).
