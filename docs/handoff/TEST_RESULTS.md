@@ -1,3 +1,13 @@
+# 4.3.7 · Final Integration & Security · 19 de diciembre de 2026
+
+El [caso de regresión](../../tests/public-candidates.test.ts) reprodujo un universal para una variante ausente (1 en vez de 0). Tras corregirlo, npm.cmd test en modo test con loopback y puerto 1 pasó 311/311 en 12 archivos. Pasaron npm.cmd run typecheck, typecheck:tests, lint, build y git diff --check. Verificación de sintaxis de PowerShell y node --check del snapshot aprobadas.
+
+Git del sandbox rechazó el propietario distinto. Se repitió como operador sin cambiar safe.directory. HEAD y origin/main locales del repositorio principal en f3592c2. Clon actualizado por avance rápido desde el repositorio principal, mismo origen. npm.cmd ls --depth=0 --offline correcto. Sin .env privado ni manifiesto activo. pg_ctl status, postmaster.pid y listener coincidieron en PID 10068, 127.0.0.1:55432 y directorio dedicado. Ejecutable 18.4. [run.ps1](../integration/run.ps1) -Stage Local produjo PASS_LOCAL_PREFLIGHT. Es evidencia del proceso y archivos únicamente.
+
+No ejecutados Inspect, Permissions ni Tests. Sin evidencia actual del historial SQL, roles, ACL efectivas, resultados físicos, ausencia de residuos o archivo del nuevo manifiesto. La corrida histórica de 17 no valida esta revisión.
+
+---
+
 # 4.3.6 · Revisión final local · 19 de diciembre de 2026
 
 npm.cmd test en modo test con loopback y puerto 1 pasó 309/309 en 12 archivos. Se añadieron seis [regresiones](../../tests/public-products.test.ts) sobre prioridad de rutas, slugs reservados y proyección del catálogo. Pasaron npm.cmd run typecheck, typecheck:tests, lint, build y git diff --check. Node validó los nueve ejemplos GET sin autenticación de [Postman](../postman/Public-Products.postman_collection.json) y cotejó catálogo y detalle con los JSON del contrato. Las pruebas offline usan dobles y SQLite en memoria, sin ejecutar consultas contra PostgreSQL ni peticiones Postman reales.

@@ -1,3 +1,11 @@
+# 4.3.7 · Final Integration & Security · 19 de diciembre de 2026
+
+El clon avanzó desde 8dad4c8 tras verificar y respaldar las dos modificaciones documentales idénticas a 739498f. Sin cambios de migraciones ni lockfile. Se copiaron seis archivos funcionales y de pruebas y cuatro [archivos operativos](../integration), verificados por hash. El clon no sustituye los handoffs del repositorio principal.
+
+[Consulta pública](../../src/modules/products/public/public-product.service.ts) exige rama activa y año válido para incluir universales con ID. [Errores](../../src/middlewares/error.middleware.ts) evita registrar objetos del driver. [Guard](../../src/config/test-target.cjs) exige 18.4. [Suite](../../tests/integration/products.postgres.test.ts) conserva 30 casos, añade uno y amplía cobertura de páginas vacías y filtros. Ver [contrato](../FRONTEND_API_CONTRACT.md).
+
+---
+
 # 4.3.6 · Revisión final local · 19 de diciembre de 2026
 
 En el [router](../../src/modules/products/public/public-product.routes.ts) las colecciones hijas tienen prioridad sobre el alias de detalle. Así se preservan /by-slug/related y /by-slug/compatibilities para el producto by-slug. El [servicio](../../src/modules/products/public/public-product.service.ts) excluye textos largos de detalle de las páginas de catálogo y proyecta items como un valor JSONB. Se conserva el contrato HTTP de listas y detalle. Ver [reglas para Angular](../FRONTEND_API_CONTRACT.md).

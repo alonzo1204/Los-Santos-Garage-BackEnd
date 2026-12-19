@@ -119,6 +119,8 @@ it('filters public prices and identifiers without duplicating pages or comparing
   expect(first.pagination.total).toBe(2);
   expect(first.data[0]).toMatchObject({ id: p.id, effectivePrice: '99.90', availability: 'OUT_OF_STOCK' });
   expect((await browse().query({ ...filter, page: 2 })).body.data[0]).toMatchObject({ id: sibling.id, effectivePrice: null });
+  const empty = (await browse().query({ ...filter, page: 3 }).expect(200)).body;
+  expect(empty).toMatchObject({ data: [], pagination: { total: 2, totalPages: 2 } });
   expect((await browse().query({ ...filter, currency: 'USD' })).body.pagination.total).toBe(0);
   expect((await browse().query({ ...filter, maxPrice: '99.89' })).body.pagination.total).toBe(0);
   expect((await browse('/' + p.slug + '/related')).body.data.map((r: Product) => r.id)).toEqual([sibling.id]);
@@ -149,8 +151,28 @@ it('intersects motorcycle years and returns one product across multiple verified
   expect((await browse().query(query)).body.data).toEqual([]);
   expect((await browse().query({ ...query, includeUniversal: true, search: p.sku })).body.data[0].match)
     .toEqual({ kind: 'UNIVERSAL' });
+  for (const variant of [{ variantId: randomUUID() }, { year: 2025 }]) {
+    const page = await browse().query({ ...query, ...variant, includeUniversal: true, search: p.sku }).expect(200);
+    expect(page.body).toMatchObject({ data: [], pagination: { total: 0 } });
+  }
   await p.update({ compatibilityType: 'UNVERIFIED' });
   expect((await browse(path)).body.data).toEqual([]);
+});
+
+it('keeps inactive synthetic variants out of universal searches and respects reserved paths', async () => {
+  const { productId, input } = await fitmentFixture();
+  const p = await Product.findByPk(productId, { rejectOnEmpty: true });
+  await p.update({ slug: 'by-slug', compatibilityType: 'UNIVERSAL' });
+  await publishFixture(productId);
+  const inactive = await MotorcycleVariant.create({ generationId: (await MotorcycleVariant.findByPk(input.variantId,
+    { rejectOnEmpty: true })).generationId, name: randomUUID(), slug: randomUUID(), yearFrom: 2018, isActive: false });
+  const result = await browse().query({ variantId: inactive.id, includeUniversal: true, search: p.sku }).expect(200);
+  expect(result.body.data).toEqual([]);
+  for (const suffix of ['related', 'compatibilities']) {
+    expect((await browse('/by-slug/' + suffix).expect(200)).body.data).toEqual([]);
+  }
+  await p.update({ slug: 'featured' });
+  expect((await browse('/by-slug/featured').expect(200)).body.data.id).toBe(productId);
 });
 
 async function product() {

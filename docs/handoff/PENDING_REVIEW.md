@@ -1,3 +1,11 @@
+# 4.3.7 · Final Integration & Security · 19 de diciembre de 2026
+
+Solicitar al operador [Inspect](../INTEGRATION_TEST_SETUP.md) en consola segura y revisar el marcador. Después exigir consentimiento expreso para los dos GRANT de [una sola transacción](../integration/permissions.sql) y para TEST-31. La [verificación SQL](../integration/check.sql) y la [comparación posterior](../integration/snapshot.cjs) aún requieren ejecución real. Ante fallo detenerse y conservar el manifiesto. No repetir una transacción de resultado incierto.
+
+Autorización comercial separada para comprobar roles, registrar y asignar cuatro permisos de Listings. Ver [seguridad](../SECURITY.md). Pendientes de despliegue: Firebase, CORS, WhatsApp, variables y Railway, Angular y smoke tests.
+
+---
+
 # 4.3.6 · Revisión final local · 19 de diciembre de 2026
 
 La [suite física](../../tests/integration/products.postgres.test.ts) mantiene 30 casos preparados. Confirmar en la ventana autorizada que PostgreSQL devuelve items como lista JSON, también en páginas vacías, y verificar monedas, jerarquías, permisos y limpieza. Sigue vigente la [sección 3.1](../INTEGRATION_TEST_SETUP.md) sin nuevas concesiones. Antes del despliegue revisar integración Angular, CORS, WhatsApp, Listings y autorización de Firebase. No se inició 4.3.7.

@@ -68,6 +68,16 @@ it('clips open ranges after motorcycle edits and deduplicates matches', () => {
   expect(count({ year: 2020 }, { motorcycle_variants: { year_from: 2021 } })).toBe(0);
   expect(count({ year: 2020 }, { motorcycle_models: { segment_id: null } })).toBe(1);
 });
+it('does not return universals for a missing, inactive or out-of-range variant', () => {
+  const scope = { products: { compatibility_type: 'UNIVERSAL' } };
+  const query = { variantId: '1', includeUniversal: true };
+  const variants = { ...scope, motorcycle_variants: { id: '1' } };
+  expect(count(query, variants)).toBe(1);
+  expect(count({ ...query, variantId: 'missing' }, variants)).toBe(0);
+  expect(count(query, { ...variants, motorcycle_brands: { is_active: 0 } })).toBe(0);
+  expect(count({ ...query, year: 2025 }, variants)).toBe(0);
+});
+
 it('separates universal and unverified results', () => {
   const universal = { products: { compatibility_type: 'UNIVERSAL' } };
   expect(count({ year: 2020 }, universal)).toBe(0);

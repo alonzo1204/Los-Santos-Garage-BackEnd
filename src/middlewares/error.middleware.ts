@@ -118,7 +118,9 @@ export const errorMiddleware: ErrorRequestHandler = (error, req, res, next) => {
 
   logger.error(
     {
-      err: error,
+      // Database errors can carry SQL, bind values and nested driver credentials.
+      failure: error instanceof DatabaseError ? 'database' : 'application',
+      requestId: req.id,
       method: req.method,
       path: req.path,
     },

@@ -3,6 +3,7 @@ import { afterEach, expect, it, vi } from 'vitest';
 import request from 'supertest';
 import app from '../src/app';
 import { env } from '../src/config/env';
+import { logger } from '../src/config/logger';
 import { sequelize } from '../src/config/database';
 import { catalogQuery, type View } from '../src/modules/products/public/public-product.service';
 import { publicDto } from '../src/modules/products/public/public-product.dto';
@@ -24,6 +25,16 @@ function mock(overrides = {}) {
     [{ found: true, coherent: true, total: 1, items: [row], ...overrides }] as never);
 }
 afterEach(() => { vi.restoreAllMocks(); });
+
+it('keeps driver details out of HTTP errors and application logs', async () => {
+  const log = vi.spyOn(logger, 'error').mockImplementation(() => undefined);
+  vi.spyOn(sequelize, 'query').mockRejectedValue(Object.assign(new Error('private-marker'), {
+    parent: { parameters: ['private-marker'] }, sql: 'private-marker',
+  }));
+  const result = await get().expect(500);
+  expect(log).toHaveBeenCalledOnce();
+  expect(JSON.stringify([log.mock.calls, result.body])).not.toContain('private-marker');
+});
 
 it.each(['related', 'compatibilities'])('routes the by-slug product to its %s collection', async child => {
   const sql = mock({ items: [], total: 0 });

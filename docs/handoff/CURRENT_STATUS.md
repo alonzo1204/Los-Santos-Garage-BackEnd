@@ -1,3 +1,9 @@
+# 4.3.7 · Final Integration & Security · 19 de diciembre de 2026
+
+BLOCKED en autenticación interactiva del operador. Base principal y clon aislado en f3592c2, con cambios locales de esta fase sin publicar. [Procedimiento](../INTEGRATION_TEST_SETUP.md) desde Inspect. PASS_LOCAL_PREFLIGHT, 311/311 offline y 31 casos físicos preparados. Sin conexión SQL de Codex, cambios del clúster, seeders, migraciones, despliegue, commit ni push.
+
+---
+
 # 4.3.6 · Revisión final local · 19 de diciembre de 2026
 
 [API pública](../FRONTEND_API_CONTRACT.md) implementada localmente con 309/309 pruebas offline. Pendiente la corrida de 30 casos PostgreSQL bajo autorización separada. Sin cambios al frontend, permisos, migraciones, dependencias ni clúster. Sin commit ni push. 4.3.7 sigue sin iniciar.

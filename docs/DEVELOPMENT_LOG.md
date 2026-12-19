@@ -1,5 +1,9 @@
 # Historial de desarrollo
 
+## 4.3.7 · 19 de diciembre de 2026 · BLOCKED
+
+Checkout actualizado a f3592c2 con respaldo documental y revisión local adicional. Preflight local correcto para PostgreSQL 18.4. Se corrigieron el filtro universal sobre una moto inválida y el registro de errores internos. Guard de versión exacta, 311/311 offline y 31 casos PostgreSQL preparados. [Resultados](handoff/TEST_RESULTS.md) y [procedimiento interactivo](INTEGRATION_TEST_SETUP.md). Sin cambios SQL ni resultados físicos actuales. El registro comercial de Listings requiere aprobación independiente.
+
 ## 4.3.6 · 19 de diciembre de 2026
 
 Se corrigió el conflicto del alias by-slug con los recursos hijos, se redujeron columnas de listado y se explicitó la salida JSONB. Se agregaron seis pruebas. Ver [resultados y límites](handoff/TEST_RESULTS.md). Sin ejecución PostgreSQL ni cambios al frontend.

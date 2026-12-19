@@ -175,7 +175,7 @@ Implemented in code, pending full integration verification:
 
 Current phase:
 
-4.3.6 - Public Product API
+4.3.7 - Final Integration and Security (BLOCKED pending physical evidence)
 
 Categories require categories.read or categories.manage.
 4.3.2.4 completed with 111 offline and 17 operator-reported PostgreSQL tests.
@@ -186,15 +186,13 @@ Listing permission assignments and physical validation remain pending.
 Images and attributes use products.*. Do not fetch or delete remote files.
 Compatibility verification requires products.update and motorcycles.manage.
 Keep anonymous product reads allowlisted and synchronized with docs/FRONTEND_API_CONTRACT.md.
-The 30-case integration suite requires separate approval for the runner
+The 31-case integration suite requires separate approval for the runner
 privilege change in section 3.1 of docs/INTEGRATION_TEST_SETUP.md.
 See docs/ROADMAP.md for evidence and proposed exit criteria.
 Models and schemas for future features do not imply that
 their API routes are available.
 
-Pending phases:
-
-- 4.3.7 Final Integration and Security
+Do not close 4.3.7 without physical results and post-run cleanup evidence.
 
 Verify the actual repository before marking any
 phase as completed.

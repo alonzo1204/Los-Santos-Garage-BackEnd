@@ -49,7 +49,7 @@ const identitySql = `SELECT current_database() AS db, current_schema() AS schema
   inet_server_port() AS port, pg_get_userbyid(d.datdba) AS owner,
   current_schemas(false) = ARRAY['public']::name[] AND
   (SELECT pg_get_userbyid(nspowner) = 'pg_database_owner' FROM pg_namespace WHERE nspname='public')
-    AND current_setting('server_version_num')::int / 10000 = 18 AS path_ok,
+    AND current_setting('server_version_num')::int = 180004 AS path_ok,
   has_schema_privilege('public','USAGE') AS usage_ok,
   has_schema_privilege('public','CREATE') AS ddl,
   has_database_privilege(d.oid,'CREATE,TEMP') OR r.rolsuper OR r.rolcreatedb OR

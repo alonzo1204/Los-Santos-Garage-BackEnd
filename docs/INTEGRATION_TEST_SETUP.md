@@ -182,112 +182,48 @@ SELECT has_schema_privilege('lsg_it_runner','public','CREATE') AS must_be_false,
 
 El runner solo recibe SELECT de id en las nueve tablas no modificadas para detectar residuos y dependencias antes de borrar. Las otras diez admiten lectura, inserción y borrado de datos sintéticos. Solo las cuatro editables permiten UPDATE. No conceder TEMP, TRUNCATE ni CREATE al runner. Las restricciones de acceso del esquema y las reglas HBA se limitan al clúster dedicado. El migrador queda sin login después del paso anterior. Si necesita otra ventana, pedir autorización al DBA. No ejecutar semillas, undo ni cambios automáticos sobre tablas desconocidas.
 
-### 3.1 Ampliación única propuesta para 4.3.3 a 4.3.5 · Pendiente de aprobación
+### 3.1 Ventana de integración 4.3.7 · pendiente del operador
 
-No ejecutar durante Prompts 14 ni 15. La sección 3 anterior documenta el aprovisionamiento inicial ya realizado. No repetir migraciones ni habilitar al migrador. Antes de aprobar, sincronizar de forma revisada el checkout independiente preservando las modificaciones locales. Comparar el historial exacto con las ocho migraciones y verificar la identidad del proceso, la ruta de datos, los permisos previos del Prompt 9.1, las 19 tablas vacías y la ausencia de manifiesto activo. Si falla alguna condición, detenerse. En una ventana exclusiva, solo tras autorización, usar psql -X -W como lsg_it_admin en 127.0.0.1:55432/lsg_integration_test. Ejecutar el bloque como unidad. La operación no incluye privilegios en producción o desarrollo, permisos de roles del backend ni seeders.
+No repetir las secciones históricas 2 ni 3. Usar una consola Windows PowerShell sin elevar, sin perfil, sin transcripción y sin secretos heredados. Cuenta local de confianza, clúster dedicado y ventana sin otros escritores. El clon debe estar en f3592c2 con los cambios locales revisados del Prompt 16. Los hashes de [run.ps1](integration/run.ps1) fijan esa revisión. Al publicar una revisión posterior, revisar y actualizar explícitamente los hashes y el commit antes de otra corrida. No desactivar comprobaciones.
 
-```sql
-\set ON_ERROR_STOP on
-BEGIN;
-SET LOCAL lock_timeout = '5s';
-DO $guard$
-BEGIN
-  IF current_database() <> 'lsg_integration_test' OR current_user <> 'lsg_it_admin'
-    OR session_user <> current_user OR inet_server_addr() IS DISTINCT FROM inet '127.0.0.1'
-    OR inet_server_port() IS DISTINCT FROM 55432 OR current_setting('server_version_num') <> '180004'
-    OR NOT EXISTS (SELECT FROM pg_database WHERE datname=current_database() AND datdba=current_user::regrole)
-    OR EXISTS (SELECT FROM pg_database WHERE datname='lsg_disabled')
-    OR NOT EXISTS (SELECT FROM pg_roles WHERE rolname='lsg_it_migrator' AND NOT rolcanlogin)
-    OR NOT EXISTS (SELECT FROM pg_roles WHERE rolname='lsg_it_runner' AND rolcanlogin
-      AND NOT (rolsuper OR rolcreatedb OR rolcreaterole OR rolinherit OR rolreplication OR rolbypassrls))
-    OR EXISTS (SELECT FROM pg_auth_members WHERE member='lsg_it_runner'::regrole)
-    OR has_database_privilege('lsg_it_runner',current_database(),'CREATE,TEMP')
-    OR has_schema_privilege('lsg_it_runner','public','CREATE')
-    OR (SELECT count(*) FROM public.sequelize_meta) <> 8
-    OR (SELECT count(*) FROM pg_class WHERE relnamespace='public'::regnamespace
-      AND relkind='r' AND relowner='lsg_it_migrator'::regrole
-      AND relname IN ('product_listings','product_images','product_attributes','product_compatibilities','motorcycle_brands','motorcycle_segments','motorcycle_models','motorcycle_generations','motorcycle_variants')
-      AND NOT has_any_column_privilege('lsg_it_runner',oid,'INSERT,UPDATE,REFERENCES,SELECT WITH GRANT OPTION')
-      AND NOT EXISTS (SELECT FROM pg_attribute a WHERE a.attrelid=pg_class.oid AND a.attnum>0
-        AND NOT a.attisdropped AND a.attname <> 'id' AND has_column_privilege('lsg_it_runner',pg_class.oid,a.attnum,'SELECT'))
-      AND has_column_privilege('lsg_it_runner',oid,'id','SELECT')
-      AND NOT has_table_privilege('lsg_it_runner',oid,'SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER,MAINTAIN')) <> 9
-  THEN RAISE EXCEPTION 'Unexpected integration target or privileges';
-  END IF;
-END;
-$guard$;
-GRANT SELECT, INSERT, UPDATE, DELETE ON public.product_listings, public.product_images,
-  public.product_attributes, public.product_compatibilities TO lsg_it_runner;
-GRANT SELECT, INSERT, DELETE, UPDATE (updated_at) ON public.motorcycle_brands,
-  public.motorcycle_segments, public.motorcycle_models, public.motorcycle_generations,
-  public.motorcycle_variants TO lsg_it_runner;
-DO $verify$
-BEGIN
-  IF EXISTS (
-    SELECT FROM pg_class c
-    WHERE c.relnamespace='public'::regnamespace AND c.relname IN ('product_listings','product_images','product_attributes','product_compatibilities','motorcycle_brands','motorcycle_segments','motorcycle_models','motorcycle_generations','motorcycle_variants')
-      AND (NOT has_table_privilege('lsg_it_runner',c.oid,'SELECT')
-        OR NOT has_table_privilege('lsg_it_runner',c.oid,'INSERT')
-        OR NOT has_table_privilege('lsg_it_runner',c.oid,'DELETE')
-        OR has_table_privilege('lsg_it_runner',c.oid,'UPDATE') <> (c.relname LIKE 'product%')
-        OR has_table_privilege('lsg_it_runner',c.oid,'TRUNCATE,TRIGGER,MAINTAIN,DELETE WITH GRANT OPTION')
-        OR has_any_column_privilege('lsg_it_runner',c.oid,'REFERENCES,SELECT WITH GRANT OPTION,INSERT WITH GRANT OPTION,UPDATE WITH GRANT OPTION')
-        OR (c.relname LIKE 'motorcycle%' AND ARRAY(
-          SELECT a.attname FROM pg_attribute a WHERE a.attrelid=c.oid AND a.attnum>0 AND NOT a.attisdropped
-            AND has_column_privilege('lsg_it_runner',c.oid,a.attnum,'UPDATE')) <> ARRAY['updated_at']::name[]))
-  ) THEN RAISE EXCEPTION 'Runner permissions incomplete or delegable';
-  END IF;
-END;
-$verify$;
-COMMIT;
-```
+El 19 de diciembre se sincronizó el clon por avance rápido desde 8dad4c8 vía Git local. AGENTS.md y esta guía del clon coincidían con 739498f, se conservaron en .git/lsg-docs-8dad4c8 y se verificaron sus copias antes de avanzar. No se copió el entorno de desarrollo. La revisión local adicional contiene las correcciones, pruebas y scripts de esta ventana. No se cambió origin.
 
-Si se interrumpe antes de COMMIT, cerrar la sesión sin confirmar y revisar. Si se desconoce el resultado, inspeccionar antes de reintentar. Tras aprobación y aplicación, seis tablas de autenticación y auditoría mantienen SELECT, INSERT y DELETE. Las cinco de motos requieren además UPDATE solo en updated_at para [FOR SHARE](https://www.postgresql.org/docs/18/sql-select.html). Este permiso también permite escribir esa columna. Ocho tablas de producto son editables y sequelize_meta sigue en solo lectura. El borrado del listing se requiere para la limpieza selectiva del fixture antes de products, no hay DELETE comercial. No ejecutar el bloque histórico del Prompt 9.1 que presupone la matriz anterior. El control actualizado de test-schema.cjs rechaza la matriz anterior y permisos excesivos.
-
-## 4. Aprobación de escrituras de prueba
-
-Para esta revisión exigir primero la sección 3.1 aprobada y aplicada. Confirmar que no hay otra ejecución, otro proceso escribiendo ni manifiesto sin resolver. En una sesión limpia reutilizar únicamente las variables de proceso siguientes. Nunca poner LSG_IT_PASSWORD, LSG_ALLOW_TEST_DB ni el secreto de firma de la corrida en .env. Los valores de contraseña se introducen de forma interactiva. No habilitar trazas de PowerShell ni imprimir el entorno.
+**Paso 1.** El operador introduce únicamente la contraseña de lsg_it_admin en psql con -X -W. Este paso usa BEGIN READ ONLY y ROLLBACK. Esperar PASS_LOCAL_PREFLIGHT y PASS_INITIAL_IDENTITY_HISTORY_EMPTY_ACL. Cualquier otro resultado requiere detenerse. Este paso comprueba la matriz previa, no sirve para reintentar tras un COMMIT.
 
 ```powershell
-$ErrorActionPreference = 'Stop'
-if ($env:DB_PASSWORD -or $env:DATABASE_URL -or $env:LSG_IT_PASSWORD) { throw 'Use a clean process' }
-if (Test-Path -LiteralPath '.lsg-runs\active.jsonl') { throw 'Review interrupted run' }
-$env:NODE_ENV = 'test'
-$env:DB_HOST = '127.0.0.1'
-$env:DB_PORT = '55432'
-$env:DB_NAME = 'lsg_disabled'
-$env:DB_TEST_NAME = 'lsg_integration_test'
-$env:DB_SSL = 'false'
-$env:LOG_LEVEL = 'silent'
+$run = Join-Path $env:LOCALAPPDATA 'LSG-Integration-Tests\docs\integration\run.ps1'
+powershell.exe -NoProfile -File $run -Stage Inspect
 ```
+
+**Paso 2.** Solo tras revisar el paso 1 y aprobar expresamente esta ampliación. Volver a introducir la clave administrativa y escribir APROBAR-55432 únicamente si se acepta el cambio. Otra entrada cancela con ROLLBACK. [permissions.sql](integration/permissions.sql) contiene una única transacción con dos GRANT limitados a nueve tablas. [check.sql](integration/check.sql) verifica antes y después la identidad, directorio validado por el archivo principal, ocho nombres exactos de migración, tablas vacías, propietarios y privilegios efectivos por tabla y columna. ON_ERROR_STOP aborta la sesión no interactiva de comandos ante error y la transacción abierta revierte. Si se pierde la conexión al confirmar, inspeccionar el resultado antes de reintentar.
 
 ```powershell
-$env:DB_USER = 'lsg_it_runner'
-try {
-  $env:LSG_IT_PASSWORD = [Net.NetworkCredential]::new('',(Read-Host 'Runner' -AsSecureString)).Password
-  $bytes = New-Object byte[] 64
-  $rng = [Security.Cryptography.RandomNumberGenerator]::Create()
-  try {
-    $rng.GetBytes($bytes)
-    $env:JWT_SECRET = [Convert]::ToBase64String($bytes)
-  } finally {
-    $rng.Dispose()
-    [Array]::Clear($bytes, 0, $bytes.Length)
-  }
-  $env:LSG_ALLOW_TEST_DB = 'lsg_integration_test'
-  npm.cmd run test:postgres
-  if ($LASTEXITCODE -ne 0) { throw 'Inspect test run and fixture manifest' }
-} finally {
-  $env:LSG_IT_PASSWORD = $null
-  $env:JWT_SECRET = $null
-  $env:LSG_ALLOW_TEST_DB = $null
-}
+powershell.exe -NoProfile -File $run -Stage Permissions
 ```
 
+Exigir COMMIT y PASS_FINAL_ACL. El administrador nunca pasa a Node. Solo lsg_it_runner en lsg_integration_test, esquema public. Matriz final prevista:
 
-`npm run test:postgres` usa el [perfil específico](../vitest.postgres.config.mts) y crea registros sintéticos de permisos, rol, usuario, sesión, marcas, categorías, productos, identificadores, listings, imágenes, atributos, motocicletas, compatibilidades y auditoría. Las solicitudes confirman y revierten transacciones independientes. No ejecutar si no se autorizan tanto esos cambios como su limpieza selectiva. `npm test` queda separado, sin conexiones PostgreSQL.
+| Recursos | Permisos |
+|---|---|
+| products, product_brands, categories, product_identifiers | SELECT, INSERT, UPDATE, DELETE sin cambio |
+| product_listings, product_images, product_attributes, product_compatibilities | De SELECT(id) a SELECT, INSERT, UPDATE, DELETE |
+| motorcycle_brands, motorcycle_segments, motorcycle_models, motorcycle_generations, motorcycle_variants | De SELECT(id) a SELECT, INSERT, DELETE y UPDATE solo de updated_at para [FOR SHARE](https://www.postgresql.org/docs/18/sql-select.html) |
+| roles, role_permissions, users, auth_sessions, audit_logs, permissions | SELECT, INSERT, DELETE sin cambio |
+| sequelize_meta | SELECT sin cambio |
 
-La suite ampliada espera 30 casos (17 originales, siete de listings y medios, tres de compatibilidad y tres de lectura pública con fixtures sintéticos). Los permisos RBAC se crean como fixtures, sin el seeder comercial. Verificar al terminar el resumen sin omisiones, cero filas en las 19 tablas de negocio, ocho entradas exactas de historial, esquema y privilegios intactos, migrador sin login y manifiesto archivado con evento clean. El hook de fixtures registra los cuatro recursos y las cinco tablas de motos con clave y fecha de creación. El borrado revisa primero la propiedad de todas las filas y elimina auditorías, compatibilidades, imágenes, atributos, listings e identificadores antes del producto. Retirar variantes antes de generaciones, modelos, segmentos y marcas de motos. No realizar llamadas Firebase.
+UPDATE(updated_at) permite alterar físicamente esa marca. Solo es aceptable sobre fixtures exclusivos. Sin CREATE, TEMP, TRUNCATE, delegación ni cambios de membresía. Mantener el migrador NOLOGIN.
+
+## 4. Ejecución protegida y comprobación posterior
+
+**Paso 3.** Solo tras el PASS_FINAL_ACL y la autorización de escrituras sintéticas con limpieza selectiva. Confirmar TEST-31 e introducir la contraseña distinta del runner mediante Read-Host seguro. No introducir credenciales en chat ni usar .env. No iniciar otra corrida si falla.
+
+```powershell
+powershell.exe -NoProfile -File $run -Stage Tests
+```
+
+El proceso genera JWT_SECRET aleatorio de 64 bytes y elimina secretos de proceso al salir. [snapshot.cjs](integration/snapshot.cjs) ejecuta los guards de conexión y esquema con el runner, exige 19 tablas vacías y ocho migraciones y compara antes y después el resumen de objetos, columnas, índices, restricciones, propietarios, ACL e historial. La instancia debe conservar PID e identidad. La suite usa npm.cmd run test:postgres sobre el perfil aislado, sin seeders. Solo se muestran marcadores y recuentos. Los 30 casos previos se conservan y se añade uno de variantes inactivas y rutas reservadas.
+
+Exigir PASS_PRE_SCHEMA_HISTORY_ACL_EMPTY, Tests 31 passed (31) y PASS_31_CLEAN_19_HISTORY_8_SCHEMA_ACL_UNCHANGED. El último marcador requiere un único manifiesto nuevo archivado con evento clean, ningún active.jsonl y coincidencia de ambas huellas. Compartir únicamente marcadores y recuentos. Ante fallo, conservar el manifiesto activo o archivado, incluso si afterAll consiguió limpiar. No inferir éxito del evento clean por sí solo.
 
 ## 5. Interrupciones y recuperación
 

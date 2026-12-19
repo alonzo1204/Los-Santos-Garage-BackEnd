@@ -116,8 +116,12 @@ export function catalogQuery(view: View, q: CatalogQuery, slug?: string) {
   filter('isFeatured','x.is_featured');
   filter('onSale','(x.sale_price IS NOT NULL)');
   if (selected && view !== 'compatibilities') {
+    // A universal part must not turn an invalid vehicle selection into a match.
+    const available = tree.length
+      ? ` AND EXISTS (SELECT 1 FROM bikes WHERE starts<=ends${q.year ? ' AND $year::int BETWEEN starts AND ends' : ''})`
+      : '';
     where.push(`((x.compatibility_type='SPECIFIC' AND EXISTS (SELECT 1 FROM fits f WHERE f.product_id=x.id))
-      ${q.includeUniversal ? "OR x.compatibility_type='UNIVERSAL'" : ''})`);
+      ${q.includeUniversal ? "OR x.compatibility_type='UNIVERSAL'" + available : ''})`);
   }
   let rank = '0';
   if (q.search) {
