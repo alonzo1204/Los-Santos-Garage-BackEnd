@@ -1,0 +1,3040 @@
+{
+  "brand": "kymco",
+  "label": "KYMCO",
+  "models": [
+    {
+      "name": "AGILITY125",
+      "slug": "agility125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2018,
+          "type": "CK125T-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY 16+ 125",
+      "slug": "agility-16-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "C9",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00948*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY 16+ 150",
+      "slug": "agility-16-150",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "KL30F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY+200",
+      "slug": "agility-200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "CD",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01002*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY+ 300",
+      "slug": "agility-300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "T4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY CARRY",
+      "slug": "agility-carry",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "KN25M",
+          "variants": []
+        },
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "KG10DA",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "10",
+              "version": "KG10DB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2602*02",
+                "e4*2002/24*2602*12"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "10",
+              "version": "KG10DD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2602*04",
+                "e4*2002/24*2602*12"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "10",
+              "version": "KG10DK",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2602*12"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "20",
+              "version": "KG10DG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2602*07"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "U2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "10",
+              "version": "B1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00336*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY CARRY125",
+      "slug": "agility-carry125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "KN25B",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "KN25BE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2792*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY CITY 125",
+      "slug": "agility-city-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "CK125T-7C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY CITY 150",
+      "slug": "agility-city-150",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "CK150T-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY CITY 200",
+      "slug": "agility-city-200",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "KF40",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY S",
+      "slug": "agility-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DF",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02417*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AK 550",
+      "slug": "ak-550",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "E1-A3",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00121*00",
+                "e13*168/2013*00121*01",
+                "e13*168/2013*00121*02",
+                "e13*168/2013*00121*03"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00121*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DINK",
+      "slug": "dink",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "T9",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1271*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2018,
+          "type": "U5",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2018,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1440*01",
+                "e4*2002/24*1440*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Downtown",
+      "slug": "downtown",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2022,
+          "type": "C7",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2022,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00006*00",
+                "e13*168/2013*00006*04",
+                "e13*168/2013*00006*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "V2",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2136*01",
+                "e4*2002/24*2136*06"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "00",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2136*04"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2136*06"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "11",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2136*07",
+                "e4*2002/24*2136*09"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "30",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2136*07",
+                "e4*2002/24*2136*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DOWNTOWN GT",
+      "slug": "downtown-gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "E9",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01935*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DOWNTOWN GT OR SUPER DINK GT",
+      "slug": "downtown-gt-or-super-dink-gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "E9",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01935*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DT X360",
+      "slug": "dt-x360",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "E7",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01039*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DT X360 OR DTX",
+      "slug": "dt-x360-or-dtx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "E7",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01039*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K-Pipe",
+      "slug": "k-pipe",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "KB25AA",
+          "variants": []
+        },
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "KB10AA",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "00",
+              "version": "KB10AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2883*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K-PIPE, KXR, K-PW",
+      "slug": "k-pipe-kxr-k-pw",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "KB25AA",
+          "variants": []
+        },
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "KB10AA",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "Like",
+      "slug": "like",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "KN25AA",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "00",
+              "version": "KN25AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2229*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "KE10AA",
+          "variants": []
+        },
+        {
+          "from": 2009,
+          "to": 2019,
+          "type": "KG10AA",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "00",
+              "version": "KG10AA-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2230*04"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "00",
+              "version": "KG10AA-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2230*01"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "00",
+              "version": "KG10AU",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2230*05",
+                "e4*2002/24*2230*06"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "00",
+              "version": "KG10AV",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2230*05",
+                "e4*2002/24*2230*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LIKE 200",
+      "slug": "like-200",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "KA40",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LIKE II 125I",
+      "slug": "like-ii-125i",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "DB",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "25",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00199*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LIKE II 150I",
+      "slug": "like-ii-150i",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "D1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "30",
+              "version": "B4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00297*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MICARE",
+      "slug": "micare",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CW",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01866*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DS",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02616*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MOVIES",
+      "slug": "movies",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "V1",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2097*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MYROAD",
+      "slug": "myroad",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "V3",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2139*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NEW AGILITY CITY 125",
+      "slug": "new-agility-city-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "KL25D",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NEW AGILITY CITY 125 , AGILITY 16+ 125",
+      "slug": "new-agility-city-125-agility-16-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "KL25DA",
+          "variants": []
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "KL25F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NEW AGILITY CITY 200I",
+      "slug": "new-agility-city-200i",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "KF40BA",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NEW AGILITY CITY 200I , AGILITY 16+ 200I",
+      "slug": "new-agility-city-200i-agility-16-200i",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "KF40BA",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NEW GRAND DINK",
+      "slug": "new-grand-dink",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "V5",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "00",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2786*02"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2786*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "V6",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2879*00",
+                "e4*2002/24*2879*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NEW PEOPLE S",
+      "slug": "new-people-s",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2023,
+          "type": "T0",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "30",
+              "version": "B4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00296*02",
+                "e13*168/2013*00296*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "T3",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00497*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "10",
+              "version": "B1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00497*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00497*01",
+                "e13*168/2013*00497*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "T7",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00945*01",
+                "e13*168/2013*00945*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00945*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NEW PEOPLE S 125",
+      "slug": "new-people-s-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "T5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NEW PEOPLE S 200",
+      "slug": "new-people-s-200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "C7",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00953*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PEOPLE GT",
+      "slug": "people-gt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "V4",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2502*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PEOPLE ONE",
+      "slug": "people-one",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "KM25",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "00",
+              "version": "KM25AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2938*04",
+                "e4*2002/24*2938*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PEOPLE S",
+      "slug": "people-s",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "C8",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00019*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "D1",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2016,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0411*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "D2",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0907*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2019,
+          "type": "B9",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2018,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0432*01",
+                "e4*2002/24*0432*02",
+                "e4*2002/24*0432*03",
+                "e4*2002/24*0432*01",
+                "e4*2002/24*0432*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2019,
+              "variant": "10",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0432*02",
+                "e4*2002/24*0432*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SKYTOWN 125",
+      "slug": "skytown-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CT",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02003*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SKYTOWN 150",
+      "slug": "skytown-150",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CX",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SUPER8 125",
+      "slug": "super8-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "CK125T-7B",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "00",
+              "version": "CK125T-7B-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1508*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XCITING",
+      "slug": "xciting",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2016,
+          "type": "T7",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0363*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "00",
+              "version": "20",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0363*05"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2016,
+              "variant": "00",
+              "version": "30",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0363*07"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "00",
+              "version": "51",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0363*09"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "00",
+              "version": "53",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0363*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XCITING 400I",
+      "slug": "xciting-400i",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "D6",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2903*00"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "00",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2903*01",
+                "e4*2002/24*2903*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XCITING 500",
+      "slug": "xciting-500",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "T7",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0363*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XCITING S 400",
+      "slug": "xciting-s-400",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "D6",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00007*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XCITING VS 400",
+      "slug": "xciting-vs-400",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "D6",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "30",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00007*13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X-TOWN 300",
+      "slug": "x-town-300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "KS60A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "X-TOWN 300I",
+      "slug": "x-town-300i",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "KS60A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "X-TOWN 300I, GRAND DINK",
+      "slug": "x-town-300i-grand-dink",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "KS60A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "X-TOWN CT300",
+      "slug": "x-town-ct300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "C0",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "X-TOWN ST",
+      "slug": "x-town-st",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CZ",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02452*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACTIV 50",
+      "slug": "activ-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "CK50Q",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "Agility",
+      "slug": "agility",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "CK50QT-5",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "CK50QT-5A",
+              "version": "CK50QT-5-12",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*06",
+                "e4*2002/24*0403*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY 16+ 50",
+      "slug": "agility-16-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "KF10D",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "00",
+              "version": "KF10DA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3067*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "KL10C",
+          "variants": []
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "CC",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00917*00",
+                "e13*168/2013*00917*01",
+                "e13*168/2013*00917*02",
+                "e13*168/2013*00917*03"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00917*06",
+                "e13*168/2013*00917*07",
+                "e13*168/2013*00917*08"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00917*02",
+                "e13*168/2013*00917*03",
+                "e13*168/2013*00917*05"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "20",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00917*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY 16+ 50 4T",
+      "slug": "agility-16-50-4t",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "KP10A",
+          "variants": []
+        },
+        {
+          "from": 2019,
+          "to": 2023,
+          "type": "KP10AA",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00203*03",
+                "e13*168/2013*00203*04"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2023,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00203*02",
+                "e13*168/2013*00203*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY50",
+      "slug": "agility50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2019,
+          "type": "CK50QT-5",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "CK50QT-5A",
+              "version": "CK50QT-5-06",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*05",
+                "e4*2002/24*0403*05"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2015,
+              "variant": "CK50QT-5B",
+              "version": "CK50QT-5-09",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*05",
+                "e4*2002/24*0403*05"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2015,
+              "variant": "CK50QT-5B",
+              "version": "CK50QT-5-11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*05",
+                "e4*2002/24*0403*05"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "CK50QT-5B",
+              "version": "CK50QT-5-05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*04"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2018,
+              "variant": "CK50QT-5A",
+              "version": "CK50QT-5-12",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*06",
+                "e4*2002/24*0403*13",
+                "e4*2002/24*0403*06"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "CK50QT-5A",
+              "version": "CK50QT-5-18",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*06",
+                "e4*2002/24*0403*11",
+                "e4*2002/24*0403*13",
+                "e4*2002/24*0403*06",
+                "e4*2002/24*0403*07"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "CK50QT-5A",
+              "version": "CK50QT-5-30",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*12",
+                "e4*2002/24*0403*13"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "CK50QT-5A",
+              "version": "CK50QT-5-31",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*12",
+                "e4*2002/24*0403*13"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "CK50QT-5A",
+              "version": "CK50QT-5D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*10",
+                "e4*2002/24*0403*11",
+                "e4*2002/24*0403*10",
+                "e4*2002/24*0403*11"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "CK50QT-5A",
+              "version": "CK50QT-5F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*11",
+                "e4*2002/24*0403*11"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "CK50QT-5B",
+              "version": "CK50QT-5-17",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*13"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "CK50QT-5B",
+              "version": "CK50QT-5-23",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*11",
+                "e4*2002/24*0403*13",
+                "e4*2002/24*0403*11"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "CA",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00961*00",
+                "e13*168/2013*00961*01",
+                "e13*168/2013*00961*02",
+                "e13*168/2013*00961*03",
+                "e13*168/2013*00961*04",
+                "e13*168/2013*00961*05"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00961*02",
+                "e13*168/2013*00961*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "CK50QT-6A",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "0",
+              "version": "CK50QT-6A-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1758*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "KE10BA",
+          "variants": []
+        },
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "U0",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00333*03",
+                "e13*168/2013*00333*04"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "10",
+              "version": "B1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00333*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00333*02",
+                "e13*168/2013*00333*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY 50 4T",
+      "slug": "agility-50-4t",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "KG10L",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY 50FR",
+      "slug": "agility-50fr",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "KE10",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY 50 MMC MOFA",
+      "slug": "agility-50-mmc-mofa",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "CK50QT-5",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "CK50QT-5B",
+              "version": "CK50QT-5-23",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0403*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY50 OR AGILITY50 MMC MOFA",
+      "slug": "agility50-or-agility50-mmc-mofa",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "CK50QT-5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY CARRY 50",
+      "slug": "agility-carry-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "CE",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00956*00",
+                "e13*168/2013*00956*01",
+                "e13*168/2013*00956*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agility City",
+      "slug": "agility-city",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "CK50QT-6A",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "0",
+              "version": "CK50QT-6A-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1758*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY CITY 50",
+      "slug": "agility-city-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "CK50QT-6A",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "0",
+              "version": "CK50QT-6A-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1758*04",
+                "e4*2002/24*1758*04"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "0",
+              "version": "CK50QT-6A-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1758*04",
+                "e4*2002/24*1758*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY DELIVERY",
+      "slug": "agility-delivery",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "U1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00335*03"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "10",
+              "version": "B1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00335*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY EV",
+      "slug": "agility-ev",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "X3",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01245*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "10",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01245*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGILITY FR50",
+      "slug": "agility-fr50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "KE10",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AGILITY S 50",
+      "slug": "agility-s-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CM",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01300*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FILLY",
+      "slug": "filly",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "DE",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02214*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GRAND DINK",
+      "slug": "grand-dink",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "S9",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "00",
+              "version": "20",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0339*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GRAND DINK 50",
+      "slug": "grand-dink-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2017,
+          "type": "S9",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0339*00",
+                "e4*2002/24*0339*00",
+                "e4*2002/24*0339*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "00",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0339*01",
+                "e4*2002/24*0339*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "00",
+              "version": "20",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0339*02",
+                "e4*2002/24*0339*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "I-ONE X",
+      "slug": "i-one-x",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "X2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01337*00",
+                "e13*168/2013*01337*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K-PW",
+      "slug": "k-pw",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "KB10AA",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "00",
+              "version": "KB10AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2883*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KYMCO VP50",
+      "slug": "kymco-vp50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "KD10KA",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NEW AGILITY CITY 50, AGILITY 16+ 50",
+      "slug": "new-agility-city-50-agility-16-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "KL10C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NEW AGILITY PLUS",
+      "slug": "new-agility-plus",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "CM",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01300*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NEW LIKE",
+      "slug": "new-like",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "D4",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00343*04"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "10",
+              "version": "B1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00343*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00343*02",
+                "e13*168/2013*00343*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "DC",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00932*00",
+                "e13*168/2013*00932*01",
+                "e13*168/2013*00932*02",
+                "e13*168/2013*00932*04"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "20",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00932*02",
+                "e13*168/2013*00932*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NEW SENTO",
+      "slug": "new-sento",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2018,
+          "type": "V7",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2018,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2438*00",
+                "e4*2002/24*2438*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2018,
+              "variant": "00",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2438*00",
+                "e4*2002/24*2438*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NEXXON 50",
+      "slug": "nexxon-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "CK50Q-B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SENTO",
+      "slug": "sento",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2019,
+          "type": "U8",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2019,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1857*00",
+                "e4*2002/24*1857*02",
+                "e4*2002/24*1857*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2019,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1857*00",
+                "e4*2002/24*1857*02",
+                "e4*2002/24*1857*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SKYTOWN 50",
+      "slug": "skytown-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CY",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02512*00",
+                "e13*168/2013*02512*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUNBOY",
+      "slug": "sunboy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "D9",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "10",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2741*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Super 8",
+      "slug": "super-8",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "CK50QT-6",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "00",
+              "version": "CK50QT-6H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1464*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "CF",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01072*00",
+                "e13*168/2013*01072*03",
+                "e13*168/2013*01072*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "KP10B",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "10",
+              "version": "31",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00250*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPER 8 50",
+      "slug": "super-8-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "KF10AA",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "00",
+              "version": "KF10CA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2143*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "CK50QT-6",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "00",
+              "version": "CK50QT-6H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1464*03",
+                "e4*2002/24*1464*03"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "00",
+              "version": "CK50QT-6L",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1464*03",
+                "e4*2002/24*1464*03"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2016,
+              "variant": "00",
+              "version": "CK50QT-6F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1464*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2019,
+          "type": "KL10DA",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "00",
+              "version": "KL10DA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2847*02",
+                "e4*2002/24*2847*03"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2019,
+              "variant": "00",
+              "version": "KL10DB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2847*01",
+                "e4*2002/24*2847*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VITALITY",
+      "slug": "vitality",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2019,
+          "type": "U3",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2018,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0283*00",
+                "e4*2002/24*0283*05",
+                "e4*2002/24*0283*00"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2012,
+              "variant": "00",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0283*01",
+                "e4*2002/24*0283*01"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2018,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0283*01",
+                "e4*2002/24*0283*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2019,
+              "variant": "10",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0283*03",
+                "e4*2002/24*0283*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VITALITY EV 3.0",
+      "slug": "vitality-ev-3-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2019,
+          "type": "G2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2901*02"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2019,
+              "variant": "10",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2901*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VP 50",
+      "slug": "vp-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "KJ10A",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "10",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00204*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DINK 150",
+      "slug": "dink-150",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "S4",
+      "slug": "s4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

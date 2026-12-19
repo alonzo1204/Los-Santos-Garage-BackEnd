@@ -1,0 +1,14 @@
+{
+  "brand": "rocket-bike",
+  "label": "ROCKET BIKE",
+  "models": [
+    {
+      "name": "KXR 250",
+      "slug": "kxr-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "brand": "lbc",
+  "label": "LBC",
+  "models": [
+    {
+      "name": "LBC125GY",
+      "slug": "lbc125gy",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "LBC125GY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LBC50GY",
+      "slug": "lbc50gy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "LBC50GY",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

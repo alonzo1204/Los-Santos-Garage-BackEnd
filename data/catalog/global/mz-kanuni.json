@@ -1,0 +1,14 @@
+{
+  "brand": "mz-kanuni",
+  "label": "MZ-KANUNI",
+  "models": [
+    {
+      "name": "301 FUN",
+      "slug": "301-fun",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "brand": "nimoto",
+  "label": "NIMOTO",
+  "models": [
+    {
+      "name": "CEO",
+      "slug": "ceo",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "WY150T-67",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WY150T-67",
+      "slug": "wy150t-67",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "WY150T-67",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CEO 50",
+      "slug": "ceo-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "WY50QT-110",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CITY",
+      "slug": "city",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "ZPM350DQT",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CLASSY",
+      "slug": "classy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "ZPM2000DQT",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EASY",
+      "slug": "easy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "ZPM2000DQT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TRENDY-R",
+      "slug": "trendy-r",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "MTL-EB-D026",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TRENDY ZPM1000DT-3",
+      "slug": "trendy-zpm1000dt-3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "FINE",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

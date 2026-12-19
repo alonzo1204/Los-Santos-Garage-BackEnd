@@ -1,0 +1,400 @@
+{
+  "brand": "huatian",
+  "label": "HUATIAN",
+  "models": [
+    {
+      "name": "HT150T-15",
+      "slug": "ht150t-15",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "HT150T-15",
+          "variants": []
+        },
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "JL150T-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HT150T-3A",
+      "slug": "ht150t-3a",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2012,
+          "type": "HT150T-3A",
+          "variants": []
+        },
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "JL150T-3A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL150T-15",
+      "slug": "jl150t-15",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "JL150T-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL150T-3A",
+      "slug": "jl150t-3a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "JL150T-3A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-16",
+      "slug": "ht50qt-16",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "HT50QT-16",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "HT50QT-16",
+              "version": "HT50QT-16",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0586*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-22",
+      "slug": "ht50qt-22",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "HT50QT-22",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "HT50QT-22",
+              "version": "HT50QT-22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0702*00",
+                "e11*2002/24*0702*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "HT50QT-22",
+              "version": "HT50QT-22-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0702*00",
+                "e11*2002/24*0702*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-25",
+      "slug": "ht50qt-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "HT50QT-25",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "HT50QT-25",
+              "version": "HT50QT-25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0589*02",
+                "e11*2002/24*0589*01",
+                "e11*2002/24*0589*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "HT50QT-25",
+              "version": "HT50QT-25-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0589*03",
+                "e11*2002/24*0589*00",
+                "e11*2002/24*0589*01",
+                "e11*2002/24*0589*02"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "HT50QT-25",
+              "version": "HT50QT-25-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0589*02",
+                "e11*2002/24*0589*03",
+                "e11*2002/24*0589*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-26",
+      "slug": "ht50qt-26",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "HT50QT-26",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "HT50QT-26",
+              "version": "HT50QT-26",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0590*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-29",
+      "slug": "ht50qt-29",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "HT50QT-29",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*03"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-29A",
+      "slug": "ht50qt-29a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "HT50QT-29A",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*00"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*04"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A-3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-31",
+      "slug": "ht50qt-31",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "HT50QT-31",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "HT50QT-31",
+              "version": "HT50QT-31",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0595*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-36",
+      "slug": "ht50qt-36",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "HT50QT-36",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "HT50QT-36",
+              "version": "HT50QT-36-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0679*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-9",
+      "slug": "ht50qt-9",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "HT50QT-9",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "HT50QT-9",
+              "version": "HT50QT-9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0585*01",
+                "e11*2002/24*0585*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "JL50QT-9",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

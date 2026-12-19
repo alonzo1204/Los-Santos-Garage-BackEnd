@@ -1,0 +1,22 @@
+{
+  "brand": "enfield",
+  "label": "ENFIELD",
+  "models": [
+    {
+      "name": "BULLET 350",
+      "slug": "bullet-350",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "BULLET 500",
+      "slug": "bullet-500",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

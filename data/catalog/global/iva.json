@@ -1,0 +1,1740 @@
+{
+  "brand": "iva",
+  "label": "IVA",
+  "models": [
+    {
+      "name": "NCE S",
+      "slug": "nce-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "NCE S",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01387*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ALLURE ELECTRIC",
+      "slug": "allure-electric",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "MDPA01",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "MDB25",
+              "version": "MDPAA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00013*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BALANCE NEW",
+      "slug": "balance-new",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "LHG",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02161*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02161*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAGUIWANG 2",
+      "slug": "daguiwang-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "JL50QT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DAGUIWANG 3",
+      "slug": "daguiwang-3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "JL50QT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DOLCEVITA 50",
+      "slug": "dolcevita-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "YY50QT-15",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "00",
+              "version": "YY50QT-15-01A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0354*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GO S2",
+      "slug": "e-go-s2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MY1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "D",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11590*00",
+                "e9*168/2013*11590*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "M",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11590*00",
+                "e9*168/2013*11590*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GO S3",
+      "slug": "e-go-s3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "LX02",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00837*00",
+                "e13*168/2013*00837*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00837*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GO S4",
+      "slug": "e-go-s4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "LX04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00838*02",
+                "e13*168/2013*00838*03",
+                "e13*168/2013*00838*04",
+                "e13*168/2013*00838*05"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00838*02",
+                "e13*168/2013*00838*03",
+                "e13*168/2013*00838*04",
+                "e13*168/2013*00838*05"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "04",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00838*05"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "05",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00838*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "LX05",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "S4",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "04",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00602*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GO S4 NEW",
+      "slug": "e-go-s4-new",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "LHU",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01985*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01985*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GO S5",
+      "slug": "e-go-s5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "LX05",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*01",
+                "e13*168/2013*00874*02"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "E1",
+              "version": "03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*00",
+                "e13*168/2013*00874*01",
+                "e13*168/2013*00874*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E2",
+              "version": "03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "E6",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "E7",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GO S8",
+      "slug": "e-go-s8",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "LX08",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01006*00",
+                "e13*168/2013*01006*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E3",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01006*00",
+                "e13*168/2013*01006*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-RIVA",
+      "slug": "e-riva",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "TY2000DQT-13C",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "2F",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00019*00",
+                "e6*168/2013*00019*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "2S",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00019*00",
+                "e6*168/2013*00019*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-S3",
+      "slug": "e-s3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "MDSA01",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "MD25A",
+              "version": "MDSAA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11210*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "MD45A",
+              "version": "MDSAA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11210*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G04",
+      "slug": "g04",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "QX-L500A",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "0",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01185*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "0",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01185*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GTE",
+      "slug": "gte",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "WY50QT-111",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11183*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11183*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GUANGYANG 50",
+      "slug": "guangyang-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "JL50QT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "IBIZA",
+      "slug": "ibiza",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "JN50QT-10F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "IVA JET 50",
+      "slug": "iva-jet-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "YY50QT",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "IVA LUX50",
+      "slug": "iva-lux50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2019,
+          "type": "JL50QT-2",
+          "variants": []
+        },
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "YY50QT-39",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-39A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2597*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "00",
+              "version": "YY50QT-39B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2597*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IVA-RA9011",
+      "slug": "iva-ra9011",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "YY50QT-21",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "IVA-RA9015",
+      "slug": "iva-ra9015",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "YY50QT-21",
+          "variants": []
+        },
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "2-ZN2B",
+              "version": "1-ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*14"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "ZN2B",
+              "version": "ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IVA RIO 50",
+      "slug": "iva-rio-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "YY50QT-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "IVA VENTI 50",
+      "slug": "iva-venti-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2019,
+          "type": "JL50QT-2",
+          "variants": []
+        },
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "YY50QT-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JET50",
+      "slug": "jet50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "JL50QT-2",
+          "variants": []
+        },
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "JL50QT-4",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "JL25-01",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00322*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "JL45-01",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00322*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LHO",
+      "slug": "lho",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LHO",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02780*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02780*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LHU",
+      "slug": "lhu",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "LHU",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01985*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01985*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LHX",
+      "slug": "lhx",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "LHX",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01943*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01943*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LUX50",
+      "slug": "lux50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "JL50QT-12",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "JL25-00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00212*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "JL45-00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00212*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LX02",
+      "slug": "lx02",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "LX02",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00837*00",
+                "e13*168/2013*00837*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00837*00",
+                "e13*168/2013*00837*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NCE",
+      "slug": "nce",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "NCE",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "E1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01397*00",
+                "e13*168/2013*01397*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01397*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NCF",
+      "slug": "ncf",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "NCF",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "E1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01570*00",
+                "e13*168/2013*01570*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "E1",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01570*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "E4",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01570*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NCS",
+      "slug": "ncs",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "NCS",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "E1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01833*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RA9011",
+      "slug": "ra9011",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2015,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "ZN2A",
+              "version": "ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*12"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "ZN2B",
+              "version": "ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*12",
+                "e4*2002/24*1269*12"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1-ZN2A",
+              "version": "2-ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*14"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "2-ZN2B",
+              "version": "2-ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*14"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RA9015",
+      "slug": "ra9015",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "ZN2A",
+              "version": "ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*12"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "ZN2B",
+              "version": "ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*12",
+                "e4*2002/24*1269*12",
+                "e4*2002/24*1269*12"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "ZN2B",
+              "version": "ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*12",
+                "e4*2002/24*1269*12"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "2-ZN2B",
+              "version": "1-ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*14"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RA-9017",
+      "slug": "ra-9017",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2019,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "ZN2B",
+              "version": "ZN50QT-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RETRO 50",
+      "slug": "retro-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "JL50QT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RIVALUX ELECTRIC",
+      "slug": "rivalux-electric",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "LHX",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01943*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01943*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S3-W",
+      "slug": "s3-w",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "LN1200DT",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00477*01",
+                "e13*168/2013*00477*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00477*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00477*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "04",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00477*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S4",
+      "slug": "s4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "LX04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00838*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00838*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2024,
+          "type": "S4",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00602*00",
+                "e13*168/2013*00602*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00602*00",
+                "e13*168/2013*00602*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00602*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "04",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00602*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S4 2.0",
+      "slug": "s4-2-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "LHU",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01985*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01985*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S5",
+      "slug": "s5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "LX05",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "E1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*01",
+                "e13*168/2013*00874*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "S5",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "E1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00617*00",
+                "e13*168/2013*00617*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2023,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00617*00",
+                "e13*168/2013*00617*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S6",
+      "slug": "s6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "LX06",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00859*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "E3",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00859*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUBLIME",
+      "slug": "sublime",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "WY50QT-110",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11118*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11118*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VENICE",
+      "slug": "venice",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "TY50QT-G",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "VENTI 50",
+      "slug": "venti-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "JL50QT-3",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "JL25-03",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00321*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "JL45-03",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00321*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-E",
+      "slug": "zn50qt-e",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "2-ZN2B",
+              "version": "1-ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*14"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "ZN2B",
+              "version": "ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*12"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "ZN2B",
+              "version": "ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*12"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

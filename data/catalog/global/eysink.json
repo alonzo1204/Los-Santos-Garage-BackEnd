@@ -1,0 +1,99 @@
+{
+  "brand": "eysink",
+  "label": "EYSINK",
+  "models": [
+    {
+      "name": "F66",
+      "slug": "f66",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "FT125-26D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00455*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CHAMP50",
+      "slug": "champ50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "CM48Q-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "F31",
+      "slug": "f31",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "FT50Q-17D",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00426*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F51",
+      "slug": "f51",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "FT50Q-22D",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00461*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

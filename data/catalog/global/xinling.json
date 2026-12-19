@@ -1,0 +1,211 @@
+{
+  "brand": "xinling",
+  "label": "XINLING",
+  "models": [
+    {
+      "name": "CXM250A",
+      "slug": "cxm250a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "CXM250A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TXM125G",
+      "slug": "txm125g",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "TXM125G",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TXM150A",
+      "slug": "txm150a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "TXM150A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TXD1500C",
+      "slug": "txd1500c",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2012,
+          "type": "TXD1500C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TXD500A",
+      "slug": "txd500a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "TXD500A",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "TXD800A",
+              "version": "TXD800A-01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1655*02",
+                "e4*2002/24*1655*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VS1",
+      "slug": "vs1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "XL1000DQT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XL1000DQT-2",
+      "slug": "xl1000dqt-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "XL1000DQT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XL1500DQT-E20",
+      "slug": "xl1500dqt-e20",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "XL1500DQT-E20",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XL500DQT-6",
+      "slug": "xl500dqt-6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "XL500DQT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XL50QT-7",
+      "slug": "xl50qt-7",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "XL50QT-7",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XL50QT-B",
+      "slug": "xl50qt-b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "TC",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "BP",
+              "version": "BX",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0258*00",
+                "e3*2002/24*0258*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XL800W-D",
+      "slug": "xl800w-d",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "XL800W-D",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -28,5 +28,7 @@
     "zero-motorcycles": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Zero%20Motorcycles/modelyear/2025/vehicletype/motorcycle?format=json"
   },
   "generation": "https://content2.kawasaki.com/ContentStorage/KMC/PressReleases/765/2055db99-775c-4aed-977e-01e12a0a1c8e.pdf",
-  "accessory": "https://www.kawasaki.com/en-us/shop/vehicle-accessories/none/999942008/tall-windshield-clear"
+  "accessory": "https://www.kawasaki.com/en-us/shop/vehicle-accessories/none/999942008/tall-windshield-clear",
+  "global": "global/manifest.json",
+  "seat": "https://www.kawasaki.com/en-us/shop/vehicle-accessories/none/999942003234/seat-cowl-passion-red234"
 }

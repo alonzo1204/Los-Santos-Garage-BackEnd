@@ -39,9 +39,22 @@ async function check(){
   const brand=(await moto('brands',{search:'Kawasaki'})).find(b=>b.slug==='kawasaki');
   assert((await moto('segments',{})).length);
   const model=(await moto('models',{brandId:brand.id,search:'Ninja 500'})).find(m=>m.slug==='ninja-500');
-  const [g]=await moto('generations',{modelId:model.id});
+  const gens=await moto('generations',{modelId:model.id});
+  const g=gens.find(x=>x.slug==='ninja-500-us-2024');
   const variants=await moto('variants',{generationId:g.id,year:2025});
   assert.equal(variants.length,3);
+  const first=await moto('models',{limit:10,brandId:brand.id});
+  const second=await moto('models',{limit:10,brandId:brand.id,page:2});
+  assert.equal(first.length,10);assert.equal(second.length,10);
+  assert(!first.some(x=>second.some(y=>y.id===x.id)));
+  if(process.argv[2]==='global'){
+    const nl=gens.find(x=>x.slug==='nl-ex500g');
+    const versions=await moto('variants',{generationId:nl.id,market:'NL',year:2025});
+    assert(versions.length && versions.every(x=>x.market==='NL'));
+    const seat=(await read('products',{search:'99994-2003-234'})).data.find(x=>x.sku==='LSG-DEMO-KAW-002');
+    assert.equal((await read('products/'+seat.slug+'/compatibilities')).data.length,3);
+    assert(!(await read('products',{variantId:versions[0].id,year:2025})).data.some(x=>x.id===seat.id));
+  }
   const list=await read('products',{limit:5});
   assert.equal(list.data.length,5);
   assert(list.pagination.total>=101);

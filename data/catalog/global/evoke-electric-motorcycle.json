@@ -1,0 +1,32 @@
+{
+  "brand": "evoke-electric-motorcycle",
+  "label": "EVOKE ELECTRIC MOTORCYCLE",
+  "models": [
+    {
+      "name": "URBAN CLASSIC",
+      "slug": "urban-classic",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "URBAN",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "URS",
+              "version": "MK18",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11182*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

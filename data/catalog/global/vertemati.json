@@ -1,0 +1,14 @@
+{
+  "brand": "vertemati",
+  "label": "VERTEMATI",
+  "models": [
+    {
+      "name": "501",
+      "slug": "501",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

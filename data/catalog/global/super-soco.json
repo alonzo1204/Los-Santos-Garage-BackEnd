@@ -1,0 +1,179 @@
+{
+  "brand": "super-soco",
+  "label": "SUPER SOCO",
+  "models": [
+    {
+      "name": "CPXPRO",
+      "slug": "cpxpro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CPA",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "6",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00870*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CUX",
+      "slug": "cux",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "CUX",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "5",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00522*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "CPB",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00869*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "TS1",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00180*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NOT APPLICABLE",
+      "slug": "not-applicable",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "TS1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00180*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TC WANDERER",
+      "slug": "tc-wanderer",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "TCB",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01307*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TS STREET HUNTER",
+      "slug": "ts-street-hunter",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "TSB",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01101*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

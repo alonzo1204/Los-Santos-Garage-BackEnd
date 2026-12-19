@@ -1,0 +1,40 @@
+{
+  "brand": "ultraviolette",
+  "label": "ULTRAVIOLETTE AUT PVT LTD",
+  "models": [
+    {
+      "name": "F77 MACH 2 RECON",
+      "slug": "f77-mach-2-recon",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "F77 SUPERSTREET RECON",
+      "slug": "f77-superstreet-recon",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "F77 EU",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00245*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

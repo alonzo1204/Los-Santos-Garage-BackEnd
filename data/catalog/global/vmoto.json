@@ -1,0 +1,611 @@
+{
+  "brand": "vmoto",
+  "label": "VMOTO",
+  "models": [
+    {
+      "name": "CPX",
+      "slug": "cpx",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CPA",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00870*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CPB",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "5",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00869*03"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "6",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00869*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CPXPRO",
+      "slug": "cpxpro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CPA",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00870*06"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "7",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00870*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STASH",
+      "slug": "stash",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "STA",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01844*01",
+                "e13*168/2013*01844*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VT-100LD",
+      "slug": "vt-100ld",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "ES3",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "A",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11175*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CITI",
+      "slug": "citi",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "F0B",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "4",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11987*06"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "4",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11987*05",
+                "e9*168/2013*11987*06",
+                "e9*168/2013*11987*07",
+                "e9*168/2013*11987*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CU ECONOMY",
+      "slug": "cu-economy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CUX",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "8",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00522*10"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "9",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00522*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CUMINI",
+      "slug": "cumini",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CUM",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00944*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CUMINI ECONOMY",
+      "slug": "cumini-economy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CUM",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00944*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "3",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00944*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CUX",
+      "slug": "cux",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CUX",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "8",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00522*10"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "9",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00522*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CUX ECONOMY",
+      "slug": "cux-economy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CUX",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "8",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00522*10"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "9",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00522*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CUX PRO",
+      "slug": "cux-pro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CUX",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "7",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00522*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F01",
+      "slug": "f01",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "F0B",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11987*01",
+                "e9*168/2013*11987*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CPB",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "4",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00869*02",
+                "e13*168/2013*00869*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CUX",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "3",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00522*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TC",
+      "slug": "tc",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "TC1",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00407*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TC WANDERER",
+      "slug": "tc-wanderer",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "TCB",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01307*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TS STREET HUNTER",
+      "slug": "ts-street-hunter",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "TSB",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01101*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TSX",
+      "slug": "tsx",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "TS1",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00180*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VS1",
+      "slug": "vs1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "VSB",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "3",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00825*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VX-120L",
+      "slug": "vx-120l",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "ES1",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "C",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11173*03"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

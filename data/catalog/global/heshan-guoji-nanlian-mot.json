@@ -1,0 +1,58 @@
+{
+  "brand": "heshan-guoji-nanlian-mot",
+  "label": "HESHAN GUOJI NANLIAN MOT.",
+  "models": [
+    {
+      "name": "OR125-25B",
+      "slug": "or125-25b",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "SK125-25B",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "0",
+              "version": "7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00201*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SK125-25B",
+      "slug": "sk125-25b",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "SK125-25B",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "0",
+              "version": "7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00201*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

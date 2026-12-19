@@ -1,0 +1,489 @@
+{
+  "brand": "fosti",
+  "label": "FOSTI",
+  "models": [
+    {
+      "name": "DOLCE VITA",
+      "slug": "dolce-vita",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "FT125T-10",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FT125T-16",
+      "slug": "ft125t-16",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "FT125T-16",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FT125T-E",
+      "slug": "ft125t-e",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "FT125T-E",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FT125T-F",
+      "slug": "ft125t-f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "FT125T-F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FT250T-B",
+      "slug": "ft250t-b",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2012,
+          "type": "FT250T-B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CK50",
+      "slug": "ck50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CK",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11820*03",
+                "e9*168/2013*11820*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F51-50Q",
+      "slug": "f51-50q",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "FT50Q-22D",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00461*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F66 50",
+      "slug": "f66-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "FT50Q-26D",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01184*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FOX",
+      "slug": "fox",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "FOX",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FT50QT-12A.25",
+      "slug": "ft50qt-12a-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "FT50QT-12",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FT50QT-12D.25",
+      "slug": "ft50qt-12d-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "FT50QT-12",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FT50QT-E",
+      "slug": "ft50qt-e",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "FT50QT-E",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "FT2A",
+              "version": "FT50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*05",
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "FT2B",
+              "version": "FT50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*05",
+                "e4*2002/24*1509*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "FT2B",
+              "version": "FT50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "FT2A",
+              "version": "FT50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FT50QT-E.25",
+      "slug": "ft50qt-e-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2019,
+          "type": "FT50QT-E",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "FT2B",
+              "version": "FT50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*05",
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*03",
+                "e4*2002/24*1509*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "FT2B",
+              "version": "FT50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FT50QT-E3",
+      "slug": "ft50qt-e3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "FT50QT-E",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2018,
+              "variant": "FT2A",
+              "version": "FT50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*05",
+                "e4*2002/24*1509*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "FT2B",
+              "version": "FT50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FT50QT-E3.25",
+      "slug": "ft50qt-e3-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "FT50QT-E",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "FT2A",
+              "version": "FT50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "FT2B",
+              "version": "FT50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*05"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2018,
+              "variant": "FT2B",
+              "version": "FT50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1509*01",
+                "e4*2002/24*1509*05",
+                "e4*2002/24*1509*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FT50QT-F",
+      "slug": "ft50qt-f",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "FT50QT-F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FXD50QT-E.25",
+      "slug": "fxd50qt-e-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "FT50QT-E",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RETRO",
+      "slug": "retro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "RETRO",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "4",
+              "version": "RETRO",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2398*01"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "B",
+              "version": "RETRO",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2398*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RETRO.S",
+      "slug": "retro-s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "RETRO",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "5",
+              "version": "RETRO.S",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2398*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "brand": "jonway",
+  "label": "JONWAY",
+  "models": [
+    {
+      "name": "URBA GT",
+      "slug": "urba-gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "CJ",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "12",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0124*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AA",
+      "slug": "aa",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "AA",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EVO-MAXX E-LINE",
+      "slug": "evo-maxx-e-line",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "MY1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "D",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11590*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "M",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11590*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JSD50QT-27",
+      "slug": "jsd50qt-27",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "AA",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MNY",
+      "slug": "mny",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "MNY",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "2",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*0359*02"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "3",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*0359*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "GY",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "02",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00440*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "MY1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "M",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11590*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SG",
+      "slug": "sg",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "SG",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "X-JET",
+      "slug": "x-jet",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "AA",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

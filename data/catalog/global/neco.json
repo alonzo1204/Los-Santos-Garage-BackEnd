@@ -1,0 +1,872 @@
+{
+  "brand": "neco",
+  "label": "NECO",
+  "models": [
+    {
+      "name": "GPX 125",
+      "slug": "gpx-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "LJ125T-8M",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TUSCANO",
+      "slug": "tuscano",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "LJ125T-2V",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ABRUZZI 50",
+      "slug": "abruzzi-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "ABRUZZI 50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AZZURO 50",
+      "slug": "azzuro-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "ZN50QT-30A",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2019,
+              "variant": "ZN25",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2691*06",
+                "e4*2002/24*2691*08",
+                "e4*2002/24*2691*09",
+                "e4*2002/24*2691*10"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "ZN25(MAX SPEED 25KM/H)",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2691*10"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "ZN45",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2691*06",
+                "e4*2002/24*2691*08",
+                "e4*2002/24*2691*09",
+                "e4*2002/24*2691*10"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "ZN45(MAX SPEED 45KM/H)",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2691*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AZZURO GP",
+      "slug": "azzuro-gp",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "JJ50QT-21",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AZZURO GP 50",
+      "slug": "azzuro-gp-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "ZNAU50",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "BN25",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00229*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "BN45",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00229*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BORSALINO 50",
+      "slug": "borsalino-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "1-ZN2A",
+              "version": "1-ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*14"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "1-ZN2A (MAX SPEED 45KM/H)",
+              "version": "3-ZN50QT-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*16",
+                "e4*2002/24*1269*20"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "1-ZN2A (MAX SPEED 45KM/H)",
+              "version": "4-ZN50QT-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*16"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "2-ZN2B",
+              "version": "1-ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*14"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "2-ZN2B",
+              "version": "4-ZN50QT-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*18"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "2-ZN2B (MAX SPEED 25KM/H)",
+              "version": "3-ZN50QT-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*20"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "2-ZN2B (MAX SPEED 25KM/H)",
+              "version": "4-ZN50QT-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*18",
+                "e4*2002/24*1269*20"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BORSALINO DUE 50",
+      "slug": "borsalino-due-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "ZNAM50",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "BN25",
+              "version": "ZNAME",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00228*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "BN45",
+              "version": "ZNAME",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00228*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BORSALINO ORO 50",
+      "slug": "borsalino-oro-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "ZNAM50",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "BN45",
+              "version": "ZNAMF",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00228*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BR50QT-E",
+      "slug": "br50qt-e",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "2-ZN2B",
+              "version": "1-ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*15"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-21",
+      "slug": "bt49qt-21",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "BT49QT-21",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "BT49QT-21A",
+              "version": "BT49QT-21A25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2185*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "BT49QT-21A",
+              "version": "BT49QT-21A45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2185*04"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "BT49QT-21B",
+              "version": "BT49QT-21B25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2185*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E POP",
+      "slug": "e-pop",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "E POP",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "A1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16127*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "B2",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16127*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GPX",
+      "slug": "gpx",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "LJ50QT-9M",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "A1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11156*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JL50QT-36",
+      "slug": "jl50qt-36",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "JL50QT-36",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LOLA 50",
+      "slug": "lola-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "ZN50QT-D",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "1-ZN45",
+              "version": "ZNADA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2542*04"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "2-ZN25",
+              "version": "ZNADA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2542*04"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "ZN25",
+              "version": "ZNADA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2542*04"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "ZN45",
+              "version": "ZNADA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2542*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "ZNAD50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "BN25",
+              "version": "ZNADA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00276*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NECO ABRUZZI 50",
+      "slug": "neco-abruzzi-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2015,
+          "type": "JL50QT-12A",
+          "variants": []
+        },
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "JL50QT-36",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NECO FOR",
+      "slug": "neco-for",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "ZN50QT-11",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1-ZN45",
+              "version": "2-B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1272*13"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "2-ZN25",
+              "version": "2-B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1272*13",
+                "e4*2002/24*1272*15"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NECO FXX50",
+      "slug": "neco-fxx50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "LJ50QT-H",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NECO GPX 50",
+      "slug": "neco-gpx-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "LJ50QT-8M",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "00",
+              "version": "LJ50QT-8M-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3038*00",
+                "e4*2002/24*3038*01",
+                "e4*2002/24*3038*02"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "00",
+              "version": "LJ50QT-8M-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3038*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NECO ONE 50",
+      "slug": "neco-one-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "BT49QT-9",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "BT49QT-9A",
+              "version": "BT49QT-9A25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1398*12"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "BT49QT-9A",
+              "version": "BT49QT-9A45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1398*12"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "LJ50QT-2L",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NECO TITO",
+      "slug": "neco-tito",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2019,
+          "type": "ZN50QT-51",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2019,
+              "variant": "ZN25(MAX SPEED 25KM/H)",
+              "version": "ZNAJB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2730*03",
+                "e4*2002/24*2730*05"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "ZN45(MAX SPEED 45KM/H)",
+              "version": "ZNAJB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2730*03",
+                "e4*2002/24*2730*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ONE",
+      "slug": "one",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "LJ50QT-3L",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "REVIVAL",
+      "slug": "revival",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "ZN50QT-D",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "2-ZN25(MAX SPEED 25KM/H)",
+              "version": "ZNADA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2542*04"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "ZN25",
+              "version": "ZNADA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2542*02",
+                "e4*2002/24*2542*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VICO 50",
+      "slug": "vico-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "ZN50QT-E5",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "ZNAB",
+              "version": "ZN25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2651*01"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "ZNAB",
+              "version": "ZN45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2651*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-E",
+      "slug": "zn50qt-e",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1-ZN2A (MAX SPEED 45KM/H)",
+              "version": "3-ZN50QT-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*18"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "2-ZN2B",
+              "version": "4-ZN50QT-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*16"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "2-ZN2B (MAX SPEED 25KM/H)",
+              "version": "3-ZN50QT-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*18"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "brand": "zeeho",
+  "label": "ZEEHO",
+  "models": [
+    {
+      "name": "AE4",
+      "slug": "ae4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZH1600DQT",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02219*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AE6 SE",
+      "slug": "ae6-se",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZH2000DQT",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

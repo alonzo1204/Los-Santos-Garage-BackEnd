@@ -1,0 +1,42 @@
+{
+  "brand": "admitjet",
+  "label": "ADMITJET",
+  "models": [
+    {
+      "name": "ARMOR",
+      "slug": "armor",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "TYE3000",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01758*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01758*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

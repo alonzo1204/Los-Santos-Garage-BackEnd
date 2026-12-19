@@ -1,0 +1,22 @@
+{
+  "brand": "eml",
+  "label": "EML",
+  "models": [
+    {
+      "name": "HW17",
+      "slug": "hw17",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HW 6",
+      "slug": "hw-6",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

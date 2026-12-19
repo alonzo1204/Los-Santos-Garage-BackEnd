@@ -109,3 +109,11 @@ El interceptor agrega Bearer únicamente a la API de confianza. DELETE /:imageId
 ```
 
 No exponer notas internas ni rutas físicas en componentes públicos. La tienda usa [DTOs independientes](FRONTEND_API_CONTRACT.md).
+
+## Selector internacional y medios
+
+Usar GET /public/motorcycles/brands y /segments. En /public/motorcycles/models filtrar por brandId y opcionalmente segmentId. En /public/motorcycles/generations usar modelId. En /public/motorcycles/variants usar generationId y opcionalmente market. year acota generaciones y variantes. page inicia en 1, limit predeterminado 20 y máximo 100. Usar search y reiniciar la página y selecciones descendientes al cambiar de padre. No elegir la primera generación automáticamente.
+
+Mostrar el mercado real y el código de tipo. En NL los años son extremos de matriculaciones observadas. US y USA son valores históricos diferentes. Dejar sin especificar los campos nulos. Usar el UUID de variante para consultar productos y presentar solo aplicaciones confirmadas por la API. No inferir equivalencias entre mercados ni disponibilidad en Perú.
+
+Resolver rutas /api/v1/public/ con `new URL(image.url, new URL(apiBase).origin).href` para una apiBase absoluta. Conservar enlaces HTTPS autorizados. No adjuntar credenciales administrativas a imágenes. Los placeholders demo requieren desarrollo. WhatsApp usa el contacto configurado de la tienda y texto codificado con encodeURIComponent, sin tokens ni información interna.

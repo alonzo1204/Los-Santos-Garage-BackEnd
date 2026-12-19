@@ -1,0 +1,343 @@
+{
+  "brand": "rso",
+  "label": "RSO",
+  "models": [
+    {
+      "name": "TY150T-14E",
+      "slug": "ty150t-14e",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "TY150T-14E",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11945*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ARROW",
+      "slug": "arrow",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "TY50QT-K",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*02",
+                "e11*168/2013*00290*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DISCOVER",
+      "slug": "discover",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "TY50QT-5D",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "TY50QT-5D-01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "TY50QT-K",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-S5",
+      "slug": "e-s5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "TY2000DQT-28C",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "00",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00083*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "01",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00083*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-SENSE",
+      "slug": "e-sense",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "DT2000",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "2FB",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00078*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "2SB",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00078*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENSE",
+      "slug": "sense",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "TY50QT-18E",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "01",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00282*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "02",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00282*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "TY50QT-5D",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "TY50QT-5D-01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "TY50QT-5D-03",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*03",
+                "e6*168/2013*00024*04",
+                "e6*168/2013*00024*05"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "TY50QT-5D-04",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*03",
+                "e6*168/2013*00024*04",
+                "e6*168/2013*00024*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "TY50QT-5E",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "TY50QT-5E-03",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00039*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "TY50QT-5E-04",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00039*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "TY50QT-K",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*03"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*02",
+                "e11*168/2013*00290*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEEDY",
+      "slug": "speedy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "WB50QT-13",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "WB45A",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02637*01",
+                "e13*168/2013*02637*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "WB45B",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02637*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

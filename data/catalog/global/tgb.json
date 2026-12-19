@@ -1,0 +1,116 @@
+{
+  "brand": "tgb",
+  "label": "TGB",
+  "models": [
+    {
+      "name": "CU",
+      "slug": "cu",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "CU",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "CU8",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1950*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2016,
+              "variant": "CUB",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1950*00",
+                "e4*2002/24*1950*02",
+                "e4*2002/24*1950*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BM1",
+      "slug": "bm1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2017,
+          "type": "BM1",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "25KM",
+              "version": "BM1-A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0421*03",
+                "e4*2002/24*0421*04",
+                "e4*2002/24*0421*02"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2013,
+              "variant": "25KM",
+              "version": "BM1-A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0421*00",
+                "e4*2002/24*0421*00",
+                "e4*2002/24*0421*01"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2017,
+              "variant": "45KM",
+              "version": "BM1-A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0421*00",
+                "e4*2002/24*0421*03",
+                "e4*2002/24*0421*04",
+                "e4*2002/24*0421*00",
+                "e4*2002/24*0421*01",
+                "e4*2002/24*0421*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BK8",
+      "slug": "bk8",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "BR8",
+      "slug": "br8",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

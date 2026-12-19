@@ -1,0 +1,425 @@
+{
+  "brand": "horwin",
+  "label": "HORWIN",
+  "models": [
+    {
+      "name": "CR6",
+      "slug": "cr6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "CR6",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11529*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CR6 PRO",
+      "slug": "cr6-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "CR6",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "CR6 PRO",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11529*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EK3",
+      "slug": "ek3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "EK3",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11678*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11678*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HORWIN CR6",
+      "slug": "horwin-cr6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "CR6",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11529*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11529*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SK3",
+      "slug": "sk3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "TLA3",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11885*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "SK3 PLUS 01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11885*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EK1",
+      "slug": "ek1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "EK1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11701*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11701*00",
+                "e9*168/2013*11701*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11701*00",
+                "e9*168/2013*11701*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11701*00",
+                "e9*168/2013*11701*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "04",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11701*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EK1 COMFORT RANGE, EK1 DS COMFORT RANGE",
+      "slug": "ek1-comfort-range-ek1-ds-comfort-range",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "EK1",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "04",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11701*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EK1 EXTENDED RANGE",
+      "slug": "ek1-extended-range",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "EK1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11701*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11701*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SK1",
+      "slug": "sk1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "TLA1",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11911*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11911*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11911*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11911*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "07",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11911*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SK1, HORWIN SK1, SK1 LIGHT, HORWIN SK1 LIGHT",
+      "slug": "sk1-horwin-sk1-sk1-light-horwin-sk1-light",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "TLA1",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11911*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SK1,HORWIN SK1,TLA1,SK1 LIGHT,HORWIN SK1 LIGHT",
+      "slug": "sk1-horwin-sk1-tla1-sk1-light-horwin-sk1-light",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "TLA1",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11911*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11911*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

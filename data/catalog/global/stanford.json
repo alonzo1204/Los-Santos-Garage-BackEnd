@@ -1,0 +1,32 @@
+{
+  "brand": "stanford",
+  "label": "STANFORD",
+  "models": [
+    {
+      "name": "STF-LH",
+      "slug": "stf-lh",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "STF",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "M",
+              "version": "STF-LH",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11774*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

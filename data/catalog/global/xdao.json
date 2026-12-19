@@ -1,0 +1,32 @@
+{
+  "brand": "xdao",
+  "label": "XDAO",
+  "models": [
+    {
+      "name": "REN S+",
+      "slug": "ren-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "D01",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01771*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

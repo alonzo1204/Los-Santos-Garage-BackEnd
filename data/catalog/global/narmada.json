@@ -1,0 +1,14 @@
+{
+  "brand": "narmada",
+  "label": "NARMADA",
+  "models": [
+    {
+      "name": "150 PRINCE",
+      "slug": "150-prince",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

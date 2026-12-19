@@ -1,0 +1,264 @@
+{
+  "brand": "wangye",
+  "label": "WANGYE",
+  "models": [
+    {
+      "name": "CEO",
+      "slug": "ceo",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "WY125T-121",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "50B HF",
+      "slug": "50b-hf",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "WY50QT-16",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "00",
+              "version": "WY50QT-16",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1500*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-ROMANTIC",
+      "slug": "e-romantic",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "E-ROMANTIC",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FINE",
+      "slug": "fine",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "FINE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ORLANDAO 50B",
+      "slug": "orlandao-50b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "WY50QT-16",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "00",
+              "version": "WY50QT-40",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1500*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PALADIN 50S",
+      "slug": "paladin-50s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "WY50QT-7",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ROMANTIC",
+      "slug": "romantic",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "ROMANTIC",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SHB50QT-20",
+      "slug": "shb50qt-20",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "SHB50QT-20",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WANGYE 50QT-7A",
+      "slug": "wangye-50qt-7a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "WY50QT-7A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WY50QT-30A",
+      "slug": "wy50qt-30a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "WY50QT-30A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WY50QT-58",
+      "slug": "wy50qt-58",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "WY50QT-58",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WY50QT-7A",
+      "slug": "wy50qt-7a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "WY50QT-7A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WY50QT-86",
+      "slug": "wy50qt-86",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "WY50QT-86",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XPEED 50B",
+      "slug": "xpeed-50b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "WY50QT-16",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XR-50B",
+      "slug": "xr-50b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "WY50QT-16",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "00",
+              "version": "WY50QT-16",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1500*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

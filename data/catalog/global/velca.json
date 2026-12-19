@@ -1,0 +1,32 @@
+{
+  "brand": "velca",
+  "label": "VELCA",
+  "models": [
+    {
+      "name": "TRAMONTANA S",
+      "slug": "tramontana-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "EDP",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "A",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11450*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

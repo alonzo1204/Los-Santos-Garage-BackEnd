@@ -1,0 +1,30 @@
+{
+  "brand": "boss-hoss",
+  "label": "BOSS HOSS",
+  "models": [
+    {
+      "name": "BHC-3 ZZ4",
+      "slug": "bhc-3-zz4",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "BHC-3 ZZ4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BHC-2",
+      "slug": "bhc-2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

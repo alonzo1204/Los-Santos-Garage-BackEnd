@@ -1,0 +1,340 @@
+{
+  "brand": "capri",
+  "label": "CAPRI",
+  "models": [
+    {
+      "name": "CL",
+      "slug": "cl",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "TY125T-2D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00040*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "TY50QT-5D",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "TY50QT-5D-01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*00",
+                "e6*168/2013*00024*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "TY50QT-5D-02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*00",
+                "e6*168/2013*00024*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "TY50QT-K",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "WY50QT-86",
+          "variants": []
+        },
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "ZN50QT-30A",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "ZN25",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2691*06",
+                "e4*2002/24*2691*07",
+                "e4*2002/24*2691*09"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "ZN25(MAX SPEED 25KM/H)",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2691*11"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "ZN45",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2691*06",
+                "e4*2002/24*2691*07",
+                "e4*2002/24*2691*09"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "ZN45(MAX SPEED 45KM/H)",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2691*11"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "ZNAU50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "BN25",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00229*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "BN45",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00229*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CL50",
+      "slug": "cl50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "TY50QT-18E",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "01",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00282*01",
+                "e5*168/2013*00282*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00282*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "02",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00282*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "TY50QT-5D",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "TY50QT-5D-01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "TY50QT-5D-02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "TY50QT-5D-03",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*03",
+                "e6*168/2013*00024*04",
+                "e6*168/2013*00024*05"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "TY50QT-5D-04",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*03",
+                "e6*168/2013*00024*04",
+                "e6*168/2013*00024*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "TY50QT-5E",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "TY50QT-5E-03",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00039*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "TY50QT-5E-04",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00039*00",
+                "e5*168/2013*00039*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-CAPRI",
+      "slug": "e-capri",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "DT2000",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "2FB",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00078*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "2SB",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00078*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WY50QT-86",
+      "slug": "wy50qt-86",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "WY50QT-86",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

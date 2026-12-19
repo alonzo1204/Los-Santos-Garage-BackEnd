@@ -1,0 +1,32 @@
+{
+  "brand": "wottan",
+  "label": "WOTTAN",
+  "models": [
+    {
+      "name": "GP-1",
+      "slug": "gp-1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "TR125-2",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00977*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

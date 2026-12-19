@@ -1,0 +1,32 @@
+{
+  "brand": "bazooka",
+  "label": "BAZOOKA",
+  "models": [
+    {
+      "name": "GORILLA 110",
+      "slug": "gorilla-110",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "07",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "11",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

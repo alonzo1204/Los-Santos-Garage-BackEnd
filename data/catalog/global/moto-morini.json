@@ -1,0 +1,319 @@
+{
+  "brand": "moto-morini",
+  "label": "MOTO MORINI",
+  "models": [
+    {
+      "name": "01",
+      "slug": "01",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2014,
+          "type": "01",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0340*00",
+                "e3*2002/24*0340*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0340*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "03",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0340*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02",
+      "slug": "02",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "02",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0443*00",
+                "e3*2002/24*0443*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03",
+      "slug": "03",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "03",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0518*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ALLTRHIKE",
+      "slug": "alltrhike",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "MMP70B450",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02614*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CALIBRO 700",
+      "slug": "calibro-700",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MMP16A700",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02458*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CORSARO ZZ",
+      "slug": "corsaro-zz",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "10",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e8*168/2013*00004*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P16",
+      "slug": "p16",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "P16A700",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02108*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X-CAPE",
+      "slug": "x-cape",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "P14A650",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01211*00",
+                "e13*168/2013*01211*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "P14A650A2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01210*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X-CAPE 1200",
+      "slug": "x-cape-1200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "MMP22AA3",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02651*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X-CAPE 700",
+      "slug": "x-cape-700",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MMP14A650",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "02",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01443*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "03",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01443*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

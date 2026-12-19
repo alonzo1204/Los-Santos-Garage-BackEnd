@@ -1,0 +1,179 @@
+{
+  "brand": "morbidelli",
+  "label": "MORBIDELLI",
+  "models": [
+    {
+      "name": "C1002V",
+      "slug": "c1002v",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "S01",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01733*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C652V",
+      "slug": "c652v",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "R12",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02748*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F352",
+      "slug": "f352",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "N39",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NR125X",
+      "slug": "nr125x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "J11",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16240*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T1002VX",
+      "slug": "t1002vx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "S02",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01956*02",
+                "e13*168/2013*01956*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T352X",
+      "slug": "t352x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "P19",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02496*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T502X",
+      "slug": "t502x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "P18",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02523*00",
+                "e13*168/2013*02523*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

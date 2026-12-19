@@ -1,0 +1,21 @@
+{
+  "brand": "adams",
+  "label": "ADAMS",
+  "models": [
+    {
+      "name": "JL125T-10",
+      "slug": "jl125t-10",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "JL125T-10",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

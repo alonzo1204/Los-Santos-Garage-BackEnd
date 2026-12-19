@@ -1,0 +1,1094 @@
+{
+  "brand": "cfmoto",
+  "label": "CFMOTO",
+  "models": [
+    {
+      "name": "1000MT-X",
+      "slug": "1000mt-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CF900-2H",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02669*01",
+                "e13*168/2013*02669*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02669*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "125NK",
+      "slug": "125nk",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF125-11H",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "300NK",
+      "slug": "300nk",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "CF250-F",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "CF250-F",
+              "version": "CF300-F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00993*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "400NK",
+      "slug": "400nk",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "CF400-A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "450CLC",
+      "slug": "450clc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CF400-10F",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF400-10F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01992*01",
+                "e13*168/2013*01992*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF400-10H",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF400-10AH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02337*01",
+                "e13*168/2013*02337*01",
+                "e13*168/2013*02337*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF400-10H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02337*00",
+                "e13*168/2013*02337*01",
+                "e13*168/2013*02337*00",
+                "e13*168/2013*02337*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "450MT",
+      "slug": "450mt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "CF400-8F",
+          "variants": []
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF400-8H",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "450NK",
+      "slug": "450nk",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CF400-6F",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF400-7F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01531*02",
+                "e13*168/2013*01531*04",
+                "e13*168/2013*01531*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CF400-6H",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF400-7H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02306*00",
+                "e13*168/2013*02306*03",
+                "e13*168/2013*02306*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "450SR",
+      "slug": "450sr",
+      "sources": [
+        "nl0",
+        "region7"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "CF400-6F",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "CF400-6F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01531*05"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "CF400-9F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01531*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF400-6H",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF400-12H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02306*04"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF400-16H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02306*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF400-6H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02306*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "450 SR S",
+      "slug": "450-sr-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "CF400-6F",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "CF400-9F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01531*04",
+                "e13*168/2013*01531*04",
+                "e13*168/2013*01531*05",
+                "e13*168/2013*01531*05"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "CF400-6F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01531*05"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "CF400-7F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01531*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "650 DRC",
+      "slug": "650-drc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "CF650",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "650GT",
+      "slug": "650gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "CF650-8",
+          "variants": []
+        },
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "CF650-8F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "650MT",
+      "slug": "650mt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "CF650-3C",
+          "variants": []
+        },
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "CF650-3F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "650NK",
+      "slug": "650nk",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "CF650-7B",
+          "variants": []
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "CF650-7F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "675NK",
+      "slug": "675nk",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF650-10H",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF650-11H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02396*00",
+                "e13*168/2013*02396*01",
+                "e13*168/2013*02396*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CF650-10H(A2)",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF650-11H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02731*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "675SR-R",
+      "slug": "675sr-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF650-10H",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF650-10H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02396*00",
+                "e13*168/2013*02396*01",
+                "e13*168/2013*02396*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CF650-10H(A2)",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF650-10H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02731*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "700CL-X",
+      "slug": "700cl-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "CF700-2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF700-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01187*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "CF700-2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01187*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "CF700-2C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01187*03"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "CF700-2D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01187*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "CF700-2 (A2)",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "CF700-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01309*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "700CL-X ADV",
+      "slug": "700cl-x-adv",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CF700-2",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF700-2C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01187*03",
+                "e13*168/2013*01187*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "700CL-X HERITAGE",
+      "slug": "700cl-x-heritage",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "CF700-2",
+          "variants": []
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF700-2DH",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF700-2DH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02338*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "700MT",
+      "slug": "700mt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF700-9AH",
+          "variants": []
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CF700-9AH(A2)",
+          "variants": []
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CF700-9F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "700SPORT",
+      "slug": "700sport",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "CF700-2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF700-2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01187*01",
+                "e13*168/2013*01187*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "800MT",
+      "slug": "800mt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "CF800-5",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01297*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01297*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "EA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01297*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF800-5H",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02136*02",
+                "e13*168/2013*02136*03",
+                "e13*168/2013*02136*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02136*02",
+                "e13*168/2013*02136*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CF800-5H(A2)",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02252*01",
+                "e13*168/2013*02252*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "800MT-ES",
+      "slug": "800mt-es",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CF800-5H",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF800 5DH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02136*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CF800-5H(A2)",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "CF800-5DH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02252*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "800MT EXPLORE BLACK",
+      "slug": "800mt-explore-black",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "CF800-5",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "EA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01297*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "800MT-X",
+      "slug": "800mt-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF800-11H",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02326*01",
+                "e13*168/2013*02326*02",
+                "e13*168/2013*02326*03",
+                "e13*168/2013*02326*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02326*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "800NK",
+      "slug": "800nk",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "CF800-7F",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01684*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "00",
+              "version": "D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01684*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01684*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01684*03"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01684*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CF800-7FH",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02253*00",
+                "e13*168/2013*02253*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02253*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E CHARM",
+      "slug": "e-charm",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "CF125T-21I",
+          "variants": []
+        },
+        {
+          "from": 2006,
+          "to": 2007,
+          "type": "EC150T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "E-JEWEL",
+      "slug": "e-jewel",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "CF",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "12",
+              "version": "5T",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0234*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "V3",
+      "slug": "v3",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "V3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "V5",
+      "slug": "v5",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "V5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CITY SPORT",
+      "slug": "city-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "ZH1800DQ",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

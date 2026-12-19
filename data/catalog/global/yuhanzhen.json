@@ -1,0 +1,47 @@
+{
+  "brand": "yuhanzhen",
+  "label": "YUHANZHEN",
+  "models": [
+    {
+      "name": "BUMBLEBEE",
+      "slug": "bumblebee",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "BUMBLEBEE",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01752*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SWAGGER",
+      "slug": "swagger",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "SWAGGER",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

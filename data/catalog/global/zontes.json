@@ -1,0 +1,340 @@
+{
+  "brand": "zontes",
+  "label": "ZONTES",
+  "models": [
+    {
+      "name": "RR703",
+      "slug": "rr703",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZT700-II",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "RR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16499*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT125-U",
+      "slug": "zt125-u",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "ZT125",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "03",
+              "version": "U",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11631*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT310-R",
+      "slug": "zt310-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "ZONTES",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11128*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT310-T",
+      "slug": "zt310-t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "ZONTES",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "T-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11128*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT310T-M",
+      "slug": "zt310t-m",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "M310",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "310",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01099*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT350-GK",
+      "slug": "zt350-gk",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "ZT350",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "00",
+              "version": "GK",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11867*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT350T-E",
+      "slug": "zt350t-e",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "ZT350T-K",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "350-A",
+              "version": "E00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01456*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT368T-E",
+      "slug": "zt368t-e",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZT368T-II",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "368-A",
+              "version": "E01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02285*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT368T-G",
+      "slug": "zt368t-g",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ZT368T-II",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "368",
+              "version": "G00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02285*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "368-A",
+              "version": "G03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02285*03",
+                "e13*168/2013*02285*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT703-F",
+      "slug": "zt703-f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZT700-I",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "700",
+              "version": "F01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02283*00",
+                "e13*168/2013*02283*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "700",
+              "version": "F03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02283*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT703-R",
+      "slug": "zt703-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZT700-II",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16499*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZT703-RR",
+      "slug": "zt703-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZT700-II",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "RR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16499*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

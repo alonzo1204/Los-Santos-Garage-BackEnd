@@ -1,0 +1,54 @@
+{
+  "brand": "laverda",
+  "label": "LAVERDA",
+  "models": [
+    {
+      "name": "650 FORMULA",
+      "slug": "650-formula",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "650 IE",
+      "slug": "650-ie",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "668",
+      "slug": "668",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "750",
+      "slug": "750",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "750 S FORMULA",
+      "slug": "750-s-formula",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "OR 600 ATLAS",
+      "slug": "or-600-atlas",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

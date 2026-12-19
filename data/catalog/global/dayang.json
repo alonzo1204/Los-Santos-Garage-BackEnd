@@ -1,0 +1,51 @@
+{
+  "brand": "dayang",
+  "label": "DAYANG",
+  "models": [
+    {
+      "name": "DY125T-7C",
+      "slug": "dy125t-7c",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "DY125T-7C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DY200",
+      "slug": "dy200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "DY200",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DY50QT",
+      "slug": "dy50qt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "DY50QT",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

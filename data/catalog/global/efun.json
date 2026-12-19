@@ -1,0 +1,62 @@
+{
+  "brand": "efun",
+  "label": "EFUN",
+  "models": [
+    {
+      "name": "ERIDER",
+      "slug": "erider",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "PUSA90",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XM-5000",
+      "slug": "xm-5000",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "EFUN-D/5KW",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PULSE",
+      "slug": "pulse",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "LIPO45",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00357*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

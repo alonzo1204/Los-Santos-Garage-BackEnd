@@ -1,0 +1,21 @@
+{
+  "brand": "mosca",
+  "label": "MOSCA",
+  "models": [
+    {
+      "name": "GRANDE",
+      "slug": "grande",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "ZN150T-9",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

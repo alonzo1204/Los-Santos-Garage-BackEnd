@@ -1,0 +1,14 @@
+{
+  "brand": "uncle-bunt",
+  "label": "UNCLE BUNT",
+  "models": [
+    {
+      "name": "CHOPPER",
+      "slug": "chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

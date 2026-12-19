@@ -1,0 +1,32 @@
+{
+  "brand": "kamax",
+  "label": "KAMAX",
+  "models": [
+    {
+      "name": "SUPER CUB",
+      "slug": "super-cub",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CUB PRO 125",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01827*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

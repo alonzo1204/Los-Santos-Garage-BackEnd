@@ -1,0 +1,21 @@
+{
+  "brand": "cr-s",
+  "label": "CR&S",
+  "models": [
+    {
+      "name": "VUN",
+      "slug": "vun",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "VUN",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

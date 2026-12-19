@@ -1,0 +1,100 @@
+{
+  "brand": "cc",
+  "label": "CC",
+  "models": [
+    {
+      "name": "SR125",
+      "slug": "sr125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "ZH-SR125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-CJL125",
+      "slug": "zh-cjl125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "ZH-CJL125",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "ZH-CJL125-3",
+              "version": "3L",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2120*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CH-CJL50",
+      "slug": "ch-cjl50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "ZH-CJL50",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00319*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZH-CJL50",
+      "slug": "zh-cjl50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "ZH-CJL50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00319*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

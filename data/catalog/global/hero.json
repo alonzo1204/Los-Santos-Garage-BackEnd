@@ -1,0 +1,14 @@
+{
+  "brand": "hero",
+  "label": "Hero",
+  "models": [
+    {
+      "name": "Hunk",
+      "slug": "hunk",
+      "sources": [
+        "region14"
+      ],
+      "generations": []
+    }
+  ]
+}

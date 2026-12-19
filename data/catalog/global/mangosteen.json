@@ -1,0 +1,413 @@
+{
+  "brand": "mangosteen",
+  "label": "MANGOSTEEN",
+  "models": [
+    {
+      "name": "M1PS",
+      "slug": "m1ps",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "M1PS",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11965*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FEIBAO",
+      "slug": "feibao",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "HS-TF1",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "00",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11429*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FT-02",
+      "slug": "ft-02",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "FT-02",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16386*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL4.0",
+      "slug": "hl4-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "L1E-B",
+      "slug": "l1e-b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "M1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11377*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11377*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M*",
+      "slug": "m",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "M8",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11649*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11649*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M1",
+      "slug": "m1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "M1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11377*00",
+                "e9*168/2013*11377*01",
+                "e9*168/2013*11377*02",
+                "e9*168/2013*11377*03"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11377*00",
+                "e9*168/2013*11377*01",
+                "e9*168/2013*11377*02",
+                "e9*168/2013*11377*03",
+                "e9*168/2013*11377*05"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11377*03",
+                "e9*168/2013*11377*04",
+                "e9*168/2013*11377*05"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11377*03",
+                "e9*168/2013*11377*04",
+                "e9*168/2013*11377*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "M2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11759*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M2",
+      "slug": "m2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "M2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11759*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11759*02",
+                "e9*168/2013*11759*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11759*01",
+                "e9*168/2013*11759*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11759*02",
+                "e9*168/2013*11759*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M6",
+      "slug": "m6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "M6",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11760*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M8",
+      "slug": "m8",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "M8",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11649*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11649*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "01",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11649*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MANGOSTEEN M1",
+      "slug": "mangosteen-m1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "M1",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11377*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MANGOSTEEN M1P",
+      "slug": "mangosteen-m1p",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    }
+  ]
+}

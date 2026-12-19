@@ -1,0 +1,59 @@
+{
+  "brand": "naxeon",
+  "label": "NAXEON",
+  "models": [
+    {
+      "name": "NX6500S-N0",
+      "slug": "nx6500s-n0",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "NXW00",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16251*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NX7500S-N0",
+      "slug": "nx7500s-n0",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "NXW00",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16251*00",
+                "e9*168/2013*16251*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

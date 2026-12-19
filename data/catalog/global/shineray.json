@@ -1,0 +1,36 @@
+{
+  "brand": "shineray",
+  "label": "SHINERAY",
+  "models": [
+    {
+      "name": "XY125GYVIII",
+      "slug": "xy125gyviii",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "XY125GYVIII",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XY250-5A",
+      "slug": "xy250-5a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "XY250-5A",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

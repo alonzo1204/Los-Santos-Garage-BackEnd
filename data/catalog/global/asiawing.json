@@ -1,0 +1,48 @@
+{
+  "brand": "asiawing",
+  "label": "ASIAWING",
+  "models": [
+    {
+      "name": "LX450",
+      "slug": "lx450",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2018,
+          "type": "LD450",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LXI450",
+      "slug": "lxi450",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "LD450",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11079*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "brand": "husaberg",
+  "label": "HUSABERG",
+  "models": [
+    {
+      "name": "HUSABERG 390 FE",
+      "slug": "husaberg-390-fe",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2012,
+          "type": "HUSABERG FE 02",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0407*01",
+                "e1*2002/24*0407*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG 450 FE",
+      "slug": "husaberg-450-fe",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "HUSABERG FE01",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*03",
+                "e1*2002/24*0194*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "HUSABERG FE 02",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0407*00",
+                "e1*2002/24*0407*01",
+                "e1*2002/24*0407*02"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "A",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0407*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG 550 FE",
+      "slug": "husaberg-550-fe",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "HUSABERG FE01",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*03"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "C",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG 570 FE",
+      "slug": "husaberg-570-fe",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2012,
+          "type": "HUSABERG FE 02",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0407*00",
+                "e1*2002/24*0407*01",
+                "e1*2002/24*0407*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "B",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0407*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG 650 FE",
+      "slug": "husaberg-650-fe",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "HUSABERG FE01",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2011,
+              "variant": "D",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*03",
+                "e1*2002/24*0194*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG FE 350",
+      "slug": "husaberg-fe-350",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "HUSABERG FE 03",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0576*00",
+                "e1*2002/24*0576*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG FE 450",
+      "slug": "husaberg-fe-450",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "HUSABERG FE 03",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0576*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG FE 501",
+      "slug": "husaberg-fe-501",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2014,
+          "type": "HUSABERG FE 03",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "D",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0576*00",
+                "e1*2002/24*0576*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG TE 125",
+      "slug": "husaberg-te-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "HUSABERG TE",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0476*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "HUSABERG TE01",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "A",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0575*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG TE 250",
+      "slug": "husaberg-te-250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "HUSABERG TE",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0476*00",
+                "e1*2002/24*0476*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG TE 300",
+      "slug": "husaberg-te-300",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "HUSABERG TE",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0476*00",
+                "e1*2002/24*0476*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2014,
+          "type": "HUSABERG TE01",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "C",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0575*00",
+                "e1*2002/24*0575*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "400",
+      "slug": "400",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "501",
+      "slug": "501",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "650",
+      "slug": "650",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ENDURO 350",
+      "slug": "enduro-350",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ENDURO 600",
+      "slug": "enduro-600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

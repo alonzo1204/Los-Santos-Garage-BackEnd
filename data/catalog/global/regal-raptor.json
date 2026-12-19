@@ -1,0 +1,73 @@
+{
+  "brand": "regal-raptor",
+  "label": "REGAL-RAPTOR",
+  "models": [
+    {
+      "name": "DD350E-6",
+      "slug": "dd350e-6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "DD350E-6",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1467*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DD350E-9B",
+      "slug": "dd350e-9b",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "DD350E-9B",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "00",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1468*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MR250",
+      "slug": "mr250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "NAC25",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

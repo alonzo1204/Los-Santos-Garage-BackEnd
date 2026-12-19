@@ -1,0 +1,240 @@
+{
+  "brand": "bimota",
+  "label": "BIMOTA",
+  "models": [
+    {
+      "name": "BX 450",
+      "slug": "bx-450",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DB450B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DB5",
+      "slug": "db5",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "DB05",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DB6",
+      "slug": "db6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "DB6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KB4",
+      "slug": "kb4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "BKB4",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "01",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00296*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SB8K",
+      "slug": "sb8k",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "SB8K",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TESHIH2 TERA",
+      "slug": "teshih2-tera",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "BTZH2",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "01",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00415*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TESIH2 TERA",
+      "slug": "tesih2-tera",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "BTZH2",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "01",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00415*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BB1",
+      "slug": "bb1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DB2",
+      "slug": "db2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DB4",
+      "slug": "db4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MANTRA",
+      "slug": "mantra",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SB6",
+      "slug": "sb6",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SB8R",
+      "slug": "sb8r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TESI 1 DS",
+      "slug": "tesi-1-ds",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "YB11",
+      "slug": "yb11",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "YB 6",
+      "slug": "yb-6",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "YB8 EXUP DIECI",
+      "slug": "yb8-exup-dieci",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "YB9",
+      "slug": "yb9",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "YB9-SR",
+      "slug": "yb9-sr",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

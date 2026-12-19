@@ -1,0 +1,567 @@
+{
+  "brand": "sherco",
+  "label": "SHERCO",
+  "models": [
+    {
+      "name": "125 4T EUR5",
+      "slug": "125-4t-eur5",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "SH1-1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "125 SE-R",
+      "slug": "125-se-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2025,
+          "type": "S6-1",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2025,
+              "variant": "125/2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00152*00",
+                "e13*168/2013*00152*01",
+                "e13*168/2013*00152*02",
+                "e13*168/2013*00152*03",
+                "e13*168/2013*00152*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "250 2ST",
+      "slug": "250-2st",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "250/2",
+              "version": "EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0620*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "250 SEF-R",
+      "slug": "250-sef-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "250",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00113*03",
+                "e13*168/2013*00113*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "250 SE-R",
+      "slug": "250-se-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2026,
+              "variant": "250/2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00113*01",
+                "e13*168/2013*00113*03",
+                "e13*168/2013*00113*04",
+                "e13*168/2013*00113*05",
+                "e13*168/2013*00113*06",
+                "e13*168/2013*00113*07",
+                "e13*168/2013*00113*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2.5I",
+      "slug": "2-5i",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "S4",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "250",
+              "version": "3EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0261*02",
+                "e3*2002/24*0261*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "250",
+              "version": "EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0620*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300 2ST",
+      "slug": "300-2st",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "300/2",
+              "version": "EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0620*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300 SE-F",
+      "slug": "300-se-f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "300/2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00113*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300 SEF-R",
+      "slug": "300-sef-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2026,
+              "variant": "300",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00113*01",
+                "e13*168/2013*00113*03",
+                "e13*168/2013*00113*04",
+                "e13*168/2013*00113*05",
+                "e13*168/2013*00113*06",
+                "e13*168/2013*00113*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300SER",
+      "slug": "300ser",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2026,
+              "variant": "300/2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00113*03",
+                "e13*168/2013*00113*01",
+                "e13*168/2013*00113*01",
+                "e13*168/2013*00113*03",
+                "e13*168/2013*00113*04",
+                "e13*168/2013*00113*05",
+                "e13*168/2013*00113*06",
+                "e13*168/2013*00113*07"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "300/2",
+              "version": "EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0620*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3.0I",
+      "slug": "3-0i",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2014,
+          "type": "S4",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "300",
+              "version": "3EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0261*03",
+                "e3*2002/24*0261*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "300",
+              "version": "EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0620*01",
+                "e13*2002/24*0620*01",
+                "e13*2002/24*0620*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "450",
+      "slug": "450",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "450",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00113*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "450 SEF-R",
+      "slug": "450-sef-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2026,
+              "variant": "450",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00113*01",
+                "e13*168/2013*00113*03",
+                "e13*168/2013*00113*04",
+                "e13*168/2013*00113*05",
+                "e13*168/2013*00113*06",
+                "e13*168/2013*00113*07"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "450",
+              "version": "EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0620*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "4.5I",
+      "slug": "4-5i",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2014,
+          "type": "S4",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "450",
+              "version": "3EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0261*02",
+                "e3*2002/24*0261*03",
+                "e3*2002/24*0261*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "450",
+              "version": "EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0620*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "500 SEF-R",
+      "slug": "500-sef-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "S6",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "500",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00113*03",
+                "e13*168/2013*00113*04",
+                "e13*168/2013*00113*05",
+                "e13*168/2013*00113*06",
+                "e13*168/2013*00113*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5.0I",
+      "slug": "5-0i",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "S4",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "510",
+              "version": "3EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0261*02",
+                "e3*2002/24*0261*03",
+                "e3*2002/24*0261*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "510",
+              "version": "3SM",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0261*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "50 SM",
+      "slug": "50-sm",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "E50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "N.A",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "E50",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

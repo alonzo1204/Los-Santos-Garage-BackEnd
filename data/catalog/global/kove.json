@@ -1,0 +1,168 @@
+{
+  "brand": "kove",
+  "label": "KOVE",
+  "models": [
+    {
+      "name": "450 RALLY",
+      "slug": "450-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "KY450",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01857*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01857*02",
+                "e13*168/2013*01857*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "510X",
+      "slug": "510x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KY510X",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01773*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "800RALLY",
+      "slug": "800rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KY800X-A",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02220*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "800X",
+      "slug": "800x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KY800X",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01946*00",
+                "e13*168/2013*01946*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01946*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01946*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "800X GT",
+      "slug": "800x-gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KY800X-B",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02584*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

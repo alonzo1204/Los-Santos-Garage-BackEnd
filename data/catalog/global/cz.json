@@ -1,0 +1,14 @@
+{
+  "brand": "cz",
+  "label": "CZ",
+  "models": [
+    {
+      "name": "180",
+      "slug": "180",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "brand": "livewire",
+  "label": "LIVEWIRE",
+  "models": [
+    {
+      "name": "LIVEWIRE ONE",
+      "slug": "livewire-one",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "S1E1",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "AS",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16057*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S2 ALPINISTA",
+      "slug": "s2-alpinista",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "S2E1",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "AS",
+              "version": "E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16056*05",
+                "e9*168/2013*16056*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S2 DEL MAR",
+      "slug": "s2-del-mar",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "S2E1",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "AS",
+              "version": "C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16056*01",
+                "e9*168/2013*16056*02",
+                "e9*168/2013*16056*03",
+                "e9*168/2013*16056*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S2 MULHOLLAND",
+      "slug": "s2-mulholland",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "S2E1",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "AC",
+              "version": "D",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16056*05"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

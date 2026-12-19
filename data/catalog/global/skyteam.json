@@ -1,0 +1,1066 @@
+{
+  "brand": "skyteam",
+  "label": "SKYTEAM",
+  "models": [
+    {
+      "name": "05",
+      "slug": "05",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "05",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "11",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0030*03"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "12",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0030*03",
+                "e9*2002/24*0030*04",
+                "e9*2002/24*0030*05",
+                "e9*2002/24*0030*07",
+                "e9*2002/24*0030*03",
+                "e9*2002/24*0030*05"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "12A",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0030*06",
+                "e9*2002/24*0030*07"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "160",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0030*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07",
+      "slug": "07",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2015,
+          "type": "07",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "12",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*03",
+                "e9*2002/24*0033*04",
+                "e9*2002/24*0033*04"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "12",
+              "version": "0B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*03",
+                "e9*2002/24*0033*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "12",
+              "version": "0C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11",
+      "slug": "11",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "11",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "12",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0190*00",
+                "e9*2002/24*0190*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "16",
+      "slug": "16",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "16",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "125",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0311*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "125",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0311*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "17",
+      "slug": "17",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "17",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "125",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0310*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "19",
+      "slug": "19",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "19",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "125",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0403*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAX",
+      "slug": "dax",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "05",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DAX 10",
+      "slug": "dax-10",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2005,
+          "type": "05",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DAX 110",
+      "slug": "dax-110",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "05",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GORILLA",
+      "slug": "gorilla",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "07",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "12",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*02",
+                "e9*2002/24*0033*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GORILLA 110",
+      "slug": "gorilla-110",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2010,
+          "type": "07",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "11",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*00"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2010,
+              "variant": "11",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*00",
+                "e9*2002/24*0033*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONKEY",
+      "slug": "monkey",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2007,
+          "type": "07",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "12",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*02",
+                "e9*2002/24*0033*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "12",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONKEY 110",
+      "slug": "monkey-110",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2017,
+          "type": "07",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "11",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*00",
+                "e9*2002/24*0033*00"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "11",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0033*00",
+                "e9*2002/24*0033*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SKYMAX125",
+      "slug": "skymax125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "ST125-6",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11045*00",
+                "e9*168/2013*11045*01",
+                "e9*168/2013*11045*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SKYMINI 125",
+      "slug": "skymini-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "ST125-8",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11046*00",
+                "e9*168/2013*11046*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "04",
+      "slug": "04",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "04",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "05",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0029*06"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "05",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0029*06"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "050",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0029*06"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "20",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0029*06"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "25",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0029*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06",
+      "slug": "06",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "06",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "05",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*03",
+                "e9*2002/24*0031*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "05",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*03",
+                "e9*2002/24*0031*03"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "05",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*03",
+                "e9*2002/24*0031*03"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "25",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*03",
+                "e9*2002/24*0031*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "25",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*03",
+                "e9*2002/24*0031*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "09",
+      "slug": "09",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "09",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "05",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0107*00",
+                "e9*2002/24*0107*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10",
+      "slug": "10",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "10",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "05",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0191*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "15",
+      "slug": "15",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "15",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "25",
+              "version": "0B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0312*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "45",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0312*00",
+                "e9*2002/24*0312*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "45",
+              "version": "0B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0312*01",
+                "e9*2002/24*0312*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "25",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0312*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "18",
+      "slug": "18",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "18",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "25",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0405*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "45",
+              "version": "0A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0405*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20",
+      "slug": "20",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2015,
+          "type": "20",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "25",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0418*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "45",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0418*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "45A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0418*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAX 50",
+      "slug": "dax-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "04",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GORILLA 50",
+      "slug": "gorilla-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2015,
+          "type": "06",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "05",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*00",
+                "e9*2002/24*0031*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "25",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*00",
+                "e9*2002/24*0031*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "05",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "25",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONKEY 50",
+      "slug": "monkey-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2013,
+          "type": "06",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2013,
+              "variant": "05",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*00",
+                "e9*2002/24*0031*00"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "25",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0031*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SKYBONGO 50",
+      "slug": "skybongo-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "ST50-8",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11133*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SKYMAX50",
+      "slug": "skymax50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "ST50-6",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11132*00",
+                "e9*168/2013*11132*01",
+                "e9*168/2013*11132*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11132*00",
+                "e9*168/2013*11132*01",
+                "e9*168/2013*11132*02",
+                "e9*168/2013*11132*01",
+                "e9*168/2013*11132*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11132*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11132*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "03",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11132*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SKYMINI 50",
+      "slug": "skymini-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2023,
+          "type": "ST50-8",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11133*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11133*00",
+                "e9*168/2013*11133*01",
+                "e9*168/2013*11133*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03",
+      "slug": "03",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

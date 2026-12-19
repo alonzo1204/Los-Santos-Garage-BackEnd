@@ -1,0 +1,291 @@
+{
+  "brand": "junak",
+  "label": "JUNAK",
+  "models": [
+    {
+      "name": "121",
+      "slug": "121",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "TIANHU",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "125",
+              "version": "125-3A-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2182*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "123",
+      "slug": "123",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "LIESHOU",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "125",
+              "version": "125-5A-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2184*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M16-125",
+      "slug": "m16-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "PD125E",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WY125T-121",
+      "slug": "wy125t-121",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "WY125T-121",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11090*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "609",
+      "slug": "609",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "WY50QT-21A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "901",
+      "slug": "901",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "ZN50Q-9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "902",
+      "slug": "902",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "ZN50Q-8",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "904",
+      "slug": "904",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "FT50Q-17C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "905",
+      "slug": "905",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "FT50Q-22D",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00461*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CBR50",
+      "slug": "cbr50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "NF50-2A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CHARGER 50 2T",
+      "slug": "charger-50-2t",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "LJ50QT-8M",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "00",
+              "version": "LJ50QT-8M-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3038*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JUNAK 901 SPORT",
+      "slug": "junak-901-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "ZN50Q-9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NK50",
+      "slug": "nk50",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VINTAGE",
+      "slug": "vintage",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "WY50QT-110",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WY50QT-110",
+      "slug": "wy50qt-110",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "WY50QT-110",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11118*04"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

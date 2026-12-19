@@ -1,0 +1,193 @@
+{
+  "brand": "kinroad",
+  "label": "KINROAD",
+  "models": [
+    {
+      "name": "BLACK CYCLONE",
+      "slug": "black-cyclone",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "XTHXF",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "50SVI",
+      "slug": "50svi",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "XT50-9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CLEVER TIGER",
+      "slug": "clever-tiger",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "XT50GY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CRUZ",
+      "slug": "cruz",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "XT50Q",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FRESH WIND",
+      "slug": "fresh-wind",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "XT50QT",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LITTLE FISH",
+      "slug": "little-fish",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "XT50Q-2A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PRINCE",
+      "slug": "prince",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2014,
+          "type": "XT50Q",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SPORT WIND",
+      "slug": "sport-wind",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "XT50QT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "STREET50",
+      "slug": "street50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "XT50Q",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "STRONG WIND",
+      "slug": "strong-wind",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "XT50-18",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WINDBELL",
+      "slug": "windbell",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2012,
+          "type": "XT50QT-2-00",
+          "variants": []
+        },
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "XT50QT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XT50QT-10",
+      "slug": "xt50qt-10",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "XT50-9",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

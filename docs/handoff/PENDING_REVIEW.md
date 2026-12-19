@@ -1,3 +1,9 @@
+# Prompt 18 · Catálogo internacional · 19 de diciembre de 2026
+
+El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. Revisar [controles de salida](../BACKEND_RELEASE_CHECKLIST.md), alias, significado de fechas NL, segmentos y cilindradas ausentes. No inferir compatibilidades ni disponibilidad peruana. Falta Firebase con bucket y ADC autorizados, WhatsApp y staging Railway.
+
+Cambios locales sobre c3ac0c1. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
+
 # Prompt 17 · Backend MVP · 19 de diciembre de 2026
 
 1. Activar [bucket privado](../FIREBASE_STORAGE_SETUP.md) con ADC, permisos mínimos y staging autorizado. Faltan comprobación real de altas, lectura pública condicionada, bajas y manejo de huérfanos. Evitar URLs firmadas permanentes.

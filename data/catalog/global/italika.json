@@ -1,0 +1,30 @@
+{
+  "brand": "italika",
+  "label": "Italika",
+  "models": [
+    {
+      "name": "DT 150 Delivery",
+      "slug": "dt-150-delivery",
+      "sources": [
+        "region1"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DT 150 Sport",
+      "slug": "dt-150-sport",
+      "sources": [
+        "region1"
+      ],
+      "generations": []
+    },
+    {
+      "name": "FT 200",
+      "slug": "ft-200",
+      "sources": [
+        "region1"
+      ],
+      "generations": []
+    }
+  ]
+}

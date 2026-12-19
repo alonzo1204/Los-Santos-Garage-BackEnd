@@ -1,0 +1,229 @@
+{
+  "brand": "zongshen",
+  "label": "ZONGSHEN",
+  "models": [
+    {
+      "name": "EX3",
+      "slug": "ex3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "ZS6000DY",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02304*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XE",
+      "slug": "xe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ZS6000DY",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02304*02",
+                "e13*168/2013*02304*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZS125-50",
+      "slug": "zs125-50",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "ZS125-50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZS125GY-10",
+      "slug": "zs125gy-10",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "ZS125GY-10",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "E-CLASSIC",
+      "slug": "e-classic",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "ZS1500D-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EX2",
+      "slug": "ex2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "ZS4000DY",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02294*00",
+                "e13*168/2013*02294*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NORA",
+      "slug": "nora",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "ZPM350DQT",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "OSLO",
+      "slug": "oslo",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "ZPM2000DQT-2",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "ZPM2000DQT-2",
+              "version": "ZPM2000DQT-2B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2176*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB",
+      "slug": "xb",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ZS4000DY",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02294*01",
+                "e13*168/2013*02294*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZPM500DQT-3",
+      "slug": "zpm500dqt-3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "ZPM500DQT-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZPM800DT",
+      "slug": "zpm800dt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "ZPM800DT",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

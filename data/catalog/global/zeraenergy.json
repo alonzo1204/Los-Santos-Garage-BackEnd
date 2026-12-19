@@ -1,0 +1,32 @@
+{
+  "brand": "zeraenergy",
+  "label": "ZERAENERGY",
+  "models": [
+    {
+      "name": "ZLGC-4C",
+      "slug": "zlgc-4c",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZLGC",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "G",
+              "version": "4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16019*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "brand": "cezeta-motors-s-r-o",
+  "label": "CEZETA MOTORS S.R.O.",
+  "models": [
+    {
+      "name": "CEZETA 506",
+      "slug": "cezeta-506",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "506",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "506.02",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e8*168/2013*00006*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

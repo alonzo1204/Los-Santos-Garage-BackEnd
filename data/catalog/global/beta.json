@@ -1,0 +1,471 @@
+{
+  "brand": "beta",
+  "label": "BETA",
+  "models": [
+    {
+      "name": "ALP200CC TRIAL",
+      "slug": "alp200cc-trial",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2015,
+          "type": "T5",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0371*00",
+                "e1*2002/24*0371*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EVO 2T 250CC EURO3",
+      "slug": "evo-2t-250cc-euro3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "T6",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0416*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EVO 4T 250CC EURO3",
+      "slug": "evo-4t-250cc-euro3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "T6",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "02",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0416*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EVO 4T 300CC EURO3",
+      "slug": "evo-4t-300cc-euro3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "T6",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0416*01",
+                "e1*2002/24*0416*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MOTARD 4T 125CCEURO3",
+      "slug": "motard-4t-125cceuro3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "E2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MOTARD 4T LC 125CC",
+      "slug": "motard-4t-lc-125cc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "E4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "REV 3 2T 250CC EURO3",
+      "slug": "rev-3-2t-250cc-euro3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "T6",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0416*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "REV 4T 250CC EURO3",
+      "slug": "rev-4t-250cc-euro3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "T3",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0225*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "REV 4T 300CC EURO3",
+      "slug": "rev-4t-300cc-euro3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "T6",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0416*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RR2T",
+      "slug": "rr2t",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "E3",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "10",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0463*04"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "11",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0463*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RR4T",
+      "slug": "rr4t",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "E1",
+          "variants": []
+        },
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "E3",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0463*03",
+                "e1*2002/24*0463*04"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0463*01",
+                "e1*2002/24*0463*02",
+                "e1*2002/24*0463*03",
+                "e1*2002/24*0463*04"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "02",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0463*00",
+                "e1*2002/24*0463*01",
+                "e1*2002/24*0463*02",
+                "e1*2002/24*0463*03",
+                "e1*2002/24*0463*04"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "03",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0463*00",
+                "e1*2002/24*0463*01",
+                "e1*2002/24*0463*02",
+                "e1*2002/24*0463*03",
+                "e1*2002/24*0463*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RR4T 125CC LC EURO3",
+      "slug": "rr4t-125cc-lc-euro3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "E4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RR4T MOTARD 525CC EURO3",
+      "slug": "rr4t-motard-525cc-euro3",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "E1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "T3",
+      "slug": "t3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2004,
+          "type": "T3",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2004,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0225*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "URBAN 200CC ENDURO",
+      "slug": "urban-200cc-enduro",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "T5",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "01",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0371*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C1",
+      "slug": "c1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "C1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CYCLO",
+      "slug": "cyclo",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "C1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ALP 4.0 4T 350CC EURO3",
+      "slug": "alp-4-0-4t-350cc-euro3",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "B6 TECHNO",
+      "slug": "b6-techno",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZERO",
+      "slug": "zero",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

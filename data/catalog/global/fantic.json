@@ -1,0 +1,47 @@
+{
+  "brand": "fantic",
+  "label": "FANTIC MOTOR",
+  "models": [
+    {
+      "name": "CABALLERO",
+      "slug": "caballero",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "CA46",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02445*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TX",
+      "slug": "tx",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2016,
+          "type": "TX",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

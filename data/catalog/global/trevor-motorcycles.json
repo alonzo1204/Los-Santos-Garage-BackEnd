@@ -1,0 +1,32 @@
+{
+  "brand": "trevor-motorcycles",
+  "label": "TREVOR MOTORCYCLES",
+  "models": [
+    {
+      "name": "DTRE STELLA",
+      "slug": "dtre-stella",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "DTRE",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "SL",
+              "version": "STELLA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16026*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

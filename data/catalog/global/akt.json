@@ -1,0 +1,22 @@
+{
+  "brand": "akt",
+  "label": "AKT",
+  "models": [
+    {
+      "name": "NKD 150",
+      "slug": "nkd-150",
+      "sources": [
+        "region3"
+      ],
+      "generations": []
+    },
+    {
+      "name": "NKD 125",
+      "slug": "nkd-125",
+      "sources": [
+        "region4"
+      ],
+      "generations": []
+    }
+  ]
+}

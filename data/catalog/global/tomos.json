@@ -1,0 +1,417 @@
+{
+  "brand": "tomos",
+  "label": "TOMOS",
+  "models": [
+    {
+      "name": "E-LITE",
+      "slug": "e-lite",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "E1",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "ED",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e12*2002/24*0022*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GAIA 50",
+      "slug": "gaia-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZNAD50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "BN25",
+              "version": "ZNADE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00276*10"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "BN45B",
+              "version": "ZNADE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00276*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GS 02",
+      "slug": "gs-02",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZNBY50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "BN25A",
+              "version": "ZNBYA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01628*04"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "BN45A",
+              "version": "ZNBYB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01628*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GS03",
+      "slug": "gs03",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "WB50QT-13",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "WB45B",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02637*01",
+                "e13*168/2013*02637*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "WB45A",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02637*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LUXE",
+      "slug": "luxe",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "6D",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00254*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NITRO 25",
+      "slug": "nitro-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "S1",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "39D",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2449*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NITRO 50",
+      "slug": "nitro-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "S1",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "39B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2449*00",
+                "e4*2002/24*2449*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "QUADRO",
+      "slug": "quadro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "6D",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00254*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROADIE",
+      "slug": "roadie",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "6D",
+              "version": "AR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00254*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "slug": "standard",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "6B",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00254*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "6D",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00254*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TOMOS STANDARD",
+      "slug": "tomos-standard",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "6B",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00254*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z01",
+      "slug": "z01",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZD1000D-01",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01731*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "04",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01731*01",
+                "e13*168/2013*01731*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "04",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01731*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZD1000D-01",
+      "slug": "zd1000d-01",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ZD1000D-01",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01731*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "04",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01731*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

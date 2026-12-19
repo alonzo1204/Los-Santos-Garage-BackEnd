@@ -1,0 +1,1080 @@
+{
+  "brand": "niu",
+  "label": "NIU",
+  "models": [
+    {
+      "name": "FQIX 300",
+      "slug": "fqix-300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "FQIX",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "E5-T",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02796*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MQI GT EVO",
+      "slug": "mqi-gt-evo",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "MGT",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "GA-M",
+              "version": "03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00912*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MQI GT SPORT",
+      "slug": "mqi-gt-sport",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MGT",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E7-D",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00912*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NQI GTS",
+      "slug": "nqi-gts",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "NGTS",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "E8-A",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00717*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NQI GTS PRO",
+      "slug": "nqi-gts-pro",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "NGTS",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "E7-L",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00717*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "E8-L",
+              "version": "04",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00717*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "NGTSL",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "E1-L",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01713*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NQIX 500",
+      "slug": "nqix-500",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "NQIX",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "GA-T",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02342*00",
+                "e13*168/2013*02342*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "GA-T",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02342*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RQI SPORT",
+      "slug": "rqi-sport",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "R1",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "GB-N",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01377*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FQIX150",
+      "slug": "fqix150",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "FX",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C1-T",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02795*00",
+                "e13*168/2013*02795*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C3-T",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02795*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M+",
+      "slug": "m",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M1 PRO",
+      "slug": "m1-pro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "M1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2025,
+              "variant": "C1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00138*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "C3",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00138*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M1 SPORT",
+      "slug": "m1-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "M1",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "B3",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00138*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M+LITE, M+SPORT, MQI+LITE,, MQI+SPORT",
+      "slug": "m-lite-m-sport-mqi-lite-mqi-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "M+",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "C1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00514*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MQI GT PROL",
+      "slug": "mqi-gt-prol",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MGTL",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E1-E",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00955*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MQI GT SPORTL",
+      "slug": "mqi-gt-sportl",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MGTL",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E1-D",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00955*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MQI+LITE",
+      "slug": "mqi-lite",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "M+",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "D1-D",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00514*04"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "D3-D",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00514*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MQI+SPORT",
+      "slug": "mqi-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "M+",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "C1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00514*04",
+                "e13*168/2013*00514*05"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "C3",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00514*04",
+                "e13*168/2013*00514*05"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "D1-D",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00514*05"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "D3-D",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00514*04",
+                "e13*168/2013*00514*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N1S",
+      "slug": "n1s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "N1S",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "N1S PRO",
+      "slug": "n1s-pro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "N1S",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "E1-L",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N1S SHARING",
+      "slug": "n1s-sharing",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "N1S",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "C1-SQ-B",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N1S SPORT",
+      "slug": "n1s-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "N1S",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "C1-A",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*10",
+                "e13*168/2013*00259*11",
+                "e13*168/2013*00259*12"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "C1-L",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*10",
+                "e13*168/2013*00259*12"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "C3-A",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*10",
+                "e13*168/2013*00259*12"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "C3-L",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*10",
+                "e13*168/2013*00259*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "M+",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "D1-D",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00514*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NQI CARGO",
+      "slug": "nqi-cargo",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "N1S",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "C1-SQ-A",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*12",
+                "e13*168/2013*00259*16"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "C1-SQ-L",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*11",
+                "e13*168/2013*00259*12",
+                "e13*168/2013*00259*14"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NQI GTS SPORT",
+      "slug": "nqi-gts-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "NGTSL",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "E1-A",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01713*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NQI SHARING",
+      "slug": "nqi-sharing",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "N1S",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "C1-SQ",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*07"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "C1-SQ-B",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*12"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "C1-SQ-L",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*10"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "C3-SQ-B",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*12"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "C3-SQ-L",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NQI SPORT",
+      "slug": "nqi-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "N1S",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "C1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*08"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "C1-A",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*10",
+                "e13*168/2013*00259*11",
+                "e13*168/2013*00259*12",
+                "e13*168/2013*00259*14",
+                "e13*168/2013*00259*15",
+                "e13*168/2013*00259*16"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "C1-L",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*11",
+                "e13*168/2013*00259*12",
+                "e13*168/2013*00259*14"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C1-T",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02793*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "C3-A",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*12",
+                "e13*168/2013*00259*14",
+                "e13*168/2013*00259*15",
+                "e13*168/2013*00259*16"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "C3-L",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*10",
+                "e13*168/2013*00259*12",
+                "e13*168/2013*00259*14"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C3-T",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02793*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NQIX 150",
+      "slug": "nqix-150",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "NX",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "C1-T",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02343*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "C1-T",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02343*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C1-T",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02343*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "C3-T",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02343*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C3-T",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02343*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N SPORT",
+      "slug": "n-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2024,
+          "type": "N1S",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "C1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "C1-A",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*11"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "C3",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00259*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UQI GT PRO",
+      "slug": "uqi-gt-pro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "UGT",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "D1-T",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00715*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UQI GT SPORT",
+      "slug": "uqi-gt-sport",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "UGT",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "D1-U",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00715*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XQI3",
+      "slug": "xqi3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "XQI3",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "E1-U",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02118*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

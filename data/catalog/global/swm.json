@@ -1,0 +1,466 @@
+{
+  "brand": "swm",
+  "label": "SWM",
+  "models": [
+    {
+      "name": "GRAN MILANO",
+      "slug": "gran-milano",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0788*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GRAN MILANO - OUTLAW",
+      "slug": "gran-milano-outlaw",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "00",
+              "version": "AE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00144*02",
+                "e13*168/2013*00144*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS125R",
+      "slug": "rs125r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "B2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00105*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS300R",
+      "slug": "rs300r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0779*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00053*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS500R",
+      "slug": "rs500r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0779*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "C5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RS650R",
+      "slug": "rs650r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "A1",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0771*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SILVER VASE",
+      "slug": "silver-vase",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0788*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00144*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SIX DAYS",
+      "slug": "six-days",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "00",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00144*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SM125R",
+      "slug": "sm125r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "B2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "01",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00105*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SM500R",
+      "slug": "sm500r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "03",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0779*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "B6",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00361*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "C6",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11779*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SM650",
+      "slug": "sm650",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "A1",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0771*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERDUAL T",
+      "slug": "superdual-t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "B4",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00227*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "C9",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16103*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERDUAL X",
+      "slug": "superdual-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "B4",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00227*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VARFZ 125",
+      "slug": "varfz-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "B8",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00579*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

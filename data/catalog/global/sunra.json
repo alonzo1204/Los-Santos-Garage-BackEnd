@@ -1,0 +1,302 @@
+{
+  "brand": "sunra",
+  "label": "SUNRA",
+  "models": [
+    {
+      "name": "ROBO-S",
+      "slug": "robo-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "ROBO-S",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11592*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ANGER",
+      "slug": "anger",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "ANGER",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CRYSTAL",
+      "slug": "crystal",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "CRYSTAL",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11623*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11623*00",
+                "e9*168/2013*11623*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GRACE",
+      "slug": "grace",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "GRACE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GS3000",
+      "slug": "gs3000",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "GS3000",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HAWK",
+      "slug": "hawk",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "HAWK",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "0",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00371*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "0",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00371*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MIKU MAX",
+      "slug": "miku-max",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2025,
+          "type": "MIKU MAX",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2025,
+              "variant": "1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00346*00",
+                "e13*168/2013*00346*01",
+                "e13*168/2013*00346*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MIKU MAX SUPER",
+      "slug": "miku-max-super",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MIKU MAX",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00346*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RAINBOW",
+      "slug": "rainbow",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "X1",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11617*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11617*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROBO",
+      "slug": "robo",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "ROBO",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11588*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11588*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X1",
+      "slug": "x1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "X1",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11617*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "brand": "cagiva",
+  "label": "CAGIVA",
+  "models": [
+    {
+      "name": "MITO 125",
+      "slug": "mito-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "N3",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0066*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "350 ELEFANT",
+      "slug": "350-elefant",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "350T4",
+      "slug": "350t4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "3G",
+      "slug": "3g",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "650 ALAZZURRA GT",
+      "slug": "650-alazzurra-gt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "650 ELEFANT",
+      "slug": "650-elefant",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "750 ELEFANT",
+      "slug": "750-elefant",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "900 IE",
+      "slug": "900-ie",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "900 IE ELEFANT GT",
+      "slug": "900-ie-elefant-gt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CANYON 500",
+      "slug": "canyon-500",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ELEFANT 900",
+      "slug": "elefant-900",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "FRECCIA C12",
+      "slug": "freccia-c12",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GRAN CANYON 900 I.E.",
+      "slug": "gran-canyon-900-i-e",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M1",
+      "slug": "m1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M2",
+      "slug": "m2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M5",
+      "slug": "m5",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MITO",
+      "slug": "mito",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RAPTOR 650",
+      "slug": "raptor-650",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RIVER 600",
+      "slug": "river-600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "W12-350",
+      "slug": "w12-350",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "W16-600",
+      "slug": "w16-600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

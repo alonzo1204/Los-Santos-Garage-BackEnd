@@ -1,0 +1,84 @@
+{
+  "brand": "newbot",
+  "label": "NEWBOT",
+  "models": [
+    {
+      "name": "STORM",
+      "slug": "storm",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "STORM-1",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00128*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STORM S",
+      "slug": "storm-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "STORM-1",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00128*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BREEZE-E",
+      "slug": "breeze-e",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "BREEZE-E",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "BREEZE-E-12",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00131*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "brand": "btm",
+  "label": "BTM",
+  "models": [
+    {
+      "name": "BT125T-3FC2",
+      "slug": "bt125t-3fc2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "BT125T-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BTM125T-3",
+      "slug": "btm125t-3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "BT125T-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-11",
+      "slug": "bt49qt-11",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "BT49QT-11",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "BT49QT-11A",
+              "version": "BT49QT-11A25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1424*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "BT49QT-11A",
+              "version": "BT49QT-11A45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1424*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-12C1",
+      "slug": "bt49qt-12c1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "BT49QT-12",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-12E1",
+      "slug": "bt49qt-12e1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "BT49QT-12",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-12P",
+      "slug": "bt49qt-12p",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "BT49QT-12",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "A",
+              "version": "BT49QT-12A25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1397*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-12P1",
+      "slug": "bt49qt-12p1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "BT49QT-12",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-12P2",
+      "slug": "bt49qt-12p2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "BT49QT-12",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-20A2",
+      "slug": "bt49qt-20a2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "BT49QT-20",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "BT49QT-20A",
+              "version": "BT49QT-20A25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1824*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-20B",
+      "slug": "bt49qt-20b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2015,
+          "type": "BT49QT-20",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "BT49QT-20A",
+              "version": "BT49QT-20A25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1824*07",
+                "e4*2002/24*1824*08"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "BT49QT-20A",
+              "version": "BT49QT-20A45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1824*07",
+                "e4*2002/24*1824*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-20B2",
+      "slug": "bt49qt-20b2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2012,
+          "type": "BT49QT-20",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "BT49QT-20A",
+              "version": "BT49QT-20A25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1824*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-21",
+      "slug": "bt49qt-21",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2014,
+          "type": "BT49QT-21",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "BT49QT-21A",
+              "version": "BT49QT-21A25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2185*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "BT49QT-21A",
+              "version": "BT49QT-21A45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2185*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-9D1",
+      "slug": "bt49qt-9d1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "BT49QT-9",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "BT49QT-9D",
+              "version": "BT49QT-9D45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1398*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-9R1",
+      "slug": "bt49qt-9r1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "BT49QT-9",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "BT49QT-9D",
+              "version": "BT49QT-9D25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1398*04"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "BT49QT-9D",
+              "version": "BT49QT-9D45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1398*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-9R3",
+      "slug": "bt49qt-9r3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2011,
+          "type": "BT49QT-9",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "BT49QT-9D",
+              "version": "BT49QT-9D25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1398*04"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "BT49QT-9D",
+              "version": "BT49QT-9D45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1398*04"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "brand": "tisong",
+  "label": "TISONG",
+  "models": [
+    {
+      "name": "SWIFT",
+      "slug": "swift",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "TM-800",
+          "variants": []
+        },
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "TM-300",
+          "variants": []
+        },
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "TM-600",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "C50",
+      "slug": "c50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "TM-300",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PACER",
+      "slug": "pacer",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "TM-300",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

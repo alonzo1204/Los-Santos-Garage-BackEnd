@@ -1,0 +1,54 @@
+{
+  "brand": "electric-motion",
+  "label": "ELECTRIC MOTION",
+  "models": [
+    {
+      "name": "TEM",
+      "slug": "tem",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "TC",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00599*00",
+                "e13*168/2013*00599*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "01",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00599*00",
+                "e13*168/2013*00599*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00599*03"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

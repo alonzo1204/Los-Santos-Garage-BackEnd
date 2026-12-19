@@ -1,0 +1,220 @@
+{
+  "brand": "tm-racing",
+  "label": "TM MOTO",
+  "models": [
+    {
+      "name": "450 SM",
+      "slug": "450-sm",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "C45",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "F",
+              "version": "SM",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*168/2013*00113*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "A12",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "T",
+              "version": "SM",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*168/2013*00121*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "C25",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "F",
+              "version": "EN",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*168/2013*00111*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "299",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "J",
+              "version": "ES",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*168/2013*00059*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "125 G",
+      "slug": "125-g",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "125 G",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0501*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300 2 TEMPI",
+      "slug": "300-2-tempi",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "300 G",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0503*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300 G",
+      "slug": "300-g",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "300 G",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0503*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "250 E 2T",
+      "slug": "250-e-2t",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "250 ENDURO",
+      "slug": "250-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "400 F 00",
+      "slug": "400-f-00",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "530 F 00",
+      "slug": "530-f-00",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TM 300 E 2 T",
+      "slug": "tm-300-e-2-t",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TM 400 E 4 T",
+      "slug": "tm-400-e-4-t",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

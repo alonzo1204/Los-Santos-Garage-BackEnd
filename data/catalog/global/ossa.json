@@ -1,0 +1,36 @@
+{
+  "brand": "ossa",
+  "label": "OSSA",
+  "models": [
+    {
+      "name": "EXPLORER",
+      "slug": "explorer",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "TR",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TR280I",
+      "slug": "tr280i",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "TR",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

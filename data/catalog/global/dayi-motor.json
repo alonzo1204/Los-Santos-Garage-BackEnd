@@ -1,0 +1,503 @@
+{
+  "brand": "dayi-motor",
+  "label": "DAYI MOTOR",
+  "models": [
+    {
+      "name": "E-ODIN",
+      "slug": "e-odin",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "E-ODIN",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00076*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-ODIN 1.0",
+      "slug": "e-odin-1-0",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "E-ODIN",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00076*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-ODIN 2.0",
+      "slug": "e-odin-2-0",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "E-ODIN",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00076*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "E-ODIN S",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01186*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-ODIN 3.0S",
+      "slug": "e-odin-3-0s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "E-ODIN S",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "01",
+              "version": "03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01544*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CS1A45",
+      "slug": "cs1a45",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "CS1A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00034*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-BALDUR 1.0",
+      "slug": "e-baldur-1-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "E-BALDUR",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01168*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E_BALDUR 1.0L",
+      "slug": "e-baldur-1-0l",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "E-BALDUR",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01168*00",
+                "e13*168/2013*01168*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01168*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-EGEN 4.0AL",
+      "slug": "e-egen-4-0al",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "E-GEN",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GEN 3.0BH",
+      "slug": "e-gen-3-0bh",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "E-GEN",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "02",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GEN 3.0 BL",
+      "slug": "e-gen-3-0-bl",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "E-GEN",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "02",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GEN 3.0BL25",
+      "slug": "e-gen-3-0bl25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "E-GEN",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "02",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-GEN 4.0AL",
+      "slug": "e-gen-4-0al",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "E-GEN",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*00",
+                "e6*168/2013*00048*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "02",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-THOR 3.0A",
+      "slug": "e-thor-3-0a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "CS1A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00034*01",
+                "e6*168/2013*00034*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-THOR 5.0C",
+      "slug": "e-thor-5-0c",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "CS1A",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00034*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-THOR 6.0B",
+      "slug": "e-thor-6-0b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "CS1A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "03",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00034*01",
+                "e6*168/2013*00034*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "04",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00034*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-VOLT 1.0SH",
+      "slug": "e-volt-1-0sh",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "E-GEN",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "02",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00048*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "brand": "xgjao",
+  "label": "XGJAO",
+  "models": [
+    {
+      "name": "XGJ125GY-6",
+      "slug": "xgj125gy-6",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "XGJ125GY-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XGJ150-23",
+      "slug": "xgj150-23",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "XGJ150-23",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XGJ150GY-3A",
+      "slug": "xgj150gy-3a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "XGJ150GY-3A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XGJ200-8",
+      "slug": "xgj200-8",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "XGJ200-8",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

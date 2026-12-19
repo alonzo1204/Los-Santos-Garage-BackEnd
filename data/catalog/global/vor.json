@@ -1,0 +1,22 @@
+{
+  "brand": "vor",
+  "label": "VOR",
+  "models": [
+    {
+      "name": "FST VICTOR",
+      "slug": "fst-victor",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "V STAR",
+      "slug": "v-star",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

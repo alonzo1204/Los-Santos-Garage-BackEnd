@@ -1,0 +1,311 @@
+{
+  "brand": "zhongneng",
+  "label": "ZHONGNENG",
+  "models": [
+    {
+      "name": "ZN125T-E",
+      "slug": "zn125t-e",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "ZN125T-E",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZN250T-D",
+      "slug": "zn250t-d",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "ZN250T-D",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "F7 50",
+      "slug": "f7-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "F7 50",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "ZN10A",
+              "version": "F7 50",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1982*00",
+                "e4*2002/24*1982*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F7 50S",
+      "slug": "f7-50s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "F7 50",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "ZN10B",
+              "version": "F7 50",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1982*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RETRO",
+      "slug": "retro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "RETRO",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "B",
+              "version": "RETRO.T1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2398*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-11",
+      "slug": "zn50qt-11",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "ZN50QT-11",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-15A",
+      "slug": "zn50qt-15a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "ZN50QT-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-15D",
+      "slug": "zn50qt-15d",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "ZN50QT-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-A",
+      "slug": "zn50qt-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "ZN50QT-A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-B",
+      "slug": "zn50qt-b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "ZN50QT-A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-E",
+      "slug": "zn50qt-e",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "ZN2A",
+              "version": "ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*03",
+                "e4*2002/24*1269*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "ZN2B",
+              "version": "ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-E.25",
+      "slug": "zn50qt-e-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2018,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2018,
+              "variant": "ZN2B",
+              "version": "ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*03",
+                "e4*2002/24*1269*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-E3.25",
+      "slug": "zn50qt-e3-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "ZN2B",
+              "version": "ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-F",
+      "slug": "zn50qt-f",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "ZN50QT-F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-F.25",
+      "slug": "zn50qt-f-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "ZN50QT-F",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

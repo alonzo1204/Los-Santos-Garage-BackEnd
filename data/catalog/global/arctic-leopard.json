@@ -1,0 +1,66 @@
+{
+  "brand": "arctic-leopard",
+  "label": "ARCTIC LEOPARD",
+  "models": [
+    {
+      "name": "E.XE800",
+      "slug": "e-xe800",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "E.XE 880",
+      "slug": "e-xe-880",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "E.XE 800",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02191*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YK4000D-2",
+      "slug": "yk4000d-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "YK4000D-2",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02751*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

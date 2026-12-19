@@ -1,0 +1,32 @@
+{
+  "brand": "vogepro",
+  "label": "VOGEPRO",
+  "models": [
+    {
+      "name": "SR4MAX",
+      "slug": "sr4max",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "LX350T-5A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "1",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01417*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

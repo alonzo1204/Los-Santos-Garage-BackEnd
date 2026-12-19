@@ -1,0 +1,164 @@
+{
+  "brand": "italjet",
+  "label": "ITALJET",
+  "models": [
+    {
+      "name": "DRAGSTER125",
+      "slug": "dragster125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "A1",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "01",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11553*02",
+                "e9*168/2013*11553*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAGSTER200",
+      "slug": "dragster200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "01",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11551*04",
+                "e9*168/2013*11551*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAGSTER300",
+      "slug": "dragster300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "01",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16085*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "02",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16085*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAGSTER 459 TWIN",
+      "slug": "dragster-459-twin",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "A6",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16703*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAGSTER 700 TWIN",
+      "slug": "dragster-700-twin",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "A4",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16621*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAGSTER 180",
+      "slug": "dragster-180",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "FORMULA 125",
+      "slug": "formula-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

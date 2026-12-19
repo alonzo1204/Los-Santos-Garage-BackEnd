@@ -1,0 +1,5933 @@
+{
+  "brand": "kawasaki",
+  "label": "KAWASAKI",
+  "models": [
+    {
+      "name": "1400 GTR",
+      "slug": "1400-gtr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "ZGT40A",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "A",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0310*00",
+                "e1*2002/24*0310*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1400 GTR ABS",
+      "slug": "1400-gtr-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "ZGT40C",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0442*01",
+                "e1*2002/24*0442*02",
+                "e1*2002/24*0442*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "ZGT40E",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "E1",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0647*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "E3",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0647*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "D-TRACKER 125",
+      "slug": "d-tracker-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "LX125C",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0441*00",
+                "e1*2002/24*0441*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Eliminator",
+      "slug": "eliminator",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "EL450A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "A1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00347*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "B1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00347*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ER-6F",
+      "slug": "er-6f",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "EX650A",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "A",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0269*00",
+                "e1*2002/24*0269*01",
+                "e1*2002/24*0269*00",
+                "e1*2002/24*0269*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2011,
+              "variant": "A",
+              "version": "21A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0269*00",
+                "e1*2002/24*0269*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "EX650C",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0417*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ER-6F ABS",
+      "slug": "er-6f-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "EX650A",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "A",
+              "version": "21A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0269*00"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2011,
+              "variant": "B",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0269*00",
+                "e1*2002/24*0269*01",
+                "e1*2002/24*0269*00",
+                "e1*2002/24*0269*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "B",
+              "version": "21A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0269*00",
+                "e1*2002/24*0269*01",
+                "e1*2002/24*0269*00",
+                "e1*2002/24*0269*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "EX650C",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0417*00",
+                "e1*2002/24*0417*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "D",
+              "version": "2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0417*00",
+                "e1*2002/24*0417*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0417*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "EX650E",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "F",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0538*00",
+                "e1*2002/24*0538*01",
+                "e1*2002/24*0538*02",
+                "e1*2002/24*0538*03",
+                "e1*2002/24*0538*04",
+                "e1*2002/24*0538*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "F",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0538*00",
+                "e1*2002/24*0538*01"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "F",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0538*00"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "F2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0538*02",
+                "e1*2002/24*0538*03",
+                "e1*2002/24*0538*04",
+                "e1*2002/24*0538*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ER-6N",
+      "slug": "er-6n",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "ER650A",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "A",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0260*00",
+                "e1*2002/24*0260*01",
+                "e1*2002/24*0260*02",
+                "e1*2002/24*0260*00",
+                "e1*2002/24*0260*01",
+                "e1*2002/24*0260*02"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "A",
+              "version": "21A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0260*00",
+                "e1*2002/24*0260*01",
+                "e1*2002/24*0260*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "ER650C",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0409*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "ER650E",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "E",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0533*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ER-6N ABS",
+      "slug": "er-6n-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "ER650A",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "B",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0260*01",
+                "e1*2002/24*0260*02",
+                "e1*2002/24*0260*03",
+                "e1*2002/24*0260*01",
+                "e1*2002/24*0260*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "B",
+              "version": "21A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0260*01",
+                "e1*2002/24*0260*02",
+                "e1*2002/24*0260*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "ER650C",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0409*00",
+                "e1*2002/24*0409*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "D",
+              "version": "2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0409*00",
+                "e1*2002/24*0409*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "ER650E",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "F",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0533*01",
+                "e1*2002/24*0533*02",
+                "e1*2002/24*0533*03",
+                "e1*2002/24*0533*04",
+                "e1*2002/24*0533*01",
+                "e1*2002/24*0533*02",
+                "e1*2002/24*0533*03"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "F",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0533*01",
+                "e1*2002/24*0533*02",
+                "e1*2002/24*0533*02"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "F",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0533*01"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "F2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0533*03",
+                "e1*2002/24*0533*04",
+                "e1*2002/24*0533*03"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "F3",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0533*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J125 ABS",
+      "slug": "j125-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "C6",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3186*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J300",
+      "slug": "j300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "C4",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "00",
+              "version": "20",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00069*00",
+                "e13*168/2013*00069*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J300 ABS",
+      "slug": "j300-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "C4",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3014*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KLE500",
+      "slug": "kle500",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LE500C",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00489*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "D1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00489*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KLV1000",
+      "slug": "klv1000",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2006,
+          "type": "WVBS",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2006,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0142*05",
+                "e4*2002/24*0142*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KLX125",
+      "slug": "klx125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "LX125C",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "C",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0441*03",
+                "e1*2002/24*0441*04"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0441*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KLX250",
+      "slug": "klx250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "LX250S",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "S",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0384*03",
+                "e1*2002/24*0384*04",
+                "e1*2002/24*0384*05"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "S",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0384*00",
+                "e1*2002/24*0384*01",
+                "e1*2002/24*0384*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA 1000SX",
+      "slug": "ninja-1000sx",
+      "sources": [
+        "nl0",
+        "us37626"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "ZXT02K",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "K1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00116*00",
+                "e4*168/2013*00116*01",
+                "e4*168/2013*00116*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "K2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00116*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ninja 1100SX",
+      "slug": "ninja-1100sx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "ZXT10H",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "H1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00182*00",
+                "e4*168/2013*00182*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "J1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00182*00",
+                "e4*168/2013*00182*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "J2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00182*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA 125",
+      "slug": "ninja-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "BX125A",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "A1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00106*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "BX125B",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "B1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00260*00",
+                "e1*168/2013*00260*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "BX125C",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00408*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA 250R",
+      "slug": "ninja-250r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "EX250K",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "K",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0351*01",
+                "e1*2002/24*0351*02",
+                "e1*2002/24*0351*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA 300 ABS",
+      "slug": "ninja-300-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "EX300A",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "B",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0572*01",
+                "e1*2002/24*0572*02",
+                "e1*2002/24*0572*03",
+                "e1*2002/24*0572*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA 400",
+      "slug": "ninja-400",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "EX400G",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "G1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00067*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "EX400L",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "L1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00308*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ninja 500",
+      "slug": "ninja-500",
+      "sources": [
+        "nl0",
+        "us34077"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "EX500G",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "J1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00366*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ninja 650",
+      "slug": "ninja-650",
+      "sources": [
+        "nl0",
+        "us3391"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "EX650K",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "K1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00039*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "EX650KA2",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "KA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00040*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "EX650M",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "M1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00182*01",
+                "e1*168/2013*00182*02",
+                "e1*168/2013*00182*03"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "P1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00182*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "EX650MA2",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "MA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00183*01",
+                "e1*168/2013*00183*02",
+                "e1*168/2013*00183*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "PA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00183*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "EX650S",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "S1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00320*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "EX650SA2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "SA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00321*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA 650 ABS",
+      "slug": "ninja-650-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "EX650K",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "K1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00039*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "EX650KA2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "KA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00040*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA 7 HYBRID",
+      "slug": "ninja-7-hybrid",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CX500A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "Ninja e-1",
+      "slug": "ninja-e-1",
+      "sources": [
+        "nl0",
+        "us34081"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "NX011A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "A1",
+              "version": "E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*168/2013*00168*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ninja H2",
+      "slug": "ninja-h2",
+      "sources": [
+        "nl0",
+        "history0",
+        "us3403"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "ZXT00N",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "N1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3112*01",
+                "e4*2002/24*3112*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "ZXT00X",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "X1",
+              "version": "X1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00040*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "X1",
+              "version": "X2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00040*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "ZXT02J",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "J1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00094*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA H2 SX",
+      "slug": "ninja-h2-sx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2024,
+          "type": "ZXT02A",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2024,
+              "variant": "A1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00073*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "B1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00073*00",
+                "e4*168/2013*00073*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "D1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00073*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "ZXT02P",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "P1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00153*01",
+                "e4*168/2013*00153*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "R1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00153*01",
+                "e4*168/2013*00153*02",
+                "e4*168/2013*00153*03",
+                "e4*168/2013*00153*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ninja ZX-10R",
+      "slug": "ninja-zx-10r",
+      "sources": [
+        "nl0",
+        "history0",
+        "us3197"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "ZXT00D",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "D",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0270*00",
+                "e1*2002/24*0270*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "ZXT00E",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "E",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0350*00",
+                "e1*2002/24*0350*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "E",
+              "version": "11B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0350*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2015,
+          "type": "ZXT00F",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "F",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0443*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "ZXT00S",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "S1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00006*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "ZXT02C",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "C1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00077*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "ZXT02E",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "E1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00091*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "H1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00091*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "ZXT02L",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "L1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00141*00",
+                "e4*168/2013*00141*01",
+                "e4*168/2013*00141*02",
+                "e4*168/2013*00141*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZXT03A",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "A1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00197*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA ZX-10R ABS",
+      "slug": "ninja-zx-10r-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "ZXT00J",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "K",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2548*01",
+                "e4*2002/24*2548*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "K",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2548*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "ZXT00S",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "S1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00006*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA ZX-10RR",
+      "slug": "ninja-zx-10rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "ZXT00S",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "Z1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00006*01",
+                "e4*168/2013*00006*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "ZXT02E",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "G1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00091*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "ZXT02L",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "N1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00141*00",
+                "e4*168/2013*00141*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "T1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00141*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZXT03A",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00197*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ninja ZX-4R",
+      "slug": "ninja-zx-4r",
+      "sources": [
+        "nl0",
+        "us32644"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "ZX400P",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "P1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00323*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "S1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00323*00",
+                "e1*168/2013*00323*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZX400PA2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "Ninja ZX-6R",
+      "slug": "ninja-zx-6r",
+      "sources": [
+        "nl0",
+        "history0",
+        "us3173"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "ZX600P",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2011,
+              "variant": "P",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1274*00",
+                "e4*2002/24*1274*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "P",
+              "version": "41A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1274*00",
+                "e4*2002/24*1274*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "ZX600R",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "R",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2077*02"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "R",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2077*00",
+                "e4*2002/24*2077*01",
+                "e4*2002/24*2077*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "R",
+              "version": "1B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2077*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "R",
+              "version": "4A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2077*00",
+                "e4*2002/24*2077*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "ZX636C",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0229*00",
+                "e1*2002/24*0229*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "ZX636E",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "E",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0571*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "ZX636G",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "G1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00104*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "ZX636J",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "J1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00330*00",
+                "e1*168/2013*00330*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA ZX-6R ABS",
+      "slug": "ninja-zx-6r-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "ZX636E",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2019,
+              "variant": "F",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0571*00",
+                "e1*2002/24*0571*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NINJA ZX-6RR",
+      "slug": "ninja-zx-6rr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2005,
+          "type": "ZX600N",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "N",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0364*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VERSYS",
+      "slug": "versys",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "LE650A",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2011,
+              "variant": "A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0305*00",
+                "e1*2002/24*0305*01",
+                "e1*2002/24*0305*00"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "B",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0305*00",
+                "e1*2002/24*0305*01",
+                "e1*2002/24*0305*00",
+                "e1*2002/24*0305*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "A",
+              "version": "2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0305*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "B",
+              "version": "2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0305*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VERSYS 1000",
+      "slug": "versys-1000",
+      "sources": [
+        "nl0",
+        "history0",
+        "us3390"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "LZT00A",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "A",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0540*00",
+                "e1*2002/24*0540*01"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "A",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0540*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2019,
+          "type": "LZT00B",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2019,
+              "variant": "B1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00029*00",
+                "e4*2002/24*3111*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2025,
+          "type": "LZT00C",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2025,
+              "variant": "C1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00086*01",
+                "e4*168/2013*00086*02",
+                "e4*168/2013*00086*04"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2025,
+              "variant": "D1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00086*01",
+                "e4*168/2013*00086*02",
+                "e4*168/2013*00086*03",
+                "e4*168/2013*00086*04"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "E1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00086*03",
+                "e4*168/2013*00086*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Versys 1100",
+      "slug": "versys-1100",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "LZT10A",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "A1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00188*00",
+                "e4*168/2013*00188*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "B1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00188*00",
+                "e4*168/2013*00188*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "C1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00188*00",
+                "e4*168/2013*00188*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Versys 650",
+      "slug": "versys-650",
+      "sources": [
+        "nl0",
+        "us3405"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2023,
+          "type": "LE650E",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "F1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00027*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "F1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00027*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "LE650EA2",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "FA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00028*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "FA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00028*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "LE650H",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "H1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00299*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "LE650HA2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "HA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00300*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "LE650J",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "J1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00313*00",
+                "e1*168/2013*00313*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "LE650JA2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "JA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00314*00",
+                "e1*168/2013*00314*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VERSYS 650 ABS",
+      "slug": "versys-650-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "LE650E",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "F1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00027*00",
+                "e1*2002/24*0653*00",
+                "e1*2002/24*0653*01",
+                "e1*2002/24*0653*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "F2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0653*00",
+                "e1*2002/24*0653*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "LE650EA2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "FA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00028*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VERSYS ABS",
+      "slug": "versys-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "LE650C",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "D",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0462*03",
+                "e1*2002/24*0462*04",
+                "e1*2002/24*0462*04"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0462*00",
+                "e1*2002/24*0462*02",
+                "e1*2002/24*0462*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "D",
+              "version": "2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0462*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Versys-X 300",
+      "slug": "versys-x-300",
+      "sources": [
+        "nl0",
+        "us14357"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "LE300C",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "C1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00049*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VERSYS-X 300 ABS",
+      "slug": "versys-x-300-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "LE300C",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "C1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00049*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VN1700 CLASSIC",
+      "slug": "vn1700-classic",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "VNT70E",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "E",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0408*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VN1700 CLASSIC ABS",
+      "slug": "vn1700-classic-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2015,
+          "type": "VNT70E",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "F",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0408*01",
+                "e1*2002/24*0408*02",
+                "e1*2002/24*0408*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VN1700 CLASSIC TOURER",
+      "slug": "vn1700-classic-tourer",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2012,
+          "type": "VNT70C",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0398*02"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "C",
+              "version": "1B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0398*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VN1700 CLASSIC TOURER ABS",
+      "slug": "vn1700-classic-tourer-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "VNT70C",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0398*03",
+                "e1*2002/24*0398*04",
+                "e1*2002/24*0398*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VN1700 VOYAGER ABS",
+      "slug": "vn1700-voyager-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "VNT70A",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "B",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0397*02",
+                "e1*2002/24*0397*03",
+                "e1*2002/24*0397*04",
+                "e1*2002/24*0397*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VN1700 VOYAGER CUSTOM ABS",
+      "slug": "vn1700-voyager-custom-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "VNT70J",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "K",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0493*00",
+                "e1*2002/24*0493*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VN2000 CLASSIC",
+      "slug": "vn2000-classic",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "VNW00H",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "H",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0349*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VN900 CLASSIC",
+      "slug": "vn900-classic",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2016,
+          "type": "VN900B",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2016,
+              "variant": "B",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0913*00",
+                "e4*2002/24*0913*01",
+                "e4*2002/24*0913*02",
+                "e4*2002/24*0913*03",
+                "e4*2002/24*0913*04",
+                "e4*2002/24*0913*05",
+                "e4*2002/24*0913*06",
+                "e4*2002/24*0913*01",
+                "e4*2002/24*0913*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VN900 CUSTOM",
+      "slug": "vn900-custom",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "VN900C",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2016,
+              "variant": "C",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0304*00",
+                "e1*2002/24*0304*02",
+                "e1*2002/24*0304*03",
+                "e1*2002/24*0304*04",
+                "e1*2002/24*0304*05",
+                "e1*2002/24*0304*06",
+                "e1*2002/24*0304*07",
+                "e1*2002/24*0304*00",
+                "e1*2002/24*0304*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "C",
+              "version": "21A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0304*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VULCAN 1700 NOMAD ABS",
+      "slug": "vulcan-1700-nomad-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "VNT70C",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0398*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VULCAN 1700 VOYAGER ABS",
+      "slug": "vulcan-1700-voyager-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "VNT70A",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "B",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0397*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VULCAN 900 CLASSIC",
+      "slug": "vulcan-900-classic",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "VN900B",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "B",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0913*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VULCAN 900 CUSTOM",
+      "slug": "vulcan-900-custom",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "VN900C",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "C",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0304*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vulcan S",
+      "slug": "vulcan-s",
+      "sources": [
+        "nl0",
+        "us3404"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "EN650D",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "D1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00024*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "E1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00024*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "EN650DA2",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "DA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00025*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "EA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00025*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "EN650J",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "J1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00257*00",
+                "e1*168/2013*00257*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "EN650JA2",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "JA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00258*00",
+                "e1*168/2013*00258*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "EN650M",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "M1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00345*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "EN650MA2",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "MA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00346*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VULCAN S ABS",
+      "slug": "vulcan-s-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "EN650A",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "B1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0662*00",
+                "e1*2002/24*0662*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "B2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0662*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "EN650D",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "D1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00024*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "E1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00024*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "EN650DA2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "DA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00025*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "EA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00025*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "W230",
+      "slug": "w230",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "BJ230A",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "A1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00379*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "B1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00379*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "W800",
+      "slug": "w800",
+      "sources": [
+        "nl0",
+        "history0",
+        "us27592"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "EJ800A",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0497*00",
+                "e1*2002/24*0497*01",
+                "e1*2002/24*0497*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "EJ800B",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "B1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00141*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "C1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00141*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "D1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00141*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "EJ800E",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "E1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00259*00",
+                "e1*168/2013*00259*01",
+                "e1*168/2013*00259*02",
+                "e1*168/2013*00259*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z1000",
+      "slug": "z1000",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "ZRT00B",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2016,
+              "variant": "B",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1275*00",
+                "e4*2002/24*1275*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "ZRT00D",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2374*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "ZRT00H",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "H1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00028*00",
+                "e4*168/2013*00028*01"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "J1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00028*00",
+                "e4*168/2013*00028*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z1000 ABS",
+      "slug": "z1000-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "ZRT00B",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2014,
+              "variant": "C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1275*00",
+                "e4*2002/24*1275*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "ZRT00D",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "E",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2374*02"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "E",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2374*00",
+                "e4*2002/24*2374*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "ZRT00F",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "G1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3009*00",
+                "e4*2002/24*3009*01",
+                "e4*2002/24*3009*02",
+                "e4*2002/24*3009*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z1000SX",
+      "slug": "z1000sx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "ZXT00W",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "W1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00034*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z1000SX ABS",
+      "slug": "z1000sx-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "ZXT00G",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "H",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0486*01",
+                "e1*2002/24*0486*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "H",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0486*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "ZXT00L",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "M1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0611*00",
+                "e1*2002/24*0611*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z1100",
+      "slug": "z1100",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ZRT10G",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "G1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00193*00",
+                "e4*168/2013*00193*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "H1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00193*00",
+                "e4*168/2013*00193*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z125",
+      "slug": "z125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "BR125K",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "K1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00107*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "BR125L",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "L1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00261*00",
+                "e1*168/2013*00261*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "BR125M",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "M1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00409*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z250SL ABS",
+      "slug": "z250sl-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "BR250E",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "F1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0640*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z300 ABS",
+      "slug": "z300-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "ER300A",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "B1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0663*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z400",
+      "slug": "z400",
+      "sources": [
+        "nl0",
+        "us27596"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "ER400D",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "D1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00142*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "ER400F",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "F1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00309*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z500",
+      "slug": "z500",
+      "sources": [
+        "nl0",
+        "us34074"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "ER500E",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "E1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00365*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "F1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00365*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z650",
+      "slug": "z650",
+      "sources": [
+        "nl0",
+        "us13103"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "ER650H",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "H1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00037*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "ER650HA2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "HA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00038*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "ER650K",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "K1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00180*01",
+                "e1*168/2013*00180*02",
+                "e1*168/2013*00180*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "N1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00180*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "ER650KA2",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "KA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00181*01",
+                "e1*168/2013*00181*02",
+                "e1*168/2013*00181*03"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "NA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00181*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "ER650S",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "S1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00318*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "W1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00318*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "ER650SA2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "SA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00319*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "WA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00319*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z650 ABS",
+      "slug": "z650-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "ER650H",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "H1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00037*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "ER650HA2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "HA2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00038*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z650RS",
+      "slug": "z650rs",
+      "sources": [
+        "nl0",
+        "us37254"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "ER650M",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "M1",
+              "version": "E1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00292*00",
+                "e1*168/2013*00292*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "M1",
+              "version": "E2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00292*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "ER650MA2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "MA2",
+              "version": "E1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00291*00",
+                "e1*168/2013*00291*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "ER650R",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "R1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00324*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ER650RA2",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "RA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00325*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z750",
+      "slug": "z750",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "ZR750L",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "L",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0309*00",
+                "e1*2002/24*0309*01",
+                "e1*2002/24*0309*02",
+                "e1*2002/24*0309*00",
+                "e1*2002/24*0309*01",
+                "e1*2002/24*0309*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2011,
+              "variant": "L",
+              "version": "3A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0309*02",
+                "e1*2002/24*0309*00",
+                "e1*2002/24*0309*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "M",
+              "version": "3A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0309*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z750 ABS",
+      "slug": "z750-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2015,
+          "type": "ZR750L",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "M",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0309*03",
+                "e1*2002/24*0309*03"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2014,
+              "variant": "M",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0309*00",
+                "e1*2002/24*0309*01",
+                "e1*2002/24*0309*02",
+                "e1*2002/24*0309*00",
+                "e1*2002/24*0309*01",
+                "e1*2002/24*0309*02"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "M",
+              "version": "1B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0309*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "M",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0309*03",
+                "e1*2002/24*0309*03"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "M",
+              "version": "3A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0309*01",
+                "e1*2002/24*0309*02",
+                "e1*2002/24*0309*00",
+                "e1*2002/24*0309*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z750R ABS",
+      "slug": "z750r-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "ZR750N",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "P",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0487*02",
+                "e1*2002/24*0487*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "P",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0487*01"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "P",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0487*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z7 Hybrid",
+      "slug": "z7-hybrid",
+      "sources": [
+        "nl0",
+        "us38098"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CR500A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "Z800 ABS",
+      "slug": "z800-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "ZR800A",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "B",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2908*00",
+                "e4*2002/24*2908*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "ZR800C",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "D1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2909*01",
+                "e4*2002/24*2909*02",
+                "e4*2002/24*2909*01",
+                "e4*2002/24*2909*02"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "D2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2909*01",
+                "e4*2002/24*2909*02",
+                "e4*2002/24*2909*01",
+                "e4*2002/24*2909*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "ZR800F",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "F1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3208*00"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "F2",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3208*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z900",
+      "slug": "z900",
+      "sources": [
+        "nl0",
+        "us15084"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "ZR900B",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "B1",
+              "version": "X1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00043*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "ZR900D",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "D1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00060*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "ZR900DA2",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "DA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00061*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "ZR900F",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "F1",
+              "version": "E2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00176*05"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "F1",
+              "version": "EA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00176*01",
+                "e1*168/2013*00176*03",
+                "e1*168/2013*00176*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "M1",
+              "version": "E2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00176*05"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "M1",
+              "version": "EA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00176*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "ZR900H",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "H1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00177*01",
+                "e1*168/2013*00177*02",
+                "e1*168/2013*00177*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "ZR900HA2",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "HA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00178*01",
+                "e1*168/2013*00178*02",
+                "e1*168/2013*00178*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "ZR900P",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "P1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00311*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "P1",
+              "version": "E2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00311*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "ZR900PA2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "PA2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00312*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "PA2",
+              "version": "E2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00312*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ZR900S",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "S1",
+              "version": "EA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00386*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "T1",
+              "version": "EA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00386*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "T1",
+              "version": "ED",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00386*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ZR900V",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "V1",
+              "version": "EA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00387*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ZR900VA2",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "VA2",
+              "version": "EA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00388*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z900 ABS",
+      "slug": "z900-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "ZR900B",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "B1",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00043*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z900RS",
+      "slug": "z900rs",
+      "sources": [
+        "nl0",
+        "us18203"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "ZR900C",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "C1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00057*00",
+                "e1*168/2013*00057*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "E1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00057*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "ZR900K",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "K1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00238*00",
+                "e1*168/2013*00238*01",
+                "e1*168/2013*00238*02",
+                "e1*168/2013*00238*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "K1",
+              "version": "E2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00238*02"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "K1",
+              "version": "E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00238*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "N1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00238*02",
+                "e1*168/2013*00238*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZR902A",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "A1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00483*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "B1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00483*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z e-1",
+      "slug": "z-e-1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "NR011A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "A1",
+              "version": "E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*168/2013*00169*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z H2",
+      "slug": "z-h2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "ZRT00K",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "K1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00117*00",
+                "e4*168/2013*00117*01",
+                "e4*168/2013*00117*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "L1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00117*01",
+                "e4*168/2013*00117*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "ZRT00P",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "P1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00162*00",
+                "e4*168/2013*00162*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "R1",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00162*00",
+                "e4*168/2013*00162*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZZR1400",
+      "slug": "zzr1400",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "ZXT40A",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0912*00",
+                "e4*2002/24*0912*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZZR1400 ABS",
+      "slug": "zzr1400-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "ZXT40A",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "B",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0912*00",
+                "e4*2002/24*0912*01",
+                "e4*2002/24*0912*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "ZXT40C",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "D",
+              "version": "11A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1560*00",
+                "e4*2002/24*1560*01",
+                "e4*2002/24*1560*03",
+                "e4*2002/24*1560*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "ZXT40E",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "F",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2810*00",
+                "e4*2002/24*2810*02",
+                "e4*2002/24*2810*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "ZXT40H",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "H1",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00003*01",
+                "e4*168/2013*00003*02",
+                "e4*168/2013*00003*03"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "J1",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00003*01",
+                "e4*168/2013*00003*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1000GTR",
+      "slug": "1000gtr",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "AR80C",
+      "slug": "ar80c",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EJ650",
+      "slug": "ej650",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EL 250",
+      "slug": "el-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EL 250 D",
+      "slug": "el-250-d",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EL252",
+      "slug": "el252",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ELIMINATOR 125",
+      "slug": "eliminator-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ELIMINATOR 600",
+      "slug": "eliminator-600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EN500",
+      "slug": "en500",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EN 500 A",
+      "slug": "en-500-a",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EN 500 B",
+      "slug": "en-500-b",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ER-5",
+      "slug": "er-5",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ER500A",
+      "slug": "er500a",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EX250H",
+      "slug": "ex250h",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EX500",
+      "slug": "ex500",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPX 600",
+      "slug": "gpx-600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPX 600 NINJA",
+      "slug": "gpx-600-ninja",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPX 600 R",
+      "slug": "gpx-600-r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPX 750 R",
+      "slug": "gpx-750-r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPZ 1100",
+      "slug": "gpz-1100",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPZ 400",
+      "slug": "gpz-400",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPZ 500",
+      "slug": "gpz-500",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPZ500S",
+      "slug": "gpz500s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPZ 600R",
+      "slug": "gpz-600r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GPZ 900R",
+      "slug": "gpz-900r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GT 750",
+      "slug": "gt-750",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KDX 125 A",
+      "slug": "kdx-125-a",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KDX 250",
+      "slug": "kdx-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KDXE 125",
+      "slug": "kdxe-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KDXE 250",
+      "slug": "kdxe-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KL 600 B",
+      "slug": "kl-600-b",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KL650C",
+      "slug": "kl650c",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLR 250",
+      "slug": "klr-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLR650",
+      "slug": "klr650",
+      "sources": [
+        "history0",
+        "us3180"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX 250 D",
+      "slug": "klx-250-d",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX 250 E",
+      "slug": "klx-250-e",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX300R",
+      "slug": "klx300r",
+      "sources": [
+        "history0",
+        "us12952"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX650A",
+      "slug": "klx650a",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX 650 C",
+      "slug": "klx-650-c",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KMX 125",
+      "slug": "kmx-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KR-1",
+      "slug": "kr-1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KX 250 ENDURO",
+      "slug": "kx-250-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KX250L ENDURO",
+      "slug": "kx250l-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KZ 305 CSR",
+      "slug": "kz-305-csr",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LTD 450",
+      "slug": "ltd-450",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LX300",
+      "slug": "lx300",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "NINJA ZX-12R",
+      "slug": "ninja-zx-12r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "NINJA ZX-6R SINGLE",
+      "slug": "ninja-zx-6r-single",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "NINJA ZX-7R",
+      "slug": "ninja-zx-7r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "NINJA ZX-9R",
+      "slug": "ninja-zx-9r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TENGAI 650",
+      "slug": "tengai-650",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 1500 A",
+      "slug": "vn-1500-a",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 1500 B",
+      "slug": "vn-1500-b",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 1500 C",
+      "slug": "vn-1500-c",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN1500 CLASSIC",
+      "slug": "vn1500-classic",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 1500 CLASSIC FI",
+      "slug": "vn-1500-classic-fi",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN1500 CLASSIC TOURER",
+      "slug": "vn1500-classic-tourer",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN1500 CLASSIC TOURER FI",
+      "slug": "vn1500-classic-tourer-fi",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 1500 D2",
+      "slug": "vn-1500-d2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 1500 DRIFTER",
+      "slug": "vn-1500-drifter",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 1500 MEAN STREAK",
+      "slug": "vn-1500-mean-streak",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 1600 CLASSIC",
+      "slug": "vn-1600-classic",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 1600 CLASSIC TOURER",
+      "slug": "vn-1600-classic-tourer",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN1600 MEAN STREAK",
+      "slug": "vn1600-mean-streak",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN2000",
+      "slug": "vn2000",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 750 TWIN",
+      "slug": "vn-750-twin",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 750 VULCAN",
+      "slug": "vn-750-vulcan",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN800",
+      "slug": "vn800",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 800 B1",
+      "slug": "vn-800-b1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN800C",
+      "slug": "vn800c",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN800 CLASSIC",
+      "slug": "vn800-classic",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VN 800 DRIFTER",
+      "slug": "vn-800-drifter",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VNT 50 J",
+      "slug": "vnt-50-j",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VULCAN",
+      "slug": "vulcan",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "W650",
+      "slug": "w650",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Z 550 GT",
+      "slug": "z-550-gt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Z750S",
+      "slug": "z750s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZEPHYR 1100",
+      "slug": "zephyr-1100",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZEPHYR 550",
+      "slug": "zephyr-550",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZEPHYR 750",
+      "slug": "zephyr-750",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZGT00A",
+      "slug": "zgt00a",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZL1000",
+      "slug": "zl1000",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZL 250",
+      "slug": "zl-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZL 600",
+      "slug": "zl-600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZR-7",
+      "slug": "zr-7",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZR750F",
+      "slug": "zr750f",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZR-7S",
+      "slug": "zr-7s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZRT10C",
+      "slug": "zrt10c",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZRT10C ZRX 1100 C",
+      "slug": "zrt10c-zrx-1100-c",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZRX1100",
+      "slug": "zrx1100",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZRX1200",
+      "slug": "zrx1200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZRX1200R",
+      "slug": "zrx1200r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZRX1200S",
+      "slug": "zrx1200s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZX 10",
+      "slug": "zx-10",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZX550A",
+      "slug": "zx550a",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZX 6",
+      "slug": "zx-6",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZX-7",
+      "slug": "zx-7",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZX 900 C1",
+      "slug": "zx-900-c1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZX-9R NINJA",
+      "slug": "zx-9r-ninja",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZXR400",
+      "slug": "zxr400",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZXR750",
+      "slug": "zxr750",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZXR 750R",
+      "slug": "zxr-750r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZZ-R1100",
+      "slug": "zz-r1100",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZZR1200",
+      "slug": "zzr1200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZZ-R250",
+      "slug": "zz-r250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ZZR600",
+      "slug": "zzr600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Vulcan 900",
+      "slug": "vulcan-900",
+      "sources": [
+        "us3202"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Vulcan 1700",
+      "slug": "vulcan-1700",
+      "sources": [
+        "us3300"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Ninja ZX-14R",
+      "slug": "ninja-zx-14r",
+      "sources": [
+        "us3387"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KX85",
+      "slug": "kx85",
+      "sources": [
+        "us10658"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KX65",
+      "slug": "kx65",
+      "sources": [
+        "us12793"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KX450",
+      "slug": "kx450",
+      "sources": [
+        "us12798"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KX250",
+      "slug": "kx250",
+      "sources": [
+        "us12951"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Z125 PRO",
+      "slug": "z125-pro",
+      "sources": [
+        "us13104"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX230",
+      "slug": "klx230",
+      "sources": [
+        "us27594"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX230R",
+      "slug": "klx230r",
+      "sources": [
+        "us30858"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX300",
+      "slug": "klx300",
+      "sources": [
+        "us31420"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Ninja 7",
+      "slug": "ninja-7",
+      "sources": [
+        "us34078"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KX112",
+      "slug": "kx112",
+      "sources": [
+        "us36365"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX110R",
+      "slug": "klx110r",
+      "sources": [
+        "us37247"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KLX300SM",
+      "slug": "klx300sm",
+      "sources": [
+        "us37275"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KX450X",
+      "slug": "kx450x",
+      "sources": [
+        "us37883"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KX250X",
+      "slug": "kx250x",
+      "sources": [
+        "us37891"
+      ],
+      "generations": []
+    }
+  ]
+}

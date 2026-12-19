@@ -1,0 +1,36 @@
+{
+  "brand": "walton",
+  "label": "WALTON",
+  "models": [
+    {
+      "name": "SK125T-9",
+      "slug": "sk125t-9",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "SK125T-9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SK49QT-11",
+      "slug": "sk49qt-11",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "SK49QT-11",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

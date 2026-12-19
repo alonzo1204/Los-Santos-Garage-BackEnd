@@ -1,0 +1,191 @@
+{
+  "brand": "lintex",
+  "label": "LINTEX",
+  "models": [
+    {
+      "name": "HT300T-2",
+      "slug": "ht300t-2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "HT300T-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RX-125",
+      "slug": "rx-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "HT125T-30",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-12",
+      "slug": "ht50qt-12",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "HT50QT-12",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "HT50QT-12",
+              "version": "HT50QT-12-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1127*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-25",
+      "slug": "ht50qt-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "HT50QT-25",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "HT50QT-25",
+              "version": "HT50QT-25-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0589*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-29",
+      "slug": "ht50qt-29",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "HT50QT-29",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*01",
+                "e11*2002/24*0593*03"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*02",
+                "e11*2002/24*0593*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-29A",
+      "slug": "ht50qt-29a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2019,
+          "type": "HT50QT-29A",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2018,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*02",
+                "e11*2002/24*0728*03",
+                "e11*2002/24*0728*02",
+                "e11*2002/24*0728*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2019,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*02",
+                "e11*2002/24*0728*03"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A-3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-39",
+      "slug": "ht50qt-39",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "HT50QT-39",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

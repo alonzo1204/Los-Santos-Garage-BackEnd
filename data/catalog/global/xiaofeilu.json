@@ -1,0 +1,21 @@
+{
+  "brand": "xiaofeilu",
+  "label": "XIAOFEILU",
+  "models": [
+    {
+      "name": "TIANKE",
+      "slug": "tianke",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "HRTK122",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

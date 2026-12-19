@@ -1,0 +1,32 @@
+{
+  "brand": "nerva",
+  "label": "NERVA",
+  "models": [
+    {
+      "name": "EXE II",
+      "slug": "exe-ii",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "EXE II",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16392*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

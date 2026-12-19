@@ -1,0 +1,38 @@
+{
+  "brand": "motomel",
+  "label": "Motomel",
+  "models": [
+    {
+      "name": "Shark 150",
+      "slug": "shark-150",
+      "sources": [
+        "region2"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Sirius 190 CBS",
+      "slug": "sirius-190-cbs",
+      "sources": [
+        "region2"
+      ],
+      "generations": []
+    },
+    {
+      "name": "S6 250",
+      "slug": "s6-250",
+      "sources": [
+        "region2"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Blitz",
+      "slug": "blitz",
+      "sources": [
+        "region2"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "brand": "tianying",
+  "label": "TIANYING",
+  "models": [
+    {
+      "name": "TY125T-N",
+      "slug": "ty125t-n",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "TY125T-N",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00278*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TY250T-6E",
+      "slug": "ty250t-6e",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "TY250T-6E",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00090*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TY2000DQT-13C",
+      "slug": "ty2000dqt-13c",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "TY2000DQT-13C",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "1S",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00019*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "3F",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00019*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TY2000DT",
+      "slug": "ty2000dt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "TY2000DT",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "2F",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00491*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TY4000DQ-6C",
+      "slug": "ty4000dq-6c",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "V6",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "TY4000DQ-6C",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00014*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TY50QT-5D",
+      "slug": "ty50qt-5d",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "TY50QT-5D",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "TY50QT-5D-03",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "TY50QT-5D-04",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TY50QT-C",
+      "slug": "ty50qt-c",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "YM50QT-C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TY50QT-K",
+      "slug": "ty50qt-k",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "TY50QT-K",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*03"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*00",
+                "e11*168/2013*00290*02",
+                "e11*168/2013*00290*03"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

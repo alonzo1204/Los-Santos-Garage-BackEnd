@@ -1,0 +1,21 @@
+{
+  "brand": "bashan",
+  "label": "BASHAN",
+  "models": [
+    {
+      "name": "ATV200S-7",
+      "slug": "atv200s-7",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "BS200S-7",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

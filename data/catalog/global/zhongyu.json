@@ -1,0 +1,14 @@
+{
+  "brand": "zhongyu",
+  "label": "ZHONGYU",
+  "models": [
+    {
+      "name": "ZY125T-2",
+      "slug": "zy125t-2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

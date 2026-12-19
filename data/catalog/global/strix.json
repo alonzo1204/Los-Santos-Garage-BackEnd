@@ -1,0 +1,32 @@
+{
+  "brand": "strix",
+  "label": "STRIX",
+  "models": [
+    {
+      "name": "STRIX ELECTRIC HARD ENDURO",
+      "slug": "strix-electric-hard-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "EM-03",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "A3E",
+              "version": "E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*03027*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

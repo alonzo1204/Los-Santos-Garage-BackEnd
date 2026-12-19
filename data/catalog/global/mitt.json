@@ -1,0 +1,32 @@
+{
+  "brand": "mitt",
+  "label": "MITT",
+  "models": [
+    {
+      "name": "300GT MAX",
+      "slug": "300gt-max",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "RY250T-9",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "01",
+              "version": "RY250T-9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01604*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

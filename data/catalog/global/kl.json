@@ -1,0 +1,242 @@
+{
+  "brand": "kl",
+  "label": "KL",
+  "models": [
+    {
+      "name": "KLX450",
+      "slug": "klx450",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "LX45",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0474*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "XL45",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0209*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KX250",
+      "slug": "kx250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "KX",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "250",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0279*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KX250F",
+      "slug": "kx250f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "AK",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0192*00",
+                "e24*2002/24*0192*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KX450F",
+      "slug": "kx450f",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2014,
+          "type": "454T",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2014,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0369*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0369*02",
+                "e3*2002/24*0369*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "AK",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "02",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0192*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KXE 250",
+      "slug": "kxe-250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "KX",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KXE 450",
+      "slug": "kxe-450",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "KX",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MASAI 125",
+      "slug": "masai-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2012,
+          "type": "PB",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2012,
+              "variant": "125",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0370*00",
+                "e3*2002/24*0370*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PIT50",
+      "slug": "pit50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "P5",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0562*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

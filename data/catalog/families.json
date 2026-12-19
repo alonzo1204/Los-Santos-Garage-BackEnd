@@ -358,5 +358,345 @@
       "Escape",
       "Kit deportivo"
     ]
+  },
+  {
+    "code": "F46",
+    "category": "escape-sistemas-completos",
+    "name": "Escape integral de titanio",
+    "options": [
+      "Racing",
+      "Ruta",
+      "Compacto"
+    ]
+  },
+  {
+    "code": "F47",
+    "category": "escape-colectores",
+    "name": "Colector de escape",
+    "options": [
+      "Acero",
+      "Titanio",
+      "Acero pulido"
+    ]
+  },
+  {
+    "code": "F48",
+    "category": "escape-accesorios-de-escape",
+    "name": "Protector térmico",
+    "options": [
+      "Carbono",
+      "Aluminio",
+      "Acero"
+    ]
+  },
+  {
+    "code": "F49",
+    "category": "escape-silenciadores",
+    "name": "Slip-on corto",
+    "options": [
+      "Titanio",
+      "Carbono",
+      "Inoxidable"
+    ]
+  },
+  {
+    "code": "F50",
+    "category": "frenos-bombas-de-freno",
+    "name": "Bomba radial",
+    "options": [
+      "14 mm",
+      "16 mm",
+      "19 mm"
+    ]
+  },
+  {
+    "code": "F51",
+    "category": "frenos-calipers",
+    "name": "Pinza de freno",
+    "options": [
+      "Axial",
+      "Radial",
+      "Monobloque"
+    ]
+  },
+  {
+    "code": "F52",
+    "category": "frenos-kits-de-reparacion-de-frenos",
+    "name": "Kit de reparación",
+    "options": [
+      "Bomba",
+      "Pinza delantera",
+      "Pinza trasera"
+    ]
+  },
+  {
+    "code": "F53",
+    "category": "frenos-discos-de-freno",
+    "name": "Disco flotante",
+    "options": [
+      "300 mm",
+      "310 mm",
+      "320 mm"
+    ]
+  },
+  {
+    "code": "F54",
+    "category": "frenos-pastillas-de-freno",
+    "name": "Pastillas racing",
+    "options": [
+      "Sprint",
+      "Resistencia",
+      "Track day"
+    ]
+  },
+  {
+    "code": "F55",
+    "category": "transmision-kits-de-arrastre",
+    "name": "Juego de arrastre",
+    "options": [
+      "Urbano",
+      "Enduro",
+      "Pista"
+    ]
+  },
+  {
+    "code": "F56",
+    "category": "transmision-campanas-de-embrague",
+    "name": "Campana de embrague",
+    "options": [
+      "Acero",
+      "Aluminio",
+      "Reforzada"
+    ]
+  },
+  {
+    "code": "F57",
+    "category": "suspension-y-direccion-resortes",
+    "name": "Resorte trasero",
+    "options": [
+      "Progresivo",
+      "Lineal",
+      "Reforzado"
+    ]
+  },
+  {
+    "code": "F58",
+    "category": "suspension-y-direccion-retenes-de-suspension",
+    "name": "Retenes de horquilla",
+    "options": [
+      "37 mm",
+      "41 mm",
+      "43 mm"
+    ]
+  },
+  {
+    "code": "F59",
+    "category": "suspension-y-direccion-barras-de-suspension",
+    "name": "Barra de horquilla",
+    "options": [
+      "Cromada",
+      "Dorada",
+      "Negra"
+    ]
+  },
+  {
+    "code": "F60",
+    "category": "filtros-filtros-de-combustible",
+    "name": "Filtro de gasolina",
+    "options": [
+      "En línea",
+      "De tanque",
+      "De alto flujo"
+    ]
+  },
+  {
+    "code": "F61",
+    "category": "filtros-filtros-de-aire",
+    "name": "Kit de admisión",
+    "options": [
+      "Espuma",
+      "Algodón",
+      "Papel"
+    ]
+  },
+  {
+    "code": "F62",
+    "category": "electronica-y-performance-quickshifters",
+    "name": "Kit quickshifter",
+    "options": [
+      "Ascendente",
+      "Bidireccional",
+      "Competición"
+    ]
+  },
+  {
+    "code": "F63",
+    "category": "electronica-y-performance-sensores-de-performance",
+    "name": "Sensor auxiliar",
+    "options": [
+      "Temperatura",
+      "Presión",
+      "Posición"
+    ]
+  },
+  {
+    "code": "F64",
+    "category": "electronica-y-performance-modulos-de-inyeccion",
+    "name": "Módulo de inyección",
+    "options": [
+      "Ruta",
+      "Pista",
+      "Off-road"
+    ]
+  },
+  {
+    "code": "F65",
+    "category": "carroceria-y-accesorios-accesorios-de-carbono",
+    "name": "Cubierta de carbono",
+    "options": [
+      "Basculante",
+      "Depósito",
+      "Embrague"
+    ]
+  },
+  {
+    "code": "F66",
+    "category": "carroceria-y-accesorios-protectores-de-motor",
+    "name": "Defensas tubulares",
+    "options": [
+      "Bajas",
+      "Altas",
+      "Integrales"
+    ]
+  },
+  {
+    "code": "F67",
+    "category": "lubricantes-y-fluidos-refrigerantes",
+    "name": "Refrigerante",
+    "options": [
+      "500 ml",
+      "1 L",
+      "4 L"
+    ]
+  },
+  {
+    "code": "F68",
+    "category": "lubricantes-y-fluidos-liquidos-de-frenos",
+    "name": "Fluido de freno",
+    "options": [
+      "DOT 3",
+      "DOT 4",
+      "DOT 5.1"
+    ]
+  },
+  {
+    "code": "F69",
+    "category": "neumaticos-y-ruedas-neumaticos",
+    "name": "Neumático de pista",
+    "options": [
+      "Blando",
+      "Medio",
+      "Duro"
+    ]
+  },
+  {
+    "code": "F70",
+    "category": "neumaticos-y-ruedas-aros",
+    "name": "Aro de rueda",
+    "options": [
+      "17 pulgadas",
+      "19 pulgadas",
+      "21 pulgadas"
+    ]
+  },
+  {
+    "code": "F71",
+    "category": "neumaticos-y-ruedas-sensores-tpms",
+    "name": "Sensor de presión",
+    "options": [
+      "Interno",
+      "Externo",
+      "Kit doble"
+    ]
+  },
+  {
+    "code": "F72",
+    "category": "sistema-electrico-reles-y-fusibles",
+    "name": "Fusible de repuesto",
+    "options": [
+      "5 A",
+      "10 A",
+      "15 A"
+    ]
+  },
+  {
+    "code": "F73",
+    "category": "sistema-electrico-arneses-electricos",
+    "name": "Arnés auxiliar",
+    "options": [
+      "Iluminación",
+      "Navegación",
+      "Instrumentación"
+    ]
+  },
+  {
+    "code": "F74",
+    "category": "motor-pistones",
+    "name": "Kit de pistón",
+    "options": [
+      "Forjado",
+      "Fundido",
+      "Competición"
+    ]
+  },
+  {
+    "code": "F75",
+    "category": "motor-valvulas",
+    "name": "Válvula de motor",
+    "options": [
+      "Admisión",
+      "Escape",
+      "Kit"
+    ]
+  },
+  {
+    "code": "F76",
+    "category": "herramientas-torquimetros",
+    "name": "Torquímetro",
+    "options": [
+      "Cuadrante 1/4",
+      "Cuadrante 3/8",
+      "Cuadrante 1/2"
+    ]
+  },
+  {
+    "code": "F77",
+    "category": "herramientas-herramientas-de-diagnostico",
+    "name": "Medidor de taller",
+    "options": [
+      "Presión de aceite",
+      "Compresión",
+      "Vacío"
+    ]
+  },
+  {
+    "code": "F78",
+    "category": "sistema-electrico-reguladores",
+    "name": "Regulador de tensión",
+    "options": [
+      "Monofásico",
+      "Trifásico",
+      "MOSFET"
+    ]
+  },
+  {
+    "code": "F79",
+    "category": "neumaticos-y-ruedas-rodamientos-de-rueda",
+    "name": "Rodamientos sellados",
+    "options": [
+      "Delanteros",
+      "Traseros",
+      "Kit completo"
+    ]
   }
 ]

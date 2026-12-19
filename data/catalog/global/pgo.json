@@ -1,0 +1,62 @@
+{
+  "brand": "pgo",
+  "label": "PGO",
+  "models": [
+    {
+      "name": "M2",
+      "slug": "m2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "M2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LIGERO 50",
+      "slug": "ligero-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "PA50",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "UA",
+              "version": "25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0285*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M2-50",
+      "slug": "m2-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "M2-50",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "brand": "sakura",
+  "label": "SAKURA",
+  "models": [
+    {
+      "name": "EV2000",
+      "slug": "ev2000",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "EV2000",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JS2B",
+      "slug": "js2b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "JS2B",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00572*01",
+                "e13*168/2013*00572*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00572*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JS2B-2",
+      "slug": "js2b-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "JS2B",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "2",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00572*01",
+                "e13*168/2013*00572*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JS3",
+      "slug": "js3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "JS3",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "A",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01112*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "B",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01112*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "EV2000",
+          "variants": []
+        },
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "ZF2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "B",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00784*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

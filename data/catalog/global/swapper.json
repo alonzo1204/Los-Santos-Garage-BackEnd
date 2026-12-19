@@ -1,0 +1,32 @@
+{
+  "brand": "swapper",
+  "label": "SWAPPER",
+  "models": [
+    {
+      "name": "F5",
+      "slug": "f5",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "F5",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01279*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

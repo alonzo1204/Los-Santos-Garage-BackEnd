@@ -1,0 +1,95 @@
+{
+  "brand": "e-broh",
+  "label": "E-BROH",
+  "models": [
+    {
+      "name": "BRAVO GLE",
+      "slug": "bravo-gle",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "NM5000D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "NM5000D",
+              "version": "NM5000D-A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11564*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "Z",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "NM5000D",
+              "version": "NM5000D-A10",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11683*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "NM5000D",
+              "version": "NM5000D-B10",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11683*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "NM5000D",
+              "version": "NM5000D-D10",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11683*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STRADA 20TH",
+      "slug": "strada-20th",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "TDH001Z",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00516*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "brand": "motrac",
+  "label": "MOTRAC",
+  "models": [
+    {
+      "name": "M3",
+      "slug": "m3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "M3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "M1",
+      "slug": "m1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "M1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "M5",
+      "slug": "m5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "M1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "M6",
+      "slug": "m6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "M6",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

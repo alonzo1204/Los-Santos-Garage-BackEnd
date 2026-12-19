@@ -1,0 +1,81 @@
+{
+  "brand": "leike",
+  "label": "LEIKE",
+  "models": [
+    {
+      "name": "ROBUSTO-180",
+      "slug": "robusto-180",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "LK180GY-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LK50GY-2",
+      "slug": "lk50gy-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "LK50GY-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LK50QT-14",
+      "slug": "lk50qt-14",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "LK50QT-14",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LK50QT-15",
+      "slug": "lk50qt-15",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "LK50QT-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LK50QT-17",
+      "slug": "lk50qt-17",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2007,
+          "type": "LK50QT-17",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

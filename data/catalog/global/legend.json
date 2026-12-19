@@ -1,0 +1,70 @@
+{
+  "brand": "legend",
+  "label": "LEGEND",
+  "models": [
+    {
+      "name": "1340",
+      "slug": "1340",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CHOPPER",
+      "slug": "chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CUSTOM",
+      "slug": "custom",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LONG CHOPPER",
+      "slug": "long-chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LOW CUSTOM",
+      "slug": "low-custom",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTAIL",
+      "slug": "softail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTTAIL",
+      "slug": "softtail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SWINGARM",
+      "slug": "swingarm",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

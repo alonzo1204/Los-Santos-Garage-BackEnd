@@ -1,0 +1,308 @@
+{
+  "brand": "lingben",
+  "label": "LINGBEN",
+  "models": [
+    {
+      "name": "LB250T",
+      "slug": "lb250t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "LB250T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BQ50QT-21",
+      "slug": "bq50qt-21",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "LB50QT-21",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "LB50QT-21",
+              "version": "LB50QT-21",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0456*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GR50QT-34",
+      "slug": "gr50qt-34",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "LB50QT-34",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-11",
+      "slug": "lb50qt-11",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "LB50QT-11",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "LB50QT-11",
+              "version": "LB50QT-11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0661*00",
+                "e11*2002/24*0661*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "LB50QT-11",
+              "version": "LB50QT-11-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0661*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-16",
+      "slug": "lb50qt-16",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "LB50QT-16",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "LB50QT-16",
+              "version": "LB50QT-16",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0713*08",
+                "e11*2002/24*0367*06"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "LB50QT-16",
+              "version": "LB50QT-16-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0713*07",
+                "e11*2002/24*0713*08"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "LB50QT-16",
+              "version": "LB50QT-16-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0713*03",
+                "e11*2002/24*0713*07",
+                "e11*2002/24*0713*08",
+                "e11*2002/24*0713*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-2",
+      "slug": "lb50qt-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "LB50QT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-34",
+      "slug": "lb50qt-34",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "LB50QT-34",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-35",
+      "slug": "lb50qt-35",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "LB50QT-35",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-38",
+      "slug": "lb50qt-38",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "LB50QT-38",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "LB50QT-38",
+              "version": "LB50QT-38",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0716*00",
+                "e11*2002/24*0454*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-40",
+      "slug": "lb50qt-40",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2015,
+          "type": "LB50QT-40",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-40.25",
+      "slug": "lb50qt-40-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2020,
+          "type": "LB50QT-40",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-43",
+      "slug": "lb50qt-43",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "LB50QT-43",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "LB50QT-43",
+              "version": "LB50QT-43-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0729*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LB50QT-45",
+      "slug": "lb50qt-45",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "LB50QT-45",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MM50QT-40",
+      "slug": "mm50qt-40",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "LB50QT-40",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "brand": "norelli",
+  "label": "NORELLI",
+  "models": [
+    {
+      "name": "FOURTY-TWO",
+      "slug": "fourty-two",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LONG RIDER",
+      "slug": "long-rider",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

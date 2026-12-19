@@ -1,0 +1,22 @@
+{
+  "brand": "m-u-z",
+  "label": "M.U.Z.",
+  "models": [
+    {
+      "name": "BAGHIRA",
+      "slug": "baghira",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MUZ 660",
+      "slug": "muz-660",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

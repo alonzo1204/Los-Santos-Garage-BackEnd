@@ -1,0 +1,85 @@
+{
+  "brand": "brammo",
+  "label": "BRAMMO",
+  "models": [
+    {
+      "name": "EMPULSE",
+      "slug": "empulse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "B2",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "00",
+              "version": "20",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*2002/24*0250*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EMPULSE R",
+      "slug": "empulse-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2015,
+          "type": "B2",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "00",
+              "version": "22",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*2002/24*0250*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ENERTIA PLUS",
+      "slug": "enertia-plus",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "02",
+              "version": "06",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*2002/24*0054*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

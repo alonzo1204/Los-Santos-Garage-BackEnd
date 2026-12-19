@@ -1,0 +1,32 @@
+{
+  "brand": "horex",
+  "label": "HOREX",
+  "models": [
+    {
+      "name": "VR6 ROADSTER",
+      "slug": "vr6-roadster",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "HX",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "1",
+              "version": "000",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0586*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1167 @@
+{
+  "brand": "mash",
+  "label": "MASH",
+  "models": [
+    {
+      "name": "250 BLACK SEVEN",
+      "slug": "250-black-seven",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11019*04",
+                "e9*168/2013*11019*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "500 FIVEHUNDRED",
+      "slug": "500-fivehundred",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "XY400",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "XY400",
+              "version": "390E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3103*01",
+                "e4*2002/24*3103*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BLACKSEVEN",
+      "slug": "blackseven",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2025,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "125W",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*01",
+                "e9*168/2013*11707*04"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "125W",
+              "version": "06",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*03"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11018*00",
+                "e9*168/2013*11018*02",
+                "e9*168/2013*11018*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAFE RACER",
+      "slug": "cafe-racer",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2023,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "125",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11018*08"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "A",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3059*01",
+                "e4*2002/24*3059*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAFE RACER 250",
+      "slug": "cafe-racer-250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "01",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3083*01",
+                "e4*2002/24*3083*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CITY 125",
+      "slug": "city-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "ZNPA125",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "BN125",
+              "version": "ZNPAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00160*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CRUISE 125",
+      "slug": "cruise-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "ZNPA125",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "BN125",
+              "version": "ZNPAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00160*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIRT TRACK",
+      "slug": "dirt-track",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11018*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11019*07"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2024,
+          "type": "QM50Q-2X",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2024,
+              "variant": "50",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11137*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIRT TRACK 650",
+      "slug": "dirt-track-650",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2023,
+          "type": "XY650-A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FALCONE 125",
+      "slug": "falcone-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "TY125-X",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FIVE HUNDRED",
+      "slug": "five-hundred",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2022,
+          "type": "XY400-2",
+          "variants": []
+        },
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "XY400-2B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "K750",
+      "slug": "k750",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "JD750GS",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00400*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KYLIN 750",
+      "slug": "kylin-750",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "JD750-K",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00405*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MASH ADVENTURE 400",
+      "slug": "mash-adventure-400",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "XY400GY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MASH BELENA 125",
+      "slug": "mash-belena-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "RY125T-9",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01254*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MASH BELENA 300",
+      "slug": "mash-belena-300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "RY250T-9",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "01",
+              "version": "RY250T-9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01604*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MASH FORCE",
+      "slug": "mash-force",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "XY400-5D",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NEW SEVENTY",
+      "slug": "new-seventy",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "125",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*00",
+                "e9*168/2013*11707*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11018*07"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "125",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*02",
+                "e9*168/2013*11707*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "125",
+              "version": "08",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*06"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "125",
+              "version": "09",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11018*09",
+                "e9*168/2013*11018*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER",
+      "slug": "scrambler",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "XY400",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "XY400",
+              "version": "390H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3103*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2023,
+          "type": "XY400-2A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SEVENTY",
+      "slug": "seventy",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "A",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3059*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "QM125GY-2D",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SEVENTY FIVE",
+      "slug": "seventy-five",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2022,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "125",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11018*03",
+                "e9*168/2013*11018*06",
+                "e9*168/2013*11018*02",
+                "e9*168/2013*11018*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "125",
+              "version": "08",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11018*10"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "A",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3059*01",
+                "e4*2002/24*3059*02",
+                "e4*2002/24*3059*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SIX HUNDRED",
+      "slug": "six-hundred",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "XY650-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SIXTY 125",
+      "slug": "sixty-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "ZNBD125",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "BN125",
+              "version": "ZNBDA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00083*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TT 40",
+      "slug": "tt-40",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2023,
+          "type": "XY400-A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TWO FIFTY",
+      "slug": "two-fifty",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2025,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3083*00",
+                "e4*2002/24*3083*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "250",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11019*01",
+                "e9*168/2013*11019*02",
+                "e9*168/2013*11019*05",
+                "e9*168/2013*11019*07"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "250",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*00",
+                "e9*168/2013*11688*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X-RIDE",
+      "slug": "x-ride",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "QM125-4Y",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "125",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11724*00",
+                "e9*168/2013*11724*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11724*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "XY650GY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XRIDE 650 CLASSIC",
+      "slug": "xride-650-classic",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "XY650GY-A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XRIDE 650 TRAIL",
+      "slug": "xride-650-trail",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "XY650GY-C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BIBOP 2.0",
+      "slug": "bibop-2-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "ZNAP50",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "BN45A",
+              "version": "ZNAPA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00271*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CITY 2.0",
+      "slug": "city-2-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "ZNBW50",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "BN45",
+              "version": "ZNBWA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00277*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CITY 50",
+      "slug": "city-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "ZNBW50",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "BN45",
+              "version": "ZNBWA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00277*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FIFTY",
+      "slug": "fifty",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "QM50-2X",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "50",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11706*00",
+                "e9*168/2013*11706*01",
+                "e9*168/2013*11706*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2022,
+          "type": "QM50Q-2X",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "50",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11137*00",
+                "e9*168/2013*11137*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LEGEND R",
+      "slug": "legend-r",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "ZNPG50",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "BN45A",
+              "version": "ZNPGB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00550*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "BN45B",
+              "version": "ZNPGA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00550*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LEGEND R NAKED",
+      "slug": "legend-r-naked",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "ZNPG50",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "BN45B",
+              "version": "ZNPGB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00550*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MASH CITY 50",
+      "slug": "mash-city-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "ZNPA50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "BN25A",
+              "version": "ZNPAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00269*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "BN45A",
+              "version": "ZNPAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00269*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RADAR",
+      "slug": "radar",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZNXG50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "BN45B",
+              "version": "ZNXGA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00685*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER 50",
+      "slug": "scrambler-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "QM50-2X",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "50",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11706*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SHIFT'R 50",
+      "slug": "shift-r-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "ZNBR50",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "BN45A",
+              "version": "ZNBRA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01770*01",
+                "e13*168/2013*01770*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XRIDE 50",
+      "slug": "xride-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "QM50-4Y",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "50",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11822*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

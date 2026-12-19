@@ -1,0 +1,32 @@
+{
+  "brand": "alrendo",
+  "label": "ALRENDO",
+  "models": [
+    {
+      "name": "TS BRAVO",
+      "slug": "ts-bravo",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "TS BRAVO",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11800*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "brand": "wbh",
+  "label": "WBH",
+  "models": [
+    {
+      "name": "250 L ENDURO",
+      "slug": "250-l-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "250 M ENDURO",
+      "slug": "250-m-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "250N ENDURO",
+      "slug": "250n-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "250 P ENDURO",
+      "slug": "250-p-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "500 L ENDURO",
+      "slug": "500-l-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "500 M ENDURO",
+      "slug": "500-m-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

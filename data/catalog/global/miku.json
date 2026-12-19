@@ -1,0 +1,58 @@
+{
+  "brand": "miku",
+  "label": "MIKU",
+  "models": [
+    {
+      "name": "MIKU SUPER",
+      "slug": "miku-super",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "SUPER",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11677*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MIKU 1",
+      "slug": "miku-1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "MIKU 1",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02031*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

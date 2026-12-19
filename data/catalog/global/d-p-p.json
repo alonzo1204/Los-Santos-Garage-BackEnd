@@ -1,0 +1,30 @@
+{
+  "brand": "d-p-p",
+  "label": "D.P.P.",
+  "models": [
+    {
+      "name": "HARDTAIL",
+      "slug": "hardtail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RIGID ARM",
+      "slug": "rigid-arm",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SWING ARM",
+      "slug": "swing-arm",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

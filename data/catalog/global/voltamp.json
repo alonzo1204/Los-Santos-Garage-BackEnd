@@ -1,0 +1,32 @@
+{
+  "brand": "voltamp",
+  "label": "VOLTAMP",
+  "models": [
+    {
+      "name": "T8",
+      "slug": "t8",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "VTP11000",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "T",
+              "version": "T8",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16132*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

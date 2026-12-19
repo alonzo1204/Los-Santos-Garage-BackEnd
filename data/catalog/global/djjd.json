@@ -1,0 +1,479 @@
+{
+  "brand": "djjd",
+  "label": "DJJD",
+  "models": [
+    {
+      "name": "HL5.0S",
+      "slug": "hl5-0s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "HL5.0S",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11708*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AVANTGARDE",
+      "slug": "avantgarde",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2025,
+          "type": "WY50QT-110",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11118*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11118*02",
+                "e9*168/2013*11118*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11118*04"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "00",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11118*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CASHMERE",
+      "slug": "cashmere",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "WY50QT-86",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11185*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11185*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11185*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11185*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E AVANTGARDE",
+      "slug": "e-avantgarde",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2024,
+          "type": "WY2000DQT-110",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11372*01",
+                "e9*168/2013*11372*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2024,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11372*01",
+                "e9*168/2013*11372*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-CASHMERE",
+      "slug": "e-cashmere",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "UGSP01",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "UG25A",
+              "version": "UGSPD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11117*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "WY2000DQT-86",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11749*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11749*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ELEGANCE",
+      "slug": "elegance",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2023,
+          "type": "Q1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11426*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2023,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11426*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL4.0T",
+      "slug": "hl4-0t",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "HL4.0T",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11572*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL6.0S",
+      "slug": "hl6-0s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "HL6.0S",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Q3",
+      "slug": "q3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "Q3",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11716*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11716*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TWIST",
+      "slug": "twist",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "GY",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "02",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00440*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VALETTA",
+      "slug": "valetta",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "WY50QT-111",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11183*01",
+                "e9*168/2013*11183*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11183*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11183*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "00",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11183*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WY50QT-111",
+      "slug": "wy50qt-111",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "WY50QT-111",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11183*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

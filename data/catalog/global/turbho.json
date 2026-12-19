@@ -1,0 +1,1214 @@
+{
+  "brand": "turbho",
+  "label": "TURBHO",
+  "models": [
+    {
+      "name": "CT-125",
+      "slug": "ct-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "SB",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "SB2C",
+              "version": "SB2C9B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2743*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RB-125",
+      "slug": "rb-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "SL",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "SL2C",
+              "version": "SL2C9A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2956*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RL-125",
+      "slug": "rl-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "SE",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "SE2C",
+              "version": "SE2C9A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2746*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RL-125-I",
+      "slug": "rl-125-i",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11075*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CD-50",
+      "slug": "cd-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "JN50QT-26",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "JN50QT-26 (45KM/H)",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1548*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "JN50QT-26A (25KM/H)",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1548*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "X1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11077*00",
+                "e9*168/2013*11077*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11077*00",
+                "e9*168/2013*11077*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11077*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CD-50N",
+      "slug": "cd-50n",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "JN50QT-26",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "JN50QT-26 (45KM/H)",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1548*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "JN50QT-26B (25KM/H)",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1548*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "X1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11077*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CITY",
+      "slug": "city",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "HT50QT-16",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "HT50QT-16",
+              "version": "HT50QT-16-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0586*10"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "HT50QT-16",
+              "version": "HT50QT-16-3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0586*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CL-50",
+      "slug": "cl-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2019,
+          "type": "TN",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2019,
+              "variant": "TN1C",
+              "version": "TN1C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2866*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "TN1C",
+              "version": "TN1C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2866*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CQ-50",
+      "slug": "cq-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "LB50QT-16",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "LB50QT-16",
+              "version": "LB50QT-16-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0713*06"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "LB50QT-16",
+              "version": "LB50QT-16-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0713*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CR-50",
+      "slug": "cr-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "TT",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "TT4C",
+              "version": "TT4C2B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2862*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "TT4C",
+              "version": "TT4C5B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2862*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CS-50",
+      "slug": "cs-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "TR",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2019,
+              "variant": "TR1C",
+              "version": "TR1C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2864*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "TR1C",
+              "version": "TR1C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2864*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "X1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11077*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11077*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CX-50",
+      "slug": "cx-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "HT50QT-39",
+          "variants": []
+        },
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "TG",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2019,
+              "variant": "TG1C",
+              "version": "TG1C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2745*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "TG1C",
+              "version": "TG1C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2745*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CZ-50",
+      "slug": "cz-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "JN50QT-26",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "JN50QT-26A (25KM/H)",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1548*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FORMULA",
+      "slug": "formula",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "LJ50QT-9M",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "A1",
+              "version": "LJ50QT-9M-B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11156*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "A2",
+              "version": "LJ50QT-9M-B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11156*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-24",
+      "slug": "ht50qt-24",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "HT50QT-24",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "HT50QT-24",
+              "version": "HT50QT-24",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1276*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-29",
+      "slug": "ht50qt-29",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "HT50QT-29",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JN50QT-10F",
+      "slug": "jn50qt-10f",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "JN50QT-10F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PL-C",
+      "slug": "pl-c",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "ZNAU50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "BN25",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00229*00",
+                "e13*168/2013*00229*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "BN25B",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00229*04"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "BN45",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00229*00",
+                "e13*168/2013*00229*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "BN45B",
+              "version": "ZNAUA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00229*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RB-50",
+      "slug": "rb-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "TK",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2019,
+              "variant": "TK1C",
+              "version": "TK1C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2867*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "TK1C",
+              "version": "TK1C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2867*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RB-50 ELITE-SCOOTER",
+      "slug": "rb-50-elite-scooter",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "HT50QT-24",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "HT50QT-24",
+              "version": "HT50QT-24",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1276*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "HT50QT-24",
+              "version": "HT50QT-24-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1276*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RE-50",
+      "slug": "re-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "HT50QT-29A",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A-3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "TF",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "TF1C",
+              "version": "TF1C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2749*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "TF1C",
+              "version": "TF1C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2749*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "TV",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "TV4C",
+              "version": "TV4C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2863*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RG-50",
+      "slug": "rg-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "HT50QT-29",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*02",
+                "e11*2002/24*0593*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "TJ",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "TJ1C",
+              "version": "TJ1C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2750*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "TJ1C",
+              "version": "TJ1C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2750*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RL",
+      "slug": "rl",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "JN50QT-10F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RL 50",
+      "slug": "rl-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "Y7",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11078*00",
+                "e9*168/2013*11078*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "00",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11078*00",
+                "e9*168/2013*11078*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11078*00",
+                "e9*168/2013*11078*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "HT50QT-12",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "HT50QT-12",
+              "version": "HT50QT-12",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1127*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "HT50QT-12",
+              "version": "HT50QT-12-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1127*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "JN50QT-10F",
+          "variants": []
+        },
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "TD",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2019,
+              "variant": "TD1C",
+              "version": "TD1C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2747*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "TD1C",
+              "version": "TD1C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2747*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RM50",
+      "slug": "rm50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2019,
+          "type": "TB",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2019,
+              "variant": "TB1C",
+              "version": "TB1C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2955*00",
+                "e4*2002/24*2955*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "TB1C",
+              "version": "TB1C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2955*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS-50",
+      "slug": "rs-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "G7",
+          "variants": []
+        },
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "Y7",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11078*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11078*00",
+                "e9*168/2013*11078*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RX-50",
+      "slug": "rx-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "HT50QT-41",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SE-50",
+      "slug": "se-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "TS",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "TS4C",
+              "version": "TS4C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2861*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "TS4C",
+              "version": "TS4C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2861*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ST-50",
+      "slug": "st-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "TT",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "TT4C",
+              "version": "TT4C2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2862*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "TT4C",
+              "version": "TT4C5A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2862*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TURBHO CS-50",
+      "slug": "turbho-cs-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "G2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TURBHO RP-50",
+      "slug": "turbho-rp-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "G6",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "brand": "bullit",
+  "label": "BULLIT",
+  "models": [
+    {
+      "name": "SPIRIT 125",
+      "slug": "spirit-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "XF125R-B",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00223*01",
+                "e11*168/2013*00223*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HERITAGE50",
+      "slug": "heritage50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "HERITAGE50",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11457*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HERO 50",
+      "slug": "hero-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "HERO 50",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11458*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

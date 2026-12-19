@@ -1,0 +1,32 @@
+{
+  "brand": "zera",
+  "label": "ZERA",
+  "models": [
+    {
+      "name": "ZLPL-5H",
+      "slug": "zlpl-5h",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "ZLPL",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "L",
+              "version": "5H",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11980*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

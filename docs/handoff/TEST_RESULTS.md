@@ -1,3 +1,13 @@
+# Prompt 18 · Catálogo internacional · 19 de diciembre de 2026
+
+npm.cmd test 343/343 en 13 archivos con puerto 1. typecheck, typecheck:tests, lint, build y git diff --check correctos. npm audit pasó de seis avisos a cero. sequelize-cli --version fue rechazado por el guard existente. Se comprobó 6.6.5 en metadatos y js-beautify en memoria. Sin migraciones.
+
+catalog:validate, catalog:report, catalog:backup, catalog:plan y [smoke](../../scripts/catalog/smoke.cjs) de lectura sobre la base original correctos. Backup legible de 126001 bytes con SHA-256, sin restaurar. EXPLAIN ANALYZE de SELECT de modelos, generaciones, variantes NL y compatibilidades dio 5,192 / 0,147 / 0,091 / 0,689 ms, respectivamente. Cero filas NL antes de la carga. Cero índices inválidos. Heap del informe proyectado de 52 MiB en una muestra. No es una prueba de carga.
+
+Preflight Local, npm ci --ignore-scripts y build aislados correctos tras corregir el directorio de comparación de la revisión. Sin ejecución física nueva. El resultado 31/31 es histórico.
+
+Cambios locales sobre c3ac0c1. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
+
 # Prompt 17 · Backend MVP · 19 de diciembre de 2026
 
 Línea base anterior del 19 de diciembre: 311 offline y 31/31 PostgreSQL reportadas por el operador. Codex encontró dos manifiestos archivados y comprobó que el más reciente termina en clean con UUID coincidente. No repitió la infraestructura ni la suite física.

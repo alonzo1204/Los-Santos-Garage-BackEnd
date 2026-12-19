@@ -1,0 +1,68 @@
+{
+  "brand": "unu",
+  "label": "UNU",
+  "models": [
+    {
+      "name": "UNU GMBH",
+      "slug": "unu-gmbh",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "REBELL",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "REBELL-2",
+              "version": "UNU45",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*2002/24*0170*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UNU MOTORS",
+      "slug": "unu-motors",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "UNU-SCOOTER-1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "2000",
+              "version": "45",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00388*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "3000",
+              "version": "45",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00388*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

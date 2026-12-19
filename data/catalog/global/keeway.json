@@ -1,0 +1,596 @@
+{
+  "brand": "keeway",
+  "label": "KEEWAY",
+  "models": [
+    {
+      "name": "ARN",
+      "slug": "arn",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "T09",
+          "variants": []
+        },
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "TEJ4",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "A",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0254*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ARN 125",
+      "slug": "arn-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2015,
+          "type": "TEJ4",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "A",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0254*03",
+                "e3*2002/24*0254*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED",
+      "slug": "speed",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "PEJJ",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0075*00",
+                "e9*2002/24*0075*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T13",
+      "slug": "t13",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "T13",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0165*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGORA",
+      "slug": "agora",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "B70",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "3",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0437*01"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "4",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0437*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "B41",
+      "slug": "b41",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "B41",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "1",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0117*00",
+                "e9*2002/24*0117*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "2",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0117*00",
+                "e9*2002/24*0117*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F-ACT",
+      "slug": "f-act",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "B94",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2016,
+              "variant": "2S",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1759*00",
+                "e4*2002/24*1759*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2018,
+          "type": "TABM",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2018,
+              "variant": "P",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0274*07",
+                "e3*2002/24*0274*07"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "S",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0274*05",
+                "e3*2002/24*0274*05"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "P",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0274*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F-ACT EVO",
+      "slug": "f-act-evo",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "B59",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FOCUS",
+      "slug": "focus",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2014,
+          "type": "TABM",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2014,
+              "variant": "P",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0274*02",
+                "e3*2002/24*0274*02"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "S",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0274*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GOCCIA",
+      "slug": "goccia",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "B49",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "2",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0300*03"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "3",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0300*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HURRICANE",
+      "slug": "hurricane",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "B03",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "2",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0282*01"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "6",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0282*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2018,
+          "type": "TAB2",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2018,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0255*03",
+                "e3*2002/24*0255*03"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0255*03",
+                "e3*2002/24*0255*03"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0255*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MATRIX",
+      "slug": "matrix",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "B94",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "2S",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1759*00",
+                "e4*2002/24*1759*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "TABM",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "N",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0274*07",
+                "e3*2002/24*0274*07"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2014,
+              "variant": "N",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0274*02"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2015,
+              "variant": "R",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0274*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MILAN",
+      "slug": "milan",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "B13",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0385*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "2",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0385*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RY6",
+      "slug": "ry6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2014,
+          "type": "B94",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "2",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1759*03"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "6",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1759*05"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "7",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1759*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TX 50",
+      "slug": "tx-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "D04",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1433*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

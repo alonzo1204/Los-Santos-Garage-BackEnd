@@ -1,0 +1,22 @@
+{
+  "brand": "tvs",
+  "label": "TVS",
+  "models": [
+    {
+      "name": "Apache RTR 160 2V",
+      "slug": "apache-rtr-160-2v",
+      "sources": [
+        "region6"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Apache RTR 180",
+      "slug": "apache-rtr-180",
+      "sources": [
+        "region6"
+      ],
+      "generations": []
+    }
+  ]
+}

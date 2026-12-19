@@ -1,0 +1,150 @@
+{
+  "brand": "brixton",
+  "label": "BRIXTON",
+  "models": [
+    {
+      "name": "BX125 ABS",
+      "slug": "bx125-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "BX125",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "BX125 ABS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11053*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "BX125 R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11053*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BX125 R",
+      "slug": "bx125-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "BX125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CROMWELL 1200",
+      "slug": "cromwell-1200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "BX1200",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01351*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CROMWELL 125",
+      "slug": "cromwell-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "BX125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CROSSFIRE 500 X",
+      "slug": "crossfire-500-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "BX500-A",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00908*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SAXBY 250 CLASSIC",
+      "slug": "saxby-250-classic",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "BX250",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "BX250-C2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11336*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

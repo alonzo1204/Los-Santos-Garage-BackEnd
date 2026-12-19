@@ -1,0 +1,85 @@
+{
+  "brand": "lml",
+  "label": "LML",
+  "models": [
+    {
+      "name": "STAR DELUXE",
+      "slug": "star-deluxe",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "LML-150-4S",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "12",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0957*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2014,
+          "type": "LML-200-4S",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "STAR DELUXE 125",
+      "slug": "star-deluxe-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "LML-125",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "07",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0684*02",
+                "e11*2002/24*0684*02",
+                "e11*2002/24*0684*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "LML-125-4S",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "11",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0956*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

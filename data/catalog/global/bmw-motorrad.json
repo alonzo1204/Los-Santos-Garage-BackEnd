@@ -1,0 +1,6488 @@
+{
+  "brand": "bmw-motorrad",
+  "label": "BMW",
+  "models": [
+    {
+      "name": "C 400 GT",
+      "slug": "c-400-gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "3C41",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "0C06",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00062*01",
+                "e1*168/2013*00062*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MC41",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "0C61",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00255*00",
+                "e1*168/2013*00255*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0S01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00255*02",
+                "e1*168/2013*00255*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C 400 X",
+      "slug": "c-400-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "3C41",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "0C09",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00062*00",
+                "e1*168/2013*00062*01",
+                "e1*168/2013*00062*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MC41",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "0C31",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00255*00",
+                "e1*168/2013*00255*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0S11",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00255*02",
+                "e1*168/2013*00255*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C 600 SPORT",
+      "slug": "c-600-sport",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "C65",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "0131",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0552*00",
+                "e1*2002/24*0552*01",
+                "e1*2002/24*0552*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C 650 GT",
+      "slug": "c-650-gt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "3C65",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "0C05",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00005*00",
+                "e1*168/2013*00005*01",
+                "e1*168/2013*00005*02",
+                "e1*168/2013*00005*03",
+                "e1*168/2013*00005*04",
+                "e1*168/2013*00005*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "C65",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "0133",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0552*00",
+                "e1*2002/24*0552*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C 650 SPORT",
+      "slug": "c-650-sport",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2020,
+          "type": "3C65",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2020,
+              "variant": "0C04",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00005*00",
+                "e1*168/2013*00005*01",
+                "e1*168/2013*00005*02",
+                "e1*168/2013*00005*03",
+                "e1*168/2013*00005*04",
+                "e1*168/2013*00005*05"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "0C04",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00004*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CE 02",
+      "slug": "ce-02",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MCE2",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0C71",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00336*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MCE2R",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0C81",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00349*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0C81",
+              "version": "AR1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00349*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CE 04",
+      "slug": "ce-04",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "MCEV",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0C51",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00279*00",
+                "e1*168/2013*00279*01",
+                "e1*168/2013*00279*03"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0C51",
+              "version": "AD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00279*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C EVOLUTION",
+      "slug": "c-evolution",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "3CEV",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "0C03",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00042*00",
+                "e1*168/2013*00042*02",
+                "e1*168/2013*00042*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2015,
+          "type": "C1EV",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "0C03",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*2002/24*0627*00",
+                "e1*2002/24*0627*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 450 GS",
+      "slug": "f-450-gs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "MG45",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0R31",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00481*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F650 CS",
+      "slug": "f650-cs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2007,
+          "type": "E650C",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2007,
+              "variant": "0177",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0201*00"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2004,
+              "variant": "0177",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0201*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 650 GS",
+      "slug": "f-650-gs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "E8GS",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "0218",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*00",
+                "e1*2002/24*0352*02",
+                "e1*2002/24*0352*00",
+                "e1*2002/24*0352*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "0218",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*00",
+                "e1*2002/24*0352*02",
+                "e1*2002/24*0352*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "0218",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*00",
+                "e1*2002/24*0352*02",
+                "e1*2002/24*0352*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "0218",
+              "version": "D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*00",
+                "e1*2002/24*0352*02",
+                "e1*2002/24*0352*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2004,
+          "to": 2009,
+          "type": "E650G",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2009,
+              "variant": "0175",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0200*00",
+                "e1*2002/24*0200*01",
+                "e1*2002/24*0200*02",
+                "e1*2002/24*0200*00",
+                "e1*2002/24*0200*01",
+                "e1*2002/24*0200*02"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2007,
+              "variant": "0175",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0200*01",
+                "e1*2002/24*0200*02",
+                "e1*2002/24*0200*02"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "0175",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0200*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F650 GS AUTHORITY",
+      "slug": "f650-gs-authority",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2012,
+          "type": "E650G",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2012,
+              "variant": "0175",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0200*00",
+                "e1*2002/24*0200*01",
+                "e1*2002/24*0200*02",
+                "e1*2002/24*0200*00",
+                "e1*2002/24*0200*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F650 GS DAKAR",
+      "slug": "f650-gs-dakar",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2007,
+          "type": "E650G",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2007,
+              "variant": "0176",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0200*00",
+                "e1*2002/24*0200*01",
+                "e1*2002/24*0200*02",
+                "e1*2002/24*0200*00"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "0176",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0200*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 700 GS",
+      "slug": "f-700-gs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "4G80",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "0B06",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00021*00",
+                "e1*168/2013*00021*01",
+                "e1*168/2013*00021*02"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "0B06",
+              "version": "BE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00019*00",
+                "e1*168/2013*00019*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "4G80R",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "0B06",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00022*00",
+                "e1*168/2013*00022*01",
+                "e1*168/2013*00022*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "E8GS",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "0B01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*03",
+                "e1*2002/24*0352*04",
+                "e1*2002/24*0352*05",
+                "e1*2002/24*0352*06",
+                "e1*2002/24*0352*07",
+                "e1*2002/24*0352*08",
+                "e1*2002/24*0352*04",
+                "e1*2002/24*0352*06",
+                "e1*2002/24*0352*07"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "0B01",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*03",
+                "e1*2002/24*0352*04",
+                "e1*2002/24*0352*05",
+                "e1*2002/24*0352*06",
+                "e1*2002/24*0352*07",
+                "e1*2002/24*0352*08",
+                "e1*2002/24*0352*04"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "0B01",
+              "version": "G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 750 GS",
+      "slug": "f-750-gs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "4G85",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "0B08",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00058*00",
+                "e1*168/2013*00058*01",
+                "e1*168/2013*00058*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0B08",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00058*00",
+                "e1*168/2013*00058*01",
+                "e1*168/2013*00058*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0B08",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00058*01",
+                "e1*168/2013*00058*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "0B08",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00059*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "MG85",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0B08",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00",
+                "e1*168/2013*00218*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0B08",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00",
+                "e1*168/2013*00218*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "0B08",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00",
+                "e1*168/2013*00218*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "MG85R",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "0B08",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00217*00",
+                "e1*168/2013*00217*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 800 GS",
+      "slug": "f-800-gs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "4G80",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "0B07",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00021*00",
+                "e1*168/2013*00021*01",
+                "e1*168/2013*00021*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "4G80R",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "0B07",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00022*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "E8GS",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "0219",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*00",
+                "e1*2002/24*0352*01",
+                "e1*2002/24*0352*02",
+                "e1*2002/24*0352*00",
+                "e1*2002/24*0352*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "0219",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "0B02",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*03",
+                "e1*2002/24*0352*04",
+                "e1*2002/24*0352*05",
+                "e1*2002/24*0352*06",
+                "e1*2002/24*0352*07",
+                "e1*2002/24*0352*08",
+                "e1*2002/24*0352*03"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "0B02",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*03",
+                "e1*2002/24*0352*04",
+                "e1*2002/24*0352*05"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "0B02",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*06"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "0B02",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*03",
+                "e1*2002/24*0352*04",
+                "e1*2002/24*0352*06",
+                "e1*2002/24*0352*07"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MG90",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0K51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00344*00",
+                "e1*168/2013*00344*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0K51",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00344*00",
+                "e1*168/2013*00344*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "MG90R",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0K51",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00343*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0K51",
+              "version": "BC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00343*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 800 GS ADVENTURE",
+      "slug": "f-800-gs-adventure",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "4G80",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "0B55",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00021*00",
+                "e1*168/2013*00021*01",
+                "e1*168/2013*00021*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "E8GS",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "0B05",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*05",
+                "e1*2002/24*0352*06",
+                "e1*2002/24*0352*07",
+                "e1*2002/24*0352*08"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "0B05",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0352*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 800 GT",
+      "slug": "f-800-gt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "4R80",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "0B53",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00030*00",
+                "e1*168/2013*00030*01",
+                "e1*168/2013*00030*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "E8ST",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "0B03",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0283*06",
+                "e1*2002/24*0283*07",
+                "e1*2002/24*0283*08",
+                "e1*2002/24*0283*09",
+                "e1*2002/24*0283*10",
+                "e1*2002/24*0283*11",
+                "e1*2002/24*0283*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 800 R",
+      "slug": "f-800-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "4R80",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "0B54",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00030*00",
+                "e1*168/2013*00030*01",
+                "e1*168/2013*00030*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "0B54",
+              "version": "BE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00029*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "E8ST",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "0217",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0283*02",
+                "e1*2002/24*0283*03",
+                "e1*2002/24*0283*05",
+                "e1*2002/24*0283*06",
+                "e1*2002/24*0283*07",
+                "e1*2002/24*0283*08",
+                "e1*2002/24*0283*02",
+                "e1*2002/24*0283*03",
+                "e1*2002/24*0283*05"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "0217",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0283*02"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "0B04",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0283*09",
+                "e1*2002/24*0283*10",
+                "e1*2002/24*0283*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 800 S",
+      "slug": "f-800-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2012,
+          "type": "E8ST",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2012,
+              "variant": "0216",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0283*00",
+                "e1*2002/24*0283*01",
+                "e1*2002/24*0283*02",
+                "e1*2002/24*0283*03",
+                "e1*2002/24*0283*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "0216",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0283*00",
+                "e1*2002/24*0283*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 800 ST",
+      "slug": "f-800-st",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2016,
+          "type": "E8ST",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2016,
+              "variant": "0234",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0283*00",
+                "e1*2002/24*0283*01",
+                "e1*2002/24*0283*02",
+                "e1*2002/24*0283*03",
+                "e1*2002/24*0283*05",
+                "e1*2002/24*0283*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "0234",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0283*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 850 GS",
+      "slug": "f-850-gs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "4G85",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "0B09",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00058*00",
+                "e1*168/2013*00058*01",
+                "e1*168/2013*00058*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0B09",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00058*00",
+                "e1*168/2013*00058*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0B09",
+              "version": "AE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00058*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "0B09",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00059*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "MG85",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0B09",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00",
+                "e1*168/2013*00218*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "0B09",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00",
+                "e1*168/2013*00218*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0B09",
+              "version": "ACG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0B09",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0B09",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00",
+                "e1*168/2013*00218*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "MG85R",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0B09",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00217*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 850 GS ADVENTURE",
+      "slug": "f-850-gs-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "4G85",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "0K01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00058*01",
+                "e1*168/2013*00058*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "0K01",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00058*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "0K01",
+              "version": "BC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00059*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "MG85",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0K01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00",
+                "e1*168/2013*00218*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "0K01",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00",
+                "e1*168/2013*00218*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "0K01",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "MG85R",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0K01",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00217*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 900 GS",
+      "slug": "f-900-gs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MG90",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0K61",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00344*00",
+                "e1*168/2013*00344*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0K61",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00344*00",
+                "e1*168/2013*00344*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 900 GS Adventure",
+      "slug": "f-900-gs-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MG90",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0K71",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00344*00",
+                "e1*168/2013*00344*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0K71",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00344*00",
+                "e1*168/2013*00344*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0K71",
+              "version": "ACG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00344*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0K71",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00344*00",
+                "e1*168/2013*00344*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 900 R",
+      "slug": "f-900-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "4R90",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "0K11",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00167*00",
+                "e1*168/2013*00167*01",
+                "e1*168/2013*00167*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0K11",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00167*00",
+                "e1*168/2013*00167*01",
+                "e1*168/2013*00167*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "0K11",
+              "version": "AE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00167*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MR90",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0K81",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00381*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0K81",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00381*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 900 R A2",
+      "slug": "f-900-r-a2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "4R90",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "0K31",
+              "version": "AE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00167*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "4R90R",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0K31",
+              "version": "BCE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00168*00",
+                "e1*168/2013*00168*01",
+                "e1*168/2013*00168*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "0K31",
+              "version": "BE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00168*00",
+                "e1*168/2013*00168*01",
+                "e1*168/2013*00168*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "MR90",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0K91",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00381*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MR90R",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0K91",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00382*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0K91",
+              "version": "BC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00382*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 900 XR",
+      "slug": "f-900-xr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "4R90",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "0K21",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00167*00",
+                "e1*168/2013*00167*01",
+                "e1*168/2013*00167*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0K21",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00167*00",
+                "e1*168/2013*00167*01",
+                "e1*168/2013*00167*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "0K21",
+              "version": "AE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00167*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MR90",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0R01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00381*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0R01",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00381*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 900 XR A2",
+      "slug": "f-900-xr-a2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "4R90",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "0K41",
+              "version": "AE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00167*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "4R90R",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0K41",
+              "version": "BE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00168*00",
+                "e1*168/2013*00168*01",
+                "e1*168/2013*00168*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "MR90",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0R11",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00381*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MR90R",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0R11",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00382*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G 310 GS",
+      "slug": "g-310-gs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "5G31",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "0G02",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00052*00",
+                "e1*168/2013*00052*01",
+                "e1*168/2013*00052*02",
+                "e1*168/2013*00052*03",
+                "e1*168/2013*00052*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MG31",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0G31",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00216*00",
+                "e1*168/2013*00216*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G 310 R",
+      "slug": "g-310-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "5R31",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "0G01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00017*01",
+                "e1*168/2013*00017*02",
+                "e1*168/2013*00017*03",
+                "e1*168/2013*00017*04",
+                "e1*168/2013*00017*05",
+                "e1*168/2013*00017*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "MG31",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "0G41",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00216*00",
+                "e1*168/2013*00216*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G 450 X",
+      "slug": "g-450-x",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "E45X",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "0145",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0383*00",
+                "e1*2002/24*0383*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G 650 GS",
+      "slug": "g-650-gs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "E650G",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "0178",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0200*03",
+                "e1*2002/24*0200*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "0188",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0200*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G 650 GS SERTAO",
+      "slug": "g-650-gs-sertao",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "E650G",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "0136",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0200*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G 650 XCHALLENGE",
+      "slug": "g-650-xchallenge",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "E65X",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "0165",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*00",
+                "e11*2002/24*0500*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "0165",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*01",
+                "e11*2002/24*0500*02",
+                "e11*2002/24*0500*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "0165",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G 650 XCOUNTRY",
+      "slug": "g-650-xcountry",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "E65X",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "0141",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*02",
+                "e11*2002/24*0500*04",
+                "e11*2002/24*0500*04"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "0164",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*00",
+                "e11*2002/24*0500*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "0164",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*01",
+                "e11*2002/24*0500*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "0164",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*02",
+                "e11*2002/24*0500*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "G 650 XMOTO",
+      "slug": "g-650-xmoto",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "E65X",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "0167",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*00",
+                "e11*2002/24*0500*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2011,
+              "variant": "0167",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*01",
+                "e11*2002/24*0500*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "0167",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0500*02",
+                "e11*2002/24*0500*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HP2",
+      "slug": "hp2",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "RHP2",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "0369",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0254*00",
+                "e1*2002/24*0254*01",
+                "e1*2002/24*0254*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HP2 MEGAMOTO",
+      "slug": "hp2-megamoto",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "RHP2",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "0310",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0254*02",
+                "e1*2002/24*0254*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HP2 SPORT",
+      "slug": "hp2-sport",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "R12S",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "0458",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0284*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HP4",
+      "slug": "hp4",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "K10",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "0D01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0421*04",
+                "e1*2002/24*0421*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1200 GT",
+      "slug": "k-1200-gt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2007,
+          "type": "K12",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2007,
+              "variant": "0548",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0196*00",
+                "e1*2002/24*0196*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "K12S",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "0587",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0217*03",
+                "e1*2002/24*0217*04",
+                "e1*2002/24*0217*05",
+                "e1*2002/24*0217*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1200 LT",
+      "slug": "k-1200-lt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2009,
+          "type": "K12LT",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2009,
+              "variant": "0549",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0209*00",
+                "e1*2002/24*0209*01",
+                "e1*2002/24*0209*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "0549",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0209*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1200 R",
+      "slug": "k-1200-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2011,
+          "type": "K12R",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2011,
+              "variant": "0584",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0234*00",
+                "e1*2002/24*0234*01",
+                "e1*2002/24*0234*02",
+                "e1*2002/24*0234*03",
+                "e1*2002/24*0234*04",
+                "e1*2002/24*0234*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1200 RS",
+      "slug": "k-1200-rs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2009,
+          "type": "K12",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2009,
+              "variant": "0547",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0196*00",
+                "e1*2002/24*0196*00"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2006,
+              "variant": "0547",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0196*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1200 R SPORT",
+      "slug": "k-1200-r-sport",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "K12R",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "0585",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0234*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1200 S",
+      "slug": "k-1200-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2009,
+          "type": "K12S",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2009,
+              "variant": "0581",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0217*00",
+                "e1*2002/24*0217*01",
+                "e1*2002/24*0217*02",
+                "e1*2002/24*0217*03",
+                "e1*2002/24*0217*04",
+                "e1*2002/24*0217*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1300 GT",
+      "slug": "k-1300-gt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "K12S",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "0538",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0217*06",
+                "e1*2002/24*0217*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1300 R",
+      "slug": "k-1300-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "K12S",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "0518",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0217*06",
+                "e1*2002/24*0217*07",
+                "e1*2002/24*0217*08",
+                "e1*2002/24*0217*09",
+                "e1*2002/24*0217*07"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "0518",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0217*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1300 S",
+      "slug": "k-1300-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "K12S",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "0508",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0217*06",
+                "e1*2002/24*0217*07",
+                "e1*2002/24*0217*08",
+                "e1*2002/24*0217*09",
+                "e1*2002/24*0217*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1600 B",
+      "slug": "k-1600-b",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "2T16",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "0F51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00010*03",
+                "e1*168/2013*00010*04",
+                "e1*168/2013*00010*05"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0F51",
+              "version": "AH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00010*04",
+                "e1*168/2013*00010*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "ST16",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0F61",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00281*00",
+                "e1*168/2013*00281*01",
+                "e1*168/2013*00281*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "0F61",
+              "version": "AH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00281*00",
+                "e1*168/2013*00281*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1600 GT",
+      "slug": "k-1600-gt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "2T16",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "0F01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00010*01",
+                "e1*168/2013*00010*02",
+                "e1*168/2013*00010*03",
+                "e1*168/2013*00010*04",
+                "e1*168/2013*00010*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "K16GT",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "0601",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0498*00",
+                "e1*2002/24*0498*01",
+                "e1*2002/24*0498*02",
+                "e1*2002/24*0498*03",
+                "e1*2002/24*0498*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "ST16",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0F21",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00281*00",
+                "e1*168/2013*00281*01",
+                "e1*168/2013*00281*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1600 GTL",
+      "slug": "k-1600-gtl",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "2T16",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "0F02",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00010*02",
+                "e1*168/2013*00010*03",
+                "e1*168/2013*00010*04",
+                "e1*168/2013*00010*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "K16GT",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "0602",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0498*00",
+                "e1*2002/24*0498*01",
+                "e1*2002/24*0498*02",
+                "e1*2002/24*0498*03",
+                "e1*2002/24*0498*04",
+                "e1*2002/24*0498*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "ST16",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0F31",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00281*00",
+                "e1*168/2013*00281*01",
+                "e1*168/2013*00281*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K 1600 GTL EXCLUSIVE",
+      "slug": "k-1600-gtl-exclusive",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "K16GT",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "0603",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0498*02",
+                "e1*2002/24*0498*03",
+                "e1*2002/24*0498*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M 1000 R",
+      "slug": "m-1000-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "SM99",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "0E81",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00233*01",
+                "e1*168/2013*00233*02",
+                "e1*168/2013*00233*03"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "0E81",
+              "version": "AG2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00233*02",
+                "e1*168/2013*00233*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "SN99",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0P51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00391*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0P51",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00391*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M 1000 RR",
+      "slug": "m-1000-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "SM99",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "0E71",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00233*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "0P01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00233*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "SR99",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0P41",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00377*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M 1000 XR",
+      "slug": "m-1000-xr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "SX99",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0E91",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00351*00",
+                "e1*168/2013*00351*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1100 S",
+      "slug": "r-1100-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2010,
+          "type": "R11S",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2010,
+              "variant": "0422",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0210*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1150 GS ADVENTURE",
+      "slug": "r-1150-gs-adventure",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2007,
+          "type": "R11R",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2007,
+              "variant": "0441",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0216*00",
+                "e1*2002/24*0216*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1150 R",
+      "slug": "r-1150-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2006,
+          "type": "R11R",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2006,
+              "variant": "0429",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0216*00",
+                "e1*2002/24*0216*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1150 RS",
+      "slug": "r-1150-rs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2005,
+          "type": "R11RT",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "0447",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0215*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1150 RT",
+      "slug": "r-1150-rt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2006,
+          "type": "R11RT",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2006,
+              "variant": "0419",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0215*00",
+                "e1*2002/24*0215*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 12",
+      "slug": "r-12",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "GN12",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0N51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00341*00",
+                "e1*168/2013*00341*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 C",
+      "slug": "r-1200-c",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2006,
+          "type": "R2C",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2006,
+              "variant": "0329",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0192*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 C INDEPENDENT",
+      "slug": "r-1200-c-independent",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2005,
+          "type": "R2C",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2005,
+              "variant": "0362",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0192*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 CL",
+      "slug": "r-1200-cl",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2004,
+          "type": "K30",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2004,
+              "variant": "0442",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0195*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 C MONTAUK",
+      "slug": "r-1200-c-montauk",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2003,
+          "to": 2005,
+          "type": "R2C",
+          "variants": [
+            {
+              "from": 2003,
+              "to": 2005,
+              "variant": "0309",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0192*00",
+                "e1*2002/24*0192*00",
+                "e1*2002/24*0192*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 GS",
+      "slug": "r-1200-gs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "1G12",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "0A01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00006*00"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "0A01",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00006*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "0A51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00006*01",
+                "e1*168/2013*00006*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "0A51",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00006*01",
+                "e1*168/2013*00006*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "0A51",
+              "version": "AF",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00006*01",
+                "e1*168/2013*00006*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2004,
+          "to": 2015,
+          "type": "R12",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "0303",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0199*06",
+                "e1*2002/24*0199*07",
+                "e1*2002/24*0199*08",
+                "e1*2002/24*0199*06",
+                "e1*2002/24*0199*07",
+                "e1*2002/24*0199*08"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2015,
+              "variant": "0307",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0199*00",
+                "e1*2002/24*0199*01",
+                "e1*2002/24*0199*02",
+                "e1*2002/24*0199*04",
+                "e1*2002/24*0199*05",
+                "e1*2002/24*0199*03",
+                "e1*2002/24*0199*00",
+                "e1*2002/24*0199*04"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2009,
+              "variant": "0307",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0199*00",
+                "e1*2002/24*0199*05",
+                "e1*2002/24*0199*03",
+                "e1*2002/24*0199*00",
+                "e1*2002/24*0199*05"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "0450",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0199*09",
+                "e1*2002/24*0199*10",
+                "e1*2002/24*0199*11",
+                "e1*2002/24*0199*10"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "R12W",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "0A01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0584*00",
+                "e1*2002/24*0584*01",
+                "e1*2002/24*0584*02",
+                "e1*2002/24*0584*03",
+                "e1*2002/24*0584*04",
+                "e1*2002/24*0584*05"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "0A01",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0584*00",
+                "e1*2002/24*0584*01",
+                "e1*2002/24*0584*02",
+                "e1*2002/24*0584*03",
+                "e1*2002/24*0584*04",
+                "e1*2002/24*0584*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 GS ADVENTURE",
+      "slug": "r-1200-gs-adventure",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "1G12",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "0A02",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00006*00",
+                "e1*168/2013*00006*01",
+                "e1*168/2013*00006*02"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "0A02",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00006*00",
+                "e1*168/2013*00006*01",
+                "e1*168/2013*00006*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "R12",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "0380",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0199*06",
+                "e1*2002/24*0199*07",
+                "e1*2002/24*0199*08",
+                "e1*2002/24*0199*07"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "0382",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0199*04",
+                "e1*2002/24*0199*05",
+                "e1*2002/24*0199*03",
+                "e1*2002/24*0199*03"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "0382",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0199*05",
+                "e1*2002/24*0199*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "0470",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0199*09",
+                "e1*2002/24*0199*10",
+                "e1*2002/24*0199*11",
+                "e1*2002/24*0199*09",
+                "e1*2002/24*0199*10",
+                "e1*2002/24*0199*11"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "R12W",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "0A02",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0584*01",
+                "e1*2002/24*0584*02",
+                "e1*2002/24*0584*03",
+                "e1*2002/24*0584*04",
+                "e1*2002/24*0584*05"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "0A02",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0584*03",
+                "e1*2002/24*0584*04",
+                "e1*2002/24*0584*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 R",
+      "slug": "r-1200-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "1R12",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "0A04",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00008*00",
+                "e1*168/2013*00008*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "R12WR",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "0A04",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0650*00",
+                "e1*2002/24*0650*01",
+                "e1*2002/24*0650*02",
+                "e1*2002/24*0650*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "R1ST",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2013,
+              "variant": "0378",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0230*02",
+                "e1*2002/24*0230*03",
+                "e1*2002/24*0230*04",
+                "e1*2002/24*0230*05",
+                "e1*2002/24*0230*06"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "0400",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0230*07",
+                "e1*2002/24*0230*08",
+                "e1*2002/24*0230*09",
+                "e1*2002/24*0230*10",
+                "e1*2002/24*0230*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 RS",
+      "slug": "r-1200-rs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "1R12",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "0A05",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00008*00",
+                "e1*168/2013*00008*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "R12WR",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "0A05",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0650*01",
+                "e1*2002/24*0650*02",
+                "e1*2002/24*0650*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 RT",
+      "slug": "r-1200-rt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "1T12",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "0A03",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00007*00",
+                "e1*168/2013*00007*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "0A03",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00007*00",
+                "e1*168/2013*00007*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "0A03",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00007*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2005,
+          "to": 2015,
+          "type": "R12T",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2011,
+              "variant": "0368",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0228*00",
+                "e1*2002/24*0228*01",
+                "e1*2002/24*0228*02",
+                "e1*2002/24*0228*03",
+                "e1*2002/24*0228*04",
+                "e1*2002/24*0228*05",
+                "e1*2002/24*0228*06",
+                "e1*2002/24*0228*07",
+                "e1*2002/24*0228*00",
+                "e1*2002/24*0228*01",
+                "e1*2002/24*0228*03",
+                "e1*2002/24*0228*06",
+                "e1*2002/24*0228*07"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "0430",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0228*08",
+                "e1*2002/24*0228*09",
+                "e1*2002/24*0228*10"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "R12WT",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "0A03",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0613*00",
+                "e1*2002/24*0613*01",
+                "e1*2002/24*0613*02",
+                "e1*2002/24*0613*03",
+                "e1*2002/24*0613*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 S",
+      "slug": "r-1200-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "R12S",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "0366",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0284*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1200 ST",
+      "slug": "r-1200-st",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2013,
+          "type": "R1ST",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2013,
+              "variant": "0328",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0230*00",
+                "e1*2002/24*0230*01",
+                "e1*2002/24*0230*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1250 GS",
+      "slug": "r-1250-gs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2024,
+          "type": "1G13",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0J91",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0J91",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "0J91",
+              "version": "ACG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0J91",
+              "version": "AF",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "0J91",
+              "version": "AFG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0J91",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0M01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*01",
+                "e1*168/2013*00071*02",
+                "e1*168/2013*00071*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "0M01",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*01",
+                "e1*168/2013*00071*02",
+                "e1*168/2013*00071*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "0M01",
+              "version": "AF",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*01",
+                "e1*168/2013*00071*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "0M01",
+              "version": "AFG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "0M01",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*01",
+                "e1*168/2013*00071*02",
+                "e1*168/2013*00071*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1250 GS Adventure",
+      "slug": "r-1250-gs-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "1G13",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "0M11",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*03",
+                "e1*168/2013*00071*01",
+                "e1*168/2013*00071*02",
+                "e1*168/2013*00071*03"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0J51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "0J51",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "0J51",
+              "version": "ACG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "0J51",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0M11",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*01",
+                "e1*168/2013*00071*02",
+                "e1*168/2013*00071*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "0M11",
+              "version": "ACG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "0M11",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00071*01",
+                "e1*168/2013*00071*02",
+                "e1*168/2013*00071*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1250 R",
+      "slug": "r-1250-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2025,
+          "type": "1R13",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2023,
+              "variant": "0J71",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00094*00",
+                "e1*168/2013*00094*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "0J71",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00094*00",
+                "e1*168/2013*00094*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "0M71",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00094*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "0M71",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00094*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1250 RS",
+      "slug": "r-1250-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2025,
+          "type": "1R13",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2023,
+              "variant": "0J81",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00094*00",
+                "e1*168/2013*00094*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "0J81",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00094*00",
+                "e1*168/2013*00094*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "0M81",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00094*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "0M81",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00094*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1250 RT",
+      "slug": "r-1250-rt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "1T13",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0J61",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00093*00",
+                "e1*168/2013*00093*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "0J61",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00093*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "0J61",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00093*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "0L01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00093*03",
+                "e1*168/2013*00093*04"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "0L01",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00093*03",
+                "e1*168/2013*00093*04"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "0L01",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00093*03",
+                "e1*168/2013*00093*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0L01",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00093*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 12 G-S",
+      "slug": "r-12-g-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "GN12",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0N21",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00341*01",
+                "e1*168/2013*00341*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0N21",
+              "version": "AF1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00341*01",
+                "e1*168/2013*00341*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 12 nineT",
+      "slug": "r-12-ninet",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "GN12",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0N01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00341*00",
+                "e1*168/2013*00341*01",
+                "e1*168/2013*00341*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 12 NINET A2",
+      "slug": "r-12-ninet-a2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "GN12R",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0N11",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00342*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1300 GS",
+      "slug": "r-1300-gs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "GG13",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*00",
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*00",
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF1G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*00",
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF1G1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*00",
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF2G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*00",
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*03"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF2K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF3G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*03"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF3G1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AF3K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*00",
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AG1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M21",
+              "version": "AK",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1300 GS Adventure",
+      "slug": "r-1300-gs-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "GG13",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AF1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "0M31",
+              "version": "AF1G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AF1G1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AF1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AF3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AF3G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AF3G1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AF3K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AG1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*03"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0M31",
+              "version": "AK",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00326*01",
+                "e1*168/2013*00326*02",
+                "e1*168/2013*00326*03",
+                "e1*168/2013*00326*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1300 R",
+      "slug": "r-1300-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "GR13",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00",
+                "e1*168/2013*00406*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M51",
+              "version": "AF1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00",
+                "e1*168/2013*00406*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0M51",
+              "version": "AF1G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M51",
+              "version": "AF1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00",
+                "e1*168/2013*00406*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0M51",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0M51",
+              "version": "AG1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00",
+                "e1*168/2013*00406*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M51",
+              "version": "AK",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00",
+                "e1*168/2013*00406*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1300 RS",
+      "slug": "r-1300-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "GR13",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M61",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00",
+                "e1*168/2013*00406*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M61",
+              "version": "AF1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00",
+                "e1*168/2013*00406*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M61",
+              "version": "AF1G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00",
+                "e1*168/2013*00406*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0M61",
+              "version": "AF1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0M61",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M61",
+              "version": "AG1K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M61",
+              "version": "AK",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00406*00",
+                "e1*168/2013*00406*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 1300 RT",
+      "slug": "r-1300-rt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "GT13",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M41",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00396*00",
+                "e1*168/2013*00396*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M41",
+              "version": "ADL",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00396*00",
+                "e1*168/2013*00396*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0M41",
+              "version": "AK",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00396*00",
+                "e1*168/2013*00396*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 18",
+      "slug": "r-18",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "RH18",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "0L11",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00213*00",
+                "e1*168/2013*00213*02",
+                "e1*168/2013*00213*03"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0L11",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00213*03"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0N71",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00213*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 18 B",
+      "slug": "r-18-b",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "RH18",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0L31",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00213*01",
+                "e1*168/2013*00213*02",
+                "e1*168/2013*00213*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 18 Classic",
+      "slug": "r-18-classic",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "RH18",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "0L21",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00213*00",
+                "e1*168/2013*00213*02",
+                "e1*168/2013*00213*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 18 Roctane",
+      "slug": "r-18-roctane",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "RH18",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0N61",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00213*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 18 Transcontinental",
+      "slug": "r-18-transcontinental",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "RH18",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0L41",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00213*01",
+                "e1*168/2013*00213*02",
+                "e1*168/2013*00213*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R 850 R",
+      "slug": "r-850-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "R11R",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "0428",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0216*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R NINET",
+      "slug": "r-ninet",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "RN12",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0L51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00225*00",
+                "e1*168/2013*00225*01",
+                "e1*168/2013*00225*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "1N12",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "0J01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00009*01",
+                "e1*168/2013*00009*02",
+                "e1*168/2013*00009*03",
+                "e1*168/2013*00009*04",
+                "e1*168/2013*00009*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "R1ST",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "0A06",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0230*11",
+                "e1*2002/24*0230*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R NINE T PURE",
+      "slug": "r-nine-t-pure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "1N12",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "0J11",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00009*01",
+                "e1*168/2013*00009*02",
+                "e1*168/2013*00009*03",
+                "e1*168/2013*00009*04",
+                "e1*168/2013*00009*05"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "0J11",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00009*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "RN12",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "0L61",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00225*01",
+                "e1*168/2013*00225*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "0L61",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00225*01",
+                "e1*168/2013*00225*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "0L61",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00225*00",
+                "e1*168/2013*00225*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "RN12R",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0M91",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00224*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R NINET PURE A2",
+      "slug": "r-ninet-pure-a2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "RN12R",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0M91",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00224*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0M91",
+              "version": "BG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00224*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R NINE T RACER",
+      "slug": "r-nine-t-racer",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "1N12",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "0J21",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00009*01",
+                "e1*168/2013*00009*02",
+                "e1*168/2013*00009*03",
+                "e1*168/2013*00009*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R NINE T SCRAMBLER",
+      "slug": "r-nine-t-scrambler",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "1N12",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "0J31",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00009*00",
+                "e1*168/2013*00009*01",
+                "e1*168/2013*00009*02",
+                "e1*168/2013*00009*03",
+                "e1*168/2013*00009*04",
+                "e1*168/2013*00009*05"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "0J31",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00009*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "RN12",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0L71",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00225*00",
+                "e1*168/2013*00225*01",
+                "e1*168/2013*00225*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R NINE T URBAN G-S",
+      "slug": "r-nine-t-urban-g-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "1N12",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "0J41",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00009*02",
+                "e1*168/2013*00009*03",
+                "e1*168/2013*00009*04",
+                "e1*168/2013*00009*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "RN12",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "0L91",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00225*01",
+                "e1*168/2013*00225*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "0L91",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00225*00",
+                "e1*168/2013*00225*01",
+                "e1*168/2013*00225*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S 1000 R",
+      "slug": "s-1000-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "2R10",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "0D52",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00012*00",
+                "e1*168/2013*00012*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "2R99",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "0E51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00091*03",
+                "e1*168/2013*00091*04",
+                "e1*168/2013*00091*05",
+                "e1*168/2013*00091*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "K10",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "0D02",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0421*05",
+                "e1*2002/24*0421*06",
+                "e1*2002/24*0421*07",
+                "e1*2002/24*0421*08",
+                "e1*2002/24*0421*09"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "SN99",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0P31",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00391*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0P31",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00391*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S 1000 RR",
+      "slug": "s-1000-rr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "2R10",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "0D50",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00012*00",
+                "e1*168/2013*00012*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "0D50",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00012*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "2R99",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "0E21",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00091*00",
+                "e1*168/2013*00091*01",
+                "e1*168/2013*00091*02",
+                "e1*168/2013*00091*03",
+                "e1*168/2013*00091*04"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0E21",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00091*02",
+                "e1*168/2013*00091*03",
+                "e1*168/2013*00091*04"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "0E21",
+              "version": "AG2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00091*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "0E61",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00091*05",
+                "e1*168/2013*00091*06"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0E61",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00091*05",
+                "e1*168/2013*00091*06"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "0E61",
+              "version": "AG2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00091*05",
+                "e1*168/2013*00091*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "2R99R",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0E21",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00092*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0E21",
+              "version": "BG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00092*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "K10",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "0507",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0421*01",
+                "e1*2002/24*0421*02",
+                "e1*2002/24*0421*01"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "0524",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0421*03",
+                "e1*2002/24*0421*04",
+                "e1*2002/24*0421*03"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "0524",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0421*04"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "0D10",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0421*06",
+                "e1*2002/24*0421*07",
+                "e1*2002/24*0421*08",
+                "e1*2002/24*0421*09"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "0D10",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0421*08"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "SR99",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0P21",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00377*01",
+                "e1*168/2013*00377*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0P21",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00377*01",
+                "e1*168/2013*00377*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0P21",
+              "version": "AG2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00377*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S 1000 XR",
+      "slug": "s-1000-xr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "2X10",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "0D03",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00014*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "0D03",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00014*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "2X99",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0E41",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00162*00",
+                "e1*168/2013*00162*01",
+                "e1*168/2013*00162*02",
+                "e1*168/2013*00162*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "0E41",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00162*00",
+                "e1*168/2013*00162*01",
+                "e1*168/2013*00162*02",
+                "e1*168/2013*00162*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "0E41",
+              "version": "ACG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00162*02",
+                "e1*168/2013*00162*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0E41",
+              "version": "AG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00162*01",
+                "e1*168/2013*00162*02",
+                "e1*168/2013*00162*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "K10",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "0D03",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0421*07",
+                "e1*2002/24*0421*08",
+                "e1*2002/24*0421*09"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "0D03",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0421*07",
+                "e1*2002/24*0421*08",
+                "e1*2002/24*0421*09"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "SX99",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0P11",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00351*00",
+                "e1*168/2013*00351*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0P11",
+              "version": "AF1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00351*00",
+                "e1*168/2013*00351*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0P11",
+              "version": "AF1G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00351*00",
+                "e1*168/2013*00351*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0P11",
+              "version": "AG1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00351*00",
+                "e1*168/2013*00351*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C1",
+      "slug": "c1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "C1-200",
+      "slug": "c1-200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "F 650",
+      "slug": "f-650",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "F 650 GD",
+      "slug": "f-650-gd",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "F 650 ST",
+      "slug": "f-650-st",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K1",
+      "slug": "k1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K 100",
+      "slug": "k-100",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K 100 LT",
+      "slug": "k-100-lt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K100RS",
+      "slug": "k100rs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K 100 RT",
+      "slug": "k-100-rt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K1100LT",
+      "slug": "k1100lt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K 1100 RS",
+      "slug": "k-1100-rs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K2LT",
+      "slug": "k2lt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K 75",
+      "slug": "k-75",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K75RT",
+      "slug": "k75rt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "K 75 S",
+      "slug": "k-75-s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 100 G-S",
+      "slug": "r-100-g-s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R100R",
+      "slug": "r100r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R100R MYSTIC",
+      "slug": "r100r-mystic",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 100 RS",
+      "slug": "r-100-rs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 100 RT",
+      "slug": "r-100-rt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 1100 GS",
+      "slug": "r-1100-gs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R1100R",
+      "slug": "r1100r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R1100RS",
+      "slug": "r1100rs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 1100RT",
+      "slug": "r-1100rt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 1150 GS",
+      "slug": "r-1150-gs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 1150 R ROCKSTER",
+      "slug": "r-1150-r-rockster",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 80",
+      "slug": "r-80",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 80 G-S",
+      "slug": "r-80-g-s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R80R",
+      "slug": "r80r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 80 RT",
+      "slug": "r-80-rt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 850 C",
+      "slug": "r-850-c",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 850 GS",
+      "slug": "r-850-gs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "R 850 RT",
+      "slug": "r-850-rt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

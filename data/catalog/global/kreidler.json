@@ -1,0 +1,601 @@
+{
+  "brand": "kreidler",
+  "label": "KREIDLER",
+  "models": [
+    {
+      "name": "CR125",
+      "slug": "cr125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "QM125-3X",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FS",
+      "slug": "fs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "FS",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "S1",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0352*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INSIGNIO 2.0 125 DD",
+      "slug": "insignio-2-0-125-dd",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "T74",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0592*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INSIGNIO 250",
+      "slug": "insignio-250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "JS",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "25",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0339*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RMC-E 125",
+      "slug": "rmc-e-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2011,
+          "type": "DS",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "13",
+              "version": "D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0340*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "13",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0340*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET 125",
+      "slug": "street-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "KR004Q",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "V125-U",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0429*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CARLINO",
+      "slug": "carlino",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "CA50",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "ZN25",
+              "version": "CAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0502*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "ZN25A",
+              "version": "CAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0502*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "ZN45",
+              "version": "CAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0502*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FLORY",
+      "slug": "flory",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "CA50",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "ZN25A",
+              "version": "CAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0502*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JIGGER",
+      "slug": "jigger",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "GY",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "00",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0354*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "02",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0354*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "09",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0354*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "11",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0354*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MSG",
+      "slug": "msg",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2015,
+          "type": "MSG",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "8",
+              "version": "D",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*0373*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "9",
+              "version": "C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*0373*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "9",
+              "version": "E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*0373*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "J",
+              "version": "D",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*0373*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "K",
+              "version": "C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*0373*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "K",
+              "version": "E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*0373*01",
+                "e9*2002/24*0373*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RMC-E 50",
+      "slug": "rmc-e-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "SG",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "00",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*00",
+                "e9*2002/24*0336*01",
+                "e9*2002/24*0336*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "00",
+              "version": "F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*01",
+                "e9*2002/24*0336*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "00",
+              "version": "R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*01",
+                "e9*2002/24*0336*03",
+                "e9*2002/24*0336*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "00",
+              "version": "S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "00",
+              "version": "V",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "01",
+              "version": "F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*00",
+                "e9*2002/24*0336*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "01",
+              "version": "R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*01",
+                "e9*2002/24*0336*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "01",
+              "version": "S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*01",
+                "e9*2002/24*0336*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "01",
+              "version": "V",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*03",
+                "e9*2002/24*0336*03"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "02",
+              "version": "M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*05"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "02",
+              "version": "X",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "06",
+              "version": "S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "06",
+              "version": "Y",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "08",
+              "version": "S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "08",
+              "version": "Y",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0336*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERMOTO 50 DD",
+      "slug": "supermoto-50-dd",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "STR50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "VABENE",
+      "slug": "vabene",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "VB50",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "25",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0488*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "45",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0488*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS",
+      "slug": "rs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

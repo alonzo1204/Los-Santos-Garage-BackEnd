@@ -1,0 +1,865 @@
+{
+  "brand": "benzhou",
+  "label": "BENZHOU",
+  "models": [
+    {
+      "name": "YY125T-25L",
+      "slug": "yy125t-25l",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "YY125T-25L",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "25 SIXTIES",
+      "slug": "25-sixties",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "YY50QT-21",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-21B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1261*03",
+                "e4*2002/24*1261*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "YY50QT",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "50RETRO",
+      "slug": "50retro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2018,
+          "type": "YY50QT-21",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "00",
+              "version": "YY50QT-21A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1261*03",
+                "e4*2002/24*1261*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "00",
+              "version": "YY50QT-21B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1261*03",
+                "e4*2002/24*1261*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AIYUMO YOUNG",
+      "slug": "aiyumo-young",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "YY50QT-6",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "00",
+              "version": "YY50QT-6-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0714*14"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ARUBA 50",
+      "slug": "aruba-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "YY50QT-6",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "00",
+              "version": "YY50QT-6-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0714*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BTC CLASSIC 50",
+      "slug": "btc-classic-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "YY50QT-31",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "YY50QT-31-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAPRI 50",
+      "slug": "capri-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "YY50QT-31",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "00",
+              "version": "YY50QT-31-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*03",
+                "e4*2002/24*2145*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-31-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*03",
+                "e4*2002/24*2145*04",
+                "e4*2002/24*2145*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CLASSIC50",
+      "slug": "classic50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "YY50QT-31",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-31-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*03",
+                "e4*2002/24*2145*03",
+                "e4*2002/24*2145*01",
+                "e4*2002/24*2145*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "00",
+              "version": "YY50QT-31-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*03",
+                "e4*2002/24*2145*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DOLCEVITA 50",
+      "slug": "dolcevita-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "YY50QT-15",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "00",
+              "version": "YY50QT-15-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0354*08"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "00",
+              "version": "YY50QT-15-02A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0354*08",
+                "e4*2002/24*0354*07",
+                "e4*2002/24*0354*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FUN",
+      "slug": "fun",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2014,
+          "type": "YY50QT-8A",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "00",
+              "version": "YY50QT-8A-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2790*01"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "00",
+              "version": "YY50QT-8A-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2790*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IVA LUX50",
+      "slug": "iva-lux50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "YY50QT-39",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "00",
+              "version": "YY50QT-39A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2597*00",
+                "e4*2002/24*2597*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "00",
+              "version": "YY50QT-39B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2597*00",
+                "e4*2002/24*2597*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LIGHT 50",
+      "slug": "light-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "YY50QT",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "00",
+              "version": "YY50QT-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0323*09",
+                "e4*2002/24*0323*11"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "YY50QT-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0323*13"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0323*09",
+                "e4*2002/24*0323*11",
+                "e4*2002/24*0323*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PYTHON 50",
+      "slug": "python-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "YY50QT-6",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "00",
+              "version": "YY50QT-6-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0714*06",
+                "e4*2002/24*0714*10"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "00",
+              "version": "YY50QT-6-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0714*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RETRO50",
+      "slug": "retro50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "YY50QT-8A",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "YY50QT-8A-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2790*01"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "00",
+              "version": "YY50QT-8A-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2790*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROMA",
+      "slug": "roma",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "YY50QT-15",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-15-02A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0354*08",
+                "e4*2002/24*0354*04"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2016,
+              "variant": "00",
+              "version": "YY50QT-15-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0354*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "URBAN BIKE",
+      "slug": "urban-bike",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "YY50QT-6",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "YY50QT-6-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0714*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YY50QT",
+      "slug": "yy50qt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "YY50QT",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-10B",
+      "slug": "yy50qt-10b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "YY50QT-10B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-15",
+      "slug": "yy50qt-15",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "YY50QT-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-21",
+      "slug": "yy50qt-21",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "YY50QT-21",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-24",
+      "slug": "yy50qt-24",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "YY50QT-24",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "00",
+              "version": "YY50QT-24A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2291*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "00",
+              "version": "YY50QT-24B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2291*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-25",
+      "slug": "yy50qt-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "YY50QT-25",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-25A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1643*00",
+                "e4*2002/24*1643*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "00",
+              "version": "YY50QT-25A-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1643*01",
+                "e4*2002/24*1643*02",
+                "e4*2002/24*1643*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-28",
+      "slug": "yy50qt-28",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "YY50QT-28",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-31",
+      "slug": "yy50qt-31",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2015,
+          "type": "YY50QT-31",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "00",
+              "version": "YY50QT-31-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "00",
+              "version": "YY50QT-31-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-5",
+      "slug": "yy50qt-5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "YY50QT-5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-6",
+      "slug": "yy50qt-6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "YY50QT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-7",
+      "slug": "yy50qt-7",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "YY50QT-7",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "00",
+              "version": "YY50QT-7A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1698*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-7A",
+      "slug": "yy50qt-7a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "YY50QT-7A",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "00",
+              "version": "YY50QT-7A-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1971*00",
+                "e4*2002/24*1971*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "00",
+              "version": "YY50QT-7A-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1971*00",
+                "e4*2002/24*1971*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "00",
+              "version": "YY50QT-7A-04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1971*00",
+                "e4*2002/24*1971*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YY7QTD-25",
+      "slug": "yy7qtd-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "YY7QTD-25",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "00",
+              "version": "YY7QTD-25-03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1517*03",
+                "e4*2002/24*1517*03"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

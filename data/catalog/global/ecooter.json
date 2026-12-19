@@ -1,0 +1,206 @@
+{
+  "brand": "ecooter",
+  "label": "ECOOTER",
+  "models": [
+    {
+      "name": "ECOOTER E2",
+      "slug": "ecooter-e2",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "TDU11907MZ2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11389*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "TDU11907MZ",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11376*00",
+                "e9*168/2013*11376*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11376*00",
+                "e9*168/2013*11376*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E3",
+      "slug": "e3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "E3-1",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01632*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01632*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ECOOTER E1",
+      "slug": "ecooter-e1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "TDZ11701MZ",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11127*03"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "02",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11127*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ET2",
+      "slug": "et2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "DY800DT-2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01193*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01193*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ET3",
+      "slug": "et3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "ET3",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01406*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01406*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

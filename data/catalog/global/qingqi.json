@@ -1,0 +1,192 @@
+{
+  "brand": "qingqi",
+  "label": "QINGQI",
+  "models": [
+    {
+      "name": "DICE",
+      "slug": "dice",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "QM125-3X",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KREIDLER",
+      "slug": "kreidler",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "QM125-3X",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "QM200GY",
+      "slug": "qm200gy",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "QM200GY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YUKI 250 VISTA",
+      "slug": "yuki-250-vista",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "QM 250",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FB50QT-6A",
+      "slug": "fb50qt-6a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "QM50QT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FQ50QT-2",
+      "slug": "fq50qt-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "QM50QT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "QM50QT-6",
+      "slug": "qm50qt-6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "QM50QT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "QM50T-10A(A)",
+      "slug": "qm50t-10a-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "QM50T-10A(A)",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "QM50T-10A(B)",
+      "slug": "qm50t-10a-b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "QM50T-10A(B)",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "QM50T-10R",
+      "slug": "qm50t-10r",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "QM50T-10R",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "00",
+              "version": "QM50T-10R-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1924*00",
+                "e4*2002/24*1924*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "00",
+              "version": "QM50T-10R-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1924*00",
+                "e4*2002/24*1924*01",
+                "e4*2002/24*1924*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "00",
+              "version": "QM50T-10R-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1924*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

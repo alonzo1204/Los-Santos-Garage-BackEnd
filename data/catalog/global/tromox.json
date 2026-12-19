@@ -1,0 +1,68 @@
+{
+  "brand": "tromox",
+  "label": "TROMOX",
+  "models": [
+    {
+      "name": "UKKO S",
+      "slug": "ukko-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MS4000D",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01345*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MINO",
+      "slug": "mino",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MS1200DQ",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11634*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "04",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11634*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

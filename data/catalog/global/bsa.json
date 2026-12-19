@@ -1,0 +1,96 @@
+{
+  "brand": "bsa",
+  "label": "BSA",
+  "models": [
+    {
+      "name": "BANTAM",
+      "slug": "bantam",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "B2",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00467*00",
+                "e5*168/2013*00467*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GOLDSTAR",
+      "slug": "goldstar",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "B101",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11931*02",
+                "e9*168/2013*11931*04"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "B1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11931*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER",
+      "slug": "scrambler",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "B101",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "B4",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11931*05"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

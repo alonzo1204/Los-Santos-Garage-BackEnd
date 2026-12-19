@@ -1,0 +1,53 @@
+{
+  "brand": "valenti-racing",
+  "label": "VALENTI RACING",
+  "models": [
+    {
+      "name": "250RMZ",
+      "slug": "250rmz",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "250RMZ",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RM450X",
+      "slug": "rm450x",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "RM450X",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RM450Z",
+      "slug": "rm450z",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "RM450Z",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "brand": "cineco",
+  "label": "CINECO",
+  "models": [
+    {
+      "name": "ES5",
+      "slug": "es5",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "ZS3000DT-2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01400*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "brand": "rgnt",
+  "label": "RGNT",
+  "models": [
+    {
+      "name": "RGNT NO.1",
+      "slug": "rgnt-no-1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "01",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "CLASSIC",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11671*00",
+                "e9*168/2013*11671*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "CLASSIC",
+              "version": "SE(L)",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11671*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "SCRAMBLER",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11671*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "SCRAMBLER",
+              "version": "SE(L)",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11671*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RGNT TURBO",
+      "slug": "rgnt-turbo",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "01",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "TURBO",
+              "version": "S",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11671*04"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "dependsOn": [
+    "../models.json",
+    "../taxonomy.json",
+    "../regions.json"
+  ],
+  "counts": {
+    "brands": 318,
+    "models": 5343,
+    "generations": 5212,
+    "variants": 6965,
+    "excluded": {
+      "L1 scope": 4664,
+      "version/fuel": 2324,
+      "type": 509,
+      "label": 1417,
+      "historical singleton or pair": 2190
+    }
+  },
+  "sources": {
+    "nl0": {
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=merk%2Chandelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer%2Cmin%28datum_eerste_toelating%29+as+lo%2Cmax%28datum_eerste_toelating%29+as+hi%2Ccount%28*%29+as+n&%24where=voertuigsoort%3D%27Motorfiets%27+AND+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+AND+%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24group=merk%2Chandelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer&%24order=merk%2Chandelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer&%24limit=40000&%24offset=0",
+      "date": "2026-12-19T19:13:33.051Z",
+      "count": 9803
+    },
+    "l10": {
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=merk%2Chandelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer%2Cmin%28datum_eerste_toelating%29+as+lo%2Cmax%28datum_eerste_toelating%29+as+hi%2Ccount%28*%29+as+n&%24where=voertuigsoort%3D%27Bromfiets%27+AND+europese_voertuigcategorie%3D%27L1%27+AND+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+AND+%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24group=merk%2Chandelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer&%24order=merk%2Chandelsbenaming%2Ctype%2Cvariant%2Cuitvoering%2Ctypegoedkeuringsnummer&%24limit=40000&%24offset=0",
+      "date": "2026-12-19T19:18:39.319Z",
+      "count": 10896
+    },
+    "fuel0": {
+      "url": "https://opendata.rdw.nl/resource/gr7t-qfnb.json?%24select=typegoedkeuringsnummer%2Ccodevarianttgk%2Ccodeuitvoeringtgk%2Ccodeenergiebron&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevarianttgk%2Ccodeuitvoeringtgk%2Ccodeenergiebron&%24limit=40000&%24offset=0",
+      "date": "2026-12-19T19:13:37.350Z",
+      "count": 40000
+    },
+    "fuel40000": {
+      "url": "https://opendata.rdw.nl/resource/gr7t-qfnb.json?%24select=typegoedkeuringsnummer%2Ccodevarianttgk%2Ccodeuitvoeringtgk%2Ccodeenergiebron&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevarianttgk%2Ccodeuitvoeringtgk%2Ccodeenergiebron&%24limit=40000&%24offset=40000",
+      "date": "2026-12-19T19:13:42.208Z",
+      "count": 40000
+    },
+    "fuel80000": {
+      "url": "https://opendata.rdw.nl/resource/gr7t-qfnb.json?%24select=typegoedkeuringsnummer%2Ccodevarianttgk%2Ccodeuitvoeringtgk%2Ccodeenergiebron&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevarianttgk%2Ccodeuitvoeringtgk%2Ccodeenergiebron&%24limit=40000&%24offset=80000",
+      "date": "2026-12-19T19:13:46.373Z",
+      "count": 36713
+    },
+    "factory0": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=0",
+      "date": "2026-12-19T19:14:30.038Z",
+      "count": 40000
+    },
+    "factory40000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=40000",
+      "date": "2026-12-19T19:14:33.758Z",
+      "count": 40000
+    },
+    "factory80000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=80000",
+      "date": "2026-12-19T19:14:37.898Z",
+      "count": 40000
+    },
+    "factory120000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=120000",
+      "date": "2026-12-19T19:14:45.367Z",
+      "count": 40000
+    },
+    "factory160000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=160000",
+      "date": "2026-12-19T19:14:50.003Z",
+      "count": 40000
+    },
+    "factory200000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=200000",
+      "date": "2026-12-19T19:14:54.532Z",
+      "count": 40000
+    },
+    "factory240000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=240000",
+      "date": "2026-12-19T19:14:58.904Z",
+      "count": 40000
+    },
+    "factory280000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=280000",
+      "date": "2026-12-19T19:15:06.288Z",
+      "count": 40000
+    },
+    "factory320000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=320000",
+      "date": "2026-12-19T19:15:13.573Z",
+      "count": 40000
+    },
+    "factory360000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=360000",
+      "date": "2026-12-19T19:15:21.071Z",
+      "count": 40000
+    },
+    "factory400000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=400000",
+      "date": "2026-12-19T19:15:28.406Z",
+      "count": 40000
+    },
+    "factory440000": {
+      "url": "https://opendata.rdw.nl/resource/x5v3-sewk.json?%24select=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24where=%28typegoedkeuringsnummer+like+%27%25*168%2F2013*%25%27+OR+typegoedkeuringsnummer+like+%27%25*2002%2F24*%25%27%29&%24order=typegoedkeuringsnummer%2Ccodevariantgk%2Ccodeuitvoeringtgk%2Ctypeaanduidingfabrikant%2Chandelsbenamingfabrikant&%24limit=40000&%24offset=440000",
+      "date": "2026-12-19T19:15:37.875Z",
+      "count": 23199
+    },
+    "history0": {
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=merk%2Chandelsbenaming%2Ccount%28*%29+as+n&%24where=voertuigsoort%3D%27Motorfiets%27+AND+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+AND+datum_eerste_toelating%3E%3D%2719900101%27+AND+datum_eerste_toelating%3C%2720170101%27&%24group=merk%2Chandelsbenaming&%24order=merk%2Chandelsbenaming&%24limit=40000&%24offset=0",
+      "date": "2026-12-19T19:14:27.440Z",
+      "count": 4698
+    },
+    "us3173": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja ZX-6R"
+    },
+    "us3180": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KLR650"
+    },
+    "us3197": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja ZX-10R"
+    },
+    "us3202": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Vulcan 900"
+    },
+    "us3300": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Vulcan 1700"
+    },
+    "us3387": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja ZX-14R"
+    },
+    "us3390": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Versys 1000"
+    },
+    "us3391": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja 650"
+    },
+    "us3403": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja H2"
+    },
+    "us3404": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Vulcan S"
+    },
+    "us3405": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Versys 650"
+    },
+    "us10658": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KX85"
+    },
+    "us12793": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KX65"
+    },
+    "us12798": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KX450"
+    },
+    "us12803": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KLX140/KLX140R"
+    },
+    "us12951": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KX250"
+    },
+    "us12952": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KLX300R"
+    },
+    "us13103": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Z650"
+    },
+    "us13104": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Z125 PRO"
+    },
+    "us14357": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Versys-X 300"
+    },
+    "us15084": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Z900"
+    },
+    "us18203": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Z900RS"
+    },
+    "us27592": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "W800"
+    },
+    "us27594": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KLX230"
+    },
+    "us27596": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Z400"
+    },
+    "us30858": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KLX230R"
+    },
+    "us31420": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KLX300"
+    },
+    "us32644": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja ZX-4R"
+    },
+    "us34074": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Z500"
+    },
+    "us34077": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja 500"
+    },
+    "us34078": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja 7"
+    },
+    "us34081": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja e-1"
+    },
+    "us36365": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KX112"
+    },
+    "us37247": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KLX110R"
+    },
+    "us37254": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Z650RS"
+    },
+    "us37275": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KLX300SM"
+    },
+    "us37626": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Ninja 1000SX"
+    },
+    "us37883": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KX450X"
+    },
+    "us37891": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "KX250X"
+    },
+    "us38098": {
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformakeyear/make/Kawasaki/modelyear/2024/vehicletype/motorcycle?format=json",
+      "date": "2026-12-19T19:14:01.848Z",
+      "model": "Z7 Hybrid"
+    },
+    "region0": {
+      "market": "PE",
+      "url": "https://roncomotors.com/pantera-150r/",
+      "date": "2026-12-19",
+      "merk": "Ronco",
+      "labels": [
+        "PANTERA 150R"
+      ]
+    },
+    "region1": {
+      "market": "MX",
+      "url": "https://www.italika.mx/diagramas-electricos",
+      "date": "2026-12-19",
+      "merk": "Italika",
+      "labels": [
+        "DT 150 Delivery",
+        "DT 150 Sport",
+        "FT 200"
+      ]
+    },
+    "region2": {
+      "market": "AR",
+      "url": "https://motomel.com.ar/",
+      "date": "2026-12-19",
+      "merk": "Motomel",
+      "labels": [
+        "Shark 150",
+        "Sirius 190 CBS",
+        "S6 250",
+        "Blitz"
+      ]
+    },
+    "region3": {
+      "market": "EC",
+      "url": "https://aktmotos.com/ecuador/nkd-150",
+      "date": "2026-12-19",
+      "merk": "AKT",
+      "labels": [
+        "NKD 150"
+      ]
+    },
+    "region4": {
+      "market": "CO",
+      "url": "https://aktmotos.com/motos-akt/calle/nueva-nkd-125/",
+      "date": "2026-12-19",
+      "merk": "AKT",
+      "labels": [
+        "NKD 125"
+      ]
+    },
+    "region5": {
+      "market": "BR",
+      "url": "https://daframotos.com.br/documentos/pos-vendas-dafra-motos-manual-proprietario-cruisym-150.pdf#page=23",
+      "date": "2026-12-19",
+      "merk": "Dafra",
+      "labels": [
+        "Cruisym 150"
+      ]
+    },
+    "region6": {
+      "market": "IN",
+      "url": "https://www.tvsmotor.com/tvs-apache",
+      "date": "2026-12-19",
+      "merk": "TVS",
+      "labels": [
+        "Apache RTR 160 2V",
+        "Apache RTR 180"
+      ]
+    },
+    "region7": {
+      "market": "CN",
+      "url": "https://cn.cfmoto.com/motorcycles/450sr",
+      "date": "2026-12-19",
+      "merk": "CFMOTO",
+      "labels": [
+        "450SR"
+      ]
+    },
+    "region8": {
+      "market": "ID",
+      "url": "https://www.astra-honda.com/product",
+      "date": "2026-12-19",
+      "merk": "Honda",
+      "labels": [
+        "BeAT",
+        "BeAT Street",
+        "Genio",
+        "Scoopy",
+        "Vario 125"
+      ]
+    },
+    "region9": {
+      "market": "VN",
+      "url": "https://yamaha-motor.com.vn/bang-gia-xe-may/",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "Latte",
+        "Exciter 155 VVA"
+      ]
+    },
+    "region10": {
+      "market": "PK",
+      "url": "https://www.yamaha-motor.com.pk/wp-content/uploads/2018/12/Yamaha%20YBR125G%20Brochure.pdf#page=4",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "YBR125G"
+      ]
+    },
+    "region11": {
+      "market": "PH",
+      "url": "https://aftersales.yamaha-motor.com.ph/model/child-automatic-mio-i125/",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "Mio i125"
+      ]
+    },
+    "region12": {
+      "market": "MY",
+      "url": "https://www.yamaha-motor.com.my/wp-content/uploads/2024/01/24Y16-BRCH.pdf#page=2",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "Y16ZR"
+      ]
+    },
+    "region13": {
+      "market": "TH",
+      "url": "https://www.yamaha-motor.co.th/docs/sustainability-report/sustainability-report-2017-2018-english-version_compressed.pdf?Status=Master&sfvrsn=f0b4da9_2#page=44",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "Grand Filano Hybrid"
+      ]
+    },
+    "region14": {
+      "market": "BD",
+      "url": "https://www.heromotocorp.com/en-bd/products/premium/hunk-price-in-bangladesh.html",
+      "date": "2026-12-19",
+      "merk": "Hero",
+      "labels": [
+        "Hunk"
+      ]
+    },
+    "region15": {
+      "market": "AU",
+      "url": "https://www.yamaha-motor.com.au/land/off-road-motorcycle/enduro/wr450f",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "WR450F"
+      ]
+    },
+    "region16": {
+      "market": "NZ",
+      "url": "https://www.yamaha-motor.co.nz/products/motorcycle/off-road/motocross/yz250",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "YZ250"
+      ]
+    },
+    "region17": {
+      "market": "CA",
+      "url": "https://www.yamaha-motor.ca/en/off-road/motorcycle/motocross/2026-yz125/2026-YZ125T",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "YZ125"
+      ]
+    },
+    "region18": {
+      "market": "ZA",
+      "url": "https://yamaha.co.za/product/xtz125/",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "XTZ125"
+      ]
+    },
+    "region19": {
+      "market": "TR",
+      "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2019/G150/Factsheets/2019-G150_tr-TR.pdf#page=4",
+      "date": "2026-12-19",
+      "merk": "Yamaha",
+      "labels": [
+        "NMAX 155"
+      ]
+    },
+    "region20": {
+      "market": "AE",
+      "url": "https://www.honda.ae/en/motors/adventure/",
+      "date": "2026-12-19",
+      "merk": "Honda",
+      "labels": [
+        "Africa Twin"
+      ]
+    },
+    "region21": {
+      "market": "US",
+      "url": "https://www.imz-ural.com/comparison",
+      "date": "2026-12-19",
+      "merk": "Ural",
+      "labels": [
+        "Gear Up"
+      ]
+    }
+  },
+  "files": {
+    "adams": "aea85f2175d5ed3dc71ad12338c2fec3343414afdf77584a74e4387675e9155e",
+    "adiva": "2cb34167d07d1f2cad1444e772b6c992e4da30dafc987e54989bcc7d20a9a8e0",
+    "admitjet": "3d075a477e5376776b5b2d343329be707896c5405002848739433bb3859e3a64",
+    "aeon-motor": "ecd9df8159425631770adf32e0c55c5a526d42fc2a26c751625223c40bc57ae0",
+    "agm": "4dbeb6a737ac3240b50a57224a98efdaddd5620733d2c9f0965852a2f6025ccc",
+    "ajp": "06827639ce71da7cb1c9590d8315be282b933d2044c498885c9a79e7052cec66",
+    "alfa-scooters": "15486c6c8c59e2978d924a56edc0310b312dac446778a5064bb868d9d4932530",
+    "alrendo": "43548ded37681b26d28270d6e7656e10c243482b0370b323ebbade7965d1bc7d",
+    "andes": "51012f18142d2947a96d7fb5d1925421e75bb514517a922de76177ead10d8ea3",
+    "aprilia": "60ffc559cc22397e903908057cdfee879afba77cd77fe99fd4b99d055a1348a2",
+    "arctic-leopard": "f526a4ff401a6caabbb24d376a4eec033e5457e92eeca5fd8e272450e11bded6",
+    "asiawing": "7dcc10ad30f18563555b99e72aec7cef0296e1e191edf60d85c32a29420624c9",
+    "baotian": "1e9907ef1a0d5d674202a3644a39f1ce1042c1a4486873857a306b116827cd03",
+    "bashan": "658b7320115b07ee9704d04a1617d457cf152e6ff2e74c9616f9fccbfdfd732c",
+    "bazooka": "40f3a505baae79f246716c31589f46f3bb54e0d8d3b16f31bf9d34364c984753",
+    "benda": "dde03f43c7f4015ea33606b216585c91bda7f6ac5aee30a70c26c143b023766f",
+    "benelli": "c3b3463e97878f59dea2ef537f0e6c0213a2d75602bd52d079777ea32b00270b",
+    "benzhou": "bb7b894e9d5b1d9adce0dcdfb0e767670c9fb2933aceef4b881d3c4546fcd29c",
+    "beta": "96ed0884cebac1f5b224bfdf09425cb3afc62828426311d4bc7f5fb014b67977",
+    "bimota": "ea817ab2bcb5047e44650f701e651a52492c0961be4b665ee796af8034cd9bba",
+    "bisan-lifan": "fa396e257640b4d225d94516ae15b62e76b5aa3336924fa1d6dc73e016e757c5",
+    "bluroc-motorcycles": "e23010517cc4eb80ff9a1559a1d716dda9f021d0f586489618b498e8d73c9683",
+    "bmw-motorrad": "52fe9efe55621daf0d1a475cb7d37d78c6c664a7cf5fb32060afcee976efa524",
+    "bobshop": "356976f5a0a889a1cce99e83cf37428409e05b6ef87633d5084dc0db6fdf9cf6",
+    "borile": "61a0affcd84c8db4635b4ed371d12fa440a1919a50f776c84fae693a6e343c29",
+    "borossi": "572beb06239260821389121e5388914a8dd56a9315813bb08c9018f1f49f3b71",
+    "boss-hoss": "57965608dcb00acea58971aef151f516e5e1f328c1c65df4759dd3e2068c7bc4",
+    "brammo": "a11dba261928fb3eb9b4816d93e8720a7680e5133bccc4ea8463c44d2f012175",
+    "brixton": "f1cbf2a8a1df25dc53ae2e419e2c28b29d5ce31f07d98002b36e68d02a0adfc2",
+    "bsa": "9d873b251e93f57a0eaed7485a436b7d104ae58aff03c5f349a3c3eaacfd4536",
+    "btc": "fc0d3fd941557c4fc9e60fc035641aeb7e6a00fc67e85cc740a23390cc0e6d95",
+    "btm": "9f806ebbf00696a43c234ac2f237bed177c4bffc1a12389d6cd91da4727edb9f",
+    "buell": "ec8bbbe6dbb22f34d5d044277a9349276a841e8085de1a1649bc35551cd107bb",
+    "bullit": "096be0425ed1e9cc132106de0ed6ec464a09bc29e472c2213c176a66b9e07229",
+    "cagiva": "c8aab8ab98615d1787a3d895c24383cf2746900907bebf6013a357db28fd6c88",
+    "cake": "5218569507e70e229641b668ed747858a744a0ec996b97907cb1407888ef4cd4",
+    "caofen": "ba16caa13d92dfe817b4159183e4b4680d98d6fa783c4e8818f313826634229b",
+    "capri": "8df4b1f4e903afbcb2fdc11434492e34e9175980cc39013472152f53605ef08a",
+    "cc": "6a99ae2332c5efcaef75d4ebfa498f8f380f2bc251dd469bdd1ba9aaf30226dd",
+    "cezeta-motors-s-r-o": "6c1bbce2d76d6b9d886fd7b991efb64329c4ff80087ccc7dbcc822e8827cd93b",
+    "cfmoto": "d10435389c358632808cbfc05db5bc28e42411e5e469b081f44c48820863da48",
+    "cineco": "6fc9534fad00fc7a70fb7169be8ae2089fd098eaa25375f7e7077ade047f7f50",
+    "cpi": "373ee8f10433793de35b0ab593387132f11369509d05b607fa9ab9334118d4b0",
+    "cr-s": "66492765e348266d7eedab9ad9e437b32bb113341c98e34addbebd702357a56d",
+    "csr": "120b1cbfad7e57af06d55a35ba0c138c7890dc318a75d10ea715a1fcaaf5e429",
+    "dab-motors": "c2df8551dc075133c137837659bba115c430c21ae07c02fbd4ac4a7526aaf266",
+    "daelim": "114ca5f46fe8fbb67d663b6929899ef7fbace647040000c44f42dd1766a20124",
+    "dayang": "4224672e3aeaed6a4613312169f048695e0a7bc93875c82526a926a4dc9b6bc9",
+    "dayi-motor": "3bc3c17b08d25033220cf1d558808df61b7746982726a6303eef2034c8069641",
+    "derbi": "473c67b9d6ac9fdcca721d19bb5226cc2f845d7d0c55fcad441de9c064aa283a",
+    "djjd": "4309b6916c8573c4d23e44c66726144c36556ab0722bbc9145029e5a34a2189a",
+    "dresel-mct": "643d8cb103fa61b51ca52436460c9157f2cbe586f2e2c9a7f06e675846514c83",
+    "ducati": "6c75479ce301a02d54d63d1e3e1029db904a30c9bcf3402b1f6a4ea052c7a07f",
+    "ebr": "b2bb13d04688695adb5484d58e0afccea386e64f007fc9d47bc166b84d7eda03",
+    "e-broh": "7ebbc968b3a0d6df724fff09c861918243c8077153fb3087199b0bae51092bb0",
+    "ecooter": "4ee397b1671c4c4ebbdce7fb9b56d094ad1edb3e54bc88b018b808ae768f66f4",
+    "efun": "e83a6e405f4b860eeec2e8af3f27292063cc8e822b958ebddc8832f473eb74b2",
+    "electric-motion": "f16dea1a4192869b97fbe20949d602002bc5b22cb7de53de12972a51cc138a29",
+    "emco": "7ada02cd4aa162f464e88c90ef1eee872aabd042f3cce6c53657a89e3f623cd1",
+    "energica": "5719b427b81181811676b0995f05b98d93679e799e81366a9f1e347b9c13abbc",
+    "e-ride-pro": "1325436cd811be78560c046ebc65c8051e7ad25421f20d54f966f253c6d43cee",
+    "evoke-electric-motorcycle": "336dd5f55bd1d73d6e392e8cb17ddcc38017b9b13a9c23a8a59e6d7aa9d7a664",
+    "eysink": "36877994f71a38a2970ae2e9fde217260c98ce5dc21893b3a0356af9b6122b4e",
+    "fantic": "89dec318e7f6d5978ee1148579c8ec4a158c2b7269c12d76f36cb0ae5152df66",
+    "fosti": "3574f9c317019cfc66ac17e02316e7f885ad47995206838d4e0e72d2200fe819",
+    "garelli": "639a4cd63090e5592eb059116eeda53e4ce3b038481a55980d5c486cb6e9fd32",
+    "gasgas": "450dd6c1f90ac7f3fd42fde0e95c6b6b8b2a5c21e1ea1aad6731f23c2e127a03",
+    "giantco": "66530caf6005b2664fcc7d445a8de18096bd729cc6947f669cb020a9d207dc33",
+    "gilera": "2255a0b99932a5de30901f2aa660508e59858c652bceb85f28b968ea06a715d7",
+    "golden-lion": "3d8974b562964dfdea014bb353565eb7a5b3dfa9b8ee804e3ef1fea3d2a69cd9",
+    "govecs": "e9a369bae51c3e663a638f0680f11869774ddff2c5c1cb457c2feef210f8e502",
+    "gts": "0b32fa74be815fbc9c258f37e1724ef078f8b5d1d1cbf4293a8afe59e3e8899d",
+    "hanway": "75865e1677e298ee1f001dacca210abee8f5241bb0d474ff705aa18c1a853bf3",
+    "harley-davidson": "1eb9dcbefb15740a2cf028dd2d0b5c05e1e51d2a8f61a006147f013b4b689aa7",
+    "heshan-guoji-nanlian-mot": "2bbcdc79429b4ae5199c0d540169c682cb2a1b2bb628766639d5f0c50d45434e",
+    "hi-bird": "ecfeb21240d8e483bfe2de1e003ff1536c9b7dc1be2c47beebac6d3876f558ad",
+    "hm": "826b6d056a213392dbbfedcaea44465db5b4ab88be5d3336f4a8846b0aa55854",
+    "honda": "0f3cac66b40f6510c2d89475670f78d8dbc34914e72267c1a7ac4e29bc4e7838",
+    "horex": "735e4d88ad74edd1a0fee2d5edf582e0a06f5173ad4118c4ccd8127f29e3d044",
+    "horwin": "a4a63ca901c5f4338158efd267c09613d43e97cff257b414e4fedd5c5bddbb1c",
+    "hr": "ee574f913ab8741c7a54a784c961398c7223240975daf969c50a43b9042ff251",
+    "hsun": "f4473542a2d516bd3aad9bc9172b5a7457eb2d862c1b9d82cc7d63034374c38e",
+    "huatian": "c70c470657c78380374c28b5badc1a36f1805486e08302670130dd32d5f9befe",
+    "husaberg": "85b0a366495da48103caffed1bc37ba5785efb4950830a47e63c9f71cbec0bce",
+    "husqvarna": "abafe4c33e97704d3f864f9eabbccaa48f1b066d9111bd2d41c26d16d87bd56a",
+    "hyosung": "9d3256bcf3e55b9af0c210f3e22c6f3c61669b779ced833ecb1443b3ad7d5508",
+    "indian-motorcycle": "dcfbd7e7489a2980be3bf15a9518b5d961933e202aafabfcc099d82b44de2c84",
+    "italjet": "b956163b5e3e54ed403354785cf5888c273998665651bcde527440709000a248",
+    "iva": "f8b135194bdfe59de3756eca2205edefd18e30ca2dcf016f35d23dc3868dc347",
+    "jawa": "8aa0320d4fadf66959704982325f82e116d1cd7d7e649a174fe349af6aed340b",
+    "jialing": "61aae98d8dc139909ab5dd4889fabb9033f5f7110b5e964ed103b2aa38235eef",
+    "jiming": "7be28edde320c51946e32b4d7ad71abfc14059029fa4cba232ed9790c5d6e571",
+    "jincheng": "d4b12fd251a5b0d3d67fe564ad51d42de637d16241c46ebb221da5525efd4b44",
+    "jinlun": "de094dc3dfceb2926c269f7ba5404fc148bf3edcd824af1ea91b2acac84981c1",
+    "jnen": "91a87fc0cf095ffeab1c1ad1aca8dfaca23367feb352ea498a08ccbb6b734928",
+    "jonway": "05bf5c98db9404f781df5dd69b521a2369757991e89b19bf2dcf031ebaa897b9",
+    "junak": "90f74e5d6d1439d419cf77f7c2ed6b50a685ec0d5c65b4a45e281c06e3952bb3",
+    "kaan": "cc5cbe4c0ac41fb23da9ab9191c6b539053c345a23336546c189f497ff83718b",
+    "kamax": "48c9b0b2440ffb64337687ba0543393d1c7cdf7f6de42bdeb80b401c71279a13",
+    "kawasaki": "5d9ca71013c05ea30dac410950daeb5a4fabddea30147c500a2396ecb0155d1b",
+    "keeway": "de8d1c7c69fa23df82746be509855ceb760dbc86ba21eca72f540d636d552201",
+    "kikker5150": "96497f9b719c695b63af55af6bb34e107809fd591add87f315718e7787a50218",
+    "kinroad": "98ff142e052c4a8c34cfe516c2b3dbfb418b9a2dee0dd4d9d237f69b40631164",
+    "kl": "6d60110022bf8f2d98c1a925c1589a3388a7df5e101bc198e9fd6e9e517be263",
+    "kl-service": "f6f1894539b06f50db24ea03db9d0fc51591b348a36a57ada016b15682800f4c",
+    "kove": "46ac02f7e98117c0ddac2d0d7179268d0326821e733a4dc1bc8ff7033d68785f",
+    "kreidler": "1dda1cb49287b6c713c2fc542d9e446733f8835c0a7c1bd581db566e1f724c5b",
+    "ktm": "3219d8f4243bbda32cafde2b0b174db007ede5f61d6cf5dbe76b8c0cc10001ab",
+    "kymco": "1430da5e30e7b0b1f34693cc4cf99e25cbf8bd9d96094f5f1694a2c882a44877",
+    "lambretta": "7cf6d4650ec9ea91ba27b732af9c020c6c054a0376e80a4deac93692f4c912aa",
+    "la-souris": "fea7c94fdc50bd9a8bd227e3a97bf35b4aa8b5784b2b09798ffeda4f47d4f4f6",
+    "lbc": "0a71311982d8d261e35a98d074f05d59eedbd8a73793054a2ff7b244bb1a66ed",
+    "leike": "9f9b842b79372dd2916a802138ba2fbd8ac3c44135d34264e36d2c575785ac30",
+    "lem": "b08e4f2bb4490f68fa45b432ef94224078c95753401140b3034b36bd426b69e1",
+    "lifan": "cea7cd201061218c72a597cace5e2830d045b1a4ef33c20f9dde41d4270aa4d3",
+    "lingben": "3182a9abb44c9f2232b86d9f4c254956f4e8035851f3bf020609f9b91c2ab60c",
+    "lintex": "a4c3a78e1d5a7747b172a2d2d921e0647c8fab4e8c73402148efe57923056b56",
+    "livewire": "c62930803607b5f10197d8445deb7b19300688dde047a37df81de01f9d30fd24",
+    "lml": "0b6ead3e7ca507b4a92829b2bb1469d7073212b11b2d2255aff9b27922f87eb6",
+    "longjia": "4834d95cc330c52ce65d6415caf3d22323dfd176f2fc1532479698deaa6da424",
+    "luqi": "61e48a7027452e0d40efa8b36b73b1eec571e70aa96303fef43d4c7f9724da3b",
+    "lvneng": "cc29bc1d5c92a197d2bca0fb34f6f1d4692d031809310e0d241459ffc7e366d9",
+    "macbor": "aadb5458999539e86be4db842dde0bd172bb6f148542bcc8183e6c8dc01a5a7d",
+    "maeving": "2595ef7882bd422970e453d33a0608c40c2af1e0e623839b464673056c287982",
+    "malaguti": "386baf02ca1353f83d1c7981de0a3d3dac376f8e01984f5a6f972ca780332c88",
+    "mangosteen": "35bb9b812d45ddce90dd9f2e3807bebd34a34865682efebcd4cfcae644b7d8e1",
+    "masai": "35a74c2dfa0201607d23518f9f15a0eebe04803fddc1ebfb5c0540a1020d9144",
+    "mash": "771fb2f27cfc3b5d879bbde8e7aeba82312bcc82febc9839ecb3aa5c697639a5",
+    "meiduo": "c324a81bf4cab859aa2a21a71dfb06c78928d1003cde3b6600b8026df087302a",
+    "midland-choppers": "7b6c084317fc67dcb6de2f88995ddd1e179a519d706a2ebee59530e92f5f7111",
+    "mikilon": "160046635a026f3d06d94f0d295de1cdfa8796b70a793038065405ac31e79a78",
+    "miku": "c404f8d8ae32478af3e59f873c86ab58a31c73acb9394c6c6a712f5ea891323d",
+    "mitt": "c1f68440e107e8eab502b0b7d4ce0c0094591e771a7170d41423ec35b26aaf75",
+    "mondial": "8eb2f4137dbd7136fbcf5947924d8c66f2f1cabd42af21c23ac7e95b0123017a",
+    "monkeybikes": "21cbc6a30ce6296a4b0ad5959f22ea1bfc459ee5a88ca315152c61a80034c3d9",
+    "montesa": "30cc967c7332e0c4bfe2ce7f8250a5f40f9268956014b91de461d2619a8cca80",
+    "morbidelli": "60ef56047ea52c594b25580f65dcbc8d0f4f42a94fcc94168642e645075cd7f9",
+    "mosca": "d9ca4977123dcbd5c30999471790f8b37a4c8e54ada48c1f208a9cafa16c6886",
+    "motobi": "7ca15f4767e7b05765ef0af01a524e277a8f668fab0bef36fe026b343138cb08",
+    "moto-guzzi": "e8a4fb8d3e958f3b1eedddb96a2a554524caa4cc6f7ceb211c415341f21aa959",
+    "moto-morini": "a1b40f112107c654ef4afc54936486634fe312648b92eb913cc366eb2dcdc882",
+    "motrac": "e1c69df15726264becd220fb74f210cd6bb18c194379db942baec3f26cbeff5a",
+    "mtl": "c3ccdb70917395cf1aec5c3f3a5aaeaf9e5e8f19004bfc0737f971340f752508",
+    "mutt-motorcycles": "a833daa50fd7e1ba49e239b90d761ed67390d180e84e71516af2faddced11d78",
+    "mv-agusta": "ad3e87f530cad11fb81dc1a94631a777c917721d70c5bb5c69cce45d17d22ca9",
+    "mz": "9e6815ff7de50eb90a5ec2b35180999d975f7c1c76e1a17eacd13f07fac74e05",
+    "naxeon": "a6927b16eeeab2d4ff5035900865e3f723d30c24c07694e72d20ca3ebc05a8ba",
+    "neco": "3f4930049e78380ba3a7431e241d87db5d0a66d4ae415071983a3b74fbe1cf62",
+    "nerva": "189afd9199e18de809157dcda5b10b33b6d732ebc5d032bf514fe19d5c2db8d8",
+    "newbot": "79ad51dff4a742ca6084a961a750165e07bb6677d53192bafa851abb25c08d5e",
+    "next": "0e2b8e1f10dae774d5469ed43ef3477c1b2aa318a0a28c3622269b9ee0e2a0f0",
+    "nimoto": "fdc695050f78ffb65c0515b826f914d04461b5385d19751d3807694f8f77b79f",
+    "nipponia": "d76e72e3e9f54421afccf52c7f700692031a9f97285b0b1a701e50076add5abb",
+    "niu": "ad5c842edd32f1d6763eaad377a5e12ecf89ea38efab1754c12b79cd2c76a96c",
+    "norton": "c031ab919feb26ac28022e6178c9f415d4bccd487942dcf996d0606d045fcdc6",
+    "okla": "fea3c248943ed4e82474e27df45b5a17f35185cc08cc1e1750c4fd067ce11324",
+    "omi": "b6b445ab37ead599fd5f901ba0f22b1109ba539f9e8b314d2552fbc03a83da80",
+    "orion": "4a4ceac1b3e56b848418f1e2d9bf678974a61ac4878c6aaa6b3b59900c3433a4",
+    "ossa": "c7507511d34ee4a6159a9cd719029fc32e94c918df57253613b81b243c1b960b",
+    "peugeot-motocycles": "14bcbf7e578c6c1d930ca8b20969eb6591c0147dcc4a6a902bc877974ec060e7",
+    "pgo": "f1b1c9157b27bae447d5c0bdc68de612ff734a6e278ca1268339e61bb8266e18",
+    "piaggio": "a98c830fb5d3789bbc786e9fe565918cddbebec63b2e3a233915d3bf67c0e4dc",
+    "pioneer": "a08638868a63a55f9d67220ff5f85108259ea3cf25b1932f09670390a4e596d7",
+    "polini-motori": "3deabcfe3251c2cafc2916a4cb7579da954fa4feda5906b76b15d0e69e547fe9",
+    "pursang": "7fb9ce92ec368203704b9e6f19bce2893a83a21ca28493e893d4fdb943e29c97",
+    "qg": "317d3d4f087b98794f569e13bacb4b98815e58554fe1fd81bd788151c2e65dec",
+    "qingqi": "7750d31ecc0434451f00242e15c57c27bfee5ad057e91b552d54a4c3a86b372d",
+    "qjmotor": "b56c5c17f91f32c0a12626a3c2ac9d59250c0a84796cbe014cfda65836752d8f",
+    "quantya": "b5be42283b53a80d5a40b561d6246416f7040be3fba299d5e549984406c6d205",
+    "razzo": "0759a43d909d41d05d30fc246fa427b606f1ec6b51ab1d9c2367d632cb1fe680",
+    "regal-raptor": "b7947d08c0874b8d801623286136800b4bff1acfbab0bf3c70519b12a08c4dba",
+    "retelli": "a8b8964737350b9ae106fd4209994188fd9eafea36d65389e9139b1fdbef0315",
+    "rezon": "1e471923e535acf03faeca03ee18b0858082599f5866173be3ca945452cf3008",
+    "rgnt": "b8328579630e5e79b1bb68ab501dfb2dd5a74b685948d14dae32878ad046355e",
+    "rhon": "673a946923fef12bd7390781495336c22b9cab663ebf440b1d56d5a86342c0a1",
+    "rieju": "75cbd839ab6a5b67d59cc7f0017017a18de6d90feb8893c8660b83c9a923229c",
+    "romet-motors": "55f19cd4f59aaf7b5b6087d04aa02f42821d9ca30af67821fb01905d7533cf3d",
+    "royal-enfield": "af2335fed738911c818e78937202067d16bf2a8396e959d3537f5e60faf8dd96",
+    "rso": "084d772be394705af0e80e058ed91ae01ec714cc6bdb2088b9c542c618b43e39",
+    "rvm": "26c635607dfb6263d6b93a2e4bbc3073a80294cb9ead974cd10494ad5c2ba787",
+    "sachs": "6b631af7a626929e8384f499e138cfffad1665e04cb4726a883af5161e56dd4f",
+    "saxon": "997ea16b53f3036c78e3729b38597a309cfa6d01a76e963f5c736ef759c74798",
+    "scomadi": "f9b6d9f8343a0656f525ed5bd7a03ac657d714881ae39b715976e87546a0194a",
+    "scutum": "f0d2913f6335ae3bbc845d9c047999206a14ef9ab3e385e17e1bcb8e00cc28d1",
+    "segway": "2edd8886a452ffcf707cd8cc30dbcf52f6c9432d1740ede060273e6a0eedeaf2",
+    "sfm-gmbh": "66ad14a1772e428b6eac2fb3cbaa1d65e96067e09838006c06bd115e4ce172f5",
+    "sherco": "06d4dfdc45ee7121cb42eb2782fdc5c0956362be94df2b40730e2cac0c1bd997",
+    "shineray": "5eff3c3666c1faa5220e28dd54a7107db938ed0942bca655908284d46a9a8532",
+    "silence": "e210ca8d38d4c4be9a2ff3ccb9878ef5079330226aac7ec6d312d6d4093d6bcf",
+    "sinnis": "2bb4d65a50c3ba3e2af53656dc731c57cd070144b810c09d226a3dcf0ce0f09a",
+    "skyteam": "5ed26d3639f2d4311105d6307292c04012029120cd9eb50cd531be11eeea8679",
+    "sommer": "954ab14c5b1b66da06eca7e3a27952759eb04aa561f5bca735a93091f63ec211",
+    "stanford": "b1310423174193ca20ec3d0a7cad00a7f2d7bd343496ed0f9acf75cb5f4e0a5c",
+    "stark": "54507704e8cd9fecc32deace274e729c678c518e8c000cc15eb93cb14b8bbcad",
+    "strix": "82b31dc17b39167b1cc3e8d43a43102f0c6376478e45d0e2964617e848a2d69a",
+    "sukida": "0ec28f1c8b622869e2d992e9dd5ce2b86bb34eed83570ac35bb71b796a13b018",
+    "sunra": "c878ac3ffbc31bf490910b8751b19800e672cc31d56628d1e55c5d536b597578",
+    "super-soco": "2ca048e768d02988ac2bbd52822dfb76c673fe1b9904084f506dbd73f8d945a6",
+    "sur-ron": "385f1f5f7c963ab38a91a2cc9e4b585be2f8657a5e127b896025152f54298889",
+    "suzuki": "d64c39d1ed85a7d1c27e7cf518fb1b4b6a553fa76ee7d4c8154e05e464b2fa38",
+    "swapper": "f1dd2a004962c26d7ba883038fc4f9ce78bc922a8bc3a89396f96e8857ae0218",
+    "swei": "3823694609e38e3f97fc083cf4b6d6e0e4704a116a9f76f60b4b77d159efc484",
+    "swm": "761b962e56cdcbb42bf996c7678e8402c043ac8319271b4b3a86394e7645a6dc",
+    "sym": "dc759c7ee9766217c0f2a9b03a99464a821ae6c0889f8eb2c47d7350f5bbed1c",
+    "talaria": "575fd8b8809a0eb53f6c6468d239f0bdc9796ab5f0f096f463ba7737e446ad88",
+    "terra-moto": "21b146924a53c6c6c142e5780d1f5d807f81a18c4942ceb6f630ac3d80b44571",
+    "teyin": "03f934b4de14b6b628509ca39d09073b55f074a0b2b214c6820d21cdc5adc9d4",
+    "tgb": "eae9c5c8dd4766071cedf578fc17e34609c305d552359b03a3aca247cca970be",
+    "tianying": "a0037dccd31d23005a5235bbacca51dd5ca3fa5a37eafb8fe03505079a6f3d06",
+    "tinbot": "fe6fad84e6645e8c345b9d84254b374d081096056818ff0beb73ea7ec042bdda",
+    "tisong": "a512e6bb39a7b1bf4d801282fdd1a3df3f88174847dce922f13d1d19e08250eb",
+    "tisto": "d6692004c1bbe3468a87bde2d1a1a0b7b8802b938e86d7cc831ba33731eae1e3",
+    "tm-racing": "d8d32a7d3d3d3870bf4ff6a3e656d492e8311b01817643c76fd755913655ca0b",
+    "trevor-motorcycles": "89923327c2b0d25e1b9eec7af16631ca7728e6f1b29afbe69a9dd0b2529cc464",
+    "triumph": "2263aa69da77344e4071bbbaf8b177b58ac9ff19b2e7d63c4fc464b4663082ac",
+    "trmotor": "6cc457185c188be9c189b0e023a5960dbf96c67b7f5a455a9d8133516ec62b91",
+    "tromox": "bf2e26ebe5b895b10413bfbdf6c2d4f0fa62728d159ed11209942dcb9d3d07e4",
+    "trs": "468a27cb0629758d8a51fb4dabb27aa966959a191e4c020cadcbca8a465d7839",
+    "turbho": "7575e61afde4a85d4288f9baa1dfe75b7466017367109b8614fa64f4d27248e4",
+    "ultraviolette": "e8cd5028ebed854e5dc53ba10b40ed69f6e13548d949e761f3a517c800af98c9",
+    "valenti": "2c1b1d66face413c8daadbe20ce8da4c9715525dc6ce839148f9f666871372fb",
+    "valenti-racing": "bb621a2add16b8a5106e95ebfdcfd3139f20e759d839a6cf4b7028dcc323ee27",
+    "velca": "665e1dce1ea753500a572325cc62c158673113b073e1a03f32cb6dac5043e5eb",
+    "vent-s-r-l": "b5bdc040eddf5830e4212b6bdbcd383e0597a01e6d198ed4ea5d44ccfc9a4648",
+    "victory": "2b612cbf3b64c36abd54d51459f50b695cc79235dd6a5b449c659e533ea4e87a",
+    "vmoto": "f0f6d6fe6de127c91041fe5d6466cb73a8907126d87e4f21ec72847d7e12195a",
+    "vmracing": "5eb66a935a4a73c6b0eba6c1e8ec8718d45a2df0954c1bb2e5813c21b479d021",
+    "voge": "7cc0517d4d6d18c4939c63b217faa93f04c943eb827455406d280f231bf18222",
+    "vogepro": "74c715bf214419e7760308aef5d27463c6635bf7ddee69f3cd390a7db05e40e6",
+    "volta-motorbikes": "6f67d491ef16a6be88e1e6f513b816d2de5778fa53c802c173dac22413ba0666",
+    "voltamp": "64e2c6f387191cdbbb181da7e128b5906cbbbba961e2258f3b4eccde65fdffd1",
+    "voxan": "b46f98782888f15440fddcc67c780c5470b26b4225d09e29553db45e4f5392cf",
+    "vyrus": "15558154615414343e2cac49155f26dd09d182e0409ab316b754f864281a9800",
+    "walton": "b07d2a277e6e769506f73cd5ea5343189e75552fd2bbfbc2efc71e69d01359ac",
+    "wangye": "3ce56d4572bc0802b7d7dae631b9d44b4a63241d0dddad35b2c5553d66e86c2e",
+    "wottan": "b66df7363ce7dee96663f1b9dac6b0fc5a4fc67c017ce97e783ccaf2ae7bef54",
+    "xdao": "6877d5f5a672c4b1ebffa5990cc424835bdc7aa6cb472f3fa236801c2376b4c4",
+    "xgjao": "3f063cbc0babccb3497120edae09ed2eff3a6382623d651f118f97365b0bdf64",
+    "xiaofeilu": "61fedb689a94bbc02d27f3a8e43ac10c3590a8f4271d9e9cfd1a6ca9e3c11e43",
+    "xingyue": "ffa5240e2b685e0bc8e7997dbe46032a2981b0a63ae8640a0c695d5fbedcbb73",
+    "xinling": "14f0e9cc0931656e1734bb4b5be11fcde849ca477123f7383d2b7a9f4507fc7d",
+    "yamaha": "2e3185efc1a77cdd459f67e3e8e997f46429af707ece2ce0d90debd8fb4cd14b",
+    "yamasaki": "8f9af5f9b320a01c4938122396efee23c7fe5bd5081d38cbae0702414964967d",
+    "yashixin": "b85143c68c3944e25f9ea58cd83c5b65039b9f740c1dcb7a93eadad25370649c",
+    "yiben": "f64fe45354096e74a550f42da53394b11e0a3c61df08812b15abfb70830b0eea",
+    "yingang": "8b87ca3c115b4bb832102f3e5cc6d1ac86e20e6c9f83eaeab9c10affd6ff74cf",
+    "yiying": "ebf45e1c06ebe3569e7e777b33f6c6ea4916d56bd088ad5be2ec9396ffde2482",
+    "yuan": "82c1d4d32661253b514538b48c7153e0d2fb9503b5f8d53ae79a8a25255afeab",
+    "yuhanzhen": "e5da932bfa0408c901eea01bfdcadce8c4142212013c586c34a061de8d0467ad",
+    "yuki": "57fdc15dac38139c98197f6c5afb4b96be65fe35e218275edfd4c50424868e2f",
+    "zera": "e1fda85e449f3b3c90c2464985c6025e6059328c990119bd7a5e005921f52ee8",
+    "zeraenergy": "5b53a7ea8e17d933ecfa527234d56008377e03ec2200cd9999e97d73ce298c9f",
+    "zero-motorcycles": "9989771829cc97350fc51aeffa8569305dbd4103e1004bfe03d7b42e75ac1388",
+    "zhenhua": "6b9d9e6521b0167e8eb0d591e9bcdfdbd9e9820db1fb66d3ad127e0d857f74ae",
+    "zhongneng": "59db411a42d6e6a7b7e10e72adc65528f76353b77f664009fa6972f3337138bc",
+    "znen": "f04960f5d91bd5b51ad2640cbf4c022267ee5989943cf92336345de62c4574fc",
+    "zongshen": "05867d31fae7e1fc0d1ec3030269b1e7e1543ad7fce4481eb920b1772c846594",
+    "zontes": "34adfe226db3b75a2db4ee9be290ef84324baae33353b5aa2b2f5d57fdfd0b11",
+    "zundapp": "35e45d11879ef07240475c42922bdda6e4c7e1d45012a0deb08fb061e2d0a37a",
+    "askoll": "4fafcd43abb3b198dabe2204c526166145a7ef4f8aec7abae34c491b4a1d77f3",
+    "berini": "17f40ff6e31e592f6d97fbdede4f8fbf707cabb6f9bf0f545e929f83ac688c4a",
+    "doohan": "72b8b1cb695c1d8bb784347588338a87b98c88710c74f43863c93e1731fea231",
+    "generic": "ab5a89e7f1729f2229f0efdce4e41fa2d83326340b4b7f8331fc8a9d8a275ccc",
+    "jiajue": "39cb4d12c397b6a5ae9033aafc23c7be30c57343b5e59aac86ae6cf350243f2b",
+    "killerbee": "a99f1ff7f4fee7169cf2e9fc9ce82985afb61ef296a01d915d0d4d416a82ec05",
+    "pingandayun": "e8d055a477a3d8da29c36c3fb19d25d6d98d638f25127f5f1964915c123733ba",
+    "riya": "e05bb109245e89489b9a735c82b1bc71661da6b23a270fb6d875e5c42e05a170",
+    "sakura": "da19224ddd29e90806386a497429c9f3f3160676be734e73591bc289d0b9d30f",
+    "senzo": "d770e15fdca60e6c53500eb6dcea04cb8aa09962fd591d678ba8c30ec732bb49",
+    "tomos": "bedcaf19f51ce6d4d8d9d106f36d2f01d50f4afeb0cc4e2a74f06527a1149b22",
+    "ugbest": "1e867d591d64dd1b4680656511006808f5c2f99d5085930360ff9c6fc0eeef0f",
+    "unu": "58b779c6120ae89d7013775739d9eb245bb6202978cb4f0839abc602703d39f6",
+    "zeeho": "74443eb6d98c69b749974e1b6246ab73c56dd18bf1a7c21ba22c9a13274e127a",
+    "chang-jiang": "5e2dca9b4f0f71f7de8c37f656b731cd629dfaf057f9a1c3ce160370ee4474cc",
+    "custom-cycle": "7e37638cc9d25df0d272f15aab9c5f3a11cee963c5505f57cf55dc4bd6386bad",
+    "cz": "4bfa255114a10dedc88b2fd0174df9126a063663eb91d1682fdce1ad3cd881e9",
+    "dnepr": "e814aedaceee5d1b49e2bfa7c58523d657344d49c7f1649228cf2d3356a99327",
+    "d-p-p": "cddb803d0b6c1ccf0b962a65f75a14021eaadfff21a7a599e28652166415b9f0",
+    "eigenbouw": "cda53842643f665276fb39051a835e49f351cbdef6294c8bb272f9bd98ae4fae",
+    "eml": "f5a76c427df93666cbc287064470c873da8334218e28078a8355c0c968fab2c7",
+    "enfield": "eff8978764642d7c1a654f1d7839b244b48aa772ac6c9a69b0512d8b08161d9c",
+    "izh": "232d3a472445d9dca17cf8dc0a041e2a220a2b3981194fb9e94ee164419a752b",
+    "janton": "81dfaad6fa2f02d0497bbdb6fecfbc0fc4143363a36786358698691b5a73243b",
+    "jzr": "9b8431ee6d6fa369b245d93467cdfaeffc06c42e648a881804a5c0d9906b1442",
+    "laverda": "27609cf90be2143875c9eddcb65732a34bbfe63c467823c5fb16341a077c5fdd",
+    "legend": "7add18c171c38d336d21233634bc3c042567d21fb91fcd38e968c3c724ec843f",
+    "lowtail": "f3f4fcd4801196f28d3711c83db5231d91ec71e7eab0f07e0f532ceceb4af1c6",
+    "magni": "c7891b11f4bb9b39f3a55740191534f95eb197d0fd3b51021bc87d3843e71c0f",
+    "m-u-z": "1bbedd451b766c89413da88ac51a9f9d836c31b5d880b531e969c4e3090b461f",
+    "mz-kanuni": "b0623961bdbbaff8f4ab307ea28672268bb95a83827a995afcf256e8dbd366c8",
+    "narmada": "9136ca73d94854876ab605aa5eeb8c50e665dce91ccd87b8be54da3e59f0ff74",
+    "norelli": "f5bedb8a43e90bf23428ea14e5e54597b02aa6c851c783ec5f778ff6b309b828",
+    "paughco": "83c7c2465e865d06f69ed7079e3d3fef747319b065435d5fffb657060ea8ecd0",
+    "pro-street": "31f38f1573790bddf800290e9b7682a092fce6bda5257e1cb8b8a1ff3aa0d155",
+    "reliant": "39b48ae28fe226788aceceeb536f2d2967987306b318a18f7faa3316aa38837a",
+    "rocket-bike": "c53d17ae6cec2542c12340bb7fc121dbbfc874d0d9df4eba20d1cdd4b82cdce4",
+    "roland": "f6854cc7d03724b92d1aea12a92789254b5818cf5457f0f38e9891ed753b2d4f",
+    "santee": "11a2a977ccfb6dc42043d3e74a6200e0c83c596ff2574088f26218b55eb18d02",
+    "san-yang": "b93266a40d22858fa9d9db02df764ac71de35e2a1fd6523bbfbf06401ddefd9b",
+    "star-twin": "3fb72014129b777217bd133bc786be488369c40d67a2a1c2be20383328c017f7",
+    "street-machine": "3b6ac0eba51dc90e9f95b92179c39323560c9236a3dfbd809a172f98b3001a74",
+    "uncle-bunt": "29eb000beb3a807f6ff01ec83dfa3f5fd67a120248a1730ae93ce09400808d6e",
+    "ural": "854488baedf92c3313dfef1231705d337d2db0dc1e92364732d494c0c5837d86",
+    "vectrix": "c2999d25592cdfaf74f0a631c39a73d2e92bb14aed167dedc02bd96b3acbb86f",
+    "vertemati": "45daab132bbb1f4def542619d7d666e4138417565d6a86bbc7805632bd2ae0c7",
+    "vespa": "5db5d4023c94fb78d7c133856532fde1a60c4184ff47c1219ec664f4f57f5b45",
+    "vor": "e3a2ff225373ede67d46d91ceb347550fdc0763e4094f7f826d7e432fe5ae616",
+    "wbh": "4cf4d891ca16d13d3d39f67c30135c591d911784d6aa6f1d5d650cbd0fab1c68",
+    "zedka": "9e59f9c49fbe8c6e1cc73b89d12b4c7d45a23fc8f4edc88de8d26f6e48c888dc",
+    "zelfbouw": "e3e7f1163f5afb1face656c2f45a7eff23442bf24b6ef0e1aa0ec8bd05bc60f1",
+    "zhongyu": "ce6d1e664bed66e1ef0b3cc1a963fa25a6e16a11b7cf63f84606835d0e49f197",
+    "ronco": "778dc37f552283b538f9f0493b65bd9e84085f9f21a3fa826d3c4d204010f378",
+    "italika": "47d323518e5a355e1bf8b4238c76ecc91b93b5ad565455ea432d03b51125ddf8",
+    "motomel": "1aaae8a1ab40da56d02f80a639b004bcbeba32e21a67dac1b97a9fd06f396ab5",
+    "akt": "e5a4a9af7573853040191ecacac8fe51f9ec4c8d58ec34677933408b071aed37",
+    "dafra": "9b1b76e39566206aae7d973d88a4be63a14cd8ad419391fac9c1976507349336",
+    "tvs": "48dc0cec2acdcbc4934158db3b39a5307a84554e1957472bcce1a562c0ca72b6",
+    "hero": "1cd1c7c767057f12ce68dffdfbbf1ba20260da429f82a39fdae251a3a339afec"
+  }
+}

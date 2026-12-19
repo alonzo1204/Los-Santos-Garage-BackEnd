@@ -1,0 +1,74 @@
+{
+  "brand": "pioneer",
+  "label": "PIONEER",
+  "models": [
+    {
+      "name": "QM200GY",
+      "slug": "qm200gy",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "QM200GY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GKM",
+      "slug": "gkm",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "XF2000E",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00430*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GKM,URBET",
+      "slug": "gkm-urbet",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "XF2000E",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00430*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

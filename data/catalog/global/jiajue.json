@@ -1,0 +1,290 @@
+{
+  "brand": "jiajue",
+  "label": "JIAJUE",
+  "models": [
+    {
+      "name": "ALPHA",
+      "slug": "alpha",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "JJ50QT-21",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C8 50",
+      "slug": "c8-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "JJ49Q-10",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11228*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FIGHTER 50",
+      "slug": "fighter-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "JJ50QT-3",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "00",
+              "version": "JJ50QT-3B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0622*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JD50QT-21",
+      "slug": "jd50qt-21",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "JJ50QT-21",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JJ50QT-11",
+      "slug": "jj50qt-11",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "JJ50QT-11",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JJ50QT-13",
+      "slug": "jj50qt-13",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "JJ50QT-13",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JJ50QT-17",
+      "slug": "jj50qt-17",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "JJ50QT-17",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JJ50QT-21",
+      "slug": "jj50qt-21",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "JJ50QT-21",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JJ50QT-22",
+      "slug": "jj50qt-22",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2012,
+          "type": "JJ50QT-22",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JJ50QT-3",
+      "slug": "jj50qt-3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2015,
+          "type": "JJ50QT-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JJ50QT-4",
+      "slug": "jj50qt-4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2019,
+          "type": "JJ50QT-4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JJ50QT-8",
+      "slug": "jj50qt-8",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "JJ50QT-8",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "N10",
+      "slug": "n10",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "JJ49Q-10",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "N10 50",
+      "slug": "n10-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "JJ49Q-10",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11228*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R15",
+      "slug": "r15",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "JJ49Q-10",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SPEEDER 50",
+      "slug": "speeder-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "JJ50QT-3",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

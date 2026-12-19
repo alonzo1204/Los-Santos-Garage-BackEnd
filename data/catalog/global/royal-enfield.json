@@ -1,0 +1,1042 @@
+{
+  "brand": "royal-enfield",
+  "label": "ROYAL ENFIELD",
+  "models": [
+    {
+      "name": "BULLET",
+      "slug": "bullet",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "BULLET",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "Bullet 350",
+      "slug": "bullet-350",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "METEOR",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "F6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*09"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "G5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bullet 650",
+      "slug": "bullet-650",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CONTINENTAL GT 650",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "G9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*14"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BULLET CLASSIC EFI",
+      "slug": "bullet-classic-efi",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2020,
+          "type": "BULLET",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00246*00",
+                "e11*168/2013*00246*01",
+                "e11*168/2013*00246*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "BULLET-1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00015*00",
+                "e5*168/2013*00015*01",
+                "e5*168/2013*00015*02",
+                "e5*168/2013*00015*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BULLET EFI",
+      "slug": "bullet-efi",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "BULLET",
+          "variants": []
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "BULLET-1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00015*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BULLET ELECTRA CLASSIC EFI",
+      "slug": "bullet-electra-classic-efi",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "BULLET",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BULLET ELECTRA EFI",
+      "slug": "bullet-electra-efi",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "BULLET",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BULLET TRIALS 500",
+      "slug": "bullet-trials-500",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "BULLET-1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00015*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic 350",
+      "slug": "classic-350",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "METEOR",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "E5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*04",
+                "e5*168/2013*00021*05",
+                "e5*168/2013*00021*07"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "E9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*05"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "F5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*06",
+                "e5*168/2013*00021*07",
+                "e5*168/2013*00021*09"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "1",
+              "version": "F9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*06"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "G3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*12",
+                "e5*168/2013*00021*16"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CLASSIC 650 TWIN",
+      "slug": "classic-650-twin",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CONTINENTAL GT 650",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*12",
+                "e5*168/2013*00017*13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CONTINENTAL GT",
+      "slug": "continental-gt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "CONTINENTAL GT",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00247*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Continental GT 650",
+      "slug": "continental-gt-650",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "CONTINENTAL GT 650",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "E1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*04",
+                "e5*168/2013*00017*05",
+                "e5*168/2013*00017*06",
+                "e5*168/2013*00017*08"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "1",
+              "version": "E4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*09",
+                "e5*168/2013*00017*10"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "CONTINENTAL GT 650-1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*00",
+                "e5*168/2013*00017*01",
+                "e5*168/2013*00017*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Goan Classic 350",
+      "slug": "goan-classic-350",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "METEOR",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "J8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Guerrilla 450",
+      "slug": "guerrilla-450",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "HIMALAYAN 452",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00084*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00084*03"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00084*03",
+                "e5*168/2013*00084*04",
+                "e5*168/2013*00084*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HIMALAYAN",
+      "slug": "himalayan",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "HIMALAYAN",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00274*00",
+                "e11*168/2013*00274*01",
+                "e5*168/2013*00016*00",
+                "e5*168/2013*00016*02",
+                "e5*168/2013*00016*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "1",
+              "version": "E1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00016*05",
+                "e5*168/2013*00016*06",
+                "e5*168/2013*00016*07"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "1",
+              "version": "E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00016*07",
+                "e5*168/2013*00016*08"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "HIMALAYAN 452",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "K1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00084*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "1",
+              "version": "K2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00084*03"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "K3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00084*03",
+                "e5*168/2013*00084*04",
+                "e5*168/2013*00084*05"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "K5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00084*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HNTR 350",
+      "slug": "hntr-350",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "METEOR",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "E8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*05",
+                "e5*168/2013*00021*06",
+                "e5*168/2013*00021*07"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "1",
+              "version": "F8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*07",
+                "e5*168/2013*00021*08",
+                "e5*168/2013*00021*09",
+                "e5*168/2013*00021*10"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*12",
+                "e5*168/2013*00021*13",
+                "e5*168/2013*00021*16"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INTERCEPTOR BEAR 650",
+      "slug": "interceptor-bear-650",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CONTINENTAL GT 650",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*12",
+                "e5*168/2013*00017*13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INTERCEPTOR INT 650",
+      "slug": "interceptor-int-650",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "CONTINENTAL GT 650",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00317*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "E2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*04",
+                "e5*168/2013*00017*05",
+                "e5*168/2013*00017*06",
+                "e5*168/2013*00017*08"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "E5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*08",
+                "e5*168/2013*00017*09",
+                "e5*168/2013*00017*10"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*12"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "CONTINENTAL GT 650-1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*00",
+                "e5*168/2013*00017*01",
+                "e5*168/2013*00017*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meteor 350",
+      "slug": "meteor-350",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "METEOR",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "E1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "1",
+              "version": "E2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*03",
+                "e5*168/2013*00021*04"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "1",
+              "version": "E4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*03",
+                "e5*168/2013*00021*04",
+                "e5*168/2013*00021*05"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "F2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*05",
+                "e5*168/2013*00021*06",
+                "e5*168/2013*00021*07"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "F4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*05",
+                "e5*168/2013*00021*06",
+                "e5*168/2013*00021*07",
+                "e5*168/2013*00021*09"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "G1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*12",
+                "e5*168/2013*00021*16"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*12",
+                "e5*168/2013*00021*16"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROYAL ENFIELD SUPER METEOR 650",
+      "slug": "royal-enfield-super-meteor-650",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CONTINENTAL GT 650",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "G5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scram 411",
+      "slug": "scram-411",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "HIMALAYAN",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "E4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00016*07",
+                "e5*168/2013*00016*08",
+                "e5*168/2013*00016*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shotgun 650",
+      "slug": "shotgun-650",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CONTINENTAL GT 650",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*12"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "T1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*10",
+                "e5*168/2013*00017*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SIGNALS 350",
+      "slug": "signals-350",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "METEOR",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "1",
+              "version": "E9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*05"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "1",
+              "version": "F9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00021*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Super Meteor 650",
+      "slug": "super-meteor-650",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "CONTINENTAL GT 650",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*12",
+                "e5*168/2013*00017*14"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "G5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*12",
+                "e5*168/2013*00017*13",
+                "e5*168/2013*00017*14"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "S1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*08",
+                "e5*168/2013*00017*09",
+                "e5*168/2013*00017*10",
+                "e5*168/2013*00017*11"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "S2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00017*08",
+                "e5*168/2013*00017*09",
+                "e5*168/2013*00017*10",
+                "e5*168/2013*00017*11"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

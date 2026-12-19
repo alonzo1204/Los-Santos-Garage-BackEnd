@@ -1,0 +1,86 @@
+{
+  "brand": "cake",
+  "label": "CAKE",
+  "models": [
+    {
+      "name": "KALK&",
+      "slug": "kalk",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "KALK&",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "A",
+              "version": "EU",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11466*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MAKKA FLEX",
+      "slug": "makka-flex",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "MAKKA",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "A",
+              "version": "MAKKA FLEX",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11876*00",
+                "e9*168/2013*11876*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MAKKA POLESTAR EDITION",
+      "slug": "makka-polestar-edition",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "MAKKA",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "A",
+              "version": "MAKKA POLESTAR EDITION",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11876*00",
+                "e9*168/2013*11876*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

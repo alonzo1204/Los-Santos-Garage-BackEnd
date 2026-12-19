@@ -1,0 +1,191 @@
+{
+  "brand": "sachs",
+  "label": "SACHS",
+  "models": [
+    {
+      "name": "FY400T",
+      "slug": "fy400t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "FY400T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MADASS 125",
+      "slug": "madass-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "646",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "A",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0279*00",
+                "e1*2002/24*0279*01",
+                "e1*2002/24*0279*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ALIEN 50",
+      "slug": "alien-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "LJ50QT-F",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "00",
+              "version": "LJ50QT-F-03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0610*06",
+                "e4*2002/24*0610*06"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "00",
+              "version": "LJ50QT-F-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0610*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXACTLY50",
+      "slug": "exactly50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "LJ50QT-K",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "00",
+              "version": "LJ50QT-K-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1375*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FY50QT-13",
+      "slug": "fy50qt-13",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "FY50QT-13",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "FY50QT-22",
+      "slug": "fy50qt-22",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "FY50QT-22",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SPEEDFORCE",
+      "slug": "speedforce",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "LJ50QT-K",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "00",
+              "version": "LJ50QT-K-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1375*06"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "00",
+              "version": "LJ50QT-K-03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1375*07",
+                "e4*2002/24*1375*06",
+                "e4*2002/24*1375*07"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "00",
+              "version": "LJ50QT-K-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1375*06"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

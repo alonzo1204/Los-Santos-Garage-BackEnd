@@ -1,0 +1,52 @@
+{
+  "brand": "hsun",
+  "label": "HSUN",
+  "models": [
+    {
+      "name": "HS125T-15",
+      "slug": "hs125t-15",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "HS125T-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HS150T-2",
+      "slug": "hs150t-2",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "HS150T-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HS150T-3",
+      "slug": "hs150t-3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "HS150T-3",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "brand": "tisto",
+  "label": "TISTO",
+  "models": [
+    {
+      "name": "SUNSHINE 6.0",
+      "slug": "sunshine-6-0",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "SUNSHINE 6.0",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01224*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BOB 2.0",
+      "slug": "bob-2-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "SUNSHINE 2.0",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01299*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUNSHINE 2.0",
+      "slug": "sunshine-2-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "SUNSHINE 2.0",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01299*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUNSHINE 3.0",
+      "slug": "sunshine-3-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "SUNSHINE 3.0",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01218*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

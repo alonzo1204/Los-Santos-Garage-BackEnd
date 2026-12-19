@@ -1,0 +1,51 @@
+{
+  "brand": "yuki",
+  "label": "YUKI",
+  "models": [
+    {
+      "name": "LB150T-9",
+      "slug": "lb150t-9",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "LB150T-9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AMAZON",
+      "slug": "amazon",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "XR-EM07",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EM05",
+      "slug": "em05",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "XR-EM05",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

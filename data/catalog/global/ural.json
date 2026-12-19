@@ -1,0 +1,54 @@
+{
+  "brand": "ural",
+  "label": "URAL",
+  "models": [
+    {
+      "name": "CLASSIC TOURIST",
+      "slug": "classic-tourist",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DNIEPER 11",
+      "slug": "dnieper-11",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "IMZ-8 103 10",
+      "slug": "imz-8-103-10",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "IMZ-8 103-40",
+      "slug": "imz-8-103-40",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "IMZ-8.123",
+      "slug": "imz-8-123",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Gear Up",
+      "slug": "gear-up",
+      "sources": [
+        "region21"
+      ],
+      "generations": []
+    }
+  ]
+}

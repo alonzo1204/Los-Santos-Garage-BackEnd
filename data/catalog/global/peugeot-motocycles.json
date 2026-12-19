@@ -1,0 +1,1518 @@
+{
+  "brand": "peugeot-motocycles",
+  "label": "PEUGEOT",
+  "models": [
+    {
+      "name": "CITYSTAR",
+      "slug": "citystar",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "H4",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "AD",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0047*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "H3",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2019,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0061*00",
+                "e2*2002/24*0061*01",
+                "e2*2002/24*0061*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DJANGO",
+      "slug": "django",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2026,
+          "type": "M2",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2019,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0068*00",
+                "e2*2002/24*0068*01",
+                "e2*2002/24*0068*03"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "AA",
+              "version": "KA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00006*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "AA",
+              "version": "KB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00006*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "AA",
+              "version": "LB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00006*03",
+                "e2*168/2013*00006*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2026,
+          "type": "M1",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "AD",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0069*01",
+                "e2*2002/24*0069*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "AD",
+              "version": "JC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00011*00",
+                "e2*168/2013*00011*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "AD",
+              "version": "KC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00011*03",
+                "e2*168/2013*00011*04",
+                "e2*168/2013*00011*05"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2019,
+              "variant": "AE",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0069*01",
+                "e2*2002/24*0069*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "AE",
+              "version": "JC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00011*00",
+                "e2*168/2013*00011*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "AE",
+              "version": "KC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00011*04",
+                "e2*168/2013*00011*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GEOPOLIS",
+      "slug": "geopolis",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "N2",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "AD",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0020*05"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "AF",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0020*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J2",
+      "slug": "j2",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "J2",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "AD",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0017*01",
+                "e2*2002/24*0017*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N2",
+      "slug": "n2",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "N2",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "AD",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0020*01",
+                "e2*2002/24*0020*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SATELIS",
+      "slug": "satelis",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "J2",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0017*07"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "AB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0017*07"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "AD",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0017*05",
+                "e2*2002/24*0017*06"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "AF",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0017*05",
+                "e2*2002/24*0017*07",
+                "e2*2002/24*0017*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TWEET",
+      "slug": "tweet",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "LW2",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "A",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2406*03",
+                "e4*2002/24*2406*04",
+                "e4*2002/24*2406*05",
+                "e4*2002/24*2406*04"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "C",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2406*06"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "C",
+              "version": "JA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00032*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2024,
+          "type": "LW4",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "C",
+              "version": "JA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00110*00",
+                "e13*168/2013*00110*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "C",
+              "version": "KA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00110*05",
+                "e13*168/2013*00110*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2010,
+          "to": 2025,
+          "type": "LW1",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "A",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2405*01",
+                "e4*2002/24*2405*02",
+                "e4*2002/24*2405*03",
+                "e4*2002/24*2405*01"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "A",
+              "version": "AP",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2405*03"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "A",
+              "version": "JA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00187*00",
+                "e13*168/2013*00187*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "A",
+              "version": "KA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00187*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2019,
+              "variant": "B",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2405*01",
+                "e4*2002/24*2405*02",
+                "e4*2002/24*2405*03",
+                "e4*2002/24*2405*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "LW5",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2025,
+              "variant": "B",
+              "version": "JA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00298*00",
+                "e13*168/2013*00298*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VIVACITY",
+      "slug": "vivacity",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "V2",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "AE",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0043*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2020,
+          "type": "V1",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0036*01",
+                "e2*2002/24*0036*02",
+                "e2*2002/24*0036*00",
+                "e2*2002/24*0036*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2018,
+              "variant": "AB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0036*01",
+                "e2*2002/24*0036*02",
+                "e2*2002/24*0036*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2019,
+              "variant": "AC",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0036*02",
+                "e2*2002/24*0036*03",
+                "e2*2002/24*0036*04",
+                "e2*2002/24*0036*05",
+                "e2*2002/24*0036*02"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2020,
+              "variant": "AD",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0036*02",
+                "e2*2002/24*0036*03",
+                "e2*2002/24*0036*05",
+                "e2*2002/24*0036*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "V3",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "AF",
+              "version": "AA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e2*2002/24*0046*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "AG",
+              "version": "AA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e2*2002/24*0046*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XP",
+      "slug": "xp",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "Y2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00035*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-STREETZONE",
+      "slug": "e-streetzone",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "K4",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16082*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FB50QT-6A",
+      "slug": "fb50qt-6a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "QM50QT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GENZE",
+      "slug": "genze",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "GS",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "61",
+              "version": "11",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*6137*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KISBEE",
+      "slug": "kisbee",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2026,
+          "type": "K1",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2528*00",
+                "e4*2002/24*2528*01",
+                "e4*2002/24*2528*04",
+                "e4*2002/24*2528*05",
+                "e4*2002/24*2528*06",
+                "e4*2002/24*2528*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "AA",
+              "version": "JA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00012*00",
+                "e2*168/2013*00012*01",
+                "e2*168/2013*00012*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "AA",
+              "version": "MA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00012*04",
+                "e2*168/2013*00012*05",
+                "e2*168/2013*00012*06",
+                "e2*168/2013*00012*07",
+                "e2*168/2013*00012*08"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "AA",
+              "version": "PA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00012*08",
+                "e2*168/2013*00012*09"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "AB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2528*00",
+                "e4*2002/24*2528*01",
+                "e4*2002/24*2528*04",
+                "e4*2002/24*2528*05",
+                "e4*2002/24*2528*06",
+                "e4*2002/24*2528*00",
+                "e4*2002/24*2528*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "AB",
+              "version": "JA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00012*00",
+                "e2*168/2013*00012*01",
+                "e2*168/2013*00012*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "AB",
+              "version": "MA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00012*05",
+                "e2*168/2013*00012*06",
+                "e2*168/2013*00012*07",
+                "e2*168/2013*00012*08"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "AB",
+              "version": "PA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00012*09"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "AE",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2528*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "AE",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2528*04"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "AE",
+              "version": "CA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2528*05"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "AF",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2528*04",
+                "e4*2002/24*2528*05",
+                "e4*2002/24*2528*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KISBEE S",
+      "slug": "kisbee-s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "K1",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "AA",
+              "version": "PA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00012*10",
+                "e2*168/2013*00012*11"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "AB",
+              "version": "PA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00012*10",
+                "e2*168/2013*00012*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LUDIX",
+      "slug": "ludix",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2019,
+          "type": "L1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2014,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*00",
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*00",
+                "e2*2002/24*0006*04"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "AA",
+              "version": "AM",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*00",
+                "e2*2002/24*0006*00"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "AA",
+              "version": "BP",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*06"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2017,
+              "variant": "AA",
+              "version": "DA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*07",
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*06",
+                "e2*2002/24*0006*07"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2017,
+              "variant": "AA",
+              "version": "DM",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*03",
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*06"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2017,
+              "variant": "AA",
+              "version": "EA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*04"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2017,
+              "variant": "AA",
+              "version": "EM",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*04"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "AA",
+              "version": "EP",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*09",
+                "e2*2002/24*0006*10",
+                "e2*2002/24*0006*05",
+                "e2*2002/24*0006*06",
+                "e2*2002/24*0006*07",
+                "e2*2002/24*0006*08"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2017,
+              "variant": "AA",
+              "version": "FA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*06",
+                "e2*2002/24*0006*07",
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*06",
+                "e2*2002/24*0006*07",
+                "e2*2002/24*0006*08"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2015,
+              "variant": "AB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*07",
+                "e2*2002/24*0006*02",
+                "e2*2002/24*0006*03",
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*06",
+                "e2*2002/24*0006*07"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2014,
+              "variant": "AB",
+              "version": "AM",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*04"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2014,
+              "variant": "AB",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*06",
+                "e2*2002/24*0006*07"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2011,
+              "variant": "AB",
+              "version": "BM",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*04"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2019,
+              "variant": "AB",
+              "version": "CA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*06",
+                "e2*2002/24*0006*07",
+                "e2*2002/24*0006*08",
+                "e2*2002/24*0006*09",
+                "e2*2002/24*0006*02",
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*06",
+                "e2*2002/24*0006*07",
+                "e2*2002/24*0006*08"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2017,
+              "variant": "AC",
+              "version": "CA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*04",
+                "e2*2002/24*0006*04"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "AA",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*00"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "AB",
+              "version": "BP",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*06",
+                "e2*2002/24*0006*07"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "AC",
+              "version": "FA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0006*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LW1",
+      "slug": "lw1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2015,
+          "type": "LW1",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "A",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2405*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "B",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2405*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEEDFIGHT",
+      "slug": "speedfight",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2026,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0037*00",
+                "e2*2002/24*0037*01",
+                "e2*2002/24*0037*02",
+                "e2*2002/24*0037*04",
+                "e2*2002/24*0037*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "AA",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0037*06",
+                "e2*2002/24*0037*07"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "AB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0037*00",
+                "e2*2002/24*0037*01",
+                "e2*2002/24*0037*02",
+                "e2*2002/24*0037*03",
+                "e2*2002/24*0037*00"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "AB",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0037*06",
+                "e2*2002/24*0037*07"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "AC",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0037*00",
+                "e2*2002/24*0037*01",
+                "e2*2002/24*0037*02",
+                "e2*2002/24*0037*03",
+                "e2*2002/24*0037*04",
+                "e2*2002/24*0037*00",
+                "e2*2002/24*0037*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "AD",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0037*02",
+                "e2*2002/24*0037*03",
+                "e2*2002/24*0037*04",
+                "e2*2002/24*0037*05",
+                "e2*2002/24*0037*06",
+                "e2*2002/24*0037*07",
+                "e2*2002/24*0037*01",
+                "e2*2002/24*0037*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "AD",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00018*00",
+                "e2*168/2013*00018*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "AD",
+              "version": "JA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00029*00",
+                "e2*168/2013*00029*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "AD",
+              "version": "KA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00052*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "AE",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0037*01",
+                "e2*2002/24*0037*02",
+                "e2*2002/24*0037*03",
+                "e2*2002/24*0037*04",
+                "e2*2002/24*0037*05",
+                "e2*2002/24*0037*06",
+                "e2*2002/24*0037*07",
+                "e2*2002/24*0037*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "AE",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*168/2013*00018*00",
+                "e2*168/2013*00018*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETZONE",
+      "slug": "streetzone",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "K1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "VCLIC",
+      "slug": "vclic",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "AG",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "AA",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2158*01",
+                "e4*2002/24*2158*02",
+                "e4*2002/24*2158*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "AB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2158*01",
+                "e4*2002/24*2158*02",
+                "e4*2002/24*2158*00",
+                "e4*2002/24*2158*01",
+                "e4*2002/24*2158*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "QM50QT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XPS",
+      "slug": "xps",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "DV1C",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "EURO-2",
+              "version": "TL",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0103*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XR7",
+      "slug": "xr7",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "XR7",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "P",
+              "version": "R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0264*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ELYSEO",
+      "slug": "elyseo",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "G2A",
+      "slug": "g2a",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "H2",
+      "slug": "h2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "S2A",
+      "slug": "s2a",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPEEDFIGHT 100",
+      "slug": "speedfight-100",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SV 125",
+      "slug": "sv-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VIVACITY 100",
+      "slug": "vivacity-100",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

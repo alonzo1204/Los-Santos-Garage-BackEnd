@@ -1,0 +1,362 @@
+{
+  "brand": "talaria",
+  "label": "TALARIA",
+  "models": [
+    {
+      "name": "KOMODO",
+      "slug": "komodo",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "TL6000GY",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16583*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STING",
+      "slug": "sting",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "TL3000",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11854*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "TL4000",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16034*00",
+                "e9*168/2013*16034*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STING PRO",
+      "slug": "sting-pro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "TL5500",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16369*00",
+                "e9*168/2013*16369*01",
+                "e9*168/2013*16369*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T2500",
+      "slug": "t2500",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TL2500",
+      "slug": "tl2500",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "TL2500",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "TL25",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16076*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16076*00",
+                "e9*168/2013*16076*01",
+                "e9*168/2013*16076*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TL2500, XXX",
+      "slug": "tl2500-xxx",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "TL2500",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16076*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "TL45",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16076*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TL3000",
+      "slug": "tl3000",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "TL3000",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11854*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TL3000 STING",
+      "slug": "tl3000-sting",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "TL3000",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11854*00",
+                "e9*168/2013*11854*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "TL4000",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16034*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TL3000, STING R",
+      "slug": "tl3000-sting-r",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "TL4000",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16034*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TL4000",
+      "slug": "tl4000",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "TL4000",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16034*00",
+                "e9*168/2013*16034*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TL4000, STING",
+      "slug": "tl4000-sting",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "TL4000",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16034*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TL5500",
+      "slug": "tl5500",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "TL5500",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "TL45",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16369*00",
+                "e9*168/2013*16369*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

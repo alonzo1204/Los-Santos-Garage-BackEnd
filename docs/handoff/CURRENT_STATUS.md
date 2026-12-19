@@ -1,3 +1,9 @@
+# Prompt 18 · Catálogo internacional · 19 de diciembre de 2026
+
+El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. La [cobertura](../CATALOG_COVERAGE_REPORT.md) separa base, SQL y proyección. El MVP sigue en verificación local.
+
+Cambios locales sobre c3ac0c1. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
+
 # Prompt 17 · Backend MVP · 19 de diciembre de 2026
 
 **4.3.7 COMPLETED para la línea base del Prompt 16.** El operador comunicó Inspect, Permissions y Tests correctos (31/31 PostgreSQL). Codex verificó el manifiesto archivado con evento clean e ID coincidente. Con 311 offline sumaron 342 casos históricos. Esta revisión tiene 340 offline y smoke de desarrollo independiente.

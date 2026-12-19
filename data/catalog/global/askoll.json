@@ -1,0 +1,117 @@
+{
+  "brand": "askoll",
+  "label": "ASKOLL",
+  "models": [
+    {
+      "name": "N.A",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "03",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e8*168/2013*00045*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "04",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e8*168/2013*00045*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "02",
+              "version": "19",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e8*168/2013*00045*03"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "03",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e8*168/2013*00045*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "05",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01729*00",
+                "e13*168/2013*01729*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2025,
+          "type": "01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1677*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e8*168/2013*00007*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "02",
+              "version": "09",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e8*168/2013*00007*05"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

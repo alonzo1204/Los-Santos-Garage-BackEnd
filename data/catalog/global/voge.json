@@ -1,0 +1,758 @@
+{
+  "brand": "voge",
+  "label": "VOGE",
+  "models": [
+    {
+      "name": "300AC",
+      "slug": "300ac",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "CR6",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "0",
+              "version": "LX300-6K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11351*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300ACX",
+      "slug": "300acx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "CR6",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "0",
+              "version": "LX300-6R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11351*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300DS",
+      "slug": "300ds",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "CR6",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "0",
+              "version": "LX300-6N",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11351*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300R",
+      "slug": "300r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "CR6",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "0",
+              "version": "LX300-6J",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11351*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300RALLY",
+      "slug": "300rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "LX300GY-G",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01304*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01304*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "500AC",
+      "slug": "500ac",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "500AC",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "0",
+              "version": "LX500-N",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11786*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "500DS",
+      "slug": "500ds",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "HR71",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "0",
+              "version": "LX500-A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11433*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "1",
+              "version": "LX500-J",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11433*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "500DSX",
+      "slug": "500dsx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "HR71",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "1",
+              "version": "LX500-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11433*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "500R",
+      "slug": "500r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "HR71",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "0",
+              "version": "LX500",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11433*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "1",
+              "version": "LX500-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11433*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "650DS",
+      "slug": "650ds",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "R810C",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "1",
+              "version": "2C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11733*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "650DSX",
+      "slug": "650dsx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "R810C",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "1",
+              "version": "2C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11733*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS525X",
+      "slug": "ds525x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "HR71",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "3",
+              "version": "LX500-TI",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11433*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS625X",
+      "slug": "ds625x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "R712R",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "LX600-D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16400*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "R712W",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "LX600-DI",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16401*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS800X",
+      "slug": "ds800x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LX800-2",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02525*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS800X RALLY",
+      "slug": "ds800x-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LX800-2",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02525*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS900X",
+      "slug": "ds900x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DS900X",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "LX900-A I",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16188*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LX3500T-5A",
+      "slug": "lx3500t-5a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LX500-H",
+      "slug": "lx500-h",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "HR71",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "LX500-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11433*03"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "LX500-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11433*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LX500R",
+      "slug": "lx500r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "HR71",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "LX500-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11433*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R125",
+      "slug": "r125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LX125-54",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01534*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R625",
+      "slug": "r625",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "R712R",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "LX600-B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16400*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "R712W",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "LX600-BI",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16401*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR1",
+      "slug": "sr1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LX125T-41",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "LX125T-41B",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01762*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR1ADV",
+      "slug": "sr1adv",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LX125T-41",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "LX125T-41AI",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01762*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR3",
+      "slug": "sr3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "SR3",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "LX250T-D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01954*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR450X",
+      "slug": "sr450x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LX400T-A",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02872*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR4MAX",
+      "slug": "sr4max",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "LX350T-5A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01417*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "1",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01417*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01417*05"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "brand": "stark",
+  "label": "STARK",
+  "models": [
+    {
+      "name": "STARK VARG",
+      "slug": "stark-varg",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "VARG 1",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "EX",
+              "version": "FB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16436*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "EX",
+              "version": "HB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16436*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VARG",
+      "slug": "varg",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "VARG 1",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "EX",
+              "version": "FB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16436*02",
+                "e9*168/2013*16436*04"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "EX",
+              "version": "HB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16436*02",
+                "e9*168/2013*16436*03",
+                "e9*168/2013*16436*04"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "SM",
+              "version": "FB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16436*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "SM",
+              "version": "HB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16436*02",
+                "e9*168/2013*16436*03",
+                "e9*168/2013*16436*04"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

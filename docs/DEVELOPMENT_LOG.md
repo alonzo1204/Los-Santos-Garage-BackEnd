@@ -1,5 +1,9 @@
 # Historial de desarrollo
 
+## Prompt 18 · 19 de diciembre de 2026
+
+El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
+
 ## Prompt 17 · 19 de diciembre de 2026
 
 4.3.7 cerrada para el commit anterior con confirmación del operador (31/31 físicas) y manifiesto archivado clean verificado localmente. [Auditoría de desarrollo](DATABASE.md), backup privado comprobado y dos aprobaciones explícitas. Cuatro permisos registrados y asignados a dos roles. La carga añadió 1045 registros sin cambiar filas existentes y la repetición en lectura no propuso más altas. Segunda copia privada legible. No se ejecutó rollback sobre el catálogo.

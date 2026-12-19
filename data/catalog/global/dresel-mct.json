@@ -1,0 +1,32 @@
+{
+  "brand": "dresel-mct",
+  "label": "DRESEL MCT",
+  "models": [
+    {
+      "name": "HC",
+      "slug": "hc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "HC",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "R2",
+              "version": "45",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0559*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

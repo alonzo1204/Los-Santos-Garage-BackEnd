@@ -1,0 +1,32 @@
+{
+  "brand": "pingandayun",
+  "label": "PINGANDAYUN",
+  "models": [
+    {
+      "name": "ZL3-A",
+      "slug": "zl3-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "ZL3-A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02168*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

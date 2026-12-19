@@ -1,0 +1,287 @@
+{
+  "brand": "lambretta",
+  "label": "LAMBRETTA",
+  "models": [
+    {
+      "name": "G350 SPECIAL",
+      "slug": "g350-special",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "G350",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01458*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01458*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LN 125",
+      "slug": "ln-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "LN",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "0",
+              "version": "12",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0088*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "V125 SPECIAL FLEX",
+      "slug": "v125-special-flex",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "LMB",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00364*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "V200 SPECIAL FLEX",
+      "slug": "v200-special-flex",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "LPB",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00386*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X125",
+      "slug": "x125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "X125",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "X125A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16137*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X300",
+      "slug": "x300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "X300",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "X300A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16013*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "X300B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16013*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "V50 SPECIAL",
+      "slug": "v50-special",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "LKB",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00379*00",
+                "e13*168/2013*00379*04"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00379*04"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00379*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "V50 SPECIAL FLEX",
+      "slug": "v50-special-flex",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "LKB",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00379*05"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00379*00",
+                "e13*168/2013*00379*03",
+                "e13*168/2013*00379*05"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00379*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00379*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

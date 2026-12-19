@@ -1,0 +1,140 @@
+{
+  "brand": "xingyue",
+  "label": "XINGYUE",
+  "models": [
+    {
+      "name": "ARTERY",
+      "slug": "artery",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "XY400GY",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "00",
+              "version": "XY400GY-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1941*03",
+                "e4*2002/24*1941*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XR",
+      "slug": "xr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "XY400Y",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XY125T-11",
+      "slug": "xy125t-11",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "XY125T-11",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XY150T",
+      "slug": "xy150t",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "XY150T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XY150T-7",
+      "slug": "xy150t-7",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "XY150T-7",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XY260T-4",
+      "slug": "xy260t-4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "XY260T-4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GASOLINE SCOOTER",
+      "slug": "gasoline-scooter",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "XYQH815B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XY50QT",
+      "slug": "xy50qt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "XY50QT",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "brand": "vent-s-r-l",
+  "label": "VENT S.R.L.",
+  "models": [
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "WR",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "450F",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00146*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

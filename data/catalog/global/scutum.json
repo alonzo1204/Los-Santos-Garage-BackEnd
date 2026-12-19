@@ -1,0 +1,136 @@
+{
+  "brand": "scutum",
+  "label": "SCUTUM",
+  "models": [
+    {
+      "name": "S01",
+      "slug": "s01",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "S01A",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "2",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11421*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S01LS",
+      "slug": "s01ls",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "S01B",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11508*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S02",
+      "slug": "s02",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "S02",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "10",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*2002/24*0210*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S02LS",
+      "slug": "s02ls",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "S02B",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11589*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S03",
+      "slug": "s03",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "S31",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "10",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00299*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

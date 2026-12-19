@@ -29,7 +29,7 @@ function validate(input = { taxonomy, models, families }) {
     unique(group.options, x => x.toLowerCase());
     if (!refs.categories.has(group.category)) throw Error('Invalid category');
   }
-  return { bikes, groups, refs: input.taxonomy, manifest };
+  return { global:require("./global.cjs").read(), bikes, groups, refs: input.taxonomy, manifest };
 }
 function products(groups) {
   const rows = [{ sku: 'LSG-DEMO-KAW-001', name: 'Parabrisas alto transparente Ninja 500',
@@ -37,6 +37,9 @@ function products(groups) {
   for (const g of groups) g.options.forEach((option,i) => rows.push({
     sku: 'LSG-DEMO-' + g.code + '-' + (i+1), name: g.name + ' · ' + option, category: g.category, option,
   }));
+  rows.push({sku:'LSG-DEMO-KAW-002',name:'Colín Ninja 500',option:'Passion Red',
+    category:'carroceria-y-accesorios-carenados',brand:'kawasaki',part:'99994-2003-234',
+    source:manifest.seat,ranges:{standard:[2025,2025],abs:[2024,2025],'se-abs':[2025,2025]}});
   return rows;
 }
 function listing(item, index) {

@@ -1,0 +1,109 @@
+{
+  "brand": "qg",
+  "label": "QG",
+  "models": [
+    {
+      "name": "CLASSIC 125",
+      "slug": "classic-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "RAW125",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "01",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0168*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CLASSIC 50",
+      "slug": "classic-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "RAW50",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0237*02"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0237*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M5",
+      "slug": "m5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "M1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ROCKET",
+      "slug": "rocket",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "RAW50",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0237*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

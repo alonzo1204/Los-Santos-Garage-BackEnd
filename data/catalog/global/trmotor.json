@@ -1,0 +1,110 @@
+{
+  "brand": "trmotor",
+  "label": "TRMOTOR",
+  "models": [
+    {
+      "name": "GP-1",
+      "slug": "gp-1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "TR125-2",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00977*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T-10 CL125T",
+      "slug": "t-10-cl125t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "CL125T",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00976*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T-9",
+      "slug": "t-9",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CL125T",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00976*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TR125-2",
+      "slug": "tr125-2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "TR125-2",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00977*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

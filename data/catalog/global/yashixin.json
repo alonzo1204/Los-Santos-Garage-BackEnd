@@ -1,0 +1,21 @@
+{
+  "brand": "yashixin",
+  "label": "YASHIXIN",
+  "models": [
+    {
+      "name": "SWAGGER",
+      "slug": "swagger",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "SWAGGER",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

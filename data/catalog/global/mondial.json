@@ -1,0 +1,58 @@
+{
+  "brand": "mondial",
+  "label": "MONDIAL",
+  "models": [
+    {
+      "name": "HPS",
+      "slug": "hps",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "CR",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "03",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*168/2013*00002*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MUD 452",
+      "slug": "mud-452",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "MPA",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02807*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

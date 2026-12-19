@@ -1,0 +1,32 @@
+{
+  "brand": "pursang",
+  "label": "PURSANG",
+  "models": [
+    {
+      "name": "E-TRACK",
+      "slug": "e-track",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "EAK1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11695*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

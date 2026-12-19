@@ -1,0 +1,14 @@
+{
+  "brand": "custom-cycle",
+  "label": "CUSTOM CYCLE",
+  "models": [
+    {
+      "name": "CHOPPER",
+      "slug": "chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

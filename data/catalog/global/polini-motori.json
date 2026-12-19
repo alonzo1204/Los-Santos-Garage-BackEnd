@@ -1,0 +1,32 @@
+{
+  "brand": "polini-motori",
+  "label": "POLINI MOTORI",
+  "models": [
+    {
+      "name": "XP4",
+      "slug": "xp4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "DP",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0383*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

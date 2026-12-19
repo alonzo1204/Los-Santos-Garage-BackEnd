@@ -1,0 +1,273 @@
+{
+  "brand": "orion",
+  "label": "ORION",
+  "models": [
+    {
+      "name": "A31A",
+      "slug": "a31a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "A31A",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "10",
+              "version": "A31A250T",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2034*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RX125",
+      "slug": "rx125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "A36B",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "10",
+              "version": "A36B125M-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2106*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RX250",
+      "slug": "rx250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "A36B",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2018,
+              "variant": "00",
+              "version": "A36BW250M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2106*00",
+                "e4*2002/24*2106*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "00",
+              "version": "A36BW250M-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2106*00",
+                "e4*2002/24*2106*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A29B50M",
+      "slug": "a29b50m",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "APL50QL",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "00",
+              "version": "A29B50M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1660*03",
+                "e4*2002/24*1660*01",
+                "e4*2002/24*1660*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A30E50",
+      "slug": "a30e50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "A30E50",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2016,
+              "variant": "00",
+              "version": "A30E50M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1863*02",
+                "e4*2002/24*1863*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A31B",
+      "slug": "a31b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "A31B",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "00",
+              "version": "A31B50M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2466*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "APL50QL",
+      "slug": "apl50ql",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "APL50QL",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "00",
+              "version": "A29B50M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1660*04",
+                "e4*2002/24*1660*03",
+                "e4*2002/24*1660*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RMM50",
+      "slug": "rmm50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "A30E50",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "00",
+              "version": "A30E50M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1863*03",
+                "e4*2002/24*1863*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RX50",
+      "slug": "rx50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2019,
+          "type": "A36A",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2019,
+              "variant": "00",
+              "version": "A36A50M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2105*00",
+                "e4*2002/24*2105*01",
+                "e4*2002/24*2105*02",
+                "e4*2002/24*2105*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2019,
+              "variant": "00",
+              "version": "A36A50M-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2105*00",
+                "e4*2002/24*2105*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2802 @@
+{
+  "brand": "indian-motorcycle",
+  "label": "INDIAN MOTORCYCLE",
+  "models": [
+    {
+      "name": "101 Scout",
+      "slug": "101-scout",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "S",
+              "version": "E77",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00",
+                "e4*168/2013*00175*01",
+                "e4*168/2013*00175*02",
+                "e4*168/2013*00175*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "125TH ANNIVERSARY CHIEF VINTAGE",
+      "slug": "125th-anniversary-chief-vintage",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "N",
+              "version": "EBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*05",
+                "e4*168/2013*00147*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CHALLENGER ELITE",
+      "slug": "challenger-elite",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "C",
+              "version": "ESS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*05",
+                "e4*168/2013*00121*06",
+                "e4*168/2013*00121*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chief",
+      "slug": "chief",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "C",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "C",
+              "version": "BAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00014*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chief Bobber Dark Horse",
+      "slug": "chief-bobber-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "L",
+              "version": "ABH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "L",
+              "version": "DBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*01",
+                "e4*168/2013*00147*02",
+                "e4*168/2013*00147*03",
+                "e4*168/2013*00147*04",
+                "e4*168/2013*00147*05",
+                "e4*168/2013*00147*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CHIEF CLASSIC",
+      "slug": "chief-classic",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2020,
+          "type": "C",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "C",
+              "version": "AAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00014*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "C",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3012*00",
+                "e4*2002/24*3012*01",
+                "e4*2002/24*3012*03",
+                "e4*2002/24*3012*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chief Dark Horse",
+      "slug": "chief-dark-horse",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2020,
+          "type": "C",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2020,
+              "variant": "C",
+              "version": "DAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00014*00",
+                "e4*168/2013*00014*01",
+                "e4*168/2013*00014*02",
+                "e4*168/2013*00014*03",
+                "e4*168/2013*00014*04",
+                "e4*2002/24*3012*02",
+                "e4*2002/24*3012*03",
+                "e4*2002/24*3012*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "B",
+              "version": "DBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "M",
+              "version": "DBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*02",
+                "e4*168/2013*00147*03",
+                "e4*168/2013*00147*04",
+                "e4*168/2013*00147*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "E",
+              "version": "DAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chieftain",
+      "slug": "chieftain",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3013*00",
+                "e4*2002/24*3013*01",
+                "e4*2002/24*3013*03",
+                "e4*2002/24*3013*04"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "C",
+              "version": "AAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CHIEFTAIN CLASSIC",
+      "slug": "chieftain-classic",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2023,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "C",
+              "version": "AAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*05"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "F",
+              "version": "AAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*03",
+                "e4*168/2013*00013*05",
+                "e4*168/2013*00013*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chieftain Dark Horse",
+      "slug": "chieftain-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2026,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "C",
+              "version": "DBB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*07",
+                "e4*168/2013*00013*06",
+                "e4*168/2013*00013*07",
+                "e4*168/2013*00013*08",
+                "e4*168/2013*00013*09",
+                "e4*168/2013*00013*10"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3013*04"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "C",
+              "version": "DAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*00",
+                "e4*168/2013*00013*01",
+                "e4*168/2013*00013*03",
+                "e4*168/2013*00013*04",
+                "e4*168/2013*00013*05"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "C",
+              "version": "EBB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*08",
+                "e4*168/2013*00013*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CHIEFTAIN ELITE",
+      "slug": "chieftain-elite",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2023,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "C",
+              "version": "EAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "C",
+              "version": "EBB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chieftain Limited",
+      "slug": "chieftain-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "C",
+              "version": "AAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*03",
+                "e4*168/2013*00013*04",
+                "e4*168/2013*00013*05"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "C",
+              "version": "ABB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*06",
+                "e4*168/2013*00013*07",
+                "e4*168/2013*00013*08",
+                "e4*168/2013*00013*10"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "C",
+              "version": "NAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CHIEFTAIN POWERPLUS DARK HORSE",
+      "slug": "chieftain-powerplus-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "F",
+              "version": "DSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*05"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "F",
+              "version": "VSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CHIEFTAIN POWERPLUS LIMITED",
+      "slug": "chieftain-powerplus-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "F",
+              "version": "4SS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CHIEF VINTAGE",
+      "slug": "chief-vintage",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2021,
+          "type": "C",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "C",
+              "version": "V",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3012*00",
+                "e4*2002/24*3012*01",
+                "e4*2002/24*3012*03",
+                "e4*2002/24*3012*04"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "C",
+              "version": "VAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00014*00",
+                "e4*168/2013*00014*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "V",
+              "version": "AAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00014*03",
+                "e4*168/2013*00014*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "N",
+              "version": "DBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*05",
+                "e4*168/2013*00147*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR",
+      "slug": "ftr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "V",
+              "version": "A24",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "Z",
+              "version": "A22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*02",
+                "e4*168/2013*00095*04",
+                "e4*168/2013*00095*05"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "Z",
+              "version": "V22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR 1200",
+      "slug": "ftr-1200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "T",
+              "version": "A22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "U",
+              "version": "A24",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR 1200 S",
+      "slug": "ftr-1200-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2024,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "T",
+              "version": "S22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "Z",
+              "version": "S25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR 1200 S CARBON",
+      "slug": "ftr-1200-s-carbon",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "T",
+              "version": "R25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR 1200 S RACE REPLICA",
+      "slug": "ftr-1200-s-race-replica",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "T",
+              "version": "S25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR 1200 S RACE REPLICA - RALLY",
+      "slug": "ftr-1200-s-race-replica-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "T",
+              "version": "S25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR 1200 S RALLY LE",
+      "slug": "ftr-1200-s-rally-le",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "T",
+              "version": "S25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR CHAMPIONSHIP EDITION",
+      "slug": "ftr-championship-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "T",
+              "version": "E25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR RALLY",
+      "slug": "ftr-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "T",
+              "version": "T22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*02",
+                "e4*168/2013*00095*04",
+                "e4*168/2013*00095*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR R CARBON",
+      "slug": "ftr-r-carbon",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "Z",
+              "version": "R22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*04",
+                "e4*168/2013*00095*05"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "Z",
+              "version": "R25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR R CARBON LE",
+      "slug": "ftr-r-carbon-le",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "Z",
+              "version": "U22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR S",
+      "slug": "ftr-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "Z",
+              "version": "S25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*02",
+                "e4*168/2013*00095*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR SPORT",
+      "slug": "ftr-sport",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "Z",
+              "version": "M22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*04",
+                "e4*168/2013*00095*05"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "Z",
+              "version": "R22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FTR X RSD SUPER HOOLIGAN",
+      "slug": "ftr-x-rsd-super-hooligan",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "R",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "Z",
+              "version": "V22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00095*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Indian Challenger Dark Horse",
+      "slug": "indian-challenger-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "C",
+              "version": "CRR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*02",
+                "e4*168/2013*00121*03",
+                "e4*168/2013*00121*04"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "C",
+              "version": "DRR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*00",
+                "e4*168/2013*00121*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "C",
+              "version": "DSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*05"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "C",
+              "version": "KRR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*04"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C",
+              "version": "VSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Indian Challenger Elite",
+      "slug": "indian-challenger-elite",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "C",
+              "version": "ERR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*02",
+                "e4*168/2013*00121*03",
+                "e4*168/2013*00121*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Indian Challenger Limited",
+      "slug": "indian-challenger-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "C",
+              "version": "ARR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*00",
+                "e4*168/2013*00121*01",
+                "e4*168/2013*00121*02",
+                "e4*168/2013*00121*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INDIAN CHIEF BOBBER DARK HORSE",
+      "slug": "indian-chief-bobber-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "L",
+              "version": "ABH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "L",
+              "version": "DBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*01",
+                "e4*168/2013*00147*02",
+                "e4*168/2013*00147*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INDIAN CHIEF DARK HORSE",
+      "slug": "indian-chief-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "M",
+              "version": "ABH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "M",
+              "version": "DBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Indian Pursuit Dark Horse",
+      "slug": "indian-pursuit-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "D",
+              "version": "DRR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INDIAN PURSUIT DARK HORSE POWERBAND AUDIO PACKAGE",
+      "slug": "indian-pursuit-dark-horse-powerband-audio-package",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "D",
+              "version": "FRR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INDIAN PURSUIT DARK HORSE WITH PREMIUM PACKAGE",
+      "slug": "indian-pursuit-dark-horse-with-premium-package",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "D",
+              "version": "DRR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "D",
+              "version": "FRR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*02",
+                "e4*168/2013*00121*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INDIAN PURSUIT ELITE",
+      "slug": "indian-pursuit-elite",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "D",
+              "version": "ERR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Indian Pursuit Limited",
+      "slug": "indian-pursuit-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "D",
+              "version": "GRR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INDIAN PURSUIT LIMITED WITH PREMIUM PACKAGE",
+      "slug": "indian-pursuit-limited-with-premium-package",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "D",
+              "version": "HRR",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*02",
+                "e4*168/2013*00121*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INDIAN SUPER CHIEF LIMITED",
+      "slug": "indian-super-chief-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "B",
+              "version": "ABH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*00",
+                "e4*168/2013*00147*01",
+                "e4*168/2013*00147*03",
+                "e4*168/2013*00147*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LE JACK DANIEL'S INDIAN CHIEF VINTAGE",
+      "slug": "le-jack-daniel-s-indian-chief-vintage",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "C",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "C",
+              "version": "V",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3012*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LIMITED EDITION JACK DANIEL'S INDIAN SPRINGFIELD",
+      "slug": "limited-edition-jack-daniel-s-indian-springfield",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "H",
+              "version": "AAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3013*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PURSUIT DARK HORSE",
+      "slug": "pursuit-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "D",
+              "version": "DSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*05"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "D",
+              "version": "VSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*06",
+                "e4*168/2013*00121*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PURSUIT ELITE",
+      "slug": "pursuit-elite",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "D",
+              "version": "ESS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Roadmaster",
+      "slug": "roadmaster",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2023,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "R",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3013*01",
+                "e4*2002/24*3013*03",
+                "e4*2002/24*3013*04"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "R",
+              "version": "AAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*00",
+                "e4*168/2013*00013*01",
+                "e4*168/2013*00013*03",
+                "e4*168/2013*00013*04",
+                "e4*168/2013*00013*05"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "R",
+              "version": "ABB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*06",
+                "e4*168/2013*00013*07",
+                "e4*168/2013*00013*08",
+                "e4*168/2013*00013*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROADMASTER CLASSIC",
+      "slug": "roadmaster-classic",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "R",
+              "version": "LAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Roadmaster Dark Horse",
+      "slug": "roadmaster-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "K",
+              "version": "DBB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*06",
+                "e4*168/2013*00013*07",
+                "e4*168/2013*00013*08",
+                "e4*168/2013*00013*09",
+                "e4*168/2013*00013*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Roadmaster Elite",
+      "slug": "roadmaster-elite",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "R",
+              "version": "EBB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*06",
+                "e4*168/2013*00013*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Roadmaster Limited",
+      "slug": "roadmaster-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "K",
+              "version": "ABB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*07",
+                "e4*168/2013*00013*08",
+                "e4*168/2013*00013*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROADMASTER POWERPLUS DARK HORSE",
+      "slug": "roadmaster-powerplus-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "G",
+              "version": "VSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*06",
+                "e4*168/2013*00121*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROADMASTER POWERPLUS LIMITED",
+      "slug": "roadmaster-powerplus-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "L",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "G",
+              "version": "DSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*05"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "G",
+              "version": "LSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*05"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "G",
+              "version": "VSS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00121*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT",
+      "slug": "scout",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2026,
+          "type": "M",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "S",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3116*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2026,
+              "variant": "S",
+              "version": "A00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00030*00",
+                "e4*168/2013*00030*02",
+                "e4*168/2013*00030*04",
+                "e4*168/2013*00030*05",
+                "e4*168/2013*00030*06",
+                "e4*168/2013*00030*07",
+                "e4*168/2013*00030*08",
+                "e4*168/2013*00030*09",
+                "e4*168/2013*00030*10",
+                "e4*168/2013*00030*11",
+                "e4*168/2013*00030*12",
+                "e4*2002/24*3116*01",
+                "e4*2002/24*3116*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "S",
+              "version": "A11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3116*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "N",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "S",
+              "version": "A00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00163*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT 100TH ANNIVERSARY",
+      "slug": "scout-100th-anniversary",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "M",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "S",
+              "version": "E00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00030*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scout Bobber",
+      "slug": "scout-bobber",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "2",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "T",
+              "version": "A00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00031*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2025,
+          "type": "M",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2025,
+              "variant": "T",
+              "version": "A00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00030*02",
+                "e4*168/2013*00030*04",
+                "e4*168/2013*00030*05",
+                "e4*168/2013*00030*06",
+                "e4*168/2013*00030*07",
+                "e4*168/2013*00030*08",
+                "e4*168/2013*00030*09",
+                "e4*168/2013*00030*10",
+                "e4*168/2013*00030*11"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "B",
+              "version": "B70",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "B",
+              "version": "B76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00",
+                "e4*168/2013*00175*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT BOBBER 125TH ANNIVERSARY",
+      "slug": "scout-bobber-125th-anniversary",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "B",
+              "version": "F77",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*03",
+                "e4*168/2013*00175*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT BOBBER LIMITED",
+      "slug": "scout-bobber-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "B",
+              "version": "B76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "B",
+              "version": "C76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00",
+                "e4*168/2013*00175*01",
+                "e4*168/2013*00175*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT BOBBER LIMITED +TECH",
+      "slug": "scout-bobber-limited-tech",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "B",
+              "version": "F76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00",
+                "e4*168/2013*00175*01",
+                "e4*168/2013*00175*00",
+                "e4*168/2013*00175*01",
+                "e4*168/2013*00175*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "B",
+              "version": "D70",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*03",
+                "e4*168/2013*00175*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "B",
+              "version": "F70",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT BOBBER SIXTY",
+      "slug": "scout-bobber-sixty",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "M",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "T",
+              "version": "A11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00030*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT BOBBER TWENTY",
+      "slug": "scout-bobber-twenty",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "M",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "T",
+              "version": "G00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00030*06",
+                "e4*168/2013*00030*07",
+                "e4*168/2013*00030*08",
+                "e4*168/2013*00030*09",
+                "e4*168/2013*00030*10",
+                "e4*168/2013*00030*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT CLASSIC LIMITED",
+      "slug": "scout-classic-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "C",
+              "version": "C76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT CLASSIC LIMITED +TECH",
+      "slug": "scout-classic-limited-tech",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "C",
+              "version": "D70",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "C",
+              "version": "F76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00",
+                "e4*168/2013*00175*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT ROGUE",
+      "slug": "scout-rogue",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "M",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "T",
+              "version": "C00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00030*10",
+                "e4*168/2013*00030*11",
+                "e4*168/2013*00030*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT SIXTY",
+      "slug": "scout-sixty",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "M",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2021,
+              "variant": "S",
+              "version": "A11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00030*00",
+                "e4*168/2013*00030*02",
+                "e4*168/2013*00030*05",
+                "e4*168/2013*00030*06",
+                "e4*168/2013*00030*07",
+                "e4*2002/24*3116*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scout Sixty Bobber",
+      "slug": "scout-sixty-bobber",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "B",
+              "version": "V61",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*01",
+                "e4*168/2013*00175*02",
+                "e4*168/2013*00175*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT SIXTY BOBBER LIMITED",
+      "slug": "scout-sixty-bobber-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "B",
+              "version": "C61",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*01",
+                "e4*168/2013*00175*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scout Sixty Classic",
+      "slug": "scout-sixty-classic",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "C",
+              "version": "B61",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*01",
+                "e4*168/2013*00175*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sport Chief",
+      "slug": "sport-chief",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "S",
+              "version": "DBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*02",
+                "e4*168/2013*00147*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPORT CHIEF RT",
+      "slug": "sport-chief-rt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "T",
+              "version": "DBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*04",
+                "e4*168/2013*00147*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sport Scout",
+      "slug": "sport-scout",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "S",
+              "version": "B76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPORT SCOUT LIMITED",
+      "slug": "sport-scout-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "S",
+              "version": "C76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00",
+                "e4*168/2013*00175*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "S",
+              "version": "F76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPORT SCOUT LIMITED +TECH",
+      "slug": "sport-scout-limited-tech",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "S",
+              "version": "F76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00",
+                "e4*168/2013*00175*01",
+                "e4*168/2013*00175*02"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "B",
+              "version": "F76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPORT SCOUT SIXTYLIMITED",
+      "slug": "sport-scout-sixtylimited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "S",
+              "version": "C61",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Springfield",
+      "slug": "springfield",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2026,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2023,
+              "variant": "H",
+              "version": "AAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*00",
+                "e4*168/2013*00013*04",
+                "e4*168/2013*00013*05",
+                "e4*2002/24*3013*03",
+                "e4*2002/24*3013*04"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "H",
+              "version": "ABB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*07",
+                "e4*168/2013*00013*08",
+                "e4*168/2013*00013*09",
+                "e4*168/2013*00013*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Springfield Dark Horse",
+      "slug": "springfield-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "H",
+              "version": "ABB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*10"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "H",
+              "version": "DAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*03",
+                "e4*168/2013*00013*04",
+                "e4*168/2013*00013*05"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "J",
+              "version": "DBB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*06",
+                "e4*168/2013*00013*07",
+                "e4*168/2013*00013*08",
+                "e4*168/2013*00013*09",
+                "e4*168/2013*00013*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPRINGFIELD ELITE",
+      "slug": "springfield-elite",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "H",
+              "version": "EBB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPER CHIEF DARK HORSE",
+      "slug": "super-chief-dark-horse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "B",
+              "version": "DBH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Super Chief Limited",
+      "slug": "super-chief-limited",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "B",
+              "version": "ABH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00147*02",
+                "e4*168/2013*00147*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPER SCOUT LIMITED +TECH",
+      "slug": "super-scout-limited-tech",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "S",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "H",
+              "version": "F76",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*01",
+                "e4*168/2013*00175*00",
+                "e4*168/2013*00175*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "H",
+              "version": "D70",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00175*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VINTAGE",
+      "slug": "vintage",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "V",
+              "version": "ABB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*07"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

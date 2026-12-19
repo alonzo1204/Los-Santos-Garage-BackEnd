@@ -1,0 +1,725 @@
+{
+  "brand": "qjmotor",
+  "label": "QJMOTOR",
+  "models": [
+    {
+      "name": "ATR 125",
+      "slug": "atr-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "TAT",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01741*00",
+                "e13*168/2013*01741*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LTR 125",
+      "slug": "ltr-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "TA6",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01234*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 125 R",
+      "slug": "srk-125-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "U54",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01742*03",
+                "e13*168/2013*01742*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 125 S",
+      "slug": "srk-125-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "U55",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01448*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01448*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 421 RR",
+      "slug": "srk-421-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PCV",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02618*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PG3",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02619*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 550",
+      "slug": "srk-550",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "PBR",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01847*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 600",
+      "slug": "srk-600",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PBR",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01847*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 600 RS",
+      "slug": "srk-600-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "PBR",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01847*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PCP",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01848*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 800",
+      "slug": "srk-800",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PCD",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02060*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 800 RR",
+      "slug": "srk-800-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "PCD",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02060*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02060*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PDA",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02061*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 921",
+      "slug": "srk-921",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PFD",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02687*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRK 921 RR",
+      "slug": "srk-921-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PCE",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02542*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRT 125 DX",
+      "slug": "srt-125-dx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "U33",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02735*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRT 12 DX",
+      "slug": "srt-12-dx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "U33",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02735*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRT 450 RX",
+      "slug": "srt-450-rx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PE0",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02663*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRT 600 SX",
+      "slug": "srt-600-sx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PBS",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02075*02",
+                "e13*168/2013*02075*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRT 700 SX",
+      "slug": "srt-700-sx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PC9",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01986*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRT 700 X",
+      "slug": "srt-700-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "P99",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01421*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRT 800 SX",
+      "slug": "srt-800-sx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "P38",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01190*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRT 900 SX",
+      "slug": "srt-900-sx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PCA",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02051*01",
+                "e13*168/2013*02051*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRV 125",
+      "slug": "srv-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "U51",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01424*03"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01424*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRV 550",
+      "slug": "srv-550",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "P65",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01320*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRV 600 V",
+      "slug": "srv-600-v",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "PC2",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02071*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02071*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRV 600 V2",
+      "slug": "srv-600-v2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PD5",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02717*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

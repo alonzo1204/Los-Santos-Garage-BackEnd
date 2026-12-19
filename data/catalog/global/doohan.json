@@ -1,0 +1,440 @@
+{
+  "brand": "doohan",
+  "label": "DOOHAN",
+  "models": [
+    {
+      "name": "DH-03-L20",
+      "slug": "dh-03-l20",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "DH-03-L20",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00018*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DH03-L20-A",
+      "slug": "dh03-l20-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "DH-03",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "DH03-L20",
+              "version": "DH03-L20-A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*2002/24*0316*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DH-05-10",
+      "slug": "dh-05-10",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "DH-05-12",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00017*02",
+                "e24*168/2013*00017*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DH-05-12",
+      "slug": "dh-05-12",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "DH-05-12",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00017*01",
+                "e24*168/2013*00017*02",
+                "e24*168/2013*00017*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00017*02",
+                "e24*168/2013*00017*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DH-08-L12",
+      "slug": "dh-08-l12",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "DH-08-L12",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00016*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DH-17",
+      "slug": "dh-17",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "DH-17",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11478*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DH-18",
+      "slug": "dh-18",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "DH-18",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11490*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DH-24",
+      "slug": "dh-24",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "DH-24",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11997*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EGO 2",
+      "slug": "ego-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "DH01-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GELATO",
+      "slug": "gelato",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "DH-25",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16007*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IDOU",
+      "slug": "idou",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "DH-18",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11490*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ILARK",
+      "slug": "ilark",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "DH-17",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11478*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ITANGO",
+      "slug": "itango",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "DH-05-12",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00017*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ITANK",
+      "slug": "itank",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "DH01-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RIKKO DH-03-L20",
+      "slug": "rikko-dh-03-l20",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "DH-03",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "DH03-L20",
+              "version": "DH03-L20-A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*2002/24*0316*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROMEX",
+      "slug": "romex",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "DH-19",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11482*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S9-C",
+      "slug": "s9-c",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "GN1500DQT-A",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01077*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

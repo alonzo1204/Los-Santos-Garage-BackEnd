@@ -1,0 +1,259 @@
+{
+  "brand": "yiben",
+  "label": "YIBEN",
+  "models": [
+    {
+      "name": "YB125T-12",
+      "slug": "yb125t-12",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "YB125T-12",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "WJM50QT-9",
+      "slug": "wjm50qt-9",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "WJM50QT-9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YB1500DQT",
+      "slug": "yb1500dqt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "YB1500DQT",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "YB1500DQT-L",
+              "version": "YB1500DQT-LA1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2419*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YB1500DQT-3",
+      "slug": "yb1500dqt-3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "YB1500DQT-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-15",
+      "slug": "yb50qt-15",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "YB50QT-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-16",
+      "slug": "yb50qt-16",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "YB50QT-16",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-19",
+      "slug": "yb50qt-19",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2015,
+          "type": "YB50QT-19",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-21",
+      "slug": "yb50qt-21",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "YB50QT-21",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-23",
+      "slug": "yb50qt-23",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "YB50QT-23",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-3",
+      "slug": "yb50qt-3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2026,
+          "type": "YB50QT-3",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11165*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-3A",
+      "slug": "yb50qt-3a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "YB50QT-3A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-4",
+      "slug": "yb50qt-4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "YB50QT-4",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "1",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2068*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "2",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2068*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-6",
+      "slug": "yb50qt-6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "YB50QT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YB50QT-9",
+      "slug": "yb50qt-9",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "WJM50QT-9",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

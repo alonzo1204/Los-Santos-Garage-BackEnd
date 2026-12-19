@@ -1,0 +1,2360 @@
+{
+  "brand": "ktm",
+  "label": "KTM",
+  "models": [
+    {
+      "name": "250 EXC",
+      "slug": "250-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "KTM EXC-2T",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0255*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "300 EXC",
+      "slug": "300-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "KTM EXC-2T",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0255*00",
+                "e1*2002/24*0255*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRABUS 1300 R",
+      "slug": "brabus-1300-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "KTM SUPER DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BRABUS 1400 R",
+      "slug": "brabus-1400-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KTM SUPER DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG 450 FE",
+      "slug": "husaberg-450-fe",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2008,
+          "type": "HUSABERG FE01",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2008,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*00",
+                "e1*2002/24*0194*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "A",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG 501 FE",
+      "slug": "husaberg-501-fe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "HUSABERG FE01",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG 550 FE",
+      "slug": "husaberg-550-fe",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2016,
+          "type": "HUSABERG FE01",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2016,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*00",
+                "e1*2002/24*0194*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSABERG 650 FE",
+      "slug": "husaberg-650-fe",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2007,
+          "type": "HUSABERG FE01",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2006,
+              "variant": "D",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*00"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "D",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0194*01",
+                "e1*2002/24*0194*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA FE 350",
+      "slug": "husqvarna-fe-350",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "HUSQVARNA FE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA TE 300",
+      "slug": "husqvarna-te-300",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "HUSQVARNA TE",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "C",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0628*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 1050 ADVENTURE",
+      "slug": "ktm-1050-adventure",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "KTM ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1090 ADVENTURE",
+      "slug": "ktm-1090-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "KTM ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1090 ADVENTURE L",
+      "slug": "ktm-1090-adventure-l",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "KTM ADVENTURE L",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1090 ADVENTURE R",
+      "slug": "ktm-1090-adventure-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "KTM ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1190 ADVENTURE",
+      "slug": "ktm-1190-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "KTM ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 125 DUKE",
+      "slug": "ktm-125-duke",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "KTM IS DK",
+          "variants": []
+        },
+        {
+          "from": 2016,
+          "to": 2026,
+          "type": "KTM IS DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 125 DUKE (100)",
+      "slug": "ktm-125-duke-100",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "KTM",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 125 DUKE (115)",
+      "slug": "ktm-125-duke-115",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "KTM IS DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 125 ENDURO",
+      "slug": "ktm-125-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM IS ENDSM",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 125 EXC",
+      "slug": "ktm-125-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2018,
+          "type": "KTM EXC",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2014,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0334*00",
+                "e1*2002/24*0334*01",
+                "e1*2002/24*0334*02",
+                "e1*2002/24*0334*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "A",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0334*03",
+                "e1*2002/24*0334*05",
+                "e1*2002/24*0334*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 125 SMC R",
+      "slug": "ktm-125-smc-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM IS ENDSM",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1290 SUPER ADVENTURE",
+      "slug": "ktm-1290-super-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "KTM V2 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1290 SUPER ADVENTURE R",
+      "slug": "ktm-1290-super-adventure-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "KTM ADVENTURE",
+          "variants": []
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "KTM V2 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1290 Super Adventure S",
+      "slug": "ktm-1290-super-adventure-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "KTM ADVENTURE",
+          "variants": []
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "KTM V2 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1290 SUPER ADVENTURE T",
+      "slug": "ktm-1290-super-adventure-t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "KTM ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1290 SUPER DUKE GT",
+      "slug": "ktm-1290-super-duke-gt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2026,
+          "type": "KTM SUPERDUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1290 SUPER DUKE R",
+      "slug": "ktm-1290-super-duke-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "KTM SUPERDUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1290 SUPER DUKE RR",
+      "slug": "ktm-1290-super-duke-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "KTM SUPER DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1390 SUPER ADVENTURE R",
+      "slug": "ktm-1390-super-adventure-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KTM V2 ADV",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1390 SUPER ADVENTURE S",
+      "slug": "ktm-1390-super-adventure-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KTM V2 ADV",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1390 SUPER ADVENTURE S EVO",
+      "slug": "ktm-1390-super-adventure-s-evo",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KTM V2 ADV",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1390 SUPER DUKE R",
+      "slug": "ktm-1390-super-duke-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "KTM SUPER DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 1390 SUPER DUKE RR",
+      "slug": "ktm-1390-super-duke-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KTM SUPER DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 150 EXC TPI",
+      "slug": "ktm-150-exc-tpi",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2024,
+          "type": "KTM EXC TPI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 200 DUKE",
+      "slug": "ktm-200-duke",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "KTM IS DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 200 EXC",
+      "slug": "ktm-200-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "KTM EXC",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0334*00",
+                "e1*2002/24*0334*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "B",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0334*03",
+                "e1*2002/24*0334*04",
+                "e1*2002/24*0334*05",
+                "e1*2002/24*0334*08"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "B",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0334*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 250 EXC",
+      "slug": "ktm-250-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "KTM EXC",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0334*00",
+                "e1*2002/24*0334*01",
+                "e1*2002/24*0334*02",
+                "e1*2002/24*0334*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "C",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0334*03",
+                "e1*2002/24*0334*04",
+                "e1*2002/24*0334*05",
+                "e1*2002/24*0334*06",
+                "e1*2002/24*0334*07",
+                "e1*2002/24*0334*08"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "KTM EXC TPI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 250 EXC-F",
+      "slug": "ktm-250-exc-f",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "KTM 250 EXC-F",
+          "variants": []
+        },
+        {
+          "from": 2011,
+          "to": 2026,
+          "type": "KTM EXC EFI",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0519*04",
+                "e1*2002/24*0519*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "A",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0519*00",
+                "e1*2002/24*0519*01",
+                "e1*2002/24*0519*02",
+                "e1*2002/24*0519*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 250 EXC TPI",
+      "slug": "ktm-250-exc-tpi",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2024,
+          "type": "KTM EXC TPI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 250 R FREERIDE",
+      "slug": "ktm-250-r-freeride",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "KTM FREERIDE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 300EXC",
+      "slug": "ktm-300exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "KTM EXC TPI",
+          "variants": []
+        },
+        {
+          "from": 2007,
+          "to": 2018,
+          "type": "KTM EXC",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "D",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0334*00",
+                "e1*2002/24*0334*01",
+                "e1*2002/24*0334*02",
+                "e1*2002/24*0334*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "D",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0334*03",
+                "e1*2002/24*0334*04",
+                "e1*2002/24*0334*05",
+                "e1*2002/24*0334*06",
+                "e1*2002/24*0334*07",
+                "e1*2002/24*0334*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 300 EXC TPI",
+      "slug": "ktm-300-exc-tpi",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2025,
+          "type": "KTM EXC TPI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 350 EXC-F",
+      "slug": "ktm-350-exc-f",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2026,
+          "type": "KTM EXC EFI",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0519*03",
+                "e1*2002/24*0519*04",
+                "e1*2002/24*0519*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "B",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0519*00",
+                "e1*2002/24*0519*01",
+                "e1*2002/24*0519*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 350 FREERIDE",
+      "slug": "ktm-350-freeride",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "KTM FREERIDE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 390 ADVENTURE",
+      "slug": "ktm-390-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM IS ADV",
+          "variants": []
+        },
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "KTM IS ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 390 ADVENTURE R",
+      "slug": "ktm-390-adventure-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM IS ADV",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 390 ADVENTURE X",
+      "slug": "ktm-390-adventure-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM IS ADV",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 390 DUKE",
+      "slug": "ktm-390-duke",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "KTM IS DK",
+          "variants": []
+        },
+        {
+          "from": 2013,
+          "to": 2026,
+          "type": "KTM IS DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 390 ENDURO",
+      "slug": "ktm-390-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM IS ENDSM",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 390 ENDURO R",
+      "slug": "ktm-390-enduro-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM IS ENDSM",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 390 SMC R",
+      "slug": "ktm-390-smc-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM IS ENDSM",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 400 EXC",
+      "slug": "ktm-400-exc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "KTM EXC-R",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0335*01",
+                "e1*2002/24*0335*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 450 EXC",
+      "slug": "ktm-450-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "KTM 450 EXC",
+          "variants": []
+        },
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "KTM EXC EFI",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0519*03",
+                "e1*2002/24*0519*04",
+                "e1*2002/24*0519*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "C",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0519*00",
+                "e1*2002/24*0519*01",
+                "e1*2002/24*0519*02",
+                "e1*2002/24*0519*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "KTM EXC-R",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0335*01",
+                "e1*2002/24*0335*02",
+                "e1*2002/24*0335*01",
+                "e1*2002/24*0335*02"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "A",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0335*01",
+                "e1*2002/24*0335*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 450 EXC-F",
+      "slug": "ktm-450-exc-f",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2026,
+          "type": "KTM EXC EFI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 450 EXC-R",
+      "slug": "ktm-450-exc-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "KTM EXC-R",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0335*00",
+                "e1*2002/24*0335*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 450 RALLY FACTORY REPLICA",
+      "slug": "ktm-450-rally-factory-replica",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "KTM 450 RALLY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 450 RALLY REPLICA",
+      "slug": "ktm-450-rally-replica",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "KTM 450 RALLY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 500 EXC",
+      "slug": "ktm-500-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "KTM EXC EFI",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "D",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0519*03",
+                "e1*2002/24*0519*04",
+                "e1*2002/24*0519*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "D",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0519*00",
+                "e1*2002/24*0519*01",
+                "e1*2002/24*0519*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 500 EXC-F",
+      "slug": "ktm-500-exc-f",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2026,
+          "type": "KTM EXC EFI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 525 EXC",
+      "slug": "ktm-525-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2018,
+          "type": "KTM 525 EXC",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 530 EXC",
+      "slug": "ktm-530-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "KTM EXC-R",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0335*01",
+                "e1*2002/24*0335*02",
+                "e1*2002/24*0335*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 530 EXC-R",
+      "slug": "ktm-530-exc-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "KTM EXC-R",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0335*00",
+                "e1*2002/24*0335*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 690DUKE",
+      "slug": "ktm-690duke",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "KTM Duke",
+          "variants": []
+        },
+        {
+          "from": 2012,
+          "to": 2020,
+          "type": "KTM 690 DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 690 DUKE R",
+      "slug": "ktm-690-duke-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "KTM 690 DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 690 ENDURO",
+      "slug": "ktm-690-enduro",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "KTM 690 LC4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 690 ENDURO R",
+      "slug": "ktm-690-enduro-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2025,
+          "type": "KTM 690 LC4",
+          "variants": []
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM LC4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 690 LC4",
+      "slug": "ktm-690-lc4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "KTM 690 LC4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 690 RALLY",
+      "slug": "ktm-690-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KTM LC4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 690 RALLY REPLICA",
+      "slug": "ktm-690-rally-replica",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "KTM RALLY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 690 SM",
+      "slug": "ktm-690-sm",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "KTM LC4",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "A2",
+              "version": "RH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0313*00",
+                "e1*2002/24*0313*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "A1",
+              "version": "RH",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0313*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 690 SMC",
+      "slug": "ktm-690-smc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "KTM 690 LC4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 690 SMC R",
+      "slug": "ktm-690-smc-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2026,
+          "type": "KTM 690 LC4",
+          "variants": []
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM LC4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 790 ADVENTURE",
+      "slug": "ktm-790-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "KTM 790 ADVENTURE",
+          "variants": []
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "KTM CV1 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 790 ADVENTURE R",
+      "slug": "ktm-790-adventure-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "KTM 790 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 790 ADVENTURE R RALLY",
+      "slug": "ktm-790-adventure-r-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "KTM 790 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 790 DUKE",
+      "slug": "ktm-790-duke",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "KTM 790 DUKE",
+          "variants": []
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "KTM CV2 DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 790 DUKE L",
+      "slug": "ktm-790-duke-l",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "KTM 790 DUKE L",
+          "variants": []
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "KTM CV2 DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 890 ADVENTURE",
+      "slug": "ktm-890-adventure",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "KTM 790 ADVENTURE",
+          "variants": []
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "KTM R2 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 890 ADVENTURE R",
+      "slug": "ktm-890-adventure-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "KTM R2 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 890 ADVENTURE R RALLY",
+      "slug": "ktm-890-adventure-r-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "KTM R2 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 890 DUKE",
+      "slug": "ktm-890-duke",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "KTM 790 DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 890 DUKE L",
+      "slug": "ktm-890-duke-l",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "KTM 790 DUKE L",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 890 DUKE R",
+      "slug": "ktm-890-duke-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "KTM 790 DUKE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 890 SM T",
+      "slug": "ktm-890-sm-t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "KTM R2 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 990 DUKE",
+      "slug": "ktm-990-duke",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "KTM R2 DK",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 990 DUKE R",
+      "slug": "ktm-990-duke-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KTM R2 DK",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 990 RC R",
+      "slug": "ktm-990-rc-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "KTM R2 RC",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM 990 SUPERDUKE",
+      "slug": "ktm-990-superduke",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2019,
+          "type": "KTM LC8 EFI",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2019,
+              "variant": "A",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0232*00",
+                "e1*2002/24*0232*01",
+                "e1*2002/24*0232*02",
+                "e1*2002/24*0232*03",
+                "e1*2002/24*0232*01",
+                "e1*2002/24*0232*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM 990 SUPERDUKE R",
+      "slug": "ktm-990-superduke-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "KTM LC8 EFI",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "A",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0232*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0232*04",
+                "e1*2002/24*0232*03"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "B",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0232*03",
+                "e1*2002/24*0232*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KTM E-SM",
+      "slug": "ktm-e-sm",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "KTM FREERIDE-E",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM EXC",
+      "slug": "ktm-exc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "KTM EXC",
+          "variants": []
+        },
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "KTM FREERIDE-E",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM FREERIDE 250 F",
+      "slug": "ktm-freeride-250-f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "KTM FREERIDE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM FREERIDE E-XC",
+      "slug": "ktm-freeride-e-xc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2023,
+          "type": "KTM FREERIDE-E",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTMM 890 ADVENTURE R",
+      "slug": "ktmm-890-adventure-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "KTM R2 ADVENTURE",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM RC 125",
+      "slug": "ktm-rc-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2021,
+          "type": "KTM IS RC",
+          "variants": []
+        },
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "KTM RC",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KTM RC 390",
+      "slug": "ktm-rc-390",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2022,
+          "type": "KTM IS RC",
+          "variants": []
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "KTM RC",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "125 EXC",
+      "slug": "125-exc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "125 LC2",
+      "slug": "125-lc2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "200 EXC",
+      "slug": "200-exc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "400EXC",
+      "slug": "400exc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "400EXC GS400 RACING",
+      "slug": "400exc-gs400-racing",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "450 EXC",
+      "slug": "450-exc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "520EXC",
+      "slug": "520exc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "525 EXC",
+      "slug": "525-exc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "620 SUPER COMPETITION",
+      "slug": "620-super-competition",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "625 SXC",
+      "slug": "625-sxc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "640 ADVENTURE",
+      "slug": "640-adventure",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "640 LC4",
+      "slug": "640-lc4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "640 LC4 SM",
+      "slug": "640-lc4-sm",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "640 SUPER COMPETITION",
+      "slug": "640-super-competition",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "660 SMC",
+      "slug": "660-smc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "660 SUPERMOTO",
+      "slug": "660-supermoto",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "990 ADVENTURE EFI",
+      "slug": "990-adventure-efi",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DUKE 620",
+      "slug": "duke-620",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DUKE II",
+      "slug": "duke-ii",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 125",
+      "slug": "gs-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 200",
+      "slug": "gs-200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 250",
+      "slug": "gs-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 250 LNL",
+      "slug": "gs-250-lnl",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 300",
+      "slug": "gs-300",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 300 LNL",
+      "slug": "gs-300-lnl",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS350",
+      "slug": "gs350",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 350 LC4",
+      "slug": "gs-350-lc4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 360 SD",
+      "slug": "gs-360-sd",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 380",
+      "slug": "gs-380",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 400 LC4",
+      "slug": "gs-400-lc4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS495PL",
+      "slug": "gs495pl",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS600LC4",
+      "slug": "gs600lc4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 620 LC4",
+      "slug": "gs-620-lc4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KTM 4T-EGS",
+      "slug": "ktm-4t-egs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KTM 4T-EXC",
+      "slug": "ktm-4t-exc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "KTM 4T-SC",
+      "slug": "ktm-4t-sc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

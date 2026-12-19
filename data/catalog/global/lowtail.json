@@ -1,0 +1,22 @@
+{
+  "brand": "lowtail",
+  "label": "LOWTAIL",
+  "models": [
+    {
+      "name": "BIGFOOT",
+      "slug": "bigfoot",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LT",
+      "slug": "lt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

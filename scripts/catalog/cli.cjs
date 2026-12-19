@@ -7,13 +7,13 @@ const { validate, products, listing } = require('./dataset.cjs');
 const { files } = require('../../src/config/test-schema.cjs');
 const digest = x => crypto.createHash('sha256').update(x).digest('hex');
 const tables = ['motorcycle_brands','motorcycle_segments','motorcycle_models','motorcycle_generations',
-  'motorcycle_variants','product_brands','categories','products','product_listings','product_attributes',
-  'product_images','product_identifiers','product_compatibilities'];
+  'motorcycle_variants','product_brands','categories','products','product_identifiers','product_listings',
+  'product_images','product_attributes','product_compatibilities'];
 const check = (ok, reason) => { if (!ok) throw Error(reason); };
 function target(e, env) {
   check(e.NODE_ENV === 'development' && (!env.NODE_ENV || env.NODE_ENV === 'development') &&
     e.DB_NAME === 'lsg_development' && ['localhost','127.0.0.1'].includes(e.DB_HOST) &&
-    e.DB_PORT === '5432' && !e.DATABASE_URL && e.DB_PASSWORD && e.DB_USER &&
+    e.DB_PORT === '5432' && !e.DATABASE_URL && e.DB_PASSWORD && e.DB_USER==='lsg_app' &&
     !Object.keys(env).some(k => /^(PG|DATABASE_URL|DB_|RAILWAY_|LSG_IT_|LSG_ALLOW_TEST_DB)/i.test(k)), 'Unsafe target');
   return { user: e.DB_USER, password: e.DB_PASSWORD, host:'127.0.0.1', port:5432,
     database:'lsg_development', ssl:false, connectionTimeoutMillis:5000 };
@@ -26,23 +26,40 @@ function resolve(rows, key) {
 function plan(data, current, scope) {
   const creates = [], counts = {}, conflicts = [];
   const all = Object.fromEntries(tables.map(t => [t, [...current[t]]]));
+  const {key:normalize,slug}=require('./global.cjs');
+  const indexes=new Map();
+  function lookup(table,fields,values){
+    const index=table+':'+fields.join(',');
+    if(!indexes.has(index))indexes.set(index,{size:0,map:new Map()});
+    const state=indexes.get(index);
+    while(state.size<all[table].length){
+      const row=all[table][state.size++];
+      const code=JSON.stringify(fields.map(k=>k==='normalized'?normalize(row.name):row[k]));
+      state.map.set(code,state.map.has(code)?null:row);
+    }
+    return state.map.get(JSON.stringify(values));
+  }
+  const visited=new Set();
   function ensure(table, key, values, reference=false) {
     const count = counts[table] ??= { new:0, existing:0, conflicts:0 };
-    const old = resolve(all[table],key);
+    const old = lookup(table,Object.keys(key),Object.values(key));
+    check(old!==null,'Ambiguous key');
     const tag = table + ':' + JSON.stringify(key);
     const h = digest('LSG-demo-v1:' + tag);
     const id = [h.slice(0,8),h.slice(8,12),'8'+h.slice(13,16),'a'+h.slice(17,20),h.slice(20,32)].join('-');
     const row = { id, ...key, ...values };
-    const clash = all[table].some(other => other !== old && (other.id === id ||
-      (table === 'products' && (other.slug === row.slug || other.sku.toUpperCase() === row.sku)) ||
-      (table === 'motorcycle_models' && other.brand_id === row.brand_id &&
-       other.name.toLowerCase().replace(/[^a-z0-9]/g,'') === row.name.toLowerCase().replace(/[^a-z0-9]/g,''))));
+    const other=r=>r!==undefined && r!==old;
+    const clash=other(lookup(table,['id'],[id])) ||
+      (table==='products' && all.products.some(p=>p!==old && (p.slug===row.slug||p.sku.toUpperCase()===row.sku))) ||
+      (table==='motorcycle_models' && (other(lookup(table,['brand_id','normalized'],[row.brand_id,normalize(row.name)])) ||
+        (old && normalize(old.name)!==normalize(row.name))));
     if (clash || (old && (old.is_active === false || (!reference && old.id !== id)))) {
       count.conflicts++; conflicts.push(tag);
-    } else if (old) count.existing++;
+    } else if (old) {if(!visited.has(tag))count.existing++;}
     else {
       count.new++; creates.push({table,row}); all[table].push(row);
     }
+    visited.add(tag);
     return old?.id ?? id;
   }
   const ref = (t,s) => {
@@ -71,6 +88,22 @@ function plan(data, current, scope) {
       ensure('motorcycle_models',{brand_id:ref('motorcycle_brands',b.brand),slug:b.slug},values,true);
     }
   }
+  if(scope!=='products')for(const b of data.global){
+    const brand_id=ensure('motorcycle_brands',{slug:b.brand},{name:b.label},true);
+    for(const m of b.models){
+      const model_id=ensure('motorcycle_models',{brand_id,slug:m.slug},{name:m.name},true);
+      for(const g of m.generations){
+        const generation_id=ensure('motorcycle_generations',{model_id,slug:'nl-'+slug(g.type)},{
+          name:'NL · '+g.type,manufacturer_code:g.type,year_from:g.from,year_to:g.to,
+          description:'RDW · Tipo homologado. Intervalo de primeras matriculaciones observado en Países Bajos.'});
+        for(const v of g.variants){
+          const code=v.variant+' / '+v.version;
+          ensure('motorcycle_variants',{generation_id,market:'NL',slug:'nl-'+slug(code)+'-'+digest(JSON.stringify([v.variant,v.version])).slice(0,10)},
+            {name:'RDW · '+code,year_from:v.from,year_to:v.to,fuel_type:v.fuel});
+        }
+      }
+    }
+  }
   const model = resolve(all.motorcycle_models,{brand_id:ref('motorcycle_brands','kawasaki'),slug:'ninja-500'});
   check(model?.is_active!==false && model,'Import motorcycles first');
   const gkey = {model_id:model.id,slug:'ninja-500-us-2024'};
@@ -96,7 +129,7 @@ function plan(data, current, scope) {
     ensure('product_attributes',{product_id,attribute_key:'demo_option'},
       {label:label+' · DEMO',value:JSON.stringify(item.option),is_public:true});
     ensure('product_attributes',{product_id,attribute_key:'demo_source'},
-      {label:'Origen interno',value:JSON.stringify(item.part ? data.manifest.accessory : 'Simulado'),is_public:false});
+      {label:'Origen interno',value:JSON.stringify(item.part ? item.source??data.manifest.accessory : 'Simulado'),is_public:false});
     if(item.part) {
       const gen=resolve(all.motorcycle_generations,gkey);
       check(gen?.is_active!==false && gen?.year_from===2024 && gen.year_to===2026,'Review motorcycle generation');
@@ -105,8 +138,9 @@ function plan(data, current, scope) {
       for(const [slug,,abs] of trims){
         const v=resolve(all.motorcycle_variants,{generation_id:gen.id,slug,market:'US'});
         check(v?.is_active!==false && v?.has_abs===abs && v.year_from===2024 && v.year_to===2026,'Review motorcycle variant');
-        ensure('product_compatibilities',{product_id,variant_id:v.id,year_from:2024,year_to:2026},
-          {source_reference:data.manifest.accessory,verification_status:'VERIFIED',verified_at:'2026-12-19T00:00:00Z',fitment_type:'DIRECT'});
+        const [year_from,year_to]=item.ranges?item.ranges[slug]:[2024,2026];
+        ensure('product_compatibilities',{product_id,variant_id:v.id,year_from,year_to},
+          {source_reference:item.source??data.manifest.accessory,verification_status:'VERIFIED',verified_at:'2026-12-19T00:00:00Z',fitment_type:'DIRECT'});
       }
     }
   });
@@ -174,9 +208,11 @@ async function rollback(q,dir,run){
 }
 async function main(){
   const [cmd,scope='all',approval]=process.argv.slice(2);
-  check(['validate','report','plan','import','rollback','permissions','backup'].includes(cmd),'Unknown command');
+  check(['validate','coverage','report','plan','import','rollback','permissions','backup'].includes(cmd),'Unknown command');
   const data=validate();
-  if(cmd==='validate')return {models:data.bikes.length,products:products(data.groups).length};
+  if(cmd==='validate')return {baseModels:data.bikes.length,global:require("../../data/catalog/global/manifest.json").counts,products:products(data.groups).length};
+  const expected=path.join(require('node:os').homedir(),'Desktop','Los Santos Garage','Los-Santos-Garage-BackEnd');
+  check(fs.realpathSync('.')===expected && fs.realpathSync(path.resolve(__dirname,'../..'))===expected,'Wrong checkout');
   const config=target(require('dotenv').parse(fs.readFileSync('.env')),process.env);
   const client=new Client(config);
   const q=async(sql,params)=>(await client.query(sql,params)).rows;
@@ -185,8 +221,8 @@ async function main(){
     const write=['import','rollback','permissions'].includes(cmd);
     await q('BEGIN ISOLATION LEVEL SERIALIZABLE '+(write?'READ WRITE':'READ ONLY'));
     await q("SET LOCAL lock_timeout='4s'");
-    const [identity]=await q("SELECT current_database() db, host(inet_server_addr()) host,inet_server_port() port,current_schema() schema,current_setting('server_version_num') v, pg_get_userbyid(datdba)=current_user AS owner FROM pg_database WHERE datname=current_database()");
-    check(identity.db===config.database && identity.host===config.host && identity.port===config.port && identity.schema==='public' && identity.owner && identity.v==='180004','Identity mismatch');
+    const [identity]=await q("SELECT current_user='lsg_app' AND session_user=current_user AS app,current_database() db, host(inet_server_addr()) host,inet_server_port() port,current_schema() schema,current_setting('server_version_num') v, pg_get_userbyid(datdba)=current_user AS owner FROM pg_database WHERE datname=current_database()");
+    check(identity.app && identity.db===config.database && identity.host===config.host && identity.port===config.port && identity.schema==='public' && identity.owner && identity.v==='180004','Identity mismatch');
     check(JSON.stringify((await q('SELECT name FROM public.sequelize_meta ORDER BY name')).map(x=>x.name))===JSON.stringify(files),'Migration mismatch');
     if(cmd==='backup')return makeBackup(config,privateDir());
     const dir=write?privateDir():null;
@@ -230,16 +266,30 @@ async function main(){
       return {totals,demo,integrity,assignments,states:await q('SELECT status,currency,count(*) FROM public.product_listings GROUP BY status,currency')};
     }
     const {creates,counts,conflicts}=plan(data,current,scope);
+    if(cmd==='coverage'){
+      check(!conflicts.length && scope==='all','Invalid projection');
+      return require('./coverage.cjs').coverage(current,creates,data.global);
+    }
     const token=digest(JSON.stringify({scope,current,creates})).slice(0,24);
     const summary={counts,new:creates.length,skipped:Object.values(counts).reduce((n,x)=>n+x.existing,0),conflicts,token};
     if(!write)return summary;
     check(!conflicts.length && token===approval,'Conflict or stale plan');
     if(!creates.length)return summary;
     const run=crypto.randomUUID(),created=[];
-    for(const {table,row} of creates){
-      const cols=Object.keys(row);
-      const [saved]=await q('INSERT INTO public.'+table+' ('+cols.join(',')+') VALUES ('+cols.map((_,i)=>'$'+(i+1)).join(',')+') RETURNING id,xmin::text AS version',Object.values(row));
-      created.push({table,id:saved.id,xmin:saved.version});
+    for(const table of tables){
+      const groups=new Map();
+      for(const entry of creates.filter(c=>c.table===table)){
+        const cols=Object.keys(entry.row).join(',');
+        if(!groups.has(cols))groups.set(cols,[]);
+        groups.get(cols).push(entry.row);
+      }
+      for(const [cols,rows] of groups)for(let i=0;i<rows.length;i+=300){
+        const args=[];
+        const tuples=rows.slice(i,i+300).map(row=>'('+Object.values(row).map(value=>'$'+args.push(value)).join(',')+')');
+        const saved=await q('INSERT INTO public.'+table+' ('+cols+') VALUES '+tuples.join(',')+' RETURNING id,xmin::text AS version',args);
+        check(saved.length===tuples.length,'Incomplete batch');
+        for(const r of saved)created.push({table,id:r.id,xmin:r.version});
+      }
     }
     const next={};
     for(const table of tables){

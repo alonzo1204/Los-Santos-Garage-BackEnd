@@ -1,0 +1,431 @@
+{
+  "brand": "razzo",
+  "label": "RAZZO",
+  "models": [
+    {
+      "name": "CAPRI 125",
+      "slug": "capri-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "YY125T-31",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LUCCA",
+      "slug": "lucca",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "KT125",
+          "variants": []
+        },
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "JN50QT-10F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TORINO 125",
+      "slug": "torino-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "ZN125T-27",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "BN125",
+              "version": "ZNBDA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1540*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BT49QT-20CB2",
+      "slug": "bt49qt-20cb2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "BT49QT-20",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "BT49QT-20C",
+              "version": "BT49QT-20C25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1824*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAPRI 50",
+      "slug": "capri-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "YY50QT-31",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "00",
+              "version": "YY50QT-31-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "00",
+              "version": "YY50QT-31-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LATINA",
+      "slug": "latina",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "G6",
+          "variants": []
+        },
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "HT50QT-41A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LIGHT 50",
+      "slug": "light-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "YY50QT",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0323*13"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "00",
+              "version": "YY50QT-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0323*13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LUGANO",
+      "slug": "lugano",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "HT50QT-29",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*04"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LUGANO 50",
+      "slug": "lugano-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "HT50QT-29",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*04"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "HT50QT-29",
+              "version": "HT50QT-29-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0593*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MILANO",
+      "slug": "milano",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "ZN50QT-51",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "ZN25(MAX SPEED 25KM/H)",
+              "version": "ZNAJA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2730*00",
+                "e4*2002/24*2730*01",
+                "e4*2002/24*2730*03"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "ZN45(MAX SPEED 45KM/H)",
+              "version": "ZNAJA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2730*00",
+                "e4*2002/24*2730*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PISA",
+      "slug": "pisa",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "G7",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RX-50",
+      "slug": "rx-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "YY50QT-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SRX-50",
+      "slug": "srx-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2015,
+          "type": "WY50QT-16A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TORINO 50",
+      "slug": "torino-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2019,
+          "type": "ZN50QT-27",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2019,
+              "variant": "ZN25",
+              "version": "ZNBDA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1539*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "ZN45",
+              "version": "ZNBDA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1539*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TOSCANA",
+      "slug": "toscana",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "HT50QT-12",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "HT50QT-12",
+              "version": "HT50QT-12",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1127*04"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "HT50QT-12",
+              "version": "HT50QT-12-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1127*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VERONA",
+      "slug": "verona",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "WY50QT-101",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

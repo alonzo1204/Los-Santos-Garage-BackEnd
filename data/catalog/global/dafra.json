@@ -1,0 +1,14 @@
+{
+  "brand": "dafra",
+  "label": "Dafra",
+  "models": [
+    {
+      "name": "Cruisym 150",
+      "slug": "cruisym-150",
+      "sources": [
+        "region5"
+      ],
+      "generations": []
+    }
+  ]
+}

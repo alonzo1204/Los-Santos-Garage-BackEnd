@@ -1,0 +1,47 @@
+{
+  "brand": "jiming",
+  "label": "JIMING",
+  "models": [
+    {
+      "name": "JM125T-97",
+      "slug": "jm125t-97",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "JM125T-97",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02312*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "D2D",
+      "slug": "d2d",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "D2D",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

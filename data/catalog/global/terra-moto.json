@@ -1,0 +1,21 @@
+{
+  "brand": "terra-moto",
+  "label": "TERRA-MOTO",
+  "models": [
+    {
+      "name": "JKJ",
+      "slug": "jkj",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "JKJ",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

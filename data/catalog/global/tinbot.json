@@ -1,0 +1,76 @@
+{
+  "brand": "tinbot",
+  "label": "TINBOT",
+  "models": [
+    {
+      "name": "E-SUM",
+      "slug": "e-sum",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "ES1-PRO",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11503*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "ES1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11257*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS1",
+      "slug": "rs1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "DM02A120L3",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01476*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

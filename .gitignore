@@ -137,3 +137,4 @@ dist
 
 # Private integration fixture journals
 .lsg-runs/
+.catalog-cache/

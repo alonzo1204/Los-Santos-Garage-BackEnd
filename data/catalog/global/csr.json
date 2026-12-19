@@ -1,0 +1,37 @@
+{
+  "brand": "csr",
+  "label": "CSR",
+  "models": [
+    {
+      "name": "DAX",
+      "slug": "dax",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "05",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DAX 110",
+      "slug": "dax-110",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "05",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

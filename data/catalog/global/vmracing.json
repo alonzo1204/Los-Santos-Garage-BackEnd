@@ -1,0 +1,42 @@
+{
+  "brand": "vmracing",
+  "label": "VMRACING",
+  "models": [
+    {
+      "name": "VM 125 SMR",
+      "slug": "vm-125-smr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "VM125SM",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "W05",
+              "version": "A2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00062*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "W05",
+              "version": "B2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00062*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "brand": "bluroc-motorcycles",
+  "label": "BLUROC MOTORCYCLES",
+  "models": [
+    {
+      "name": "X-BONGO0125",
+      "slug": "x-bongo0125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ST125-8G",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02378*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X-BONGO125",
+      "slug": "x-bongo125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ST125-8G",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02378*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X-BONGO50",
+      "slug": "x-bongo50",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ST125-8G",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02378*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ST50-8G",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02395*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

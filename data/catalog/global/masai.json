@@ -1,0 +1,137 @@
+{
+  "brand": "masai",
+  "label": "MASAI",
+  "models": [
+    {
+      "name": "MASAI 125",
+      "slug": "masai-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "PB",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "125",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0370*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NK125S",
+      "slug": "nk125s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "FURIOUS125",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "00",
+              "version": "NK125S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11268*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HC50",
+      "slug": "hc50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "H50",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "HC50",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11208*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MASAI 50",
+      "slug": "masai-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "MS",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0368*01",
+                "e3*2002/24*0368*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RAW50S",
+      "slug": "raw50s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "W50",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "W50R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11209*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "brand": "mutt-motorcycles",
+  "label": "MUTT",
+  "models": [
+    {
+      "name": "AKITA",
+      "slug": "akita",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*01",
+                "e9*168/2013*11688*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRK-01",
+      "slug": "drk-01",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "MUTT_LTR-A125",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02068*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "MUTT_LTR-A250",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02066*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FAT SABBATH",
+      "slug": "fat-sabbath",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FSR",
+      "slug": "fsr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*00",
+                "e9*168/2013*11707*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GT-SR",
+      "slug": "gt-sr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GT-SS",
+      "slug": "gt-ss",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HILTS",
+      "slug": "hilts",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "125",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*02",
+                "e9*168/2013*11707*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "250",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*01",
+                "e9*168/2013*11688*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MASTIFF",
+      "slug": "mastiff",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*00",
+                "e9*168/2013*11707*01",
+                "e9*168/2013*11707*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*00",
+                "e9*168/2013*11688*01",
+                "e9*168/2013*11688*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONGREL",
+      "slug": "mongrel",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "125",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "250",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MUSHMAN",
+      "slug": "mushman",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RAZORBACK",
+      "slug": "razorback",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "QM125-4X",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "125",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11710*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "QM250-4X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "250",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11761*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS-13",
+      "slug": "rs-13",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11707*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*01",
+                "e9*168/2013*11688*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SABBATH",
+      "slug": "sabbath",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "QM250-2X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "250",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11688*01",
+                "e9*168/2013*11688*02",
+                "e9*168/2013*11688*03"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

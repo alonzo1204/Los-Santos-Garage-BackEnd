@@ -1,0 +1,58 @@
+{
+  "brand": "sfm-gmbh",
+  "label": "SFM GMBH",
+  "models": [
+    {
+      "name": "MADASS 125",
+      "slug": "madass-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "646",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "A",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0279*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SAXONETTE",
+      "slug": "saxonette",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "538",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2019,
+              "variant": "A",
+              "version": "A1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*2002/24*0428*04"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

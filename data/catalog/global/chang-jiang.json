@@ -1,0 +1,14 @@
+{
+  "brand": "chang-jiang",
+  "label": "CHANG-JIANG",
+  "models": [
+    {
+      "name": "CJ 750",
+      "slug": "cj-750",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "brand": "trs",
+  "label": "TRS",
+  "models": [
+    {
+      "name": "TR1 280",
+      "slug": "tr1-280",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "TR1 A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TR1 300",
+      "slug": "tr1-300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "TR1 A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TR1 300I",
+      "slug": "tr1-300i",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "TR1 A",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

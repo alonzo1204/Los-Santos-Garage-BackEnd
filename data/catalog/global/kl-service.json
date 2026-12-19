@@ -1,0 +1,36 @@
+{
+  "brand": "kl-service",
+  "label": "KL SERVICE",
+  "models": [
+    {
+      "name": "KXE 250",
+      "slug": "kxe-250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "KX",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "KXE 450",
+      "slug": "kxe-450",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "KX",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1331 @@
+{
+  "brand": "benelli",
+  "label": "BENELLI",
+  "models": [
+    {
+      "name": "502C CRUISER",
+      "slug": "502c-cruiser",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "P36",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00536*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00536*03",
+                "e13*168/2013*00536*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "752S",
+      "slug": "752s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "P29",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00533*00",
+                "e13*168/2013*00533*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00533*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "PA9",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00770*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00770*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BKX 125 S",
+      "slug": "bkx-125-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "U56",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02536*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BKX 300",
+      "slug": "bkx-300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PCN",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02537*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BKX 300 S",
+      "slug": "bkx-300-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PCN",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02537*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BN125",
+      "slug": "bn125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "U30",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00279*00",
+                "e13*168/2013*00279*01",
+                "e13*168/2013*00279*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00279*03"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00279*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00279*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BN302",
+      "slug": "bn302",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "P10",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00012*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BN600I, BN600R",
+      "slug": "bn600i-bn600r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "P25",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0521*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IMPERIALE 400",
+      "slug": "imperiale-400",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "P09",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00534*00",
+                "e13*168/2013*00534*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00534*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LEONCINO 125",
+      "slug": "leoncino-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "U46",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01183*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01183*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LEONCINO 500",
+      "slug": "leoncino-500",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "P18",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00220*01",
+                "e13*168/2013*00220*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00220*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LEONCINO 800",
+      "slug": "leoncino-800",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "P37",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01150*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "PAF",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01151*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LEONCINO 800 TRAIL",
+      "slug": "leoncino-800-trail",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "P37",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01150*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "PAF",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01151*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LEONCINO BOBBER 400",
+      "slug": "leoncino-bobber-400",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PCL",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02451*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LEONCINO TRAIL",
+      "slug": "leoncino-trail",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "P18",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00220*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00220*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LEONCINO TRIAL",
+      "slug": "leoncino-trial",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "P18",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00220*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TNT 1130",
+      "slug": "tnt-1130",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2012,
+          "type": "TN",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2006,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0259*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0259*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "00",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0259*03"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2006,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0259*01",
+                "e3*2002/24*0259*02",
+                "e3*2002/24*0259*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0259*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TNT 1130 EURO 3",
+      "slug": "tnt-1130-euro-3",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "TN",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "TN",
+              "version": "T",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0259*06",
+                "e3*2002/24*0259*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TNT 125",
+      "slug": "tnt-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "V02",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00124*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TORNADO 550",
+      "slug": "tornado-550",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PB1",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02345*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TORNADO NAKED T125",
+      "slug": "tornado-naked-t125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "V02",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00124*02",
+                "e13*168/2013*00124*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00124*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00124*03"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00124*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TORNADO NAKED TRE 160 R",
+      "slug": "tornado-naked-tre-160-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2011,
+          "type": "TN",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "00",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0259*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TORNADO NAKED TRE 899",
+      "slug": "tornado-naked-tre-899",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "TN",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "02",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0259*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TORNADO NAKED TRE R",
+      "slug": "tornado-naked-tre-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "TN",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "01",
+              "version": "06",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0259*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRE-K 1130",
+      "slug": "tre-k-1130",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "TK",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2014,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0312*00",
+                "e1*2002/24*0312*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRE-K 1130 AMAZONAS",
+      "slug": "tre-k-1130-amazonas",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "TK",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0312*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRK502",
+      "slug": "trk502",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "P16",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00123*00",
+                "e13*168/2013*00123*02",
+                "e13*168/2013*00123*04"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00123*06",
+                "e13*168/2013*00123*07",
+                "e13*168/2013*00123*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRK 502 X",
+      "slug": "trk-502-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "P16",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00123*02",
+                "e13*168/2013*00123*03",
+                "e13*168/2013*00123*04",
+                "e13*168/2013*00123*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00123*06",
+                "e13*168/2013*00123*07",
+                "e13*168/2013*00123*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRK 702",
+      "slug": "trk-702",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "PA8",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01701*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01701*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "PC4",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01702*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRK 702X",
+      "slug": "trk-702x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "PA8",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01701*00",
+                "e13*168/2013*01701*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "0",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01701*02",
+                "e13*168/2013*01701*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "PC4",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01702*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01702*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRK 902 STRADALE",
+      "slug": "trk-902-stradale",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PFJ",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02837*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PHL",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TRK 902 XPLORER",
+      "slug": "trk-902-xplorer",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PFJ",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02837*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PHL",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "49X",
+      "slug": "49x",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2018,
+          "type": "XJ",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2018,
+              "variant": "0",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0265*01",
+                "e9*2002/24*0265*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0265*01",
+                "e9*2002/24*0265*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0265*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NP",
+      "slug": "np",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "NP",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "0",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0377*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PEPE 25",
+      "slug": "pepe-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "PJ",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0455*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PEPE LX",
+      "slug": "pepe-lx",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "PJ",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "0",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0455*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "D1",
+      "slug": "d1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M7",
+      "slug": "m7",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TB",
+      "slug": "tb",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

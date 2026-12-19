@@ -1,0 +1,203 @@
+{
+  "brand": "jawa",
+  "label": "JAWA",
+  "models": [
+    {
+      "name": "300CL",
+      "slug": "300cl",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "C301",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e8*168/2013*00047*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "01",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e8*168/2013*00047*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "350 OHC",
+      "slug": "350-ohc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "845",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "350 SCRAMBLER",
+      "slug": "350-scrambler",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "845",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "836 X",
+      "slug": "836-x",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2008,
+          "type": "836 X",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PERAK",
+      "slug": "perak",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "C301",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BETKA",
+      "slug": "betka",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "JAWA 50M",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2014,
+              "variant": "BETKA",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e8*2002/24*0007*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PIONYR",
+      "slug": "pionyr",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "JAWA 50M",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "PIONYR",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e8*2002/24*0007*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "638",
+      "slug": "638",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "638 DE LUXE",
+      "slug": "638-de-luxe",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "639",
+      "slug": "639",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "640",
+      "slug": "640",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "641",
+      "slug": "641",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "644",
+      "slug": "644",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "brand": "maeving",
+  "label": "MAEVING",
+  "models": [
+    {
+      "name": "RM1",
+      "slug": "rm1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "MA00",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "01",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11934*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RM1S",
+      "slug": "rm1s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "MA00",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11934*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RM2",
+      "slug": "rm2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "MA00",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11934*03"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

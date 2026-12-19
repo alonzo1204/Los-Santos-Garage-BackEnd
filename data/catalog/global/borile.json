@@ -1,0 +1,21 @@
+{
+  "brand": "borile",
+  "label": "BORILE",
+  "models": [
+    {
+      "name": "B 500 CR",
+      "slug": "b-500-cr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "B 500 CR",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "brand": "next",
+  "label": "NEXT",
+  "models": [
+    {
+      "name": "MOJITO",
+      "slug": "mojito",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "A6",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "EE",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11839*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "G3",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "BD",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11840*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "ED",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11840*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NX1",
+      "slug": "nx1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "NX1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "00",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11317*00",
+                "e9*168/2013*11317*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "01",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11317*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

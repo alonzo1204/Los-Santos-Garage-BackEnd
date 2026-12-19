@@ -1,0 +1,1028 @@
+{
+  "brand": "derbi",
+  "label": "DERBI",
+  "models": [
+    {
+      "name": "BOULEVARD 150",
+      "slug": "boulevard-150",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "M57",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "2",
+              "version": "00(SM37)",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0299*01"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "2",
+              "version": "00(SM58)",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0299*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DR",
+      "slug": "dr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "DR",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "2A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0934*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GP1 125",
+      "slug": "gp1-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "PS",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "1B",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0072*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GP1 250",
+      "slug": "gp1-250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2007,
+          "type": "PT",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0071*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GPR 125",
+      "slug": "gpr-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2012,
+          "type": "GS",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2012,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0027*01",
+                "e9*2002/24*0027*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULHACEN 125",
+      "slug": "mulhacen-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "MS",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "1A",
+              "version": "2B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0212*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULHACEN 659",
+      "slug": "mulhacen-659",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "MH",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2011,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0089*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RG",
+      "slug": "rg",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "RG",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0752*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AB",
+      "slug": "ab",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "AB",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "A",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1050*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "A",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1050*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "B",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1050*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "B",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1050*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BLACK DEVIL",
+      "slug": "black-devil",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "SR",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "1A",
+              "version": "2A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*01",
+                "e9*2002/24*0001*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BLACK EDITION",
+      "slug": "black-edition",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "SR",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "3A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*00",
+                "e9*2002/24*0001*01",
+                "e9*2002/24*0001*00",
+                "e9*2002/24*0001*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BOULEVARD 50",
+      "slug": "boulevard-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "BR",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0329*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "3C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0329*00",
+                "e9*2002/24*0329*01",
+                "e9*2002/24*0329*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "1C",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0329*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DERBI SENDA RACING 50 SM",
+      "slug": "derbi-senda-racing-50-sm",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "KK1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "B",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00126*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DERBI SENDA X-TREME 50 SM",
+      "slug": "derbi-senda-x-treme-50-sm",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "KK1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "B",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00126*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GP1 50",
+      "slug": "gp1-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2016,
+          "type": "GP1 50",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2016,
+              "variant": "1B",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0043*02",
+                "e9*2002/24*0043*03",
+                "e9*2002/24*0043*02",
+                "e9*2002/24*0043*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "PR",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0043*00",
+                "e9*2002/24*0043*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GPR 50 AL. FRAME",
+      "slug": "gpr-50-al-frame",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2010,
+          "type": "GR",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2010,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0011*02",
+                "e9*2002/24*0011*02",
+                "e9*2002/24*0011*04"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2010,
+              "variant": "1A",
+              "version": "1B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0011*02",
+                "e9*2002/24*0011*01",
+                "e9*2002/24*0011*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GPR 50 RACING",
+      "slug": "gpr-50-racing",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2018,
+          "type": "GR",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2018,
+              "variant": "1D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0011*06",
+                "e9*2002/24*0011*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GPR NUDE 50",
+      "slug": "gpr-nude-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "GR",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2014,
+              "variant": "1D",
+              "version": "1B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0011*06",
+                "e9*2002/24*0011*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "AB",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "B",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1050*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RF",
+      "slug": "rf",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "RF",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2018,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0963*00",
+                "e11*2002/24*0963*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENDA DRD RACING SM",
+      "slug": "senda-drd-racing-sm",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "KK",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "B",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00292*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENDA DRD X-TREME SM",
+      "slug": "senda-drd-x-treme-sm",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "KK",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "B",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00292*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "KK1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "B",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00126*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENDA R",
+      "slug": "senda-r",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "SR",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*05",
+                "e9*2002/24*0001*05"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2013,
+              "variant": "1D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*09",
+                "e9*2002/24*0001*10",
+                "e9*2002/24*0001*09",
+                "e9*2002/24*0001*10"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "1D",
+              "version": "2B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*09"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "1A",
+              "version": "2B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "1E",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENDA R 50 AF",
+      "slug": "senda-r-50-af",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "SA",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0053*00",
+                "e9*2002/24*0053*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENDA R X-TREM",
+      "slug": "senda-r-x-trem",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2014,
+          "type": "SR",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2014,
+              "variant": "1A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*00",
+                "e9*2002/24*0001*01",
+                "e9*2002/24*0001*00",
+                "e9*2002/24*0001*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENDA SM",
+      "slug": "senda-sm",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2019,
+          "type": "SR",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "2A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*05",
+                "e9*2002/24*0001*05"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "2A",
+              "version": "2B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*03",
+                "e9*2002/24*0001*03"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2019,
+              "variant": "2D",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*09",
+                "e9*2002/24*0001*09"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "2D",
+              "version": "1C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*13",
+                "e9*2002/24*0001*13"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "2D",
+              "version": "2B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*09",
+                "e9*2002/24*0001*09"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "2E",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENDA SM 50 AF",
+      "slug": "senda-sm-50-af",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2013,
+          "type": "SA",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2013,
+              "variant": "2A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0053*00",
+                "e9*2002/24*0053*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENDA X-TREME 50 SM",
+      "slug": "senda-x-treme-50-sm",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "KK1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "B",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00126*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "B",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00126*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SENDA X-TREME LIMITED",
+      "slug": "senda-x-treme-limited",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "KK1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "B",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00126*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SM X-TREM",
+      "slug": "sm-x-trem",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2013,
+          "type": "SR",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2013,
+              "variant": "2A",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0001*00",
+                "e9*2002/24*0001*01",
+                "e9*2002/24*0001*00",
+                "e9*2002/24*0001*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

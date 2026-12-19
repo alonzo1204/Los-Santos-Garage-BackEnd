@@ -1,0 +1,350 @@
+{
+  "brand": "eigenbouw",
+  "label": "EIGENBOUW",
+  "models": [
+    {
+      "name": "1200",
+      "slug": "1200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "1340",
+      "slug": "1340",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "BAD BOY",
+      "slug": "bad-boy",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CHOPPER",
+      "slug": "chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CUSTOM",
+      "slug": "custom",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DREAM CYCLE",
+      "slug": "dream-cycle",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "FATBOY",
+      "slug": "fatboy",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "FXR",
+      "slug": "fxr",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HARDTAIL",
+      "slug": "hardtail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HARDTAIL CHOPPER",
+      "slug": "hardtail-chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HARLEY DAVIDSON",
+      "slug": "harley-davidson",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HD",
+      "slug": "hd",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "H.D. CUSTOM",
+      "slug": "h-d-custom",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HD HERITAGE",
+      "slug": "hd-heritage",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HD SOFTAIL",
+      "slug": "hd-softail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HD SPORTSTER",
+      "slug": "hd-sportster",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HERITAGE",
+      "slug": "heritage",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HERITAGE SOFTAIL",
+      "slug": "heritage-softail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HURRICANE",
+      "slug": "hurricane",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LEGEND",
+      "slug": "legend",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LOW RIDER",
+      "slug": "low-rider",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LOWTAIL",
+      "slug": "lowtail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LOWTAIL BIGFOOT",
+      "slug": "lowtail-bigfoot",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LOWTAIL XL4",
+      "slug": "lowtail-xl4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LOWTAIL XL5",
+      "slug": "lowtail-xl5",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MAGNUM 5",
+      "slug": "magnum-5",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "NOSTALGIA",
+      "slug": "nostalgia",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "PROSTREET",
+      "slug": "prostreet",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SANTEE",
+      "slug": "santee",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTAIL",
+      "slug": "softail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTAIL CHOPPER",
+      "slug": "softail-chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTAIL CUSTOM",
+      "slug": "softail-custom",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTAIL FATBOY",
+      "slug": "softail-fatboy",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTAIL SPRINGER",
+      "slug": "softail-springer",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTTAIL",
+      "slug": "softtail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPORTSTAR",
+      "slug": "sportstar",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPORTSTER",
+      "slug": "sportster",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SUPERGLIDE",
+      "slug": "superglide",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SWINGARM",
+      "slug": "swingarm",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TWIN SERVICE",
+      "slug": "twin-service",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "UPSSR",
+      "slug": "upssr",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VIPER",
+      "slug": "viper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "WIDE GLIDE",
+      "slug": "wide-glide",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

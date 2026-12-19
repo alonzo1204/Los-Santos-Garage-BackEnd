@@ -1,0 +1,102 @@
+{
+  "brand": "giantco",
+  "label": "GIANTCO",
+  "models": [
+    {
+      "name": "FALCON 150",
+      "slug": "falcon-150",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "HY",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "HY150-TB",
+              "version": "HY150-TBSE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0289*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GIANTCO-VENUS",
+      "slug": "giantco-venus",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2019,
+          "type": "HY50QT-6",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "HY50QT-6B",
+              "version": "HY50QT-6E D22",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0330*03",
+                "e4*2002/24*0330*04",
+                "e4*2002/24*0330*03",
+                "e4*2002/24*0330*04",
+                "e4*2002/24*0330*05"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2019,
+              "variant": "HY50QT-6B",
+              "version": "HY50QT-6E D24",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0330*04",
+                "e4*2002/24*0330*02",
+                "e4*2002/24*0330*03",
+                "e4*2002/24*0330*04",
+                "e4*2002/24*0330*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STEALTH",
+      "slug": "stealth",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "HY-T-10",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "HY50QT-10",
+              "version": "HY50QT-10 D2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1785*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

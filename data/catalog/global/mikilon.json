@@ -1,0 +1,21 @@
+{
+  "brand": "mikilon",
+  "label": "MIKILON",
+  "models": [
+    {
+      "name": "M96-250SB",
+      "slug": "m96-250sb",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "M96-250SB",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

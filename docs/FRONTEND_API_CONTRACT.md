@@ -205,3 +205,11 @@ Angular arma el mensaje con title, sku, slug o URL canónica del frontend, curre
 Photo.url admite HTTPS autorizado o una ruta relativa al origen de la API que empieza por /api/v1/public/media/ o, solo en desarrollo, /api/v1/public/demo-images/. Resolver con `new URL(photo.url, apiBase).href` usando base absoluta. No agregar Bearer a imágenes externas, ni almacenar parámetros de descarga. Para placeholder null usar un recurso local. Las ilustraciones DEMO son provisionales. Las publicaciones LSG-DEMO- usan precios y disponibilidad simulados. No comunicar existencias reales.
 
 El selector de moto debe consultar listas por padre. Si un modelo no tiene generación documentada, mostrar ese estado sin elegir una variante de otro modelo. Usar la selección Kawasaki, Ninja 500, US, 2025 para la [presentación](DEMO_PRESENTATION.md). El número de WhatsApp aún debe configurarse de forma autorizada. [Contrato privado](ADMIN_FRONTEND_API_CONTRACT.md).
+
+## Selector internacional y medios
+
+Usar GET /public/motorcycles/brands y /segments. En /public/motorcycles/models filtrar por brandId y opcionalmente segmentId. En /public/motorcycles/generations usar modelId. En /public/motorcycles/variants usar generationId y opcionalmente market. year acota generaciones y variantes. page inicia en 1, limit predeterminado 20 y máximo 100. Usar search y reiniciar la página y selecciones descendientes al cambiar de padre. No elegir la primera generación automáticamente.
+
+Mostrar el mercado real y el código de tipo. En NL los años son extremos de matriculaciones observadas. US y USA son valores históricos diferentes. Dejar sin especificar los campos nulos. Usar el UUID de variante para consultar productos y presentar solo aplicaciones confirmadas por la API. No inferir equivalencias entre mercados ni disponibilidad en Perú.
+
+Resolver rutas /api/v1/public/ con `new URL(image.url, new URL(apiBase).origin).href` para una apiBase absoluta. Conservar enlaces HTTPS autorizados. No adjuntar credenciales administrativas a imágenes. Los placeholders demo requieren desarrollo. WhatsApp usa el contacto configurado de la tienda y texto codificado con encodeURIComponent, sin tokens ni información interna.

@@ -1,0 +1,395 @@
+{
+  "brand": "hm",
+  "label": "HM",
+  "models": [
+    {
+      "name": "230",
+      "slug": "230",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "230",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "F 230",
+      "slug": "f-230",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2007,
+          "type": "F230",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "F 250",
+      "slug": "f-250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2015,
+          "type": "F 250",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2008,
+              "variant": "X",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0240*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F 450",
+      "slug": "f-450",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "F 450",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "F 450 XJ",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0319*01",
+                "e3*2002/24*0319*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "F 490 XJ",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0319*01",
+                "e3*2002/24*0319*01"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "R",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0319*00",
+                "e3*2002/24*0319*00"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "X",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0319*00",
+                "e3*2002/24*0319*00"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "X",
+              "version": "M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0319*00",
+                "e3*2002/24*0319*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "R",
+              "version": "M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0319*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FJ",
+      "slug": "fj",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "FJ",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "250R",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0558*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "450R",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0341*00",
+                "e13*2002/24*0341*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HF 250",
+      "slug": "hf-250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "HF 250",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "300X",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0261*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "R",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0261*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HF 450",
+      "slug": "hf-450",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "HF 450",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "500X",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0249*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "R",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0249*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "R",
+              "version": "M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0249*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "X",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0249*00",
+                "e13*2002/24*0249*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "50R",
+      "slug": "50r",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "50R",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "AC",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0366*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "AC",
+              "version": "M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0366*00",
+                "e13*2002/24*0366*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "AL",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0366*00",
+                "e13*2002/24*0366*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "AL",
+              "version": "M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0366*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "50 X",
+      "slug": "50-x",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "50 X",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "AC",
+              "version": "M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0336*02",
+                "e3*2002/24*0336*01",
+                "e3*2002/24*0336*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "AL",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0336*01",
+                "e3*2002/24*0336*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "AL",
+              "version": "M",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0336*01",
+                "e3*2002/24*0336*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T 250",
+      "slug": "t-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

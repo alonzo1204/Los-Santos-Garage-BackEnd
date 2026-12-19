@@ -1,0 +1,276 @@
+{
+  "brand": "silence",
+  "label": "SILENCE",
+  "models": [
+    {
+      "name": "S01",
+      "slug": "s01",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "S01A",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11421*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "5",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11421*04",
+                "e9*168/2013*11421*06"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "7",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11421*04",
+                "e9*168/2013*11421*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S02",
+      "slug": "s02",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "S02A",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11465*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11465*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "S02",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "10",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00257*00",
+                "e11*168/2013*00257*01",
+                "e11*168/2013*00257*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "10",
+              "version": "3",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00257*01",
+                "e11*168/2013*00257*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "10",
+              "version": "7",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00257*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S01LS",
+      "slug": "s01ls",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "S01B",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "0",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11508*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S02LS",
+      "slug": "s02ls",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "S02B",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11589*00",
+                "e9*168/2013*11589*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11589*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11589*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11589*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "2",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11589*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S03",
+      "slug": "s03",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "S31",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "10",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00299*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SEAT MO 50",
+      "slug": "seat-mo-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "S01B",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11508*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

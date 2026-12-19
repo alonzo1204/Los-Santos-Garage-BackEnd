@@ -1,0 +1,43 @@
+{
+  "brand": "hi-bird",
+  "label": "HI-BIRD",
+  "models": [
+    {
+      "name": "FLAMINGO",
+      "slug": "flamingo",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "QH100-2A1",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "QH100-2A",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0152*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "QH110-3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0152*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

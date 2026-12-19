@@ -1,0 +1,72 @@
+{
+  "brand": "meiduo",
+  "label": "MEIDUO",
+  "models": [
+    {
+      "name": "YB150T-15",
+      "slug": "yb150t-15",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "YB150T-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MD50QT-3",
+      "slug": "md50qt-3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "YM50QT-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MD50QT-9",
+      "slug": "md50qt-9",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "WJM50QT-9",
+          "variants": []
+        },
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "YM50QT-9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YM50QT-15",
+      "slug": "ym50qt-15",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "YM50QT-15",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

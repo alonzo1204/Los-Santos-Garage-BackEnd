@@ -1,0 +1,30 @@
+{
+  "brand": "dnepr",
+  "label": "DNEPR",
+  "models": [
+    {
+      "name": "11",
+      "slug": "11",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MT 11",
+      "slug": "mt-11",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MT 16",
+      "slug": "mt-16",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

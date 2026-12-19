@@ -1,0 +1,581 @@
+{
+  "brand": "benda",
+  "label": "BENDA",
+  "models": [
+    {
+      "name": "CHINCHILLA",
+      "slug": "chinchilla",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "BD500-15",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02016*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DARKFLAG",
+      "slug": "darkflag",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "BD500-2A",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00387*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LFC700",
+      "slug": "lfc700",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "BD700-2",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01852*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01852*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "BD700-2C",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00451*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NAPOLEON",
+      "slug": "napoleon",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "BD500-15",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02016*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NAPOLEON 500",
+      "slug": "napoleon-500",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "BD500-15",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02016*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BD50QT",
+      "slug": "bd50qt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "B08A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BD50QT-14A",
+      "slug": "bd50qt-14a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "BD50QT-14",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BD50QT-15",
+      "slug": "bd50qt-15",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "BD50QT-15",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BD50QT-5",
+      "slug": "bd50qt-5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "BD50QT-5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-ABA",
+      "slug": "bd-eb-aba",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "BD-EB",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-ABC",
+      "slug": "bd-eb-abc",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "BD-EB",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-ABD",
+      "slug": "bd-eb-abd",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "BD-EB",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "B",
+              "version": "ABD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-ACB",
+      "slug": "bd-eb-acb",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2011,
+          "type": "BD-EB",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-ACC",
+      "slug": "bd-eb-acc",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "BD-EB",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "B",
+              "version": "ACC",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*02",
+                "e4*2002/24*2393*03",
+                "e4*2002/24*2393*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "F",
+              "version": "ACC",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03",
+                "e4*2002/24*2393*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-ADC",
+      "slug": "bd-eb-adc",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "BD-EB",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "F",
+              "version": "ADC",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03",
+                "e4*2002/24*2393*03"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "B",
+              "version": "ADC",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "C",
+              "version": "ADC",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-ADD",
+      "slug": "bd-eb-add",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "BD-EB",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "B",
+              "version": "ADD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "F",
+              "version": "ADD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-BCB",
+      "slug": "bd-eb-bcb",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "BD-EB",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-BCC",
+      "slug": "bd-eb-bcc",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "BD-EB",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "B",
+              "version": "BCC",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "F",
+              "version": "BCC",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-BCD",
+      "slug": "bd-eb-bcd",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "BD-EB",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "C",
+              "version": "BCD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "D",
+              "version": "BCD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BD-EB-BDD",
+      "slug": "bd-eb-bdd",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "BD-EB",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "B",
+              "version": "BDD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "E",
+              "version": "BDD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*02",
+                "e4*2002/24*2393*03"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "F",
+              "version": "BDD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2393*03",
+                "e4*2002/24*2393*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "COOLMAX",
+      "slug": "coolmax",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "ZN50QT-D",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "N.A",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "BD50QT-5",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

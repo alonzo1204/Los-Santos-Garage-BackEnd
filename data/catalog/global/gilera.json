@@ -1,0 +1,267 @@
+{
+  "brand": "gilera",
+  "label": "GILERA",
+  "models": [
+    {
+      "name": "M35",
+      "slug": "m35",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "M35",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0402*00",
+                "e3*2002/24*0402*07"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0402*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M46",
+      "slug": "m46",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "M46",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2011,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0338*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "4",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0338*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "4",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0338*03",
+                "e3*2002/24*0338*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M55",
+      "slug": "m55",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "M55",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0484*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0484*02",
+                "e3*2002/24*0484*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M61",
+      "slug": "m61",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "M61",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0601*01",
+                "e11*2002/24*0601*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C46",
+      "slug": "c46",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2017,
+          "type": "C46",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2017,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0339*00",
+                "e3*2002/24*0339*03",
+                "e3*2002/24*0339*04",
+                "e3*2002/24*0339*00",
+                "e3*2002/24*0339*03",
+                "e3*2002/24*0339*04"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0339*01",
+                "e3*2002/24*0339*01",
+                "e3*2002/24*0339*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMT 50 DRIFTING",
+      "slug": "smt-50-drifting",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "KK1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "B",
+              "version": "07",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00126*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M24",
+      "slug": "m24",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M26",
+      "slug": "m26",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MXR 125",
+      "slug": "mxr-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RUNNER 180",
+      "slug": "runner-180",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SATURNO BIALBER 500",
+      "slug": "saturno-bialber-500",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

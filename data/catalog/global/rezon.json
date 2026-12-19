@@ -1,0 +1,32 @@
+{
+  "brand": "rezon",
+  "label": "REZON",
+  "models": [
+    {
+      "name": "BOHEMIA",
+      "slug": "bohemia",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "BOHEMIA",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00254*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

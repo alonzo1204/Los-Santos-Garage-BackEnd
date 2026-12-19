@@ -1,0 +1,21 @@
+{
+  "brand": "volta-motorbikes",
+  "label": "VOLTA MOTORBIKES",
+  "models": [
+    {
+      "name": "VOLTA BCN",
+      "slug": "volta-bcn",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "BCN",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

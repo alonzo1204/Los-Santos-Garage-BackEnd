@@ -1,0 +1,36 @@
+{
+  "brand": "rhon",
+  "label": "RHON",
+  "models": [
+    {
+      "name": "LH250",
+      "slug": "lh250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "LH250",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LH50QT-6",
+      "slug": "lh50qt-6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "LH50QT-6",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

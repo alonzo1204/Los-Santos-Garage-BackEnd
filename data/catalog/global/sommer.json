@@ -1,0 +1,22 @@
+{
+  "brand": "sommer",
+  "label": "SOMMER",
+  "models": [
+    {
+      "name": "SOMMER DIESEL 462CC",
+      "slug": "sommer-diesel-462cc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "462-1B40",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

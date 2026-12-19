@@ -1,0 +1,62 @@
+{
+  "brand": "jnen",
+  "label": "JNEN",
+  "models": [
+    {
+      "name": "MILONGA",
+      "slug": "milonga",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "M2",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00022*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JN50QT-10G",
+      "slug": "jn50qt-10g",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "JN50QT-10F",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JN50QT-26",
+      "slug": "jn50qt-26",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "JN50QT-26",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "brand": "street-machine",
+  "label": "STREET MACHINE",
+  "models": [
+    {
+      "name": "SOFTAIL CHOPPER",
+      "slug": "softail-chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

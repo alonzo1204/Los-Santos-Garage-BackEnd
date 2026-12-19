@@ -1,0 +1,365 @@
+{
+  "brand": "zhenhua",
+  "label": "ZHENHUA",
+  "models": [
+    {
+      "name": "DAX125",
+      "slug": "dax125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "ZH-DAX125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SR125",
+      "slug": "sr125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "ZH-SR125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SR125A",
+      "slug": "sr125a",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "ZH-SR125A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-B125",
+      "slug": "zh-b125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "ZH-B125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-C125",
+      "slug": "zh-c125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "ZH-C125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-CJL125",
+      "slug": "zh-cjl125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "ZH-CJL125",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e50*168/2013*00017*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "ZH-CJL125-1",
+              "version": "1L",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2120*03"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "ZH-CJL125-3",
+              "version": "3L",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2120*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZH-CJL 125-1",
+      "slug": "zh-cjl-125-1",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "ZH-CJL125-1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "ZH-CJL125-1-1",
+              "version": "1L",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e50*2002/24*0038*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZH-SR125B",
+      "slug": "zh-sr125b",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "ZH-SR125B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-A50",
+      "slug": "zh-a50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "ZH-A50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-B50",
+      "slug": "zh-b50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "ZH-B50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-CJL50",
+      "slug": "zh-cjl50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "ZH-CJL50",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "ZH-CJL50-2",
+              "version": "L",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2119*03",
+                "e4*2002/24*2119*03"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "ZH-CJL50-5B",
+              "version": "L",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2119*03",
+                "e4*2002/24*2119*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "ZH-CJL50-5B",
+              "version": "S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2119*02"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "ZH-CJL50-1",
+              "version": "L",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2119*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZH-CJL50-1",
+      "slug": "zh-cjl50-1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "ZH-CJL-50-1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-D50",
+      "slug": "zh-d50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "ZH-D50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-DAX50",
+      "slug": "zh-dax50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "ZH-DAX50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-SR50",
+      "slug": "zh-sr50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "ZH-SR50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-SR50-1",
+      "slug": "zh-sr50-1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "ZH-SR50-1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-SR50A",
+      "slug": "zh-sr50a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "ZH-SR50A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZH-SR50A-1",
+      "slug": "zh-sr50a-1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "ZH-SR50A-1",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

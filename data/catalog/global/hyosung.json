@@ -1,0 +1,349 @@
+{
+  "brand": "hyosung",
+  "label": "HYOSUNG",
+  "models": [
+    {
+      "name": "AQUILA",
+      "slug": "aquila",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "GV",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "125",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0005*05"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "250",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0005*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "250",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0005*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "GV125S",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "VD24A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11229*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "GV650",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AQUILA 650",
+      "slug": "aquila-650",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "GV650",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AQUILA PROGRESS",
+      "slug": "aquila-progress",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "GV650",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "COMET",
+      "slug": "comet",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2013,
+          "type": "GT650",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0002*06"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "51",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0002*06"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "51E",
+              "version": "G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0002*12"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "51F",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0002*07",
+                "e9*2002/24*0002*07"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "52F",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0002*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GV300",
+      "slug": "gv300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "GV300S",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00807*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00807*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KARION",
+      "slug": "karion",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "RTT",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MS3",
+      "slug": "ms3",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "MS3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "QH125R",
+      "slug": "qh125r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "GV125R",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01785*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ST7",
+      "slug": "st7",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "GV C",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "51",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0399*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SB50M",
+      "slug": "sb50m",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "SB50M",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RALLY",
+      "slug": "rally",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "SF50R",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EZ-100",
+      "slug": "ez-100",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GRAND PRIX",
+      "slug": "grand-prix",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GT",
+      "slug": "gt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

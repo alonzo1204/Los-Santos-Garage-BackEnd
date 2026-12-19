@@ -1,0 +1,457 @@
+{
+  "brand": "riya",
+  "label": "RIYA",
+  "models": [
+    {
+      "name": "BTC",
+      "slug": "btc",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2015,
+          "type": "RY50QT-16",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "RY50QT-16",
+              "version": "RY50QT-16-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1199*04"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "RY50QT-16",
+              "version": "RY50QT-16-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1199*03",
+                "e11*2002/24*1199*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GT2",
+      "slug": "gt2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "RY50QT-8",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NEW CITY",
+      "slug": "new-city",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "TY2000DQT-11C",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "2F",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00023*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "2S",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00023*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RIVA",
+      "slug": "riva",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RY50QT16",
+      "slug": "ry50qt16",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2019,
+          "type": "RY50QT-16",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2019,
+              "variant": "RY50QT-16",
+              "version": "RY50QT-16-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1199*07",
+                "e11*2002/24*1199*01",
+                "e11*2002/24*1199*02",
+                "e11*2002/24*1199*03",
+                "e11*2002/24*1199*04",
+                "e11*2002/24*1199*05",
+                "e11*2002/24*1199*06",
+                "e11*2002/24*1199*07",
+                "e11*2002/24*1199*01"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "RY50QT-16",
+              "version": "RY50QT-16",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1199*01",
+                "e11*2002/24*1199*02",
+                "e11*2002/24*1199*03",
+                "e11*2002/24*1199*04",
+                "e11*2002/24*1199*06",
+                "e11*2002/24*1199*07"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2019,
+              "variant": "RY50QT-16",
+              "version": "RY50QT-16-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1199*02",
+                "e11*2002/24*1199*05",
+                "e11*2002/24*1199*06",
+                "e11*2002/24*1199*07",
+                "e11*2002/24*1199*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "TY50QT-K",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RY50QT-16-2",
+      "slug": "ry50qt-16-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "RY50QT-16",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "RY50QT-16",
+              "version": "RY50QT-16",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1199*06"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "RY50QT-16",
+              "version": "RY50QT-16-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1199*06",
+                "e11*2002/24*1199*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RY50QT-3",
+      "slug": "ry50qt-3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "RY50QT-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RY50QT-42",
+      "slug": "ry50qt-42",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "RY50QT-42",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "RY50QT-42",
+              "version": "RY50QT-42-1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1280*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RY50QT-8",
+      "slug": "ry50qt-8",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "RY50QT-8",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "00",
+              "version": "RY50QT-8-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0539*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "00",
+              "version": "RY50QT-8-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0539*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RY50QT-8 GT2",
+      "slug": "ry50qt-8-gt2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "RY50QT-8",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "RY50QT-8-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0539*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "RY50QT-8-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0539*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RY50QT-8 OLD VERSION",
+      "slug": "ry50qt-8-old-version",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "RY50QT-8",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "RY50QT-8-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0539*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SXL-50",
+      "slug": "sxl-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "RY50QT-16",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "RY50QT-16",
+              "version": "RY50QT-16-2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1199*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TY2000DQT-13C",
+      "slug": "ty2000dqt-13c",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "TY2000DQT-13C",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "2F",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00019*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "2S",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00019*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TY50QT-K",
+      "slug": "ty50qt-k",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "TY50QT-K",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "TY50QT-K",
+              "version": "TY50QT-K-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00290*01",
+                "e11*168/2013*00290*03"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

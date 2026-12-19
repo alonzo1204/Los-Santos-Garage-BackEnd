@@ -1,0 +1,5551 @@
+{
+  "brand": "suzuki",
+  "label": "SUZUKI",
+  "models": [
+    {
+      "name": "AN400",
+      "slug": "an400",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "WDU0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00067*00",
+                "e4*168/2013*00067*01",
+                "e4*168/2013*00067*02",
+                "e4*168/2013*00067*03",
+                "e4*168/2013*00067*04",
+                "e4*168/2013*00067*05",
+                "e4*168/2013*00067*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "WVBW",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0723*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2012,
+          "type": "WVCG",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2012,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1052*00",
+                "e4*2002/24*1052*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AN400A",
+      "slug": "an400a",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "WVCG",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2018,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1052*02",
+                "e4*2002/24*1052*03",
+                "e4*2002/24*1052*04",
+                "e4*2002/24*1052*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AN400Z",
+      "slug": "an400z",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "WVCG",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1052*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AN400ZA",
+      "slug": "an400za",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2015,
+          "type": "WVCG",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "2",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1052*02",
+                "e4*2002/24*1052*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AN650",
+      "slug": "an650",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "WBU0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00068*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2013,
+          "type": "WVBU",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2013,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0851*00",
+                "e4*2002/24*0851*01",
+                "e4*2002/24*0851*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AN650A",
+      "slug": "an650a",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2016,
+          "type": "WVBU",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2016,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0851*00",
+                "e4*2002/24*0851*01",
+                "e4*2002/24*0851*02",
+                "e4*2002/24*0851*03",
+                "e4*2002/24*0851*04",
+                "e4*2002/24*0851*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0851*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AN650Z",
+      "slug": "an650z",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "WVBU",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0851*05",
+                "e4*2002/24*0851*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL1000",
+      "slug": "dl1000",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "DD",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3025*00",
+                "e4*2002/24*3025*01",
+                "e4*2002/24*3025*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "WDD0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00053*00",
+                "e4*168/2013*00053*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2004,
+          "to": 2009,
+          "type": "WVBS",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2009,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0142*03",
+                "e4*2002/24*0142*04",
+                "e4*2002/24*0142*06",
+                "e4*2002/24*0142*04",
+                "e4*2002/24*0142*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL1050",
+      "slug": "dl1050",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "WEF0",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00036*00",
+                "e6*168/2013*00036*01",
+                "e6*168/2013*00036*03",
+                "e6*168/2013*00036*05",
+                "e6*168/2013*00036*06"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00036*00",
+                "e6*168/2013*00036*01",
+                "e6*168/2013*00036*02",
+                "e6*168/2013*00036*03",
+                "e6*168/2013*00036*05",
+                "e6*168/2013*00036*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL250",
+      "slug": "dl250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "WDS0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00069*00",
+                "e4*168/2013*00069*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL650",
+      "slug": "dl650",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "WC70",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00035*00",
+                "e4*168/2013*00035*01",
+                "e4*168/2013*00035*02",
+                "e4*168/2013*00035*03",
+                "e4*168/2013*00035*04",
+                "e4*168/2013*00035*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2013,
+          "type": "WVB1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2013,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0724*00",
+                "e4*2002/24*0724*01",
+                "e4*2002/24*0724*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL650A",
+      "slug": "dl650a",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "C7",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2680*00",
+                "e4*2002/24*2680*01",
+                "e4*2002/24*2680*02",
+                "e4*2002/24*2680*03",
+                "e4*2002/24*2680*04",
+                "e4*2002/24*2680*00",
+                "e4*2002/24*2680*01",
+                "e4*2002/24*2680*02",
+                "e4*2002/24*2680*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2014,
+          "type": "WVB1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2014,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0724*01",
+                "e4*2002/24*0724*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL650AUE",
+      "slug": "dl650aue",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "C7",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2680*01",
+                "e4*2002/24*2680*02",
+                "e4*2002/24*2680*03",
+                "e4*2002/24*2680*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "WVB1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0724*01",
+                "e4*2002/24*0724*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0724*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL650U",
+      "slug": "dl650u",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "WC70",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00035*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "WVB1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0724*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL650UE",
+      "slug": "dl650ue",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "WVB1",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2011,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0724*01",
+                "e4*2002/24*0724*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0724*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL650XA",
+      "slug": "dl650xa",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "C7",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2680*03",
+                "e4*2002/24*2680*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL800",
+      "slug": "dl800",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "WEM0",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00137*00",
+                "e6*168/2013*00137*01",
+                "e6*168/2013*00137*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00137*01",
+                "e6*168/2013*00137*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DL800U",
+      "slug": "dl800u",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "WEM1",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00135*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00135*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DR-Z400",
+      "slug": "dr-z400",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "WER0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00172*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00172*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DR-Z400S",
+      "slug": "dr-z400s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2010,
+          "type": "WVBC",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2010,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0066*05",
+                "e4*2002/24*0066*07",
+                "e4*2002/24*0066*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DR-Z400SM",
+      "slug": "dr-z400sm",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "WVB8",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0376*00",
+                "e4*2002/24*0376*01",
+                "e4*2002/24*0376*02",
+                "e4*2002/24*0376*03",
+                "e4*2002/24*0376*00",
+                "e4*2002/24*0376*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DR-Z400SMU",
+      "slug": "dr-z400smu",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "WVB8",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0376*01",
+                "e4*2002/24*0376*02",
+                "e4*2002/24*0376*03",
+                "e4*2002/24*0376*02"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0376*02",
+                "e4*2002/24*0376*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FL125SDW",
+      "slug": "fl125sdw",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "WVCM",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1379*00",
+                "e4*2002/24*1379*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF1200S",
+      "slug": "gsf1200s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "WVCB",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0850*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF1200SA",
+      "slug": "gsf1200sa",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "WVCB",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0850*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF1250",
+      "slug": "gsf1250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "WVCH",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1300*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF1250A",
+      "slug": "gsf1250a",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "WVCH",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2016,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1300*00",
+                "e4*2002/24*1300*01",
+                "e4*2002/24*1300*02",
+                "e4*2002/24*1300*00",
+                "e4*2002/24*1300*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF1250SA",
+      "slug": "gsf1250sa",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "WVCH",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2016,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1300*00",
+                "e4*2002/24*1300*01",
+                "e4*2002/24*1300*04",
+                "e4*2002/24*1300*00",
+                "e4*2002/24*1300*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF650",
+      "slug": "gsf650",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "WVB5",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*00",
+                "e4*2002/24*0359*01",
+                "e4*2002/24*0359*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01",
+                "e4*2002/24*0359*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "WVCZ",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2163*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF650A",
+      "slug": "gsf650a",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "WVB5",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "6",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01",
+                "e4*2002/24*0359*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "8",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "6",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*01",
+                "e4*2002/24*1342*02",
+                "e4*2002/24*1342*03",
+                "e4*2002/24*1342*01",
+                "e4*2002/24*1342*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "8",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "WVCZ",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2163*00",
+                "e4*2002/24*2163*01",
+                "e4*2002/24*2163*03",
+                "e4*2002/24*2163*00",
+                "e4*2002/24*2163*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF650S",
+      "slug": "gsf650s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "WVB5",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*00",
+                "e4*2002/24*0359*01",
+                "e4*2002/24*0359*00",
+                "e4*2002/24*0359*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*00",
+                "e4*2002/24*1342*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF650SA",
+      "slug": "gsf650sa",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "WVB5",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "5",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01",
+                "e4*2002/24*0359*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "5",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*01",
+                "e4*2002/24*1342*02",
+                "e4*2002/24*1342*01",
+                "e4*2002/24*1342*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "WVCZ",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "7",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2163*01",
+                "e4*2002/24*2163*03",
+                "e4*2002/24*2163*01",
+                "e4*2002/24*2163*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF650SU",
+      "slug": "gsf650su",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "WVB5",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*00",
+                "e4*2002/24*0359*00",
+                "e4*2002/24*0359*01"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2006,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*00",
+                "e4*2002/24*0359*01",
+                "e4*2002/24*0359*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF650SUA",
+      "slug": "gsf650sua",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "WVB5",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "5",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01",
+                "e4*2002/24*0359*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "7",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "5",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "7",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF650U",
+      "slug": "gsf650u",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2007,
+          "type": "WVB5",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSF650UA",
+      "slug": "gsf650ua",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "WVB5",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "6",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "8",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0359*01",
+                "e4*2002/24*0359*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "8",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "5",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*02"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "6",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "WVCZ",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2163*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSR600",
+      "slug": "gsr600",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "WVB9",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2015,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0721*00",
+                "e4*2002/24*0721*02",
+                "e4*2002/24*0721*03",
+                "e4*2002/24*0721*00",
+                "e4*2002/24*0721*02",
+                "e4*2002/24*0721*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "WVBM",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0722*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSR600A",
+      "slug": "gsr600a",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "WVB9",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0721*01",
+                "e4*2002/24*0721*02",
+                "e4*2002/24*0721*03",
+                "e4*2002/24*0721*02",
+                "e4*2002/24*0721*03"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0721*01",
+                "e4*2002/24*0721*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSR600U",
+      "slug": "gsr600u",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2010,
+          "type": "WVB9",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0721*00",
+                "e4*2002/24*0721*00"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0721*00",
+                "e4*2002/24*0721*02",
+                "e4*2002/24*0721*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSR600UA",
+      "slug": "gsr600ua",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "WVB9",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0721*01",
+                "e4*2002/24*0721*02",
+                "e4*2002/24*0721*02",
+                "e4*2002/24*0721*03"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0721*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSR750",
+      "slug": "gsr750",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "C5",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2594*00",
+                "e4*2002/24*2594*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSR750A",
+      "slug": "gsr750a",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "C5",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2594*01",
+                "e4*2002/24*2594*02",
+                "e4*2002/24*2594*03",
+                "e4*2002/24*2594*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX1250FA",
+      "slug": "gsx1250fa",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2015,
+          "type": "WVCH",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "5",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1300*02",
+                "e4*2002/24*1300*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX1300BK",
+      "slug": "gsx1300bk",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "WVCR",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2016,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1531*00",
+                "e4*2002/24*1531*01",
+                "e4*2002/24*1531*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX1300BKA",
+      "slug": "gsx1300bka",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2017,
+          "type": "WVCR",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1531*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX1300R",
+      "slug": "gsx1300r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "WEJ0",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00077*00",
+                "e6*168/2013*00077*01",
+                "e6*168/2013*00077*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "WVA1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0852*00",
+                "e4*2002/24*0852*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "WVCK",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2014,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1618*00",
+                "e4*2002/24*1618*01",
+                "e4*2002/24*1618*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX1300RA",
+      "slug": "gsx1300ra",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "WVCK",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1618*02",
+                "e4*2002/24*1618*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX1300RU2",
+      "slug": "gsx1300ru2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "WVCK",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1618*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX250R",
+      "slug": "gsx250r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "WDN0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00059*00",
+                "e4*168/2013*00059*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX600F",
+      "slug": "gsx600f",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "WVAJ",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0853*00",
+                "e4*2002/24*0853*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX650F",
+      "slug": "gsx650f",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "10",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*02",
+                "e4*2002/24*1342*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2016,
+              "variant": "9",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*02",
+                "e4*2002/24*1342*04",
+                "e4*2002/24*1342*06",
+                "e4*2002/24*1342*02",
+                "e4*2002/24*1342*06"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "9",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX650FA",
+      "slug": "gsx650fa",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2018,
+              "variant": "11",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*03",
+                "e4*2002/24*1342*04",
+                "e4*2002/24*1342*06",
+                "e4*2002/24*1342*07",
+                "e4*2002/24*1342*03",
+                "e4*2002/24*1342*04",
+                "e4*2002/24*1342*06",
+                "e4*2002/24*1342*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX650FAUA",
+      "slug": "gsx650faua",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "11",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX650FU",
+      "slug": "gsx650fu",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "10",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*02",
+                "e4*2002/24*1342*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "9",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*02",
+                "e4*2002/24*1342*06",
+                "e4*2002/24*1342*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX650FUA",
+      "slug": "gsx650fua",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "WVCJ",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "11",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1342*06",
+                "e4*2002/24*1342*07",
+                "e4*2002/24*1342*03",
+                "e4*2002/24*1342*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX750F",
+      "slug": "gsx750f",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2007,
+          "type": "WVAK",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0854*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX800",
+      "slug": "gsx800",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "WEM2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00138*00",
+                "e6*168/2013*00138*01",
+                "e6*168/2013*00138*02",
+                "e6*168/2013*00138*03",
+                "e6*168/2013*00138*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00138*01",
+                "e6*168/2013*00138*02",
+                "e6*168/2013*00138*03",
+                "e6*168/2013*00138*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "WEM3",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00139*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00139*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX800T",
+      "slug": "gsx800t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "WEM2",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00138*03"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00138*03",
+                "e6*168/2013*00138*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX800TU",
+      "slug": "gsx800tu",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "WEM3",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00139*03"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00139*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX800U",
+      "slug": "gsx800u",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "WEM3",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00139*02",
+                "e6*168/2013*00139*03",
+                "e6*168/2013*00139*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00139*02",
+                "e6*168/2013*00139*03",
+                "e6*168/2013*00139*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R1000",
+      "slug": "gsx-r1000",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "WDM0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00052*00",
+                "e4*168/2013*00052*01"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00052*01",
+                "e4*168/2013*00052*04",
+                "e4*168/2013*00052*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "WDM1",
+          "variants": []
+        },
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "WVB6",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0375*00",
+                "e4*2002/24*0375*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "WVCL",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1343*00",
+                "e4*2002/24*1343*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "WVCY",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2132*00",
+                "e4*2002/24*2132*01",
+                "e4*2002/24*2132*02",
+                "e4*2002/24*2132*03",
+                "e4*2002/24*2132*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2132*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R1000U2",
+      "slug": "gsx-r1000u2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "WVCY",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2132*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R1000UF",
+      "slug": "gsx-r1000uf",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "WVCY",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2132*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R125",
+      "slug": "gsx-r125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "WDL0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00070*00",
+                "e4*168/2013*00070*01",
+                "e4*168/2013*00070*04",
+                "e4*168/2013*00070*05",
+                "e4*168/2013*00070*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R600",
+      "slug": "gsx-r600",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "C3",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2578*00",
+                "e4*2002/24*2578*01",
+                "e4*2002/24*2578*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2004,
+          "to": 2011,
+          "type": "WVB2",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2011,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0253*01",
+                "e4*2002/24*0253*01"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2004,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0253*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "WVCE",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0849*00",
+                "e4*2002/24*0849*00"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0849*00",
+                "e4*2002/24*0849*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "WVCV",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2016,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1756*00",
+                "e4*2002/24*1756*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1756*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R600U",
+      "slug": "gsx-r600u",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "WVCV",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1756*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R600U2",
+      "slug": "gsx-r600u2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "WVCV",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1756*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R600U3",
+      "slug": "gsx-r600u3",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2007,
+          "type": "WVB2",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2005,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0253*01",
+                "e4*2002/24*0253*01"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2007,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0253*01",
+                "e4*2002/24*0253*02",
+                "e4*2002/24*0253*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "WVCE",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0849*00",
+                "e4*2002/24*0849*00"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0849*00",
+                "e4*2002/24*0849*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "WVCV",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1756*00",
+                "e4*2002/24*1756*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1756*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "WVBY",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R600U6",
+      "slug": "gsx-r600u6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "WVB2",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "3",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0253*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0253*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R600X",
+      "slug": "gsx-r600x",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2011,
+          "type": "WVB2",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2011,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0253*02",
+                "e4*2002/24*0253*02"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "3",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0253*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R750",
+      "slug": "gsx-r750",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "C4",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2587*00",
+                "e4*2002/24*2587*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2004,
+          "to": 2008,
+          "type": "WVB3",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2008,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0261*00",
+                "e4*2002/24*0261*00",
+                "e4*2002/24*0261*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "WVCF",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0890*00",
+                "e4*2002/24*0890*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "WVCW",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1852*00",
+                "e4*2002/24*1852*01",
+                "e4*2002/24*1852*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-R750X",
+      "slug": "gsx-r750x",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2012,
+          "type": "WVB3",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2012,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0261*01",
+                "e4*2002/24*0261*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-S1000",
+      "slug": "gsx-s1000",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "DG",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3135*00",
+                "e4*2002/24*3135*01"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3135*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "WDG0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00051*00",
+                "e4*168/2013*00051*01",
+                "e4*168/2013*00051*03"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00051*00",
+                "e4*168/2013*00051*01",
+                "e4*168/2013*00051*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "WEK0",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00087*00",
+                "e6*168/2013*00087*01",
+                "e6*168/2013*00087*02",
+                "e6*168/2013*00087*03",
+                "e6*168/2013*00087*05",
+                "e6*168/2013*00087*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-S1000S",
+      "slug": "gsx-s1000s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "WDG0",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00051*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-S1000T",
+      "slug": "gsx-s1000t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "WEK0",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00087*02",
+                "e6*168/2013*00087*03",
+                "e6*168/2013*00087*05",
+                "e6*168/2013*00087*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-S1000X",
+      "slug": "gsx-s1000x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "WEK3",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00149*00",
+                "e6*168/2013*00149*01",
+                "e6*168/2013*00149*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-S125",
+      "slug": "gsx-s125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "WDL0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00070*00",
+                "e4*168/2013*00070*01",
+                "e4*168/2013*00070*04",
+                "e4*168/2013*00070*05",
+                "e4*168/2013*00070*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-S750",
+      "slug": "gsx-s750",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "WC50",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00037*00",
+                "e4*168/2013*00037*01",
+                "e4*168/2013*00037*02",
+                "e4*168/2013*00037*03",
+                "e4*168/2013*00037*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-S750U",
+      "slug": "gsx-s750u",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "WC52",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00093*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-S950U",
+      "slug": "gsx-s950u",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "WEK2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00104*04",
+                "e6*168/2013*00104*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSX-S950W",
+      "slug": "gsx-s950w",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "WEK1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00105*00",
+                "e6*168/2013*00105*01",
+                "e6*168/2013*00105*02",
+                "e6*168/2013*00105*04",
+                "e6*168/2013*00105*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "WEK2",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00104*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GW250",
+      "slug": "gw250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "DC",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2840*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RV125",
+      "slug": "rv125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "WVBT",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1166*01",
+                "e4*2002/24*1166*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SFV650",
+      "slug": "sfv650",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "WVCX",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2102*00",
+                "e4*2002/24*2102*01",
+                "e4*2002/24*2102*00",
+                "e4*2002/24*2102*01"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2102*00",
+                "e4*2002/24*2102*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SFV650A",
+      "slug": "sfv650a",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "WVCX",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2018,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2102*01",
+                "e4*2002/24*2102*03",
+                "e4*2002/24*2102*01",
+                "e4*2002/24*2102*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SFV650U",
+      "slug": "sfv650u",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2012,
+          "type": "WVCX",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2102*00",
+                "e4*2002/24*2102*01",
+                "e4*2002/24*2102*00",
+                "e4*2002/24*2102*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SFV650UA",
+      "slug": "sfv650ua",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "WVCX",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2102*01",
+                "e4*2002/24*2102*03",
+                "e4*2002/24*2102*01",
+                "e4*2002/24*2102*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SV650",
+      "slug": "sv650",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "WCX0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00008*01",
+                "e4*168/2013*00008*02",
+                "e4*168/2013*00008*04",
+                "e4*168/2013*00008*05",
+                "e4*168/2013*00008*06"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00008*02",
+                "e4*168/2013*00008*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "WCX1",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00009*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2004,
+          "to": 2014,
+          "type": "WVBY",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2014,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*01",
+                "e4*2002/24*0192*02",
+                "e4*2002/24*0192*03",
+                "e4*2002/24*0192*01",
+                "e4*2002/24*0192*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SV650GX",
+      "slug": "sv650gx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "WET0",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SV650GXU",
+      "slug": "sv650gxu",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "WET1",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00182*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SV650S",
+      "slug": "sv650s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2012,
+          "type": "WVBY",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2012,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*01",
+                "e4*2002/24*0192*02",
+                "e4*2002/24*0192*03",
+                "e4*2002/24*0192*01",
+                "e4*2002/24*0192*02",
+                "e4*2002/24*0192*03",
+                "e4*2002/24*0192*04"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2006,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SV650SA",
+      "slug": "sv650sa",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2013,
+          "type": "WVBY",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "6",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*04",
+                "e4*2002/24*0192*04"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "8",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SV650SU",
+      "slug": "sv650su",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2007,
+          "type": "WVBY",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2007,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*01",
+                "e4*2002/24*0192*02",
+                "e4*2002/24*0192*03",
+                "e4*2002/24*0192*01",
+                "e4*2002/24*0192*03"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2007,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*01",
+                "e4*2002/24*0192*02",
+                "e4*2002/24*0192*03",
+                "e4*2002/24*0192*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SV650SUA",
+      "slug": "sv650sua",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "WVBY",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "6",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*04",
+                "e4*2002/24*0192*04"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "8",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*04",
+                "e4*2002/24*0192*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SV650U",
+      "slug": "sv650u",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "WCX1",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00009*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "WVBY",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*03",
+                "e4*2002/24*0192*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*03"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*01",
+                "e4*2002/24*0192*03",
+                "e4*2002/24*0192*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SV650UA",
+      "slug": "sv650ua",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "WVBY",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "7",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0192*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UH125",
+      "slug": "uh125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "C8",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3010*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "CC",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0110*00",
+                "e9*2002/24*0110*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UH200",
+      "slug": "uh200",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "C9",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3011*00",
+                "e4*2002/24*3011*01",
+                "e4*2002/24*3011*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2015,
+          "type": "CD",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0111*04",
+                "e9*2002/24*0111*05",
+                "e9*2002/24*0111*04",
+                "e9*2002/24*0111*00",
+                "e9*2002/24*0111*01",
+                "e9*2002/24*0111*02",
+                "e9*2002/24*0111*03",
+                "e9*2002/24*0111*00",
+                "e9*2002/24*0111*01",
+                "e9*2002/24*0111*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "WC90",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00039*00",
+                "e4*168/2013*00039*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UK110",
+      "slug": "uk110",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "DE",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*3114*00",
+                "e4*2002/24*3114*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "WDE0",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00076*00",
+                "e4*168/2013*00076*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UX 125",
+      "slug": "ux-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "CN",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0205*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UX 150",
+      "slug": "ux-150",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "CP",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0206*01",
+                "e9*2002/24*0206*02",
+                "e9*2002/24*0206*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UZ125",
+      "slug": "uz125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "WDP0",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00126*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "WEN0",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00171*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VL1500",
+      "slug": "vl1500",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "C1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2894*00",
+                "e4*2002/24*2894*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VL800",
+      "slug": "vl800",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2018,
+          "type": "WVBM",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0722*01",
+                "e4*2002/24*0722*02",
+                "e4*2002/24*0722*03",
+                "e4*2002/24*0722*04",
+                "e4*2002/24*0722*05",
+                "e4*2002/24*0722*06",
+                "e4*2002/24*0722*07",
+                "e4*2002/24*0722*02",
+                "e4*2002/24*0722*04"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0722*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VL800B",
+      "slug": "vl800b",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "WVBM",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0722*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VL800BUE",
+      "slug": "vl800bue",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "WVBM",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0722*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VL800C",
+      "slug": "vl800c",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "WVBM",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0722*04",
+                "e4*2002/24*0722*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VL800CUE",
+      "slug": "vl800cue",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "WVBM",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0722*05",
+                "e4*2002/24*0722*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VL800UE",
+      "slug": "vl800ue",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "WVBM",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0722*04",
+                "e4*2002/24*0722*05",
+                "e4*2002/24*0722*06",
+                "e4*2002/24*0722*07",
+                "e4*2002/24*0722*03",
+                "e4*2002/24*0722*04"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0722*02",
+                "e4*2002/24*0722*03",
+                "e4*2002/24*0722*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VLR1800",
+      "slug": "vlr1800",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "WVCT",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0370*00",
+                "e1*2002/24*0370*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VLR1800T",
+      "slug": "vlr1800t",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "WVCT",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0370*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VZ1500",
+      "slug": "vz1500",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "WVCU",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0405*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VZ800",
+      "slug": "vz800",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2015,
+          "type": "WVB4",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2015,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0374*00",
+                "e4*2002/24*0374*01",
+                "e4*2002/24*0374*02",
+                "e4*2002/24*0374*03",
+                "e4*2002/24*0374*04",
+                "e4*2002/24*0374*00",
+                "e4*2002/24*0374*01",
+                "e4*2002/24*0374*02",
+                "e4*2002/24*0374*03"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0374*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VZ800U",
+      "slug": "vz800u",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "WVB4",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0374*00",
+                "e4*2002/24*0374*01",
+                "e4*2002/24*0374*02",
+                "e4*2002/24*0374*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2011,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0374*00",
+                "e4*2002/24*0374*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VZR1800",
+      "slug": "vzr1800",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2018,
+          "type": "WVCA",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0278*00",
+                "e1*2002/24*0278*01",
+                "e1*2002/24*0278*03",
+                "e1*2002/24*0278*04",
+                "e1*2002/24*0278*05",
+                "e1*2002/24*0278*06",
+                "e1*2002/24*0278*07",
+                "e1*2002/24*0278*08",
+                "e1*2002/24*0278*09",
+                "e1*2002/24*0278*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VZR1800N",
+      "slug": "vzr1800n",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "WVCA",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0278*03",
+                "e1*2002/24*0278*04",
+                "e1*2002/24*0278*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VZR1800UF",
+      "slug": "vzr1800uf",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "WVCA",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0278*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1500 INTRUDER LC",
+      "slug": "1500-intruder-lc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "800 MARAUDER LC",
+      "slug": "800-marauder-lc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "AN 250",
+      "slug": "an-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "AN400S",
+      "slug": "an400s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "AV",
+      "slug": "av",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CELEBRATION 650",
+      "slug": "celebration-650",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DR 350",
+      "slug": "dr-350",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DR 350 S",
+      "slug": "dr-350-s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DR 650 RS",
+      "slug": "dr-650-rs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DR 650 RSE",
+      "slug": "dr-650-rse",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DR650SE",
+      "slug": "dr650se",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DR 750 S",
+      "slug": "dr-750-s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DR800S",
+      "slug": "dr800s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GN250",
+      "slug": "gn250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 450 E",
+      "slug": "gs-450-e",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 450 L",
+      "slug": "gs-450-l",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS 450 L CHOPPER",
+      "slug": "gs-450-l-chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS500",
+      "slug": "gs500",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS500 CHALLENGE",
+      "slug": "gs500-challenge",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS500E",
+      "slug": "gs500e",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS500F",
+      "slug": "gs500f",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS500FU",
+      "slug": "gs500fu",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS500H",
+      "slug": "gs500h",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS500HU",
+      "slug": "gs500hu",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GS500U",
+      "slug": "gs500u",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF1200",
+      "slug": "gsf1200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF1200 BANDIT",
+      "slug": "gsf1200-bandit",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF1200 BANDIT ABS",
+      "slug": "gsf1200-bandit-abs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF1200 BANDIT S",
+      "slug": "gsf1200-bandit-s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF 1200S V",
+      "slug": "gsf-1200s-v",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF 1200 V",
+      "slug": "gsf-1200-v",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF 400",
+      "slug": "gsf-400",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF600",
+      "slug": "gsf600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF 600 BANDIT",
+      "slug": "gsf-600-bandit",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF600 BANDIT S",
+      "slug": "gsf600-bandit-s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF600S",
+      "slug": "gsf600s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF600SU",
+      "slug": "gsf600su",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSF600U",
+      "slug": "gsf600u",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX 1100 F",
+      "slug": "gsx-1100-f",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX1100F KATANA",
+      "slug": "gsx1100f-katana",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX 1100 G",
+      "slug": "gsx-1100-g",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX 1200",
+      "slug": "gsx-1200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX1400",
+      "slug": "gsx1400",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX 400 X",
+      "slug": "gsx-400-x",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX 600 KATANA",
+      "slug": "gsx-600-katana",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX750",
+      "slug": "gsx750",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX 750 F KATANA",
+      "slug": "gsx-750-f-katana",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX-R1100",
+      "slug": "gsx-r1100",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX-R1100W",
+      "slug": "gsx-r1100w",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSXR400 R",
+      "slug": "gsxr400-r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX-R600 W",
+      "slug": "gsx-r600-w",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSXR 750 T",
+      "slug": "gsxr-750-t",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSXR 750 V",
+      "slug": "gsxr-750-v",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GSX-R750W",
+      "slug": "gsx-r750w",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GZ250",
+      "slug": "gz250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "GZ 250 MARAUDER",
+      "slug": "gz-250-marauder",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LS650",
+      "slug": "ls650",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MINNESOTA TWIN 1400",
+      "slug": "minnesota-twin-1400",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MINNESOTA TWIN 600",
+      "slug": "minnesota-twin-600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MINNESOTA TWIN 800",
+      "slug": "minnesota-twin-800",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RF600R",
+      "slug": "rf600r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RF900R",
+      "slug": "rf900r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RGV 250",
+      "slug": "rgv-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RM 250 ENDURO",
+      "slug": "rm-250-enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "RM-Z450",
+      "slug": "rm-z450",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SV1000",
+      "slug": "sv1000",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SV1000S",
+      "slug": "sv1000s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TEAM LUCKY STRIKE REPLICA",
+      "slug": "team-lucky-strike-replica",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TL 1000R",
+      "slug": "tl-1000r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TL 1000 S",
+      "slug": "tl-1000-s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TL 1000 SV",
+      "slug": "tl-1000-sv",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TU 250 X",
+      "slug": "tu-250-x",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VL 1500 W",
+      "slug": "vl-1500-w",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VL250",
+      "slug": "vl250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS1400",
+      "slug": "vs1400",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS1400GL",
+      "slug": "vs1400gl",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS 1400 GLP",
+      "slug": "vs-1400-glp",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS 1400 GLP-V",
+      "slug": "vs-1400-glp-v",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS400 INTRUDER",
+      "slug": "vs400-intruder",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS600GL",
+      "slug": "vs600gl",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS700",
+      "slug": "vs700",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS 750",
+      "slug": "vs-750",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS 750 G",
+      "slug": "vs-750-g",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS 800 GL",
+      "slug": "vs-800-gl",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS 800 GLP",
+      "slug": "vs-800-glp",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS 800 GLT",
+      "slug": "vs-800-glt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VS800 INTRUDER",
+      "slug": "vs800-intruder",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VX800",
+      "slug": "vx800",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VX800 HIGHLANDER",
+      "slug": "vx800-highlander",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VZ1600",
+      "slug": "vz1600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VZ 400",
+      "slug": "vz-400",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VZ 800-V",
+      "slug": "vz-800-v",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "WVA1",
+      "slug": "wva1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "XF650 FREEWIND",
+      "slug": "xf650-freewind",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "YOSHIMURA SPECIAL",
+      "slug": "yoshimura-special",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "brand": "luqi",
+  "label": "LUQI",
+  "models": [
+    {
+      "name": "HL6 PRO",
+      "slug": "hl6-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "HL6 PRO",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01511*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAIGIEES",
+      "slug": "caigiees",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CAIGIEES 2.0",
+      "slug": "caigiees-2-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "CAIQIEES 2.0",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00015*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAIQIEES 2.0",
+      "slug": "caiqiees-2-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "CAIQIEES 2.0",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00015*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00015*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CITYCOCO SCOOTER",
+      "slug": "citycoco-scooter",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "C01A",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00031*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CITYTWISTER 6.0S",
+      "slug": "citytwister-6-0s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "HL6.0S",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ELECTRIC SCOOTER",
+      "slug": "electric-scooter",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "HL6.0S",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL06.0S",
+      "slug": "hl06-0s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "HL6.0S",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL2.0-S",
+      "slug": "hl2-0-s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "HL2.0-S",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11487*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11487*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL 3.0",
+      "slug": "hl-3-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "HL 3.0",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2024,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11286*00",
+                "e9*168/2013*11286*01",
+                "e9*168/2013*11286*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2026,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11286*00",
+                "e9*168/2013*11286*01",
+                "e9*168/2013*11286*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "02",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11286*01",
+                "e9*168/2013*11286*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "03",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11286*01",
+                "e9*168/2013*11286*02",
+                "e9*168/2013*11286*01",
+                "e9*168/2013*11286*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL3.0S",
+      "slug": "hl3-0s",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HL3M0",
+      "slug": "hl3m0",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HL 4.0T",
+      "slug": "hl-4-0t",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "HL4.0T",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11572*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11572*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL 6.0",
+      "slug": "hl-6-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "HL6.0S",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL 6.0S",
+      "slug": "hl-6-0s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "HL6.0S",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*00",
+                "e9*168/2013*11627*01",
+                "e9*168/2013*11627*00",
+                "e9*168/2013*11627*01"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "2",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*01",
+                "e9*168/2013*11627*01",
+                "e9*168/2013*11627*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*00",
+                "e9*168/2013*11627*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HL6.OS",
+      "slug": "hl6-os",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HTL.04",
+      "slug": "htl-04",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "HL4.0T",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11572*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LUQI INTELLIGENT TECHNOLOGY CO. TLD",
+      "slug": "luqi-intelligent-technology-co-tld",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "HL6.0S",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11627*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "HL 3.0",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "03",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11286*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Q1",
+      "slug": "q1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "Q1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11426*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11426*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Q3",
+      "slug": "q3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "Q3",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11716*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11716*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Q4",
+      "slug": "q4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "Q4",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01383*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Q5",
+      "slug": "q5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "Q5",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01487*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01487*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SNE001",
+      "slug": "sne001",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SNE002",
+      "slug": "sne002",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "CAIQIEES 2.0",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00015*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00015*01",
+                "e24*168/2013*00015*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SNE002 SEPTEMBER 2017",
+      "slug": "sne002-september-2017",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "CAIQIEES 2.0",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00015*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET SOUND",
+      "slug": "street-sound",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "CAIQIEES 2.0",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "01",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e24*168/2013*00015*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

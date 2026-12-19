@@ -1,0 +1,32 @@
+{
+  "brand": "okla",
+  "label": "OKLA",
+  "models": [
+    {
+      "name": "MX-PLUS",
+      "slug": "mx-plus",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MX-PLUS",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01750*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

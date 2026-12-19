@@ -1,5 +1,9 @@
 # Carga de catálogo de desarrollo
 
+## Prompt 18 · 19 de diciembre de 2026
+
+El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
+
 ## Alcance y procedencia · 19 de diciembre de 2026
 
 [Manifiesto público](../data/catalog/manifest.json) con las URL consultadas. [Modelos](../data/catalog/models.json) contiene 374 denominaciones con ID vPIC de 22 marcas. [NHTSA vPIC](https://vpic.nhtsa.dot.gov/api/) publica denominaciones de identificación de vehículos. Se filtró MY2025 de EE. UU. y se excluyeron marcas coincidentes por subcadena, nombres combinados, familias ambiguas y vehículos de cuatro ruedas identificados. Esto no prueba vigencia, generación, fabricación, versión técnica ni disponibilidad en Perú. Las denominaciones comerciales de la fuente todavía necesitan revisión regional. Los registros sin clasificación técnica confirmada quedan sin segmento. Las metas de 500 modelos, 850 generaciones y 1500 variantes continúan abiertas.

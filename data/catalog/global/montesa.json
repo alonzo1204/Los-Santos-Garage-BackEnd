@@ -1,0 +1,211 @@
+{
+  "brand": "montesa",
+  "label": "MONTESA",
+  "models": [
+    {
+      "name": "4RIDE",
+      "slug": "4ride",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "ND14",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "A",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11013*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "COTA 4RT",
+      "slug": "cota-4rt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2014,
+          "type": "MT04",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2010,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0026*00",
+                "e9*2002/24*0026*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0026*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0026*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "COTA 4RT 260",
+      "slug": "cota-4rt-260",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2024,
+          "type": "ND13",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "A",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30001*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "B",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30001*04"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "B",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30001*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "COTA 4RT 300RR",
+      "slug": "cota-4rt-300rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "ND15",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "A",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30003*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "COTA 4RT 301RR",
+      "slug": "cota-4rt-301rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "ND15",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "B",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30003*05",
+                "e9*168/2013*30003*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "COTA 310",
+      "slug": "cota-310",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "COTA 311",
+      "slug": "cota-311",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "COTA 314 R",
+      "slug": "cota-314-r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "COTA 315 R",
+      "slug": "cota-315-r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

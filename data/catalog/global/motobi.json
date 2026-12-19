@@ -1,0 +1,162 @@
+{
+  "brand": "motobi",
+  "label": "MOTOBI",
+  "models": [
+    {
+      "name": "BC3",
+      "slug": "bc3",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "B2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MISANO",
+      "slug": "misano",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "DFE125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RIMINI",
+      "slug": "rimini",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "BT125T-21",
+          "variants": []
+        },
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "QT-21",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "0A",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0546*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "0A",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0546*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BC1",
+      "slug": "bc1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "B1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "IMOLA",
+      "slug": "imola",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "WY50QT-40",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PESARO",
+      "slug": "pesaro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "QT-20",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "0C",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0545*00"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "0C",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0545*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STELLA",
+      "slug": "stella",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "WY50QT-86",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

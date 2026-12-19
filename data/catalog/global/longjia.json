@@ -1,0 +1,256 @@
+{
+  "brand": "longjia",
+  "label": "LONGJIA",
+  "models": [
+    {
+      "name": "BUCCANEER",
+      "slug": "buccaneer",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "LJ250-V",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "108",
+      "slug": "108",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "LJ50QT-3L",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "717",
+      "slug": "717",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "LJ50QT-3M",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ALIEN 50",
+      "slug": "alien-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "LJ50QT-F",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "00",
+              "version": "LJ50QT-F-03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0610*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BS50 CUBA",
+      "slug": "bs50-cuba",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "LJ50QT-E",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BS50 STING",
+      "slug": "bs50-sting",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "LJ50QT-K",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ESTATE 50 4T",
+      "slug": "estate-50-4t",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "ESTATE 50 4T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EXACTLY50",
+      "slug": "exactly50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "LJ50QT-K",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "00",
+              "version": "LJ50QT-K-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1375*04",
+                "e4*2002/24*1375*07"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "00",
+              "version": "LJ50QT-K-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1375*04"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "00",
+              "version": "LJ50QT-K-03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1375*05",
+                "e4*2002/24*1375*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F18",
+      "slug": "f18",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "LJ50QT-8A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "H2",
+      "slug": "h2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "LJ50QT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SPEEDFORCE",
+      "slug": "speedforce",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "LJ50QT-K",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "00",
+              "version": "LJ50QT-K-03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1375*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR-50",
+      "slug": "sr-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "LJ50QT-M",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TREVIS",
+      "slug": "trevis",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "TREVIS 50 4T",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

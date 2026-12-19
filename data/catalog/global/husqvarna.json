@@ -1,0 +1,1572 @@
+{
+  "brand": "husqvarna",
+  "label": "HUSQVARNA",
+  "models": [
+    {
+      "name": "701 Supermoto",
+      "slug": "701-supermoto",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "HUSQVARNA 701",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA 701 ENDURO",
+      "slug": "husqvarna-701-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "HQV LC4",
+          "variants": []
+        },
+        {
+          "from": 2016,
+          "to": 2025,
+          "type": "HUSQVARNA 701",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA 701 ENDURO LR",
+      "slug": "husqvarna-701-enduro-lr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "HUSQVARNA 701",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "Husqvarna 701 Supermoto",
+      "slug": "husqvarna-701-supermoto",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "HUSQVARNA 701",
+          "variants": []
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "HQV LC4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA 801 SVARTPILEN",
+      "slug": "husqvarna-801-svartpilen",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "HQV CV1",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA 801 VITPILEN",
+      "slug": "husqvarna-801-vitpilen",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "HQV CV1",
+          "variants": []
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "HQV CV2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA 901 NORDEN",
+      "slug": "husqvarna-901-norden",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "HQV N",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA 901 NORDEN EXPEDITION",
+      "slug": "husqvarna-901-norden-expedition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "HQV N",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA FE 250",
+      "slug": "husqvarna-fe-250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2026,
+          "type": "HUSQVARNA FE",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "A",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0631*00",
+                "e1*2002/24*0631*02",
+                "e1*2002/24*0631*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA FE350",
+      "slug": "husqvarna-fe350",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2026,
+          "type": "HUSQVARNA FE",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "B",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0631*00",
+                "e1*2002/24*0631*01",
+                "e1*2002/24*0631*02",
+                "e1*2002/24*0631*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA FE450",
+      "slug": "husqvarna-fe450",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2026,
+          "type": "HUSQVARNA FE",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "C",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0631*00",
+                "e1*2002/24*0631*01",
+                "e1*2002/24*0631*02",
+                "e1*2002/24*0631*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA FE 501",
+      "slug": "husqvarna-fe-501",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2026,
+          "type": "HUSQVARNA FE",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "D",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0631*00",
+                "e1*2002/24*0631*01",
+                "e1*2002/24*0631*02",
+                "e1*2002/24*0631*03",
+                "e1*2002/24*0631*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA SVARTPILEN 125",
+      "slug": "husqvarna-svartpilen-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "HQV 125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA SVARTPILEN 401",
+      "slug": "husqvarna-svartpilen-401",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "HQV 401",
+          "variants": []
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "IS HQV",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA SVARTPILEN 701",
+      "slug": "husqvarna-svartpilen-701",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2023,
+          "type": "HQV 701",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA TE 125",
+      "slug": "husqvarna-te-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "HUSQVARNA TE",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "A",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0628*00",
+                "e1*2002/24*0628*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA TE 150",
+      "slug": "husqvarna-te-150",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "HUSQVARNA TEI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA TE 150I",
+      "slug": "husqvarna-te-150i",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "HUSQVARNA TEI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA TE 250",
+      "slug": "husqvarna-te-250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "HUSQVARNA TE",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "B",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0628*01",
+                "e1*2002/24*0628*02",
+                "e1*2002/24*0628*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "HUSQVARNA TEI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA TE 250I",
+      "slug": "husqvarna-te-250i",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2024,
+          "type": "HUSQVARNA TEI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA TE 250II",
+      "slug": "husqvarna-te-250ii",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "HUSQVARNA TEI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA TE 300",
+      "slug": "husqvarna-te-300",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "HUSQVARNA TE",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "C",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0628*00",
+                "e1*2002/24*0628*01",
+                "e1*2002/24*0628*02",
+                "e1*2002/24*0628*03",
+                "e1*2002/24*0628*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "HUSQVARNA TEI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA TE 300I",
+      "slug": "husqvarna-te-300i",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2025,
+          "type": "HUSQVARNA TEI",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA VITPILEN 401",
+      "slug": "husqvarna-vitpilen-401",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "HQV 401",
+          "variants": []
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "IS HQV",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HUSQVARNA VITPILEN 701",
+      "slug": "husqvarna-vitpilen-701",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "HQV 701",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NUDA 900",
+      "slug": "nuda-900",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "A7",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0585*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "0H01",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0585*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NUDA 900R",
+      "slug": "nuda-900r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2014,
+          "type": "A7",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0585*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "0H02",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0585*01",
+                "e3*2002/24*0585*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SM 450",
+      "slug": "sm-450",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "12",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0100*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SM 450 R",
+      "slug": "sm-450-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "02",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0482*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SM 510",
+      "slug": "sm-510",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "13",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0100*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SM 510 R",
+      "slug": "sm-510-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "03",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0482*02",
+                "e3*2002/24*0482*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SM 610",
+      "slug": "sm-610",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2012,
+          "type": "A1",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2012,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0303*00",
+                "e3*2002/24*0303*01",
+                "e3*2002/24*0303*02",
+                "e3*2002/24*0303*00",
+                "e3*2002/24*0303*01",
+                "e3*2002/24*0303*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "01",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0303*00",
+                "e3*2002/24*0303*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMR125",
+      "slug": "smr125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "A5",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0573*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMR 449",
+      "slug": "smr-449",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "A6",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0574*00",
+                "e3*2002/24*0574*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMR 450",
+      "slug": "smr-450",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2009,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "02",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0482*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMR 510",
+      "slug": "smr-510",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "03",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0482*00",
+                "e3*2002/24*0482*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMR 511",
+      "slug": "smr-511",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2014,
+          "type": "A6",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "01",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0574*00",
+                "e3*2002/24*0574*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMR 630",
+      "slug": "smr-630",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "A4",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0557*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMS125",
+      "slug": "sms125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "H2",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0029*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMS 630",
+      "slug": "sms-630",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2011,
+          "type": "A4",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0557*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TE 250",
+      "slug": "te-250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0549*00",
+                "e3*2002/24*0549*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0482*00",
+                "e3*2002/24*0482*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0100*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TE 310",
+      "slug": "te-310",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0549*01",
+                "e3*2002/24*0549*02",
+                "e3*2002/24*0549*01",
+                "e3*2002/24*0549*01",
+                "e3*2002/24*0549*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0482*02",
+                "e3*2002/24*0482*03",
+                "e3*2002/24*0482*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TE 449",
+      "slug": "te-449",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "A6",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0574*00",
+                "e3*2002/24*0574*01",
+                "e3*2002/24*0574*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TE 450",
+      "slug": "te-450",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0482*00",
+                "e3*2002/24*0482*02",
+                "e3*2002/24*0482*03",
+                "e3*2002/24*0482*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2011,
+              "variant": "12",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0100*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TE 510",
+      "slug": "te-510",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0482*00",
+                "e3*2002/24*0482*02",
+                "e3*2002/24*0482*03",
+                "e3*2002/24*0482*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "13",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0100*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TE 511",
+      "slug": "te-511",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "A6",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0574*00",
+                "e3*2002/24*0574*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TE E 610",
+      "slug": "te-e-610",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "A1",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2011,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0303*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0303*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TR 650 STRADA",
+      "slug": "tr-650-strada",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "A8",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "0H11",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0592*00"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "0H11",
+              "version": "F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0592*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TR 650 TERRA",
+      "slug": "tr-650-terra",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "A8",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "0H11",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0592*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "0H11",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0592*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "0H11",
+              "version": "D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0592*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WR125",
+      "slug": "wr125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "4H",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0529*00",
+                "e3*2002/24*0529*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WR 250",
+      "slug": "wr-250",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "3H",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "02",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0094*04",
+                "e3*2002/24*0094*05",
+                "e3*2002/24*0094*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WR 300",
+      "slug": "wr-300",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "3H",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "02",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0094*04",
+                "e3*2002/24*0094*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "125 WR",
+      "slug": "125-wr",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "250WR",
+      "slug": "250wr",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "350 TE",
+      "slug": "350-te",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "3H",
+      "slug": "3h",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "410 TE",
+      "slug": "410-te",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "510 TE",
+      "slug": "510-te",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "610 TE",
+      "slug": "610-te",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "H6",
+      "slug": "h6",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "H7",
+      "slug": "h7",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "H8",
+      "slug": "h8",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SM 125",
+      "slug": "sm-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SM570R",
+      "slug": "sm570r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SM 610R",
+      "slug": "sm-610r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TE 400",
+      "slug": "te-400",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TE 410 E",
+      "slug": "te-410-e",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TE 570",
+      "slug": "te-570",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "WR 360",
+      "slug": "wr-360",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

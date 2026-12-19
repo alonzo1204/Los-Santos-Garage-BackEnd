@@ -1,0 +1,151 @@
+{
+  "brand": "zundapp",
+  "label": "ZUNDAPP",
+  "models": [
+    {
+      "name": "FURIOUS125",
+      "slug": "furious125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "FURIOUS125",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "NK125S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11268*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZXM 125",
+      "slug": "zxm-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "DSR",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "125",
+              "version": "SM",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*168/2013*00005*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BELLA R 50",
+      "slug": "bella-r-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "LJ50QT-3V",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "A1",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11139*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FURIOUS50",
+      "slug": "furious50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "FURIOUS50",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "NK50",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11434*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STR50",
+      "slug": "str50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "STR50",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "XRAY50A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11301*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TX",
+      "slug": "tx",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "TX",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

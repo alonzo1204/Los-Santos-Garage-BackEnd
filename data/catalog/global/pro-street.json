@@ -1,0 +1,14 @@
+{
+  "brand": "pro-street",
+  "label": "PRO STREET",
+  "models": [
+    {
+      "name": "CUSTOM",
+      "slug": "custom",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "brand": "andes",
+  "label": "ANDES",
+  "models": [
+    {
+      "name": "U1",
+      "slug": "u1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "AD125A",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

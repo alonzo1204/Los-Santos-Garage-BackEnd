@@ -1,0 +1,50 @@
+{
+  "brand": "caofen",
+  "label": "CAOFEN",
+  "models": [
+    {
+      "name": "F80",
+      "slug": "f80",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "HH4300DQ",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "HH4300DQ",
+              "version": "L",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01411*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "HH4000DQ",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "HH4000DQ",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01276*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

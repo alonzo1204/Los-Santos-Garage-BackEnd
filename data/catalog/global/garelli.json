@@ -1,0 +1,106 @@
+{
+  "brand": "garelli",
+  "label": "GARELLI",
+  "models": [
+    {
+      "name": "CICLONE",
+      "slug": "ciclone",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "SMT4000DQ",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "A",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01301*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "SMT2000DQ",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "C",
+              "version": "09",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00422*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FLEXI 50",
+      "slug": "flexi-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "HN50QT-K",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GSP",
+      "slug": "gsp",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "GS",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "2T",
+              "version": "L",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0082*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TM50QTA",
+      "slug": "tm50qta",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "TM50QTA",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

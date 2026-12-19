@@ -1,0 +1,75 @@
+{
+  "brand": "voxan",
+  "label": "VOXAN",
+  "models": [
+    {
+      "name": "BLACK MAGIC",
+      "slug": "black-magic",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "BM",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "09",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0011*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET SCRAMBLER",
+      "slug": "street-scrambler",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2005,
+          "type": "SS",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "08",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e2*2002/24*0004*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC",
+      "slug": "sc",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "V2",
+      "slug": "v2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

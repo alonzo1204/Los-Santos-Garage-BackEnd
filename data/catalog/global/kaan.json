@@ -1,0 +1,21 @@
+{
+  "brand": "kaan",
+  "label": "KAAN",
+  "models": [
+    {
+      "name": "KC118",
+      "slug": "kc118",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "KC118",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

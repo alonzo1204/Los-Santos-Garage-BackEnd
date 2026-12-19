@@ -1,0 +1,14 @@
+{
+  "brand": "jzr",
+  "label": "JZR",
+  "models": [
+    {
+      "name": "850 MG",
+      "slug": "850-mg",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

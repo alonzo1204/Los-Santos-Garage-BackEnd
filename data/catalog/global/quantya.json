@@ -1,0 +1,53 @@
+{
+  "brand": "quantya",
+  "label": "QUANTYA",
+  "models": [
+    {
+      "name": "EVO-1",
+      "slug": "evo-1",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "EV1",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "48",
+              "version": "E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0623*01",
+                "e11*2002/24*0623*01",
+                "e11*2002/24*0623*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "EVM1M",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "48",
+              "version": "M",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0750*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "brand": "borossi",
+  "label": "BOROSSI",
+  "models": [
+    {
+      "name": "LX450",
+      "slug": "lx450",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "LD450",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

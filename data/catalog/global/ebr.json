@@ -1,0 +1,59 @@
+{
+  "brand": "ebr",
+  "label": "EBR",
+  "models": [
+    {
+      "name": "EBR 1190RX",
+      "slug": "ebr-1190rx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "ERB001",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "R",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1771*00",
+                "e11*2002/24*1771*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EBR 1190SX",
+      "slug": "ebr-1190sx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "EBR001",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "S",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1771*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

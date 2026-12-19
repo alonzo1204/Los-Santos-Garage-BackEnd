@@ -1,0 +1,521 @@
+{
+  "brand": "ugbest",
+  "label": "UGBEST",
+  "models": [
+    {
+      "name": "DAENA",
+      "slug": "daena",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2019,
+          "type": "ZM-EV09",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2019,
+              "variant": "ZM25B(MAX SPEED 25KM/H)",
+              "version": "ZMBWA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0059*00",
+                "e50*2002/24*0059*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EBOY",
+      "slug": "eboy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "UG-EV02",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "UG25(MAX SPEED 25KM/H)",
+              "version": "UGAUA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1572*00",
+                "e11*2002/24*1572*01",
+                "e11*2002/24*1572*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "UG45(MAX SPEED 45KM/H)",
+              "version": "UGAUA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1572*00",
+                "e11*2002/24*1572*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "ZM-EV02",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "ZM25(MAX SPEED 25KM/H)",
+              "version": "ZMAUA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0057*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-PLANET",
+      "slug": "e-planet",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "UGSP02",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "UG25A",
+              "version": "UGSPB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00567*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXPRESS",
+      "slug": "express",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "ZM-EV15",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "ZM25B(MAX SPEED 25KM/H)",
+              "version": "ZMH2A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0108*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "ZM45B(MAX SPEED 45KM/H)",
+              "version": "ZMH2A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0108*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "H6",
+      "slug": "h6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "H6",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "25B",
+              "version": "H6A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01405*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "45A",
+              "version": "H6A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01405*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PONY",
+      "slug": "pony",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "UG-EV05",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "UG25A(ZN48V800W/25KM)",
+              "version": "UGAJA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1658*00"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "UG45A(ZN48V800W/45KM)",
+              "version": "UGAJA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1658*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R3",
+      "slug": "r3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "UGI901",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "UG45A",
+              "version": "UGI9D",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11120*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROMEX",
+      "slug": "romex",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2019,
+          "type": "ZM-EV03",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "ZM25B(ZN60V3000W/25KM LIT",
+              "version": "ZMAMA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0058*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "ZM45B(ZN60V3000W/45KM LIT",
+              "version": "ZMAMA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0058*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "ZM45B(ZN60V3000W/45KM LIT",
+              "version": "ZMAMH",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0058*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T EXPRESS",
+      "slug": "t-express",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2025,
+          "type": "UGH201",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "UG45A",
+              "version": "UGH2B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11131*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "UG45B",
+              "version": "UGH2F",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11131*04"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "UG45C",
+              "version": "UGH2E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11131*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UF4",
+      "slug": "uf4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "UG-EV03",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "UG25B(ZN60V3000W/25KM LIT",
+              "version": "UGAMG",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1573*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "UG45B(ZN60V3000W/45KM LIT",
+              "version": "UGAMG",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1573*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UF9",
+      "slug": "uf9",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "ZM-EV02",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "ZM25(MAX SPEED 25KM/H)",
+              "version": "ZMAUA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0057*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "ZM45(MAX SPEED 45KM/H)",
+              "version": "ZMAUA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0057*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UF9 CITY",
+      "slug": "uf9-city",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "ZM-EV02",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "ZM25(MAX SPEED 25KM/H)",
+              "version": "ZMAUA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0057*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "ZM25(MAX SPEED 25KM/H)",
+              "version": "ZMAUB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0057*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "ZM45(MAX SPEED 45KM/H)",
+              "version": "ZMAUA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0057*00"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "ZM45(MAX SPEED 45KM/H)",
+              "version": "ZMAUB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0057*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UF9 DEL",
+      "slug": "uf9-del",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "ZM-EV02",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "ZM25(MAX SPEED 25KM/H)",
+              "version": "ZMAUA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e50*2002/24*0057*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XHUNTER",
+      "slug": "xhunter",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "K2",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01707*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

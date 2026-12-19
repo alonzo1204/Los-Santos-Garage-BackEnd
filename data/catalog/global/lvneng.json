@@ -1,0 +1,387 @@
+{
+  "brand": "lvneng",
+  "label": "LVNENG",
+  "models": [
+    {
+      "name": "NCE S",
+      "slug": "nce-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "NCE S",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01387*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GENER",
+      "slug": "gener",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "GENER",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "E1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00998*00",
+                "e13*168/2013*00998*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LX01",
+      "slug": "lx01",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "LN1500DT-2",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00476*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "LX01",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00872*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00872*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LX02",
+      "slug": "lx02",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "LX02",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00837*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LX04",
+      "slug": "lx04",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "LX04",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00838*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LX05",
+      "slug": "lx05",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "LX05",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "E2",
+              "version": "03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00874*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LX06",
+      "slug": "lx06",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "LX06",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00859*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S3-W",
+      "slug": "s3-w",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2025,
+          "type": "LN1200DT",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00477*00",
+                "e13*168/2013*00477*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00477*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00477*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S4-W",
+      "slug": "s4-w",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "S4",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "01",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00602*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S5",
+      "slug": "s5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "S5",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "E1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00617*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "E2",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00617*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S5-W",
+      "slug": "s5-w",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "S5",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "E1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00617*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "X1-W",
+      "slug": "x1-w",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "LN1500DT-2",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00476*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

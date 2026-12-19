@@ -1,0 +1,249 @@
+{
+  "brand": "mtl",
+  "label": "MTL",
+  "models": [
+    {
+      "name": "MTLDB-001AL-125CC",
+      "slug": "mtldb-001al-125cc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "MTL-666I",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "E TROPOLIS",
+      "slug": "e-tropolis",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "MTL-EB-023",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "MTL-EB-023-03",
+              "version": "MTL-EB-023-03-B1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1551*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MTL-EB-007",
+      "slug": "mtl-eb-007",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "MTL-EB-007",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MTL-EB-023",
+      "slug": "mtl-eb-023",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2019,
+          "type": "MTL-EB-023",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MTL-EB-023-0AW",
+      "slug": "mtl-eb-023-0aw",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "MTL-EB-023",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "MTL-EB-023-03",
+              "version": "MTL-EB-023-03-B1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1551*03",
+                "e4*2002/24*1551*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "MTL-EB-023-03",
+              "version": "MTL-EB-023-03-A1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1551*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MTL-EB-023-0BW",
+      "slug": "mtl-eb-023-0bw",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "MTL-EB-023",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "MTL-EB-023-03",
+              "version": "MTL-EB-023-03-B1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1551*04",
+                "e4*2002/24*1551*04"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "MTL-EB-023-03",
+              "version": "MTL-EB-023-03-B3",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1551*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MTL-EB-023-1AU",
+      "slug": "mtl-eb-023-1au",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "MTL-EB-023",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "MTL-EB-023-01",
+              "version": "MTL-EB-023-A1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1551*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MTL-EB-023-1AW",
+      "slug": "mtl-eb-023-1aw",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2012,
+          "type": "MTL-EB-023",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "MTL-EB-023-03",
+              "version": "MTL-EB-023-03-A3",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1551*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "MTL-EB-023-03",
+              "version": "MTL-EB-023-03-B1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1551*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MTL-EB-042",
+      "slug": "mtl-eb-042",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2011,
+          "type": "MTL-EB-042",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "MTL-EB-042-2S",
+              "version": "MTL-EB-042-2SA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2351*02"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "MTL-EB-042-2S",
+              "version": "MTL-EB-042-2SB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2351*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

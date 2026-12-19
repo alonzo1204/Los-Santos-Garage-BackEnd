@@ -1,0 +1,21 @@
+{
+  "brand": "kikker5150",
+  "label": "KIKKER5150",
+  "models": [
+    {
+      "name": "HK125",
+      "slug": "hk125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "HK125",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "brand": "buell",
+  "label": "BUELL",
+  "models": [
+    {
+      "name": "1125CR",
+      "slug": "1125cr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "XB3",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "L4F",
+              "version": "FSAAC0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1455*02",
+                "e4*2002/24*1455*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1125R",
+      "slug": "1125r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2012,
+          "type": "XB3",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2012,
+              "variant": "L4F",
+              "version": "FSAAB0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1455*00",
+                "e4*2002/24*1455*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BUELL FIREBOLT",
+      "slug": "buell-firebolt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "X2F",
+              "version": "FNAAC0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*00",
+                "e4*2002/24*0139*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BUELL LIGHTNING",
+      "slug": "buell-lightning",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2006,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2006,
+              "variant": "S2F",
+              "version": "FNABD0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BUELL LIGHTNING CITY X",
+      "slug": "buell-lightning-city-x",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2006,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2006,
+              "variant": "S9F",
+              "version": "FNABX0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*00",
+                "e4*2002/24*0139*00"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "S9R",
+              "version": "FNABX0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "slug": "standard",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2004,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2004,
+              "variant": "S9F",
+              "version": "FNABX0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB12R BUELL FIREBOLT",
+      "slug": "xb12r-buell-firebolt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "X2F",
+              "version": "FNAAC0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*01",
+                "e4*2002/24*0139*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB12S BUELL LIGHTNING",
+      "slug": "xb12s-buell-lightning",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "S2F",
+              "version": "FNABD0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*01",
+                "e4*2002/24*0139*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "S2F",
+              "version": "FSABD0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB12SCG BUELL LIGHTNING",
+      "slug": "xb12scg-buell-lightning",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "S2F",
+              "version": "FNABG0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*02"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "S2F",
+              "version": "FSABG0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*03",
+                "e4*2002/24*0139*04",
+                "e4*2002/24*0139*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB12SCG LIGHTNING",
+      "slug": "xb12scg-lightning",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "S2F",
+              "version": "FSABG0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB12SS BUELL LIGHTNING LONG",
+      "slug": "xb12ss-buell-lightning-long",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2011,
+          "type": "XB2",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "S2F",
+              "version": "FNAAS0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0450*00",
+                "e4*2002/24*0450*01",
+                "e4*2002/24*0450*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "S2F",
+              "version": "FSAAS0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0450*03"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "S2F",
+              "version": "FSBAS0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0450*05",
+                "e4*2002/24*0450*06",
+                "e4*2002/24*0450*07",
+                "e4*2002/24*0450*08",
+                "e4*2002/24*0450*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB12STT BUELL LIGHTNING SUPER TT",
+      "slug": "xb12stt-buell-lightning-super-tt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "XB2",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "T2F",
+              "version": "FNAAT0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0450*02",
+                "e4*2002/24*0450*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB12SX LIGHTNING CITYX",
+      "slug": "xb12sx-lightning-cityx",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "S2F",
+              "version": "FSBBM0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB12X BUELL ULYSSES",
+      "slug": "xb12x-buell-ulysses",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2010,
+          "type": "XB2",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "U2F",
+              "version": "FNABU0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0450*00",
+                "e4*2002/24*0450*01",
+                "e4*2002/24*0450*00",
+                "e4*2002/24*0450*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "U2F",
+              "version": "FSABU0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0450*03",
+                "e4*2002/24*0450*04",
+                "e4*2002/24*0450*06",
+                "e4*2002/24*0450*08"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "U2R",
+              "version": "FNABU0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0450*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB12XT BUELL ULYSSES XT",
+      "slug": "xb12xt-buell-ulysses-xt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "XB2",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "T2F",
+              "version": "FSACP0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0450*04"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "U2F",
+              "version": "FSACP0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0450*06",
+                "e4*2002/24*0450*07",
+                "e4*2002/24*0450*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB9SX BUELL LIGHTNING CITY X",
+      "slug": "xb9sx-buell-lightning-city-x",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2009,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "S9F",
+              "version": "FNABX0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*01",
+                "e4*2002/24*0139*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "S9F",
+              "version": "FSABX0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*03",
+                "e4*2002/24*0139*04",
+                "e4*2002/24*0139*05"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2004,
+              "variant": "S9R",
+              "version": "FNABX0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB9SX LIGHTNING CITY X",
+      "slug": "xb9sx-lightning-city-x",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2010,
+          "type": "XB1",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "S9F",
+              "version": "FSABX0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0139*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BL1",
+      "slug": "bl1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "BL1 X1 LIGHTNING",
+      "slug": "bl1-x1-lightning",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M2 CYCLONE",
+      "slug": "m2-cyclone",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "S1 LIGHTNING",
+      "slug": "s1-lightning",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "S1 WHITE LIGHTNING",
+      "slug": "s1-white-lightning",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "S 3 THUNDERBOLT",
+      "slug": "s-3-thunderbolt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "S3T THUNDERBOLT TOURING",
+      "slug": "s3t-thunderbolt-touring",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "XB1",
+      "slug": "xb1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

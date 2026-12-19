@@ -1,0 +1,21 @@
+{
+  "brand": "yuan",
+  "label": "YUAN",
+  "models": [
+    {
+      "name": "XGJ200-8",
+      "slug": "xgj200-8",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "XGJ200-8",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

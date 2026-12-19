@@ -1,0 +1,116 @@
+{
+  "brand": "cpi",
+  "label": "CPI",
+  "models": [
+    {
+      "name": "KT125",
+      "slug": "kt125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "KT125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GTR",
+      "slug": "gtr",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2012,
+          "type": "JA",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "OLIVER CITY",
+      "slug": "oliver-city",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "JR50",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "25",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0447*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERCROSS",
+      "slug": "supercross",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "SM/SX",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2014,
+              "variant": "A",
+              "version": "SX A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0878*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERMOTO",
+      "slug": "supermoto",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "SM/SX",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "A",
+              "version": "SM A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0878*02",
+                "e4*2002/24*0878*02",
+                "e4*2002/24*0878*03"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

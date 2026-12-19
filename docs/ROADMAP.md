@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## Prompt 18 · 19 de diciembre de 2026
+
+El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
+
 [Contexto](PROJECT_CONTEXT.md) · [Historial](DEVELOPMENT_LOG.md) · [Riesgos](SECURITY.md)
 
 **4.3.7 COMPLETED · línea base del Prompt 16.** [Demo de desarrollo](DEMO_PRESENTATION.md) poblada. [Activación externa y despliegue](PRODUCTION_DEPLOYMENT.md) pendientes.

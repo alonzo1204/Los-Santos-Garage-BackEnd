@@ -1,0 +1,14 @@
+{
+  "brand": "san-yang",
+  "label": "SAN YANG",
+  "models": [
+    {
+      "name": "SUPER DUKE",
+      "slug": "super-duke",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

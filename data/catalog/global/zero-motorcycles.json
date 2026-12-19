@@ -1,0 +1,1426 @@
+{
+  "brand": "zero-motorcycles",
+  "label": "ZERO MOTORCYCLES",
+  "models": [
+    {
+      "name": "DS",
+      "slug": "ds",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "D4",
+              "version": "EB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0506*06"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "D4",
+              "version": "SB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0506*06"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "D2",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0506*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "ZX",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "ZS",
+              "version": "065S",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16102*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS 15.6",
+      "slug": "ds-15-6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "ZX",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "ZS",
+              "version": "065P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16102*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DSR",
+      "slug": "dsr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "Z8",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "ZB",
+              "version": "0X4P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16100*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DSR 15.6",
+      "slug": "dsr-15-6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "Z8",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "ZB",
+              "version": "0X4P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16100*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DSR ZF13.0",
+      "slug": "dsr-zf13-0",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "D9",
+              "version": "0R2C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1878*00",
+                "e11*2002/24*1878*01",
+                "e11*2002/24*1878*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "DB",
+              "version": "0R4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*01",
+                "e11*168/2013*00220*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DSR ZF14.4",
+      "slug": "dsr-zf14-4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2025,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "DD",
+              "version": "0R4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*02",
+                "e11*168/2013*00220*03"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "DD",
+              "version": "0R4T",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*03"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2025,
+              "variant": "DJ",
+              "version": "0R4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01006*01",
+                "e5*168/2013*01006*02",
+                "e5*168/2013*01006*03",
+                "e5*168/2013*01006*04",
+                "e5*168/2013*01006*07"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "DM",
+              "version": "0R4B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01006*01",
+                "e5*168/2013*01006*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS ZF11.4",
+      "slug": "ds-zf11-4",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "D4",
+              "version": "EB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0506*07"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "D5",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1759*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS ZF 12.5",
+      "slug": "ds-zf-12-5",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "D7",
+              "version": "4T",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1829*02",
+                "e11*2002/24*1829*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS ZF13.0",
+      "slug": "ds-zf13-0",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "D9",
+              "version": "0S2C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1878*01"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "DB",
+              "version": "0S4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*01",
+                "e11*168/2013*00220*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS ZF14.4",
+      "slug": "ds-zf14-4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "DD",
+              "version": "0S4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*02",
+                "e11*168/2013*00220*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "DJ",
+              "version": "0S4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01006*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "Z3",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "DL",
+              "version": "0S4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01008*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DS ZF8.5",
+      "slug": "ds-zf8-5",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "D4",
+              "version": "SB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0506*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FX",
+      "slug": "fx",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2025,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "X3",
+              "version": "EB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1059*04",
+                "e11*2002/24*1059*05"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "XD",
+              "version": "2S5N",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01007*09",
+                "e5*168/2013*01007*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FXE 7.2",
+      "slug": "fxe-7-2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "XF",
+              "version": "2S5E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01007*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FXE ZF7.2",
+      "slug": "fxe-zf7-2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "XF",
+              "version": "2S5E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01007*04",
+                "e5*168/2013*01007*05",
+                "e5*168/2013*01007*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FXE ZF7.2 A1",
+      "slug": "fxe-zf7-2-a1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "FXS ZF6.5",
+      "slug": "fxs-zf6-5",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "X8",
+              "version": "2S1S",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1879*00",
+                "e11*2002/24*1879*01"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "XB",
+              "version": "2S4S",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00221*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FXS ZF7.2",
+      "slug": "fxs-zf7-2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "XC",
+              "version": "2S5S",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00221*02",
+                "e11*168/2013*00221*03",
+                "e11*168/2013*00221*04",
+                "e5*168/2013*01007*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "XD",
+              "version": "2S5S",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01007*01",
+                "e5*168/2013*01007*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FX ZF5.7",
+      "slug": "fx-zf5-7",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "X4",
+              "version": "TB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1760*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FX ZF6.5",
+      "slug": "fx-zf6-5",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "X8",
+              "version": "2S1N",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1879*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "XB",
+              "version": "2S4N",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00221*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FX ZF7.2",
+      "slug": "fx-zf7-2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "XC",
+              "version": "2S5N",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00221*02",
+                "e11*168/2013*00221*03",
+                "e11*168/2013*00221*04"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2025,
+              "variant": "XD",
+              "version": "2S5N",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01007*01",
+                "e5*168/2013*01007*02",
+                "e5*168/2013*01007*05",
+                "e5*168/2013*01007*08",
+                "e5*168/2013*01007*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LS1",
+      "slug": "ls1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "Y1",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16623*00",
+                "e9*168/2013*16623*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MXD",
+      "slug": "mxd",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "E1",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1059*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S",
+      "slug": "s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "M4",
+              "version": "EB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0506*06"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "M2",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0506*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "Z9",
+          "variants": []
+        },
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "ZX",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "ZS",
+              "version": "065S",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16102*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S 14.4",
+      "slug": "s-14-4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "Z9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "S 15.6",
+      "slug": "s-15-6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "Z9",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "FS",
+              "version": "065P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16101*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S BIKE",
+      "slug": "s-bike",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "M1",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0506*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR",
+      "slug": "sr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "Z7",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "FG",
+              "version": "0X4P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*16099*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR ZF11.4",
+      "slug": "sr-zf11-4",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2015,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "M5",
+              "version": "RB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1759*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR ZF12.5",
+      "slug": "sr-zf12-5",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "M7",
+              "version": "4RB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1829*00",
+                "e11*2002/24*1829*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR ZF13.0",
+      "slug": "sr-zf13-0",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "D9",
+              "version": "0S2C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1878*02"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "M9",
+              "version": "0R3C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1878*01"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "MC",
+              "version": "0R4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*01",
+                "e11*168/2013*00220*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "MC",
+              "version": "0S2C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR ZF14.4",
+      "slug": "sr-zf14-4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "MF",
+              "version": "0R4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*02",
+                "e11*168/2013*00220*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "ML",
+              "version": "0R4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*01006*01",
+                "e5*168/2013*01006*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "Z4",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "FC",
+              "version": "0X4S",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11329*07"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "FG",
+              "version": "0X4P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11329*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SR ZF15.6",
+      "slug": "sr-zf15-6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "Z4",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "FG",
+              "version": "0X4P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11329*08",
+                "e9*168/2013*11329*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S ZF11.4",
+      "slug": "s-zf11-4",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2015,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "M5",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1759*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S ZF13.0",
+      "slug": "s-zf13-0",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "M9",
+              "version": "0S2C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1878*00",
+                "e11*2002/24*1878*01"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "MC",
+              "version": "0S2C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S ZF14.4",
+      "slug": "s-zf14-4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "MF",
+              "version": "0S4C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*168/2013*00220*02",
+                "e11*168/2013*00220*03",
+                "e5*168/2013*01006*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S ZF8.5",
+      "slug": "s-zf8-5",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "Z1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "M4",
+              "version": "SB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*0506*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XD",
+      "slug": "xd",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "Z2",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "X1",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e11*2002/24*1059*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XE",
+      "slug": "xe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZS6000DY",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02304*02",
+                "e13*168/2013*02304*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZERO MOTORCYCLES XE",
+      "slug": "zero-motorcycles-xe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZS6000DY",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02304*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZERO MOTORCYCLE XE",
+      "slug": "zero-motorcycle-xe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "ZS6000DY",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02304*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XB",
+      "slug": "xb",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZS4000DY",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02294*01",
+                "e13*168/2013*02294*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZERO MOTORCYCLES XB",
+      "slug": "zero-motorcycles-xb",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ZS4000DY",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02294*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZERO MOTORCYCLE XB",
+      "slug": "zero-motorcycle-xb",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "ZS4000DY",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02294*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

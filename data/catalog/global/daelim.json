@@ -1,0 +1,32 @@
+{
+  "brand": "daelim",
+  "label": "DAELIM",
+  "models": [
+    {
+      "name": "SQ250",
+      "slug": "sq250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "SZ1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "B",
+              "version": "LS",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0018*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

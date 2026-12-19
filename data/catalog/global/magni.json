@@ -1,0 +1,14 @@
+{
+  "brand": "magni",
+  "label": "MAGNI",
+  "models": [
+    {
+      "name": "SFIDA 1000",
+      "slug": "sfida-1000",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

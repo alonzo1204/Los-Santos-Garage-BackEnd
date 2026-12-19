@@ -1,0 +1,32 @@
+{
+  "brand": "macbor",
+  "label": "MACBOR",
+  "models": [
+    {
+      "name": "RXI",
+      "slug": "rxi",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "ZS125-86",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11039*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

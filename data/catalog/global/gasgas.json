@@ -1,0 +1,475 @@
+{
+  "brand": "gasgas",
+  "label": "GASGAS",
+  "models": [
+    {
+      "name": "EC 250",
+      "slug": "ec-250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "GG 2T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EC 300",
+      "slug": "ec-300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "GG 2T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EC 500F",
+      "slug": "ec-500f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "GG 4T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GASGAS ES 700",
+      "slug": "gasgas-es-700",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "GG LC4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TXT 300",
+      "slug": "txt-300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "5T",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "300",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30012*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "303",
+      "slug": "303",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "CG",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "303",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0506*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "4E",
+      "slug": "4e",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "4E",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "300",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30006*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "4G",
+      "slug": "4g",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "4G",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2019,
+              "variant": "30A",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0515*02",
+                "e9*2002/24*0515*05"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "45Y",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0515*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CG",
+      "slug": "cg",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "4E",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "250",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30006*01",
+                "e9*168/2013*30006*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "300",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30006*00",
+                "e9*168/2013*30006*01",
+                "e9*168/2013*30006*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "CG",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "123",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0506*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "203",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0506*01"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "253",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0506*00",
+                "e9*2002/24*0506*02"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "303",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0506*00",
+                "e9*2002/24*0506*01",
+                "e9*2002/24*0506*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CG-EC300",
+      "slug": "cg-ec300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "4E",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "300",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30006*03",
+                "e9*168/2013*30006*04",
+                "e9*168/2013*30006*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EC 250F",
+      "slug": "ec-250f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "GG 4T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EC 350F",
+      "slug": "ec-350f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "GG 4T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EC 450F",
+      "slug": "ec-450f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "GG 4T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GASGAS SM 700",
+      "slug": "gasgas-sm-700",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "GG LC4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RD",
+      "slug": "rd",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "RD",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TG",
+      "slug": "tg",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "4T",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "300",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*30004*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "TG",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "250",
+              "version": "3 (A)",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0277*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CONTACT 250",
+      "slug": "contact-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CONTACT 270",
+      "slug": "contact-270",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "EC",
+      "slug": "ec",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ENDUCROSS",
+      "slug": "enducross",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ENDUCROSS 300",
+      "slug": "enducross-300",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ENDURO",
+      "slug": "enduro",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TRIAL 250",
+      "slug": "trial-250",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "brand": "alfa-scooters",
+  "label": "ALFA SCOOTERS",
+  "models": [
+    {
+      "name": "AVANTI",
+      "slug": "avanti",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "WY125T-121",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11090*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

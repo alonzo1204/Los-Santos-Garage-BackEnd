@@ -1,0 +1,81 @@
+{
+  "brand": "yingang",
+  "label": "YINGANG",
+  "models": [
+    {
+      "name": "NINETY",
+      "slug": "ninety",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "YG125-30A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "EM125",
+      "slug": "em125",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "YG1500D-B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LM50",
+      "slug": "lm50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "YG48Q-5A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PONY",
+      "slug": "pony",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "YG48Q-5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PONY 50",
+      "slug": "pony-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2023,
+          "type": "YG48Q-5A",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

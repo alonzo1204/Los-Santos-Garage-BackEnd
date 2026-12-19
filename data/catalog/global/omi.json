@@ -1,0 +1,21 @@
+{
+  "brand": "omi",
+  "label": "OMI",
+  "models": [
+    {
+      "name": "HS150T-2",
+      "slug": "hs150t-2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "HS150T-2",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

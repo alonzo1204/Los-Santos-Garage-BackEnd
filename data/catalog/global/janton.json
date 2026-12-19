@@ -1,0 +1,14 @@
+{
+  "brand": "janton",
+  "label": "JANTON",
+  "models": [
+    {
+      "name": "CHOPPER",
+      "slug": "chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

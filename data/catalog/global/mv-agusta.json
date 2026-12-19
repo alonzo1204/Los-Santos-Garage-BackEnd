@@ -1,0 +1,2061 @@
+{
+  "brand": "mv-agusta",
+  "label": "M.V. AGUSTA",
+  "models": [
+    {
+      "name": "BRUTALE 910",
+      "slug": "brutale-910",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "F4",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "11",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0024*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 1000",
+      "slug": "f4-1000",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2004,
+          "to": 2009,
+          "type": "F5",
+          "variants": [
+            {
+              "from": 2004,
+              "to": 2009,
+              "variant": "11",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0236*00",
+                "e3*2002/24*0236*01",
+                "e3*2002/24*0236*03",
+                "e3*2002/24*0236*04",
+                "e3*2002/24*0236*07"
+              ]
+            },
+            {
+              "from": 2004,
+              "to": 2009,
+              "variant": "11",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0236*00",
+                "e3*2002/24*0236*01",
+                "e3*2002/24*0236*04",
+                "e3*2002/24*0236*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 1000 RR",
+      "slug": "f4-1000-rr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "F5",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "11",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0236*08",
+                "e3*2002/24*0236*08"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "11",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0236*08",
+                "e3*2002/24*0236*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 1000 TAMBURINI",
+      "slug": "f4-1000-tamburini",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2005,
+          "type": "F5",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "11",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0236*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 1078 RR 312",
+      "slug": "f4-1078-rr-312",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "F5",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "11",
+              "version": "DA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0236*09"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "11",
+              "version": "DB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0236*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 BRUTALE 1078 RR",
+      "slug": "f4-brutale-1078-rr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "F4",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "13",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0024*13",
+                "e3*2002/24*0024*13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 BRUTALE 989 R",
+      "slug": "f4-brutale-989-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "F4",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "12",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0024*13",
+                "e3*2002/24*0024*13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE",
+      "slug": "brutale",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "B5",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2019,
+              "variant": "30",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0554*01",
+                "e3*2002/24*0554*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 1000",
+      "slug": "brutale-1000",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "H",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "T3",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11796*02",
+                "e9*168/2013*11796*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 1000 RR",
+      "slug": "brutale-1000-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "B7",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11460*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "H",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "T3",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11796*00",
+                "e9*168/2013*11796*01",
+                "e9*168/2013*11796*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 1000 RS",
+      "slug": "brutale-1000-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "H",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "T3",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11796*00",
+                "e9*168/2013*11796*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 1000 SERIE ORO",
+      "slug": "brutale-1000-serie-oro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "B7",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "10",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11460*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 1090",
+      "slug": "brutale-1090",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "B5",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "20",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0554*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 1090 ABS",
+      "slug": "brutale-1090-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "B5",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "20",
+              "version": "BC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0554*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 1090 RR",
+      "slug": "brutale-1090-rr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2018,
+          "type": "B5",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2018,
+              "variant": "20",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0554*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 675",
+      "slug": "brutale-675",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "3B",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "11",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0591*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0590*00",
+                "e3*2002/24*0590*00"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "10",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0590*02",
+                "e3*2002/24*0590*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 800",
+      "slug": "brutale-800",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "1B",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "20",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11235*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2022,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2022,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11001*00",
+                "e9*168/2013*11001*01",
+                "e9*168/2013*11001*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "20",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0590*01"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "20",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0590*02",
+                "e3*2002/24*0590*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 800 DRAGSTER",
+      "slug": "brutale-800-dragster",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "10",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11001*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "20",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0590*03",
+                "e3*2002/24*0590*04"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "21",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0590*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 800 DRAGSTER RR",
+      "slug": "brutale-800-dragster-rr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "11",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11001*04",
+                "e9*168/2013*11001*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "22",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0590*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 800 RR",
+      "slug": "brutale-800-rr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "11",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11001*02",
+                "e9*168/2013*11001*03",
+                "e9*168/2013*11001*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "22",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0590*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE 990 R",
+      "slug": "brutale-990-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "B5",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0554*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE R",
+      "slug": "brutale-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "NT",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11691*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "B",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "NK",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11784*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2014,
+          "type": "B5",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "20",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0554*02",
+                "e3*2002/24*0554*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE R ABS",
+      "slug": "brutale-r-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "B5",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "20",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0554*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE ROSSO",
+      "slug": "brutale-rosso",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "A",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "NT",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11691*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "B",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "NK",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11784*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE RR",
+      "slug": "brutale-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "A",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "NW",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11691*00",
+                "e9*168/2013*11691*02",
+                "e9*168/2013*11691*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "A19",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "PW",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00003*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BRUTALE RR ABS",
+      "slug": "brutale-rr-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "B5",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "22",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0554*04",
+                "e3*2002/24*0554*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAGSTER R",
+      "slug": "dragster-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "NT",
+              "version": "ZD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11691*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAGSTER ROSSO",
+      "slug": "dragster-rosso",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "A",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "NT",
+              "version": "ZD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11691*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAGSTER RR",
+      "slug": "dragster-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "A",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "NW",
+              "version": "ZC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11691*00",
+                "e9*168/2013*11691*02",
+                "e9*168/2013*11691*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "A19",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "PW",
+              "version": "ZC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00003*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ENDURO VELOCE",
+      "slug": "enduro-veloce",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "E",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "SU",
+              "version": "PD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16097*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F3 675",
+      "slug": "f3-675",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "3F",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "11",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0597*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "20",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11038*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "F3",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0587*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "10",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0587*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F3 800",
+      "slug": "f3-800",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11038*00",
+                "e9*168/2013*11038*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "F3",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "20",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0587*01",
+                "e3*2002/24*0587*02",
+                "e3*2002/24*0587*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "20",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0587*03",
+                "e3*2002/24*0587*05"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "21",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0587*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F3 AGO",
+      "slug": "f3-ago",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2015,
+          "type": "F3",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "20",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0587*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F3 R",
+      "slug": "f3-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "NX",
+              "version": "DC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11762*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F3 ROSSO",
+      "slug": "f3-rosso",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "NX",
+              "version": "DC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11762*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F3 RR",
+      "slug": "f3-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "NX",
+              "version": "EC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11762*00",
+                "e9*168/2013*11762*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F3 SERIE ORO",
+      "slug": "f3-serie-oro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "F3",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "10",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0587*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 1000 R",
+      "slug": "f4-1000-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "F6",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0564*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 ABS",
+      "slug": "f4-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "F6",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "30",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0564*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 R",
+      "slug": "f4-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2017,
+          "type": "F6",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "30",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0564*01"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "30",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0564*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 RC",
+      "slug": "f4-rc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "F6",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "20",
+              "version": "BC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0564*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 RR",
+      "slug": "f4-rr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "F6",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "20",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0564*01"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "20",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0564*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 RR ABS",
+      "slug": "f4-rr-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "F6",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "20",
+              "version": "BB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0564*03",
+                "e3*2002/24*0564*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LXP ORIOLI",
+      "slug": "lxp-orioli",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "E",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "SU",
+              "version": "RD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16097*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RIVALE",
+      "slug": "rivale",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "S3",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0603*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RIVALE 800",
+      "slug": "rivale-800",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "S3",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0603*00"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "10",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0603*01",
+                "e3*2002/24*0603*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RUSH",
+      "slug": "rush",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "H",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "T3",
+              "version": "ZA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11796*00",
+                "e9*168/2013*11796*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STRADALE 800",
+      "slug": "stradale-800",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "S3",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "20",
+              "version": "BA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0603*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERVELOCE",
+      "slug": "superveloce",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "NX",
+              "version": "3C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11762*00",
+                "e9*168/2013*11762*01",
+                "e9*168/2013*11762*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "10",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11038*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERVELOCE 1000 SERIE ORO",
+      "slug": "superveloce-1000-serie-oro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "H",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "T3",
+              "version": "3A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11796*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERVELOCE 800",
+      "slug": "superveloce-800",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "10",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11038*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERVELOCE 800 SERIE ORO",
+      "slug": "superveloce-800-serie-oro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "10",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11038*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERVELOCE 98 EDIZIONE LIMITATA",
+      "slug": "superveloce-98-edizione-limitata",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "D",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "NX",
+              "version": "3C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11762*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERVELOCE SERIE ORO",
+      "slug": "superveloce-serie-oro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "10",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11038*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Turismo Veloce",
+      "slug": "turismo-veloce",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "G",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "NT",
+              "version": "LD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11741*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2021,
+          "type": "T3",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2021,
+              "variant": "10",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0609*00",
+                "e9*168/2013*11022*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "10",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11022*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TURISMO VELOCE LUSSO",
+      "slug": "turismo-veloce-lusso",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "G",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "NT",
+              "version": "MD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11741*00",
+                "e9*168/2013*11741*01",
+                "e9*168/2013*11741*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2021,
+          "type": "T3",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2021,
+              "variant": "10",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0609*00",
+                "e9*168/2013*11022*00",
+                "e9*168/2013*11022*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TURISMO VELOCE R",
+      "slug": "turismo-veloce-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "G",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "NT",
+              "version": "LD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11741*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TURISMO VELOCE ROSSO",
+      "slug": "turismo-veloce-rosso",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "G",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "NT",
+              "version": "LD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11741*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TUROSMO VELOCE LUSSO",
+      "slug": "turosmo-veloce-lusso",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "G",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "NT",
+              "version": "MD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11741*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4",
+      "slug": "f4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "F4 BRUTALE 910",
+      "slug": "f4-brutale-910",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

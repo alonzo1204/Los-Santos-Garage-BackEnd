@@ -1,0 +1,255 @@
+{
+  "brand": "lifan",
+  "label": "LIFAN",
+  "models": [
+    {
+      "name": "HL110GY-E",
+      "slug": "hl110gy-e",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2015,
+          "type": "LF110GY-E",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LF125T-19",
+      "slug": "lf125t-19",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "LF125T-19",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SG110GY-3",
+      "slug": "sg110gy-3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "LF110GY-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SG125GY-3",
+      "slug": "sg125gy-3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2011,
+          "type": "LF125GY-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BRING",
+      "slug": "bring",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "LF1200DT-3J",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "0",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e49*168/2013*10008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E3",
+      "slug": "e3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "LF1200DT",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "LF1200DT-DM",
+              "version": "LF1200DT-A3",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00273*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "LF1200DT-X",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "LF1200DT-X-BN",
+              "version": "LF1200DT-X",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00463*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "LF1200DT-X-DM",
+              "version": "LF1200DT-X-A3",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00463*02",
+                "e13*168/2013*00463*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E4",
+      "slug": "e4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "LF1200DT-3",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "LF1200DT-3",
+              "version": "LF1200DT-3",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*168/2013*00142*00",
+                "e4*168/2013*00142*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "LF1200DT-3A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HL50Q-11G",
+      "slug": "hl50q-11g",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "LF50Q-11G",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HL50QT-26",
+      "slug": "hl50qt-26",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "LF50QT-26",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HL50QT-26A",
+      "slug": "hl50qt-26a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "LF50QT-26A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "LF1200DT",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YOUBEE",
+      "slug": "youbee",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "LF1200DT",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

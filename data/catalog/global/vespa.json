@@ -1,0 +1,38 @@
+{
+  "brand": "vespa",
+  "label": "VESPA",
+  "models": [
+    {
+      "name": "COSA LX 200",
+      "slug": "cosa-lx-200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "P200E",
+      "slug": "p200e",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "PK 125 S AUTOMATICA",
+      "slug": "pk-125-s-automatica",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPRINT P150X",
+      "slug": "sprint-p150x",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

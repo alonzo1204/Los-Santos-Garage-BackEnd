@@ -1,0 +1,420 @@
+{
+  "brand": "emco",
+  "label": "EMCO",
+  "models": [
+    {
+      "name": "NOVUM77",
+      "slug": "novum77",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "NOVA",
+      "slug": "nova",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2019,
+          "type": "E-VIVI",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "B",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2887*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2019,
+              "variant": "B",
+              "version": "4",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*2887*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NOVA 3000",
+      "slug": "nova-3000",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2024,
+          "type": "NOVA",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "2",
+              "version": "3",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00053*03"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "2",
+              "version": "4",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00053*01",
+                "e1*168/2013*00053*02",
+                "e1*168/2013*00053*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "2",
+              "version": "7",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00053*03"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2024,
+              "variant": "2",
+              "version": "8",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00053*01",
+                "e1*168/2013*00053*03",
+                "e1*168/2013*00053*04"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "3",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00053*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "3",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00053*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "3",
+              "version": "5",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00053*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "3",
+              "version": "6",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00053*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NOVANTIC",
+      "slug": "novantic",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2022,
+          "type": "E-ROMANTIC",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NOVANTIC 2000",
+      "slug": "novantic-2000",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "NOVANTIC",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00100*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00100*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "4",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00100*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "5",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00100*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "1",
+              "version": "6",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00100*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "7",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00100*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "8",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00100*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NOVAX",
+      "slug": "novax",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2015,
+          "type": "WY4000DQT-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NOVETTE",
+      "slug": "novette",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "TDR608Z",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NOVETTE TWIN",
+      "slug": "novette-twin",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "TDR608Z",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "NOVI",
+      "slug": "novi",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "FINE",
+          "variants": []
+        },
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "NOVI",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00081*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00081*00",
+                "e1*168/2013*00081*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "3",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00081*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "4",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00081*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "1",
+              "version": "5",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00081*00",
+                "e1*168/2013*00081*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "1",
+              "version": "6",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00081*01",
+                "e1*168/2013*00081*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "1",
+              "version": "7",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00081*00",
+                "e1*168/2013*00081*01",
+                "e1*168/2013*00081*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "1",
+              "version": "8",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00081*00",
+                "e1*168/2013*00081*01",
+                "e1*168/2013*00081*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NOVUM",
+      "slug": "novum",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "WY3000DQT-A",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

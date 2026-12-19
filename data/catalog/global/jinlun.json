@@ -1,0 +1,144 @@
+{
+  "brand": "jinlun",
+  "label": "JINLUN",
+  "models": [
+    {
+      "name": "JL125T-10",
+      "slug": "jl125t-10",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "JL125T-10",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL125T-13",
+      "slug": "jl125t-13",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2005,
+          "type": "JL125T-13",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL150-5",
+      "slug": "jl150-5",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "JL150-5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL250-5",
+      "slug": "jl250-5",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2013,
+          "type": "JL250-5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL50QT-4",
+      "slug": "jl50qt-4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2007,
+          "type": "JL50QT-4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL50QT-5",
+      "slug": "jl50qt-5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2013,
+          "type": "JL50QT-5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL50QT-6",
+      "slug": "jl50qt-6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "JL50QT-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL50QT-7",
+      "slug": "jl50qt-7",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "JL50QT-7",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JL800-P",
+      "slug": "jl800-p",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "JL800-P",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

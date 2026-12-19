@@ -1,0 +1,463 @@
+{
+  "brand": "ajp",
+  "label": "AJP",
+  "models": [
+    {
+      "name": "AJP PR4 125 SUPERMOTO",
+      "slug": "ajp-pr4-125-supermoto",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "PR3",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "12",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e21*2002/24*0002*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AJP PR4 240",
+      "slug": "ajp-pr4-240",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "PR3",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "2",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e21*2002/24*0002*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AJP PR4 240 ENDURO",
+      "slug": "ajp-pr4-240-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "PR3",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "2",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e21*2002/24*0002*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AJP PR5 250",
+      "slug": "ajp-pr5-250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "PR5",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0423*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AJP PR7",
+      "slug": "ajp-pr7",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "PR7",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11024*01",
+                "e9*168/2013*11024*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AJP PR7 GOLD EDITION",
+      "slug": "ajp-pr7-gold-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "PR7",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11024*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PR3 240 ENDURO",
+      "slug": "pr3-240-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "PR4",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "1",
+              "version": "00 - ENDURO",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11049*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PR4 240 ENDURO PRO",
+      "slug": "pr4-240-enduro-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "PR4",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "1",
+              "version": "00 - ENDURO",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11049*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PR5",
+      "slug": "pr5",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "PR5",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0423*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PR5 250",
+      "slug": "pr5-250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "PR5",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "00 - ENDURO",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11050*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PR7",
+      "slug": "pr7",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2023,
+          "type": "PR7",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2023,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11024*00",
+                "e9*168/2013*11024*01",
+                "e9*168/2013*11024*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PR7 650",
+      "slug": "pr7-650",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PR7",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11024*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPR 240 ENDURO",
+      "slug": "spr-240-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "SP2",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11849*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPR 250 ENDURO",
+      "slug": "spr-250-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "SPR",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11664*00",
+                "e9*168/2013*11664*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPR 310 ENDURO",
+      "slug": "spr-310-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "SPR",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11664*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPR 510 ENDURO",
+      "slug": "spr-510-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "SPR",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11664*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "5",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11664*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPR 510 SUPERMOTO",
+      "slug": "spr-510-supermoto",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "SPR",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "5",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11664*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

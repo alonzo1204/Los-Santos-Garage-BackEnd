@@ -1,0 +1,14 @@
+{
+  "brand": "reliant",
+  "label": "RELIANT",
+  "models": [
+    {
+      "name": "RIALTO GLS",
+      "slug": "rialto-gls",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "brand": "dab-motors",
+  "label": "DAB MOTORS",
+  "models": [
+    {
+      "name": "LMS",
+      "slug": "lms",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "DAB01",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00706*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ONE",
+      "slug": "one",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DAB01",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e2*168/2013*00047*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

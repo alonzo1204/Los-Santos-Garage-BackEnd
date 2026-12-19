@@ -6,6 +6,23 @@ import { join } from 'node:path';
 import { validate, listing, products } from '../scripts/catalog/dataset.cjs';
 import { target, plan, resolve, rollback } from '../scripts/catalog/cli.cjs';
 
+import { key, validateBrand } from '../scripts/catalog/global.cjs';
+
+it('normalizes spelling while preserving model suffixes', () => {
+  expect(key('Ténéré-700')).toBe(key('TENERE 700'));
+  expect(key('ZX-10RR')).not.toBe(key('ZX-10R'));
+});
+it('rejects duplicate versions, missing fuel and unsupported dates', () => {
+  const v = { variant:'A', version:'1', fuel:'ELECTRIC', approvals:['abc'], from:2020, to:2022 };
+  const build = (variants: unknown[]) => validateBrand({ brand:'example', label:'Example',
+    models:[{ name:'Model', slug:'model', sources:['nl0'], generations:[{
+      type:'AB', from:2020, to:2022, variants,
+    }] }] });
+  expect(() => build([v])).not.toThrow();
+  expect(() => build([v,v])).toThrow();
+  expect(() => build([{ ...v, fuel:null }])).toThrow();
+  expect(() => build([{ ...v, from:2019 }])).toThrow();
+});
 const data = validate();
 type Row = Record<string, unknown>;
 function initial(): Record<string, Row[]> {
@@ -18,8 +35,8 @@ function initial(): Record<string, Row[]> {
   };
 }
 const local = { DB_HOST: 'localhost', DB_PORT: '5432', DB_NAME: 'lsg_development', NODE_ENV: 'development',
-  DB_USER: 'fake', DB_PASSWORD: randomUUID() };
-it.each([{ DB_HOST: 'other' }, { DB_NAME: 'lsg-test' }, { DB_NAME: 'lsg_integration_test' },
+  DB_USER: 'lsg_app', DB_PASSWORD: randomUUID() };
+it.each([{ DB_USER:'other' }, { DB_HOST: 'other' }, { DB_NAME: 'lsg-test' }, { DB_NAME: 'lsg_integration_test' },
   { DB_PORT: '55432' }, { NODE_ENV: 'production' }, { DATABASE_URL: 'other' }])('refuses a different destination', change => {
   expect(() => target({ ...local, ...change }, {})).toThrow('Unsafe target');
 });
@@ -44,10 +61,15 @@ it('resolves natural keys and allows resumption without rewriting edited rows', 
   };
   seed('motorcycles');
   seed('products');
-  expect(rows.products).toHaveLength(109);
-  expect(rows.product_images.filter(r=>r.is_primary)).toHaveLength(109);
-  expect(rows.product_compatibilities).toHaveLength(3);
-  expect(rows.product_identifiers).toHaveLength(1);
+  expect(rows.products).toHaveLength(212);
+  expect(rows.product_images.filter(r=>r.is_primary)).toHaveLength(212);
+  expect(rows.product_compatibilities).toHaveLength(6);
+  expect(rows.product_identifiers).toHaveLength(2);
+  expect(rows.motorcycle_models.length).toBeGreaterThan(3000);
+  const nl=rows.motorcycle_variants.filter(v=>v.market==='NL');
+  expect(nl.length).toBeGreaterThan(4000);
+  expect(nl.some(v=>v.fuel_type==='ELECTRIC')).toBe(true);
+  expect(rows.product_compatibilities.filter(x=>x.year_to===2025)).toHaveLength(3);
   rows.products[0].name = 'Operator edit';
   expect(plan(data,rows,'all').creates).toHaveLength(0);
   expect(rows.products[0].name).toBe('Operator edit');

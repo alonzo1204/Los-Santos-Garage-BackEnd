@@ -1,0 +1,14 @@
+{
+  "brand": "vectrix",
+  "label": "VECTRIX",
+  "models": [
+    {
+      "name": "VECTRIX SCOOTER",
+      "slug": "vectrix-scooter",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

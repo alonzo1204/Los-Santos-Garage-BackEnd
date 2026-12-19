@@ -1,0 +1,412 @@
+{
+  "brand": "generic",
+  "label": "GENERIC",
+  "models": [
+    {
+      "name": "B05",
+      "slug": "b05",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "B05",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "B92",
+      "slug": "b92",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "B92",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0105*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "B93",
+      "slug": "b93",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "B93",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "BN0T",
+      "slug": "bn0t",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2017,
+          "type": "BN0T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CRACKER 50",
+      "slug": "cracker-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "B05",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "2S",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0430*06",
+                "e4*2002/24*0430*05",
+                "e4*2002/24*0430*06"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "4S",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0430*06",
+                "e4*2002/24*0430*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EPICO 50",
+      "slug": "epico-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "B58",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "4",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0430*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IDEO 50",
+      "slug": "ideo-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "B93",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "2S",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1106*04",
+                "e4*2002/24*1106*04"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2017,
+              "variant": "4S",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1106*04",
+                "e4*2002/24*1106*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ONYX 50",
+      "slug": "onyx-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "B55",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0363*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RACE GT50",
+      "slug": "race-gt50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "B92",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "8",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0105*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROC 50",
+      "slug": "roc-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "B93",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1106*05",
+                "e4*2002/24*1106*05"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "2",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1106*05",
+                "e4*2002/24*1106*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRIGGER SM",
+      "slug": "trigger-sm",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "D01",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1167*12"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0442*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRIGGER SM 50",
+      "slug": "trigger-sm-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "D01",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TRIGGER X",
+      "slug": "trigger-x",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "D01",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "2",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0442*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRIGGER X 50",
+      "slug": "trigger-x-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "D01",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XOR 50",
+      "slug": "xor-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "B30",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "1-4S",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1511*04"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "4S",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1511*01",
+                "e4*2002/24*1511*03",
+                "e4*2002/24*1511*01",
+                "e4*2002/24*1511*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "4S",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1511*01",
+                "e4*2002/24*1511*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

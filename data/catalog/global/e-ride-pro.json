@@ -1,0 +1,310 @@
+{
+  "brand": "e-ride-pro",
+  "label": "E RIDE PRO",
+  "models": [
+    {
+      "name": "SR",
+      "slug": "sr",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "E RIDE PRO SR",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "01",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00369*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "E RIDE PRO",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "02",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "02",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01",
+                "e5*168/2013*00233*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SS3.0",
+      "slug": "ss3-0",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "E RIDE PRO SR",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "02",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00369*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "E RIDE PRO",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "02",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01",
+                "e5*168/2013*00233*02",
+                "e5*168/2013*00233*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "02",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E RIDE PRO SS",
+      "slug": "e-ride-pro-ss",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "E RIDE PRO",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "02",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "03",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01",
+                "e5*168/2013*00233*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E RIDE PRO SS3.0",
+      "slug": "e-ride-pro-ss3-0",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "E RIDE PRO",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "02",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "02",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SE",
+      "slug": "se",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "E RIDE PRO",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "03",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01",
+                "e5*168/2013*00233*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SS",
+      "slug": "ss",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "E RIDE PRO",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SS2.5",
+      "slug": "ss2-5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "E RIDE PRO",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01",
+                "e5*168/2013*00233*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "02",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "03",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00233*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

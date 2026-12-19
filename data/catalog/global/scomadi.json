@@ -1,0 +1,63 @@
+{
+  "brand": "scomadi",
+  "label": "SCOMADI",
+  "models": [
+    {
+      "name": "TT125",
+      "slug": "tt125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "TT",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "125",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00314*00",
+                "e11*168/2013*00314*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TURISMO LEGGERA 125",
+      "slug": "turismo-leggera-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "TL125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TURISMO LEGGERA 50",
+      "slug": "turismo-leggera-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "TL50",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "brand": "bobshop",
+  "label": "BOBSHOP",
+  "models": [
+    {
+      "name": "F 750 GS",
+      "slug": "f-750-gs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "MG85",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0B08",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00218*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

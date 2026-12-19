@@ -1,0 +1,535 @@
+{
+  "brand": "victory",
+  "label": "VICTORY",
+  "models": [
+    {
+      "name": "GUNNER",
+      "slug": "gunner",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "V/K",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "V5",
+              "version": "V512A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0503*09",
+                "e11*2002/24*0503*09",
+                "e11*2002/24*0503*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BOARDWALK",
+      "slug": "boardwalk",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2017,
+          "type": "V/K",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "K3",
+              "version": "K31",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0503*04",
+                "e11*2002/24*0503*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CROSS COUNTRY",
+      "slug": "cross-country",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "CROSS SERIES-CR/CC",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "C2",
+              "version": "C21",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1058*02",
+                "e11*2002/24*1058*04",
+                "e11*2002/24*1058*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CROSS COUNTRY TOUR",
+      "slug": "cross-country-tour",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "CROSS SERIES-CR/CC",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "C3",
+              "version": "C31",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1058*02",
+                "e11*2002/24*1058*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CROSS ROADS CLASSIC LE",
+      "slug": "cross-roads-classic-le",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HAMMER S",
+      "slug": "hammer-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "H/J",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "H1",
+              "version": "H11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0502*04",
+                "e11*2002/24*0502*02",
+                "e11*2002/24*0502*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HIGH-BALL",
+      "slug": "high-ball",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "V/K",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "V3",
+              "version": "V31",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0503*02",
+                "e11*2002/24*0503*02"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "V3",
+              "version": "V312",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0503*04",
+                "e11*2002/24*0503*06",
+                "e11*2002/24*0503*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JUDGE",
+      "slug": "judge",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "V/K",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "V4",
+              "version": "V41",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0503*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MAGNUM",
+      "slug": "magnum",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "CROSS SERIES-CR/CC",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "C4",
+              "version": "C41",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1058*08"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "VISION",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "VS",
+              "version": "VS11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0510*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MAGNUM X-1",
+      "slug": "magnum-x-1",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "NESS MAGNUM",
+      "slug": "ness-magnum",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "OCTANE",
+      "slug": "octane",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "F",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "T",
+              "version": "A00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00209*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROADMASTER CLASSIC",
+      "slug": "roadmaster-classic",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "T",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "R",
+              "version": "LAA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00013*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCOUT",
+      "slug": "scout",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "M",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "S",
+              "version": "A00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*168/2013*00030*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VEGAS",
+      "slug": "vegas",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "V/K",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "V1",
+              "version": "V11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0503*00",
+                "e11*2002/24*0503*10",
+                "e11*2002/24*0503*11",
+                "e11*2002/24*0503*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VEGAS 8-BALL",
+      "slug": "vegas-8-ball",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "V/K",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "V2",
+              "version": "V212",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0503*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VISION-ABS",
+      "slug": "vision-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "VISION",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "VS",
+              "version": "VS11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0510*00",
+                "e11*2002/24*0510*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HAMMER 8-BALL",
+      "slug": "hammer-8-ball",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "H/J",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2015,
+              "variant": "H1",
+              "version": "H12",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0502*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JACKPOT",
+      "slug": "jackpot",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2014,
+          "type": "H/J",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "J1",
+              "version": "J11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0502*02",
+                "e11*2002/24*0502*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VEGAS EIGHT BALL",
+      "slug": "vegas-eight-ball",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "V/K",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "V2",
+              "version": "V21",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0503*01"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "V2",
+              "version": "V212",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0503*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "brand": "jincheng",
+  "label": "JINCHENG",
+  "models": [
+    {
+      "name": "JC125-17B",
+      "slug": "jc125-17b",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "JC125-17B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JC250-6",
+      "slug": "jc250-6",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "JC250-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JC50Q-11",
+      "slug": "jc50q-11",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "PC",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "BL",
+              "version": "J",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0383*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JC50Q-5B",
+      "slug": "jc50q-5b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "JC50Q-5B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JC50Q-7B",
+      "slug": "jc50q-7b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "JC50Q-7B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "JC6",
+      "slug": "jc6",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

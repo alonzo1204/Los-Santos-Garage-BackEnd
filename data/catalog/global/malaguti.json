@@ -1,0 +1,415 @@
+{
+  "brand": "malaguti",
+  "label": "MALAGUTI",
+  "models": [
+    {
+      "name": "CENTRO",
+      "slug": "centro",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2012,
+          "type": "85",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0473*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2008,
+          "to": 2018,
+          "type": "87",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2018,
+              "variant": "02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0519*00",
+                "e3*2002/24*0519*00"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "A2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0519*01",
+                "e3*2002/24*0519*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MADISON 300",
+      "slug": "madison-300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "FC1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*168/2013*00051*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPIDERMAX",
+      "slug": "spidermax",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "86",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0495*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "82",
+      "slug": "82",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "82",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0457*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "83",
+      "slug": "83",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2015,
+          "type": "83",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0465*00",
+                "e3*2002/24*0465*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAKON",
+      "slug": "drakon",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "72",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "K1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0291*00",
+                "e3*2002/24*0291*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FIREFOX F15",
+      "slug": "firefox-f15",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "73",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "K2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0276*00",
+                "e3*2002/24*0276*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PHANTOM F12 R",
+      "slug": "phantom-f12-r",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "83",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "02",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0465*01"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "02",
+              "version": "B1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0465*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PHANTOM LC",
+      "slug": "phantom-lc",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "82",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0457*01",
+                "e3*2002/24*0457*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS",
+      "slug": "rs",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "RS",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01711*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TR50",
+      "slug": "tr50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "D01",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00555*01",
+                "e13*168/2013*00555*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XAM",
+      "slug": "xam",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "RS",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01711*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XSM50",
+      "slug": "xsm50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "D01",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00555*01",
+                "e13*168/2013*00555*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "54",
+      "slug": "54",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "57",
+      "slug": "57",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "59",
+      "slug": "59",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

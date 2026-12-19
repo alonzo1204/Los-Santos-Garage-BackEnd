@@ -1,0 +1,466 @@
+{
+  "brand": "nipponia",
+  "label": "NIPPONIA",
+  "models": [
+    {
+      "name": "TREMOR125",
+      "slug": "tremor125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "DF",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0",
+              "version": "12A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00666*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CIT-E",
+      "slug": "cit-e",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "LM13",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "D0",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00788*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "D2",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00788*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CITYSTAR, F3",
+      "slug": "citystar-f3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "F3",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "0",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00689*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "0",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00689*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "D6",
+      "slug": "d6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "D6",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "010",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01367*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIVA",
+      "slug": "diva",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2023,
+          "type": "TY50QT-5D",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "TY50QT-5D-01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "TY50QT-5D-02",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DRAG-E",
+      "slug": "drag-e",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "YG1500D-B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "E-LEGANCE",
+      "slug": "e-legance",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "EB",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "010",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00990*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "020",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00990*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-REX",
+      "slug": "e-rex",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "EA",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "010",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00989*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "030",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00989*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "F17",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00787*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "3",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00787*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-VIBALL",
+      "slug": "e-viball",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "DY1500DT",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "000",
+              "version": "00D",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01046*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "010",
+              "version": "00D",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01046*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "010",
+              "version": "00E",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01046*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F19",
+      "slug": "f19",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "F19",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "3000DT",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00671*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "F19R",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "1000DT",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00044*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "3000DT",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e6*168/2013*00044*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TY50QT-22D",
+      "slug": "ty50qt-22d",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "TY50QT-22D",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TY50QT-5D",
+      "slug": "ty50qt-5d",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "TY50QT-5D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "TY50QT-5D-03",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "TY50QT-5D-04",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VOLTY",
+      "slug": "volty",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "VOLTY",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "05",
+              "version": "A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11476*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "05",
+              "version": "B",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11476*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

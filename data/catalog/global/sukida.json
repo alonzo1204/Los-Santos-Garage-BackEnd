@@ -1,0 +1,37 @@
+{
+  "brand": "sukida",
+  "label": "SUKIDA",
+  "models": [
+    {
+      "name": "ACCURATE",
+      "slug": "accurate",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "125T-3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "TOP 1",
+      "slug": "top-1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2013,
+          "type": "50QT",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

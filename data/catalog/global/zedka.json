@@ -1,0 +1,14 @@
+{
+  "brand": "zedka",
+  "label": "ZEDKA",
+  "models": [
+    {
+      "name": "ZDK150T-2",
+      "slug": "zdk150t-2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

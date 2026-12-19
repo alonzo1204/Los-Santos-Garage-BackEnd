@@ -1,0 +1,158 @@
+{
+  "brand": "zelfbouw",
+  "label": "ZELFBOUW",
+  "models": [
+    {
+      "name": "BOBBER",
+      "slug": "bobber",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "BOUW SOFTAIL",
+      "slug": "bouw-softail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "BOZZ TOY",
+      "slug": "bozz-toy",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CHOPPER",
+      "slug": "chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CUSTOM",
+      "slug": "custom",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "CUSTOM ARTH",
+      "slug": "custom-arth",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DRAGASON",
+      "slug": "dragason",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DYNA",
+      "slug": "dyna",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "FEROX CUSTOM",
+      "slug": "ferox-custom",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "FEROX SOFTAIL",
+      "slug": "ferox-softail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HARDTAIL",
+      "slug": "hardtail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HARDTAIL CHOPPER",
+      "slug": "hardtail-chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HIGH NECK",
+      "slug": "high-neck",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HIGHNECK CHOPPER",
+      "slug": "highneck-chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ROAD KING",
+      "slug": "road-king",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTAIL",
+      "slug": "softail",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SOFTAIL CUSTOM",
+      "slug": "softail-custom",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "STREETFIGHTER",
+      "slug": "streetfighter",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TRACK T800 CDI",
+      "slug": "track-t800-cdi",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

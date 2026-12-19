@@ -1,0 +1,14 @@
+{
+  "brand": "ronco",
+  "label": "Ronco",
+  "models": [
+    {
+      "name": "PANTERA 150R",
+      "slug": "pantera-150r",
+      "sources": [
+        "region0"
+      ],
+      "generations": []
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Los Santos Garage · Contexto del backend
 
+## Prompt 18 · 19 de diciembre de 2026
+
+El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
+
 **Fase 4.3.7 cerrada para la línea base del Prompt 16.** La [demo local](DEMO_PRESENTATION.md) tiene 101 publicaciones de ejemplo y 8 borradores. El [contrato administrativo](ADMIN_FRONTEND_API_CONTRACT.md) complementa la [tienda](FRONTEND_API_CONTRACT.md). Storage remoto y despliegue permanecen pendientes. [Hoja de ruta](ROADMAP.md).
 
 ## Alcance del MVP

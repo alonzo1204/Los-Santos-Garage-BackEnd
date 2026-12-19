@@ -1,0 +1,14 @@
+{
+  "brand": "roland",
+  "label": "ROLAND",
+  "models": [
+    {
+      "name": "180 CZ",
+      "slug": "180-cz",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

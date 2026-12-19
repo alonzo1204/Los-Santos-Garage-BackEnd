@@ -1,0 +1,4036 @@
+{
+  "brand": "piaggio",
+  "label": "PIAGGIO",
+  "models": [
+    {
+      "name": "BEVERLY",
+      "slug": "beverly",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2022,
+          "type": "MA2",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00004*00",
+                "e3*168/2013*00004*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2022,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00004*00",
+                "e3*168/2013*00004*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BEVERLY 300 HPE",
+      "slug": "beverly-300-hpe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "MD2",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11684*00",
+                "e9*168/2013*11684*01",
+                "e9*168/2013*11684*02",
+                "e9*168/2013*11684*04",
+                "e9*168/2013*11684*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BEVERLY 310 HPE",
+      "slug": "beverly-310-hpe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD2B",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00008*00",
+                "e19*168/2013*00008*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BEVERLY 400 HPE",
+      "slug": "beverly-400-hpe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MD2",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11684*01",
+                "e9*168/2013*11684*02",
+                "e9*168/2013*11684*03",
+                "e9*168/2013*11684*04",
+                "e9*168/2013*11684*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD2B",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "4",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LIBERTY",
+      "slug": "liberty",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "M89",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1896*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "MA4A",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00233*00",
+                "e11*168/2013*00233*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2024,
+          "type": "MA4C",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2024,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00133*00",
+                "e1*168/2013*00133*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "C54",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1906*00"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1906*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2024,
+          "type": "CA1",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00284*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2024,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00284*01",
+                "e8*168/2013*00037*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "CA1A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00137*00",
+                "e1*168/2013*00137*01",
+                "e1*168/2013*00137*03"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00137*00",
+                "e1*168/2013*00137*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LIBERTY 125",
+      "slug": "liberty-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2006,
+          "type": "M38",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2006,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0239*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LIBERTY 125 ABS",
+      "slug": "liberty-125-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "MD4A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00245*00",
+                "e1*168/2013*00245*01",
+                "e1*168/2013*00245*02",
+                "e1*168/2013*00245*03",
+                "e1*168/2013*00245*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD4C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LIBERTY CORPORATE",
+      "slug": "liberty-corporate",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "MD6",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11765*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "CA6",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00013*00",
+                "e3*168/2013*00013*01",
+                "e3*168/2013*00013*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "CD6",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11764*00",
+                "e9*168/2013*11764*01",
+                "e9*168/2013*11764*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M28",
+      "slug": "m28",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "M28",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "8",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0396*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M31",
+      "slug": "m31",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "M31",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0432*00",
+                "e3*2002/24*0432*01",
+                "e3*2002/24*0432*02"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "3",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0432*02",
+                "e3*2002/24*0432*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M34",
+      "slug": "m34",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2013,
+          "type": "M34",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0395*00",
+                "e11*2002/24*0395*01",
+                "e11*2002/24*0395*00",
+                "e11*2002/24*0395*01"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2013,
+              "variant": "5",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0395*02",
+                "e11*2002/24*0395*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M36",
+      "slug": "m36",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "M36",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2012,
+              "variant": "4",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0441*02",
+                "e3*2002/24*0441*03",
+                "e3*2002/24*0441*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M38",
+      "slug": "m38",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "M38",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0239*09"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "6",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0239*15",
+                "e3*2002/24*0239*17"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M42",
+      "slug": "m42",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2006,
+          "type": "M42",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2006,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0127*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M44",
+      "slug": "m44",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2017,
+          "type": "M44",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0146*01",
+                "e11*2002/24*0146*04",
+                "e11*2002/24*0146*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "3",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0146*01",
+                "e11*2002/24*0146*04"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2009,
+              "variant": "3",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0146*02",
+                "e11*2002/24*0146*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M45",
+      "slug": "m45",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2016,
+          "type": "M45",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2012,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0306*00",
+                "e3*2002/24*0306*05",
+                "e3*2002/24*0306*06",
+                "e3*2002/24*0306*07",
+                "e3*2002/24*0306*00"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2016,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0306*01",
+                "e3*2002/24*0306*05",
+                "e3*2002/24*0306*01"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2013,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0306*02",
+                "e3*2002/24*0306*05",
+                "e3*2002/24*0306*06",
+                "e3*2002/24*0306*07",
+                "e3*2002/24*0306*06"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2015,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0306*04",
+                "e3*2002/24*0306*05",
+                "e3*2002/24*0306*06",
+                "e3*2002/24*0306*07",
+                "e3*2002/24*0306*09",
+                "e3*2002/24*0306*04",
+                "e3*2002/24*0306*05",
+                "e3*2002/24*0306*06",
+                "e3*2002/24*0306*07"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0306*08",
+                "e3*2002/24*0306*09"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0306*07",
+                "e3*2002/24*0306*09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M47",
+      "slug": "m47",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "M47",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0433*00",
+                "e11*2002/24*0433*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M49",
+      "slug": "m49",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "M49",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0382*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M50",
+      "slug": "m50",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2007,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0397*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M51",
+      "slug": "m51",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "M51",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0371*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M52",
+      "slug": "m52",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "M52",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0423*00"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0423*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M55",
+      "slug": "m55",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "M55",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0484*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M57",
+      "slug": "m57",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "M57",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2015,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0521*01",
+                "e11*2002/24*0521*02",
+                "e11*2002/24*0521*01"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0521*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M59",
+      "slug": "m59",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2012,
+          "type": "M59",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0602*01",
+                "e11*2002/24*0602*02"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0602*03",
+                "e11*2002/24*0602*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M60",
+      "slug": "m60",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "M60",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "4",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0459*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M62",
+      "slug": "m62",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2015,
+          "type": "M62",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0492*01"
+              ]
+            },
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0492*00",
+                "e3*2002/24*0492*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0492*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M63",
+      "slug": "m63",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "M63",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "3",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0761*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M63200",
+      "slug": "m63200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "M63",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0761*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M65",
+      "slug": "m65",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2016,
+          "type": "M65",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "M68",
+      "slug": "m68",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2015,
+          "type": "M68",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0547*00",
+                "e3*2002/24*0547*01"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0547*01"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0547*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M69",
+      "slug": "m69",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2014,
+          "type": "M69",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0570*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MEDLEY",
+      "slug": "medley",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "MA0A",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "1",
+              "version": "20",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00010*00",
+                "e11*168/2013*00010*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "21",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00010*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "MA0C",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "21",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00132*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "MB0A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00204*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MEDLEY 125",
+      "slug": "medley-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MD0A",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00263*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD0D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02328*00",
+                "e13*168/2013*02328*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MEDLEY 200",
+      "slug": "medley-200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD0E",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "4",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02375*00",
+                "e13*168/2013*02375*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MYMOOVER",
+      "slug": "mymoover",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "MD9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "M45",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "2",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0306*10"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "C38",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "7",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "9",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "C25",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "C",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0551*05"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "E",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0551*08"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "C52",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1520*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PIAGGIO 1",
+      "slug": "piaggio-1",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "ME0",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11790*00",
+                "e9*168/2013*11790*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "CE0",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11795*01",
+                "e9*168/2013*11795*02",
+                "e9*168/2013*11795*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11795*01",
+                "e9*168/2013*11795*02",
+                "e9*168/2013*11795*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "2",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11795*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "3",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11795*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "3",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11795*05"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "3",
+              "version": "03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11795*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA 946",
+      "slug": "vespa-946",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "M80",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*6014*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*6014*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "MA7A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11051*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "MA7B",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11052*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "MD7A",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11738*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD7D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00005*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA ELETTRICA",
+      "slug": "vespa-elettrica",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "MA9",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "1",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e8*168/2013*00018*03",
+                "e8*168/2013*00018*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "CB0",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "1",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00139*00",
+                "e1*168/2013*00139*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00139*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00139*02",
+                "e1*168/2013*00139*03",
+                "e1*168/2013*00139*04"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "1",
+              "version": "04",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e1*168/2013*00139*02",
+                "e1*168/2013*00139*03",
+                "e1*168/2013*00139*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA GTS",
+      "slug": "vespa-gts",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "M45",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "2",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0306*10"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "MA3A",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11016*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "7",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11016*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "MA3C",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11014*00",
+                "e9*168/2013*11014*01",
+                "e9*168/2013*11014*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "6",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11014*03",
+                "e9*168/2013*11014*04"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "6",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11014*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "MD3C",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11663*00",
+                "e9*168/2013*11663*02",
+                "e9*168/2013*11663*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11663*00",
+                "e9*168/2013*11663*02",
+                "e9*168/2013*11663*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11663*04",
+                "e9*168/2013*11663*05"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11663*04",
+                "e9*168/2013*11663*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MD3G",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "5",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16353*00",
+                "e9*168/2013*16353*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD3M",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "5",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00062*00",
+                "e19*168/2013*00062*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "5",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00062*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA GTS 125",
+      "slug": "vespa-gts-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "MD3A",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11700*00",
+                "e9*168/2013*11700*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "2",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11700*04"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "2",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11700*03",
+                "e9*168/2013*11700*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "MD3F",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "4",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16325*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "MD3L",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "4",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00060*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA GTS 125 SUPERTECH",
+      "slug": "vespa-gts-125-supertech",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "MD3L",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "4",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00060*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA GTS SUPERTECH",
+      "slug": "vespa-gts-supertech",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD3G",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "5",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16353*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD3M",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "5",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00062*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA GTV",
+      "slug": "vespa-gtv",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "MD3C",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "08",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11663*06",
+                "e9*168/2013*11663*07"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD3G",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "5",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16353*01"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "5",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16353*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "MD3M",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "5",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00062*00",
+                "e19*168/2013*00062*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "5",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00062*00",
+                "e19*168/2013*00062*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA LX 125",
+      "slug": "vespa-lx-125",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2008,
+          "type": "M44",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0146*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA PRIMAVERA",
+      "slug": "vespa-primavera",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "M81",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1741*01",
+                "e11*2002/24*1741*02",
+                "e11*2002/24*1741*03",
+                "e11*2002/24*1741*04"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1741*02",
+                "e11*2002/24*1741*04"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1741*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2020,
+          "type": "C53",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2020,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1744*01",
+                "e11*2002/24*1744*03"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1744*01",
+                "e11*2002/24*1744*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2019,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1744*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "3",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1744*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "3",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1744*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2026,
+          "type": "CA0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00289*00",
+                "e11*168/2013*00289*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00289*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00289*00",
+                "e11*168/2013*00289*01",
+                "e8*168/2013*00031*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2026,
+              "variant": "2",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00289*02",
+                "e8*168/2013*00031*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2023,
+          "type": "CA0A",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00138*00",
+                "e1*168/2013*00138*01",
+                "e1*168/2013*00138*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "2",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00138*00",
+                "e1*168/2013*00138*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "CD0",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00265*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CD0A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02002*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA PRIMAVERA 125",
+      "slug": "vespa-primavera-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MD1E",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02062*00",
+                "e13*168/2013*02062*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "15",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02062*03"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "16",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02062*04"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "19",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02062*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA PRIMAVERA 125 ABS",
+      "slug": "vespa-primavera-125-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "MA1A",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00218*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00218*01",
+                "e11*168/2013*00218*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "MA1C",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00134*00",
+                "e1*168/2013*00134*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "MD1A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00246*00",
+                "e1*168/2013*00246*01",
+                "e1*168/2013*00246*02",
+                "e1*168/2013*00246*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA PRIMAVERA 150 ABS",
+      "slug": "vespa-primavera-150-abs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "MA1B",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00219*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA PRIMAVERA TECH 125",
+      "slug": "vespa-primavera-tech-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "MD1E",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "14",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02062*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA PRIMAVERA TECH ELETTRICA",
+      "slug": "vespa-primavera-tech-elettrica",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "ME1",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02212*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA SEIGIORNI",
+      "slug": "vespa-seigiorni",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "MA3C",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "3",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11014*02",
+                "e9*168/2013*11014*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "6",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11014*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "MD3C",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11663*00",
+                "e9*168/2013*11663*02",
+                "e9*168/2013*11663*03",
+                "e9*168/2013*11663*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11663*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA SPRINT",
+      "slug": "vespa-sprint",
+      "sources": [
+        "nl0",
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "M81",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1741*02",
+                "e11*2002/24*1741*03",
+                "e11*2002/24*1741*04"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "3",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1741*02",
+                "e11*2002/24*1741*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "C53",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2019,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1744*02",
+                "e11*2002/24*1744*03"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1744*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2019,
+              "variant": "3",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1744*02"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "3",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1744*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2023,
+          "type": "CA0",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00289*00",
+                "e11*168/2013*00289*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "1",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00289*03",
+                "e11*168/2013*00289*04"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2023,
+              "variant": "2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00289*00",
+                "e11*168/2013*00289*01",
+                "e8*168/2013*00031*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "2",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00289*03",
+                "e11*168/2013*00289*04",
+                "e8*168/2013*00031*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2024,
+          "type": "CA0A",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2024,
+              "variant": "1",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00138*00",
+                "e1*168/2013*00138*01",
+                "e1*168/2013*00138*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "2",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00138*00",
+                "e1*168/2013*00138*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CD0A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02002*00",
+                "e13*168/2013*02002*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA SPRINT 125",
+      "slug": "vespa-sprint-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "MD1E",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02062*00",
+                "e13*168/2013*02062*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "17",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02062*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA SPRINT 125 ABS",
+      "slug": "vespa-sprint-125-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "MA1A",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2021,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00218*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "3",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00218*02",
+                "e11*168/2013*00218*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "MA1C",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "3",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00134*00",
+                "e1*168/2013*00134*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "MD1A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00246*00",
+                "e1*168/2013*00246*01",
+                "e1*168/2013*00246*02",
+                "e1*168/2013*00246*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C25",
+      "slug": "c25",
+      "sources": [
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2019,
+          "type": "C25",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "C",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0551*04",
+                "e4*2002/24*0551*05",
+                "e4*2002/24*0551*08",
+                "e4*2002/24*0551*12",
+                "e4*2002/24*0551*04",
+                "e4*2002/24*0551*05",
+                "e4*2002/24*0551*08"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2019,
+              "variant": "D",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0551*03",
+                "e4*2002/24*0551*04",
+                "e4*2002/24*0551*08",
+                "e4*2002/24*0551*10",
+                "e4*2002/24*0551*12",
+                "e4*2002/24*0551*03",
+                "e4*2002/24*0551*04",
+                "e4*2002/24*0551*08"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "E",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0551*06",
+                "e4*2002/24*0551*08",
+                "e4*2002/24*0551*06",
+                "e4*2002/24*0551*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C38",
+      "slug": "c38",
+      "sources": [
+        "l10",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2019,
+          "type": "C38",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*00",
+                "e3*2002/24*0565*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "1",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*00",
+                "e3*2002/24*0565*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "4",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*00",
+                "e3*2002/24*0565*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "4",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "6",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*00",
+                "e3*2002/24*0565*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2018,
+              "variant": "7",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*00",
+                "e3*2002/24*0565*00"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "9",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*01",
+                "e3*2002/24*0565*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2018,
+              "variant": "9",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*01",
+                "e3*2002/24*0565*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C42",
+      "slug": "c42",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2015,
+          "type": "C42",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0107*00",
+                "e11*2002/24*0107*04",
+                "e11*2002/24*0107*14",
+                "e11*2002/24*0107*14"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2008,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0107*01",
+                "e11*2002/24*0107*05",
+                "e11*2002/24*0107*01",
+                "e11*2002/24*0107*05"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2015,
+              "variant": "4",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0107*09",
+                "e11*2002/24*0107*09"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2013,
+              "variant": "4",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0107*10",
+                "e11*2002/24*0107*28",
+                "e11*2002/24*0107*10"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "4",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0107*21"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2007,
+              "variant": "5",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0107*22"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C44",
+      "slug": "c44",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2017,
+          "type": "C44",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2014,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0128*00",
+                "e11*2002/24*0128*02",
+                "e11*2002/24*0128*00",
+                "e11*2002/24*0128*02"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2015,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0128*01",
+                "e11*2002/24*0128*03",
+                "e11*2002/24*0128*01",
+                "e11*2002/24*0128*03"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2015,
+              "variant": "4",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0128*04",
+                "e11*2002/24*0128*04"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2017,
+              "variant": "5",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0788*00",
+                "e4*2002/24*0788*03",
+                "e4*2002/24*0788*00",
+                "e4*2002/24*0788*01",
+                "e4*2002/24*0788*03"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "5",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0788*03"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "6",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0788*01",
+                "e4*2002/24*0788*03",
+                "e4*2002/24*0788*01",
+                "e4*2002/24*0788*03"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "7",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0788*05"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "7",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0788*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C45",
+      "slug": "c45",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2014,
+          "type": "C45",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2014,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0288*00",
+                "e3*2002/24*0288*03",
+                "e3*2002/24*0288*00",
+                "e3*2002/24*0288*03"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0288*01",
+                "e3*2002/24*0288*01"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2012,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0288*02",
+                "e3*2002/24*0288*05",
+                "e3*2002/24*0288*02",
+                "e3*2002/24*0288*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C49",
+      "slug": "c49",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "C49",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0835*00",
+                "e11*2002/24*0835*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2018,
+              "variant": "3",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0835*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LIBERTY 50",
+      "slug": "liberty-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "CD1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00266*00",
+                "e1*168/2013*00266*01"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00266*02",
+                "e1*168/2013*00266*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CD1A",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02376*00",
+                "e13*168/2013*02376*01",
+                "e13*168/2013*02376*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LX50-4T",
+      "slug": "lx50-4t",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "C38",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "9",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0565*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NRG POWER",
+      "slug": "nrg-power",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "CA7",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00110*00",
+                "e1*168/2013*00110*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PIAGGIO ONE",
+      "slug": "piaggio-one",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "CE0",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11795*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TYPHOON",
+      "slug": "typhoon",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "C48",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0422*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA PRIMAVERA 50",
+      "slug": "vespa-primavera-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "CD0",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00265*00",
+                "e1*168/2013*00265*01",
+                "e1*168/2013*00265*02",
+                "e1*168/2013*00265*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00265*00",
+                "e1*168/2013*00265*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "CD0A",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02002*01",
+                "e13*168/2013*02002*03",
+                "e13*168/2013*02002*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02002*02",
+                "e13*168/2013*02002*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA PRIMAVERA ELETTRICA",
+      "slug": "vespa-primavera-elettrica",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "CE1",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01868*00",
+                "e13*168/2013*01868*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA PRIMAVERA TECH 50",
+      "slug": "vespa-primavera-tech-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CD0A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02002*01",
+                "e13*168/2013*02002*02",
+                "e13*168/2013*02002*03"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "1",
+              "version": "05",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02002*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA SPRINT 50",
+      "slug": "vespa-sprint-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "CD0",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "1",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00265*00",
+                "e1*168/2013*00265*01",
+                "e1*168/2013*00265*02",
+                "e1*168/2013*00265*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2026,
+              "variant": "2",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*168/2013*00265*00",
+                "e1*168/2013*00265*01",
+                "e1*168/2013*00265*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "CD0A",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02002*00",
+                "e13*168/2013*02002*02",
+                "e13*168/2013*02002*03",
+                "e13*168/2013*02002*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VESPA SPRINT S ELETTRICA",
+      "slug": "vespa-sprint-s-elettrica",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "CE1",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01868*00",
+                "e13*168/2013*01868*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZIP",
+      "slug": "zip",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2023,
+          "type": "CA2",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11160*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11160*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "CD2",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11743*00",
+                "e9*168/2013*11743*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "2",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11743*00",
+                "e9*168/2013*11743*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HEXAGON 125 X",
+      "slug": "hexagon-125-x",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "HEXAGON-RST 180",
+      "slug": "hexagon-rst-180",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M09",
+      "slug": "m09",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M19",
+      "slug": "m19",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M23",
+      "slug": "m23",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M27",
+      "slug": "m27",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SFERA 125",
+      "slug": "sfera-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SKIPPER 125",
+      "slug": "skipper-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TYPHOON 125",
+      "slug": "typhoon-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "VESPA NUOVA 125",
+      "slug": "vespa-nuova-125",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

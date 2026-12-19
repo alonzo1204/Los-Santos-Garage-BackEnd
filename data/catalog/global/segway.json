@@ -1,0 +1,292 @@
+{
+  "brand": "segway",
+  "label": "SEGWAY",
+  "models": [
+    {
+      "name": "E250S",
+      "slug": "e250s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "SGW5000DT",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "001",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02516*00",
+                "e13*168/2013*02516*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "B110S",
+      "slug": "b110s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "B110S",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "010",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11740*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E110S",
+      "slug": "e110s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "E110",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "102",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01014*00",
+                "e13*168/2013*01014*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "112",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01014*00",
+                "e13*168/2013*01014*01",
+                "e13*168/2013*01014*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E110SE",
+      "slug": "e110se",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "E110",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "100",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01014*00"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "110",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01014*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E125S",
+      "slug": "e125s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "E125S",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "000",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01054*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "010",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01054*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E150S",
+      "slug": "e150s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "SGW2700DT",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "010",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02515*00",
+                "e13*168/2013*02515*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "E110L",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "101",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00927*01",
+                "e13*168/2013*00927*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "111",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00927*01",
+                "e13*168/2013*00927*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "103",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00927*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "113",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00927*04"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "213",
+              "version": "01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00927*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "B110S",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "000",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11740*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "010",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11740*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 **Modelo local aprobado por el propietario para la autorización 2.** Solo infraestructura. Migraciones y pruebas persistentes requieren autorizaciones separadas. Detenerse ante cualquier error o discrepancia. No reinicializar directorios con residuos.
 
-**Estado del 19 de diciembre de 2026.** El operador confirmó Inspect, Permissions y Tests con 31/31 y se verificó el manifiesto archivado con clean. No repetir los permisos ni el preflight que exige la matriz antigua. El script fija la revisión histórica. Una ejecución nueva requiere autorización, sincronización, instalación desde el lockfile actualizado y revisión de hashes. El trabajo del catálogo de presentación se realizó en desarrollo sin transferir muestras al clúster aislado.
+**Estado del 19 de diciembre de 2026.** El operador confirmó Inspect, Permissions y Tests con 31/31 y se verificó el manifiesto archivado con clean. No repetir los permisos ni el preflight que exige la matriz antigua. El resultado corresponde al Prompt 16. Las huellas locales de run.ps1 se actualizaron en el Prompt 18 para el runtime y lockfile revisados. Local y build pasaron en el checkout aislado. Falta la ejecución interactiva de Tests. Una ejecución nueva requiere autorización, sincronización, instalación desde el lockfile actualizado y revisión de hashes. El trabajo del catálogo de presentación se realizó en desarrollo sin transferir muestras al clúster aislado.
 
 ## 1. Arquitectura y requisitos
 
@@ -186,7 +186,7 @@ El runner solo recibe SELECT de id en las nueve tablas no modificadas para detec
 
 ### 3.1 Ventana de integración 4.3.7 · histórica y completada
 
-No repetir las secciones históricas 2 ni 3. Usar una consola Windows PowerShell sin elevar, sin perfil, sin transcripción y sin secretos heredados. Cuenta local de confianza, clúster dedicado y ventana sin otros escritores. El clon debe estar en f3592c2 con los cambios locales revisados del Prompt 16. Los hashes de [run.ps1](integration/run.ps1) fijan esa revisión. Al publicar una revisión posterior, revisar y actualizar explícitamente los hashes y el commit antes de otra corrida. No desactivar comprobaciones.
+No repetir las secciones históricas 2 ni 3. Usar una consola Windows PowerShell sin elevar, sin perfil, sin transcripción y sin secretos heredados. Cuenta local de confianza, clúster dedicado y ventana sin otros escritores. El clon debe estar en f3592c2 con los cambios locales revisados hasta el Prompt 18. Los hashes de [run.ps1](integration/run.ps1) fijan esa revisión. Al publicar una revisión posterior, revisar y actualizar explícitamente los hashes y el commit antes de otra corrida. No desactivar comprobaciones.
 
 El 19 de diciembre se sincronizó el clon por avance rápido desde 8dad4c8 vía Git local. AGENTS.md y esta guía del clon coincidían con 739498f, se conservaron en .git/lsg-docs-8dad4c8 y se verificaron sus copias antes de avanzar. No se copió el entorno de desarrollo. La revisión local adicional contiene las correcciones, pruebas y scripts de esta ventana. No se cambió origin.
 

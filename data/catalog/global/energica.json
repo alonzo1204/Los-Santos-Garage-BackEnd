@@ -1,0 +1,342 @@
+{
+  "brand": "energica",
+  "label": "ENERGICA",
+  "models": [
+    {
+      "name": "EGO",
+      "slug": "ego",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2023,
+          "type": "1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "G***B",
+              "version": "EGO",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*00",
+                "e9*168/2013*11072*01"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "G***B",
+              "version": "EGO, EGO 45",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*6096*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "L***C",
+              "version": "EGO+P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*05"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "P***B",
+              "version": "EGO+",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EGO+ RS",
+      "slug": "ego-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "1",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "L***C",
+              "version": "EGO+P RS",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EVA",
+      "slug": "eva",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "1",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "V***9",
+              "version": "EVA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*6096*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "V***A",
+              "version": "EVA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*00",
+                "e9*168/2013*11072*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "V***B",
+              "version": "EVA100",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*00",
+                "e9*168/2013*11072*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EVA ESSEESSE9",
+      "slug": "eva-esseesse9",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "1",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "S***A",
+              "version": "EVA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*01",
+                "e9*168/2013*11072*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "S***A",
+              "version": "SS9",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EVA RIBELLE",
+      "slug": "eva-ribelle",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "D***C",
+              "version": "EVA RIBELLE P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*05",
+                "e9*168/2013*11072*06"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "R***B",
+              "version": "EVA RIBELLE",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*03",
+                "e9*168/2013*11072*05",
+                "e9*168/2013*11072*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EVA RIBELLE RS",
+      "slug": "eva-ribelle-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "D***C",
+              "version": "EVA RIBELLE P RS",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*05",
+                "e9*168/2013*11072*06"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "R***B",
+              "version": "EVA RIBELLE RS",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXPERIA",
+      "slug": "experia",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "F***8",
+              "version": "E2110",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e49*168/2013*00098*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SS9+",
+      "slug": "ss9",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "1",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "T***A",
+              "version": "SS9+",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*03",
+                "e9*168/2013*11072*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "Z***A",
+              "version": "SS9+ P",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*05",
+                "e9*168/2013*11072*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SS9+ RS",
+      "slug": "ss9-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "1",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "Z***A",
+              "version": "SS9+ P RS",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11072*05",
+                "e9*168/2013*11072*06"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

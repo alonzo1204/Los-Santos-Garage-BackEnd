@@ -1,3 +1,9 @@
+# Prompt 18 · Catálogo internacional · 19 de diciembre de 2026
+
+[Adquisición](../../scripts/catalog/fetch.cjs) y [normalización](../../scripts/catalog/global.cjs) por fuente y marca. [CLI](../../scripts/catalog/cli.cjs) con identidad de sesión, claves indexadas, lotes parametrizados y revisión de preservación. [Datos](../../data/catalog/global/manifest.json) con 5343 nombres y evidencia regional. 189 de 374 nombres previos tienen un tipo NL en el suplemento. 103 productos demo adicionales y aplicaciones US del colín Kawasaki. [Dependencias](../../package.json) y [huellas de integración](../integration/run.ps1) actualizadas.
+
+Cambios locales sobre c3ac0c1. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
+
 # Prompt 17 · Backend MVP · 19 de diciembre de 2026
 
 [CLI](../../scripts/catalog/cli.cjs) y [dataset](../../data/catalog/manifest.json) con protección por destino, huella, backup, plan, importación serializable, reporte y rollback selectivo. Dos autorizaciones separadas del propietario. Registro de 4 permisos y 8 vínculos seguido de 1045 altas, 307 coincidencias preservadas y 0 conflictos. [Totales por tabla](../DATABASE.md). Fuente vPIC para nombres y fabricante para la ficha Ninja 500 US. El catálogo técnico sigue siendo parcial.

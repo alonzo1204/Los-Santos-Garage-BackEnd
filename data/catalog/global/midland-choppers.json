@@ -1,0 +1,32 @@
+{
+  "brand": "midland-choppers",
+  "label": "MIDLAND CHOPPERS",
+  "models": [
+    {
+      "name": "BEAR BONES",
+      "slug": "bear-bones",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "BB",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0969*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

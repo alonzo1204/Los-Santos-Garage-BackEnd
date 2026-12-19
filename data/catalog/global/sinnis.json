@@ -1,0 +1,32 @@
+{
+  "brand": "sinnis",
+  "label": "SINNIS",
+  "models": [
+    {
+      "name": "CLASSIC",
+      "slug": "classic",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "QM125-2X",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "125",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11018*03"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

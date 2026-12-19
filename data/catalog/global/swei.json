@@ -1,0 +1,51 @@
+{
+  "brand": "swei",
+  "label": "SWEI",
+  "models": [
+    {
+      "name": "SW0001",
+      "slug": "sw0001",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2007,
+          "type": "SW0001",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PRINCE",
+      "slug": "prince",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "SW0002",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SHARK",
+      "slug": "shark",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2014,
+          "type": "SW0003",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "brand": "sur-ron",
+  "label": "SURRON",
+  "models": [
+    {
+      "name": "21-11-2022",
+      "slug": "21-11-2022",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "QL6000DY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LIGHT BEE 2",
+      "slug": "light-bee-2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "QL5000DY",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "STORM BEE",
+      "slug": "storm-bee",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "QL10000DY",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00913*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00913*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "0",
+              "version": "11",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01180*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "11",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01180*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ULTRA BEE",
+      "slug": "ultra-bee",
+      "sources": [
+        "nl0",
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "QL6000DY",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "QL6000DY",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01451*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "QL6000DY",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01451*02"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "QL6000DY-1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01451*04",
+                "e13*168/2013*01451*05"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "QL6000DY-1",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01451*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "QL6000DY-B",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "QL6000DY-B1",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02305*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "QL6000DY-B1",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*02305*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "QL4000DY-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ULTR BEE",
+      "slug": "ultr-bee",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LIGHT BEE",
+      "slug": "light-bee",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "QL3000DY-2",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "QL3000DY-2A",
+              "version": "1C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00703*02",
+                "e13*168/2013*01153*00",
+                "e13*168/2013*00703*01",
+                "e13*168/2013*00703*02",
+                "e13*168/2013*01153*00"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "QL3000DY-2A",
+              "version": "2D",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00462*02",
+                "e13*168/2013*00703*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "QL3000DY-2B",
+              "version": "1C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01153*00",
+                "e13*168/2013*01153*01",
+                "e13*168/2013*01153*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "QL3000DY-2C",
+              "version": "1C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01153*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "QL3000DY-2D",
+              "version": "1",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01153*05"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "QL3000DY-2D",
+              "version": "1C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01153*03",
+                "e13*168/2013*01153*04",
+                "e13*168/2013*01153*03"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "QL3000DY-2D",
+              "version": "2",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01153*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "QL4000DY-B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ULTRA BREE",
+      "slug": "ultra-bree",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "QL4000DY-2",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "LIGTH BEE",
+      "slug": "ligth-bee",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "QL3000DY-2",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "QL3000DY-2A",
+              "version": "1C",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00703*02"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

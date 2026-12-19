@@ -1,0 +1,32 @@
+{
+  "brand": "adiva",
+  "label": "ADIVA",
+  "models": [
+    {
+      "name": "AD200",
+      "slug": "ad200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "BD",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "200",
+              "version": "BD40AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2130*01"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

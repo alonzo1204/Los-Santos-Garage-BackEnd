@@ -1,0 +1,60 @@
+{
+  "brand": "saxon",
+  "label": "SAXON",
+  "models": [
+    {
+      "name": "FIRE STORM",
+      "slug": "fire-storm",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "FS",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "96",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0571*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WARLORD",
+      "slug": "warlord",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "WL",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "96",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0572*00",
+                "e11*2002/24*0572*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

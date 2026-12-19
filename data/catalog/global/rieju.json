@@ -1,0 +1,606 @@
+{
+  "brand": "rieju",
+  "label": "RIEJU",
+  "models": [
+    {
+      "name": "AVENTURA 125",
+      "slug": "aventura-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "AVU2",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "0",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*10018*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AVENTURA 500",
+      "slug": "aventura-500",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "AVU5",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01792*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CITY LINE",
+      "slug": "city-line",
+      "sources": [
+        "nl0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MARATHON 125",
+      "slug": "marathon-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "MRT4",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "0",
+              "version": "D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00252*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MR",
+      "slug": "mr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "MR5E",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00056*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00056*02"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "1",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00056*02"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "2",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00056*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MR300",
+      "slug": "mr300",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "MR5E",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00056*00",
+                "e49*168/2013*00056*01",
+                "e49*168/2013*00056*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NKD 125",
+      "slug": "nkd-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "NKD1",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e19*168/2013*00064*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RALLY 307",
+      "slug": "rally-307",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "RLL3",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "0",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16607*00",
+                "e9*168/2013*16607*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS4T",
+      "slug": "rs4t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "RS4T",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0240*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S4",
+      "slug": "s4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "S4",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "STRADA125",
+      "slug": "strada125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "RCL2",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "0",
+              "version": "E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*168/2013*00024*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MIUS",
+      "slug": "mius",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "M1US",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "0",
+              "version": "0",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*2002/24*0543*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MRT",
+      "slug": "mrt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "MRT1",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "0",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0751*06",
+                "e11*2002/24*0751*07"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "MRT3",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "0",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00277*00",
+                "e11*168/2013*00277*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MRT1",
+      "slug": "mrt1",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "MRT1",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2017,
+              "variant": "0",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0751*00",
+                "e11*2002/24*0751*01",
+                "e11*2002/24*0751*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MRT50",
+      "slug": "mrt50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "MRT3",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "2",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00277*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MRT 50 E5",
+      "slug": "mrt-50-e5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "MRT5",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "0",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01097*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01097*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "N.A.",
+      "slug": "n-a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "MRT3",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "2",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00277*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS3",
+      "slug": "rs3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "RS31",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "0",
+              "version": "D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1055*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "RS33",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "0",
+              "version": "D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00305*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RS31",
+      "slug": "rs31",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "RS31",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "0",
+              "version": "D",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1055*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TG50",
+      "slug": "tg50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "TG50",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "1",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0615*00",
+                "e11*2002/24*0615*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YH50QT",
+      "slug": "yh50qt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2017,
+          "type": "YH50QT",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2017,
+              "variant": "0",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0142*00",
+                "e9*2002/24*0142*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

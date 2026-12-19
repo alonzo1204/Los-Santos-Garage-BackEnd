@@ -1,0 +1,346 @@
+{
+  "brand": "yamasaki",
+  "label": "YAMASAKI",
+  "models": [
+    {
+      "name": "YM150T",
+      "slug": "ym150t",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "YM150T",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "AR50QDT-2",
+      "slug": "ar50qdt-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2019,
+          "type": "YM50QDT-2",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "01",
+              "version": "YM50QDT-2-03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1659*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MB50QDT-2",
+      "slug": "mb50qdt-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2019,
+          "type": "YM50QDT-2",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "01",
+              "version": "YM50QDT-2-03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1659*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MB50QT-C",
+      "slug": "mb50qt-c",
+      "sources": [
+        "l10"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MB50QT-C2",
+      "slug": "mb50qt-c2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2018,
+          "type": "YM50QT-C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "MB50QT-C3",
+      "slug": "mb50qt-c3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "YM50QT-C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XF50QDT-2",
+      "slug": "xf50qdt-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "YM50QDT-2",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "YM50QDT-2-01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1659*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "01",
+              "version": "YM50QDT-2-02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1659*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YM1500DQT",
+      "slug": "ym1500dqt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "YM1500DQT",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11577*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YM50-8",
+      "slug": "ym50-8",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "YM50-8",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YM50-9",
+      "slug": "ym50-9",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "YM50-9",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YM50QDT-2",
+      "slug": "ym50qdt-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "YM50QDT-2",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "00",
+              "version": "YM50QDT-2-00",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1659*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "00",
+              "version": "YM50QDT-2-01",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1659*01",
+                "e4*2002/24*1659*02"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "01",
+              "version": "YM50QDT-2-02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1659*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "01",
+              "version": "YM50QDT-2-03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1659*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YM50QDT-2-03",
+      "slug": "ym50qdt-2-03",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "YM50QDT-2",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "01",
+              "version": "YM50QDT-2-03",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e4*2002/24*1659*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YM50QT-C",
+      "slug": "ym50qt-c",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "YM50QT-C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YM50QT-C2",
+      "slug": "ym50qt-c2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "YM50QT-C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YM50QT-C4",
+      "slug": "ym50qt-c4",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "YM50QT-C",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YM50QT-C5",
+      "slug": "ym50qt-c5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "YM50QT-C",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

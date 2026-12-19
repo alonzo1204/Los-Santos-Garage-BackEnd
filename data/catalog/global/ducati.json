@@ -1,0 +1,7046 @@
+{
+  "brand": "ducati",
+  "label": "DUCATI",
+  "models": [
+    {
+      "name": "1098",
+      "slug": "1098",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "H7",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0436*00",
+                "e3*2002/24*0436*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1098R MONOPOSTO",
+      "slug": "1098r-monoposto",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2010,
+          "type": "H7",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2010,
+              "variant": "02",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0436*02",
+                "e3*2002/24*0436*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1098S",
+      "slug": "1098s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2010,
+          "type": "H7",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2010,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0436*00",
+                "e3*2002/24*0436*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1098S FRANCIA",
+      "slug": "1098s-francia",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2008,
+          "type": "H7",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2008,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0436*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1198",
+      "slug": "1198",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2012,
+          "type": "H7",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2012,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0436*03",
+                "e3*2002/24*0436*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1198S",
+      "slug": "1198s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "H7",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0436*03",
+                "e3*2002/24*0436*04",
+                "e3*2002/24*0436*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1199 PANIGALE",
+      "slug": "1199-panigale",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1199 PANIGALE ABS",
+      "slug": "1199-panigale-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*00",
+                "e3*2002/24*0586*01",
+                "e3*2002/24*0586*02",
+                "e3*2002/24*0586*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "00",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1199 PANIGALE R",
+      "slug": "1199-panigale-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*02"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*02"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "00",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*02",
+                "e3*2002/24*0586*03",
+                "e3*2002/24*0586*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1199 PANIGALE S",
+      "slug": "1199-panigale-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*00",
+                "e3*2002/24*0586*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1199 PANIGALE S ABS",
+      "slug": "1199-panigale-s-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*00",
+                "e3*2002/24*0586*01",
+                "e3*2002/24*0586*02",
+                "e3*2002/24*0586*03"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "00",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1199 PANIGALE S TRICOLORE ABS",
+      "slug": "1199-panigale-s-tricolore-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2013,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*00",
+                "e3*2002/24*0586*01",
+                "e3*2002/24*0586*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1199 PANIGALE S TRICOLORE ABS FRANCIA",
+      "slug": "1199-panigale-s-tricolore-abs-francia",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "01",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1199 SUPERLEGGERA",
+      "slug": "1199-superleggera",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "06",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1299 PANIGALE",
+      "slug": "1299-panigale",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "H9",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*2002/24*0001*00",
+                "e49*2002/24*0001*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "04",
+              "version": "FA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*2002/24*0001*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1299 PANIGALE R FINAL EDITION",
+      "slug": "1299-panigale-r-final-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "HC",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00025*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1299 PANIGALE S",
+      "slug": "1299-panigale-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "H9",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*2002/24*0001*00",
+                "e49*2002/24*0001*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1299SUPERLEGGERA",
+      "slug": "1299superleggera",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2022,
+          "type": "HC",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00025*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "848",
+      "slug": "848",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "H6",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0475*00",
+                "e3*2002/24*0475*02",
+                "e3*2002/24*0475*03",
+                "e3*2002/24*0475*04",
+                "e3*2002/24*0475*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "848 EVO",
+      "slug": "848-evo",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "H6",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0475*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "848 EVO CORSE SPECIAL EDITION",
+      "slug": "848-evo-corse-special-edition",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2014,
+          "type": "H6",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0475*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "899 PANIGALE",
+      "slug": "899-panigale",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*03",
+                "e3*2002/24*0586*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "959 PANIGALE",
+      "slug": "959-panigale",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "HA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00003*00",
+                "e49*168/2013*00003*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "959 PANIGALE CORSE",
+      "slug": "959-panigale-corse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "HA",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00003*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desert X",
+      "slug": "desert-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "1X",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00094*03",
+                "e49*168/2013*00094*04",
+                "e49*168/2013*00094*01",
+                "e49*168/2013*00094*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "3X",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00097*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "5X",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00145*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DESERTX RALLY",
+      "slug": "desertx-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "1X",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00094*03",
+                "e49*168/2013*00094*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DESMO450 EDS",
+      "slug": "desmo450-eds",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "1E",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02888*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DESMOSEDICI RR",
+      "slug": "desmosedici-rr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2016,
+          "type": "D1",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2016,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0470*00",
+                "e3*2002/24*0470*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL",
+      "slug": "diavel",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "G1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0575*03"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0575*05",
+                "e3*2002/24*0575*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL 1260",
+      "slug": "diavel-1260",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "2G",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00032*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL 1260 S",
+      "slug": "diavel-1260-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "2G",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00032*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "02",
+              "version": "BG",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00032*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "GE",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00044*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL ABS",
+      "slug": "diavel-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2014,
+          "type": "G1",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0575*00",
+                "e3*2002/24*0575*01",
+                "e3*2002/24*0575*03",
+                "e3*2002/24*0575*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL AMG",
+      "slug": "diavel-amg",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "G1",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0575*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL CARBON",
+      "slug": "diavel-carbon",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "G1",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0575*05",
+                "e3*2002/24*0575*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL CARBON ABS",
+      "slug": "diavel-carbon-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "G1",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0575*00",
+                "e3*2002/24*0575*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL CROMO",
+      "slug": "diavel-cromo",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "G1",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0575*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL STRADA",
+      "slug": "diavel-strada",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "G1",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0575*03",
+                "e3*2002/24*0575*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL TITANIUM",
+      "slug": "diavel-titanium",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "G1",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0575*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL V4",
+      "slug": "diavel-v4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "3G",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00101*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "5G",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00118*00",
+                "e49*168/2013*00118*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DIAVEL V4 RS",
+      "slug": "diavel-v4-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "5G",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "RS",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00118*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI DIAVEL FOR BENTLEY",
+      "slug": "ducati-diavel-for-bentley",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "3G",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00101*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI DIAVEL FOR BENTLEY MULLINER",
+      "slug": "ducati-diavel-for-bentley-mulliner",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "5G",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00118*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI SCRAMBLER",
+      "slug": "ducati-scrambler",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "20",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00115*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "3K",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00034*00",
+                "e3*168/2013*00034*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "7K",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00105*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "K1",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2018,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*6054*00",
+                "e9*2002/24*6054*01",
+                "e9*2002/24*6054*03",
+                "e9*2002/24*6054*04",
+                "e9*2002/24*6054*01"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*6054*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "KA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00001*00",
+                "e49*168/2013*00001*02",
+                "e49*168/2013*00001*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "KC",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00017*00",
+                "e49*168/2013*00017*01",
+                "e49*168/2013*00017*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00017*04",
+                "e49*168/2013*00017*05",
+                "e49*168/2013*00017*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "KD",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00029*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI SCRAMBLER 1100",
+      "slug": "ducati-scrambler-1100",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "KF",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00039*00",
+                "e49*168/2013*00039*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI SCRAMBLER CR",
+      "slug": "ducati-scrambler-cr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "KC",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00017*01",
+                "e49*168/2013*00017*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "06",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00017*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI SCRAMBLER DS",
+      "slug": "ducati-scrambler-ds",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "5K",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00036*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "KB",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00019*01",
+                "e49*168/2013*00019*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00019*04",
+                "e49*168/2013*00019*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI SCRAMBLER FULL THROTTLE",
+      "slug": "ducati-scrambler-full-throttle",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "20",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00115*00",
+                "e49*168/2013*00115*01",
+                "e49*168/2013*00115*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI SCRAMBLER ICON DARK",
+      "slug": "ducati-scrambler-icon-dark",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "20",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00115*00",
+                "e49*168/2013*00115*01",
+                "e49*168/2013*00115*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "KC",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00017*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "KD",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00029*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI SCRAMBLER NIGHTSHIFT",
+      "slug": "ducati-scrambler-nightshift",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "20",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00115*00",
+                "e49*168/2013*00115*01",
+                "e49*168/2013*00115*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "7K",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DUCATI STREETFIGHTER V4 SUPREME",
+      "slug": "ducati-streetfighter-v4-supreme",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "4F",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00103*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI SUPERSPORT",
+      "slug": "ducati-supersport",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "VA",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00023*01",
+                "e49*168/2013*00023*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUCATI SUPERSPORT S",
+      "slug": "ducati-supersport-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "VA",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00023*01",
+                "e49*168/2013*00023*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GT1000",
+      "slug": "gt1000",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "C1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0343*01",
+                "e3*2002/24*0343*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hypermotard",
+      "slug": "hypermotard",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "B2",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0601*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2015,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "00",
+              "version": "FA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0600*00"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0600*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 1100",
+      "slug": "hypermotard-1100",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2014,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0458*00",
+                "e3*2002/24*0458*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 1100 EVO",
+      "slug": "hypermotard-1100-evo",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0458*01",
+                "e3*2002/24*0458*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 1100 EVO SP",
+      "slug": "hypermotard-1100-evo-sp",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2012,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0458*02",
+                "e3*2002/24*0458*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 1100S",
+      "slug": "hypermotard-1100s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2011,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2011,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0458*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 698 MONO",
+      "slug": "hypermotard-698-mono",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "4B",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00110*00",
+                "e49*168/2013*00110*01",
+                "e49*168/2013*00110*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "5B",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00112*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "6B",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00122*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 796",
+      "slug": "hypermotard-796",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "B1",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0458*01",
+                "e3*2002/24*0458*04",
+                "e3*2002/24*0458*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 939",
+      "slug": "hypermotard-939",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "BA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 939 SP",
+      "slug": "hypermotard-939-sp",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "BA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 950",
+      "slug": "hypermotard-950",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "1B",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00070*00",
+                "e49*168/2013*00070*01",
+                "e49*168/2013*00070*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2023,
+          "type": "3B",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00073*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "BB",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11287*00",
+                "e9*168/2013*11287*01",
+                "e9*168/2013*11287*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "BD",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11289*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD 950 SP",
+      "slug": "hypermotard-950-sp",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "1B",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00070*00",
+                "e49*168/2013*00070*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "BB",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11287*01",
+                "e9*168/2013*11287*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "BD",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11289*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD SP",
+      "slug": "hypermotard-sp",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "B2",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0601*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD V2",
+      "slug": "hypermotard-v2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "40",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00141*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERMOTARD V2 SP",
+      "slug": "hypermotard-v2-sp",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "40",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00141*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERSTRADA",
+      "slug": "hyperstrada",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "B2",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0601*00",
+                "e9*2002/24*0601*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "B3",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "FA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0600*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HYPERSTRADA 939",
+      "slug": "hyperstrada-939",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "BA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M620 I.E. 6 M",
+      "slug": "m620-i-e-6-m",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2005,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "08",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*04",
+                "e3*2002/24*0281*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M620 I.E. 6 M DEPOTENZIATO",
+      "slug": "m620-i-e-6-m-depotenziato",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2005,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "09",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M695",
+      "slug": "m695",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "19",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*07",
+                "e3*2002/24*0281*07"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2007,
+              "variant": "20",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M695 DEPOTENZIATO",
+      "slug": "m695-depotenziato",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2008,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "19",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*07",
+                "e3*2002/24*0281*07"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2008,
+              "variant": "20",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monster",
+      "slug": "monster",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "4M",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00090*00",
+                "e49*168/2013*00090*03",
+                "e49*168/2013*00090*04",
+                "e49*168/2013*00090*00",
+                "e49*168/2013*00090*03",
+                "e49*168/2013*00090*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00149*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1100",
+      "slug": "monster-1100",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2011,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2011,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1100 ABS",
+      "slug": "monster-1100-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "05",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1100 EVO ABS",
+      "slug": "monster-1100-evo-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2014,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "11",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*08",
+                "e3*2002/24*0497*10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1100 EVO ABS 20TH ANNIVERSARY",
+      "slug": "monster-1100-evo-abs-20th-anniversary",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "11",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1100S",
+      "slug": "monster-1100s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2011,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2011,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1100S ABS",
+      "slug": "monster-1100s-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2011,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "05",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1200",
+      "slug": "monster-1200",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "M6",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*6025*00",
+                "e9*2002/24*6025*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "MA",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00006*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1200 25 ANNIVERSARIO",
+      "slug": "monster-1200-25-anniversario",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "MA",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00006*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1200 R",
+      "slug": "monster-1200-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "MA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00006*00",
+                "e49*168/2013*00006*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 1200 S",
+      "slug": "monster-1200-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "M6",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*6025*00",
+                "e9*2002/24*6025*02"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*6025*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "MA",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00006*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 30 ANNIVERSARIO",
+      "slug": "monster-30-anniversario",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "4M",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00090*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 620 6 SPEED",
+      "slug": "monster-620-6-speed",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "08",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 696",
+      "slug": "monster-696",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2008,
+              "to": 2013,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*00",
+                "e3*2002/24*0497*01",
+                "e3*2002/24*0497*03",
+                "e3*2002/24*0497*07",
+                "e3*2002/24*0497*00",
+                "e3*2002/24*0497*01",
+                "e3*2002/24*0497*03",
+                "e3*2002/24*0497*07"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2010,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*03",
+                "e3*2002/24*0497*00",
+                "e3*2002/24*0497*01",
+                "e3*2002/24*0497*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 696 ABS",
+      "slug": "monster-696-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*04",
+                "e3*2002/24*0497*07",
+                "e3*2002/24*0497*04"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*04",
+                "e3*2002/24*0497*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 696 ABS 20TH ANNIVERSARY",
+      "slug": "monster-696-abs-20th-anniversary",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 696 DEPOTENZIATO",
+      "slug": "monster-696-depotenziato",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 796",
+      "slug": "monster-796",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "06",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*06",
+                "e3*2002/24*0497*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 796 ABS",
+      "slug": "monster-796-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "06",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*06",
+                "e3*2002/24*0497*06"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2012,
+              "variant": "07",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 796 ABS 20TH ANNIVERSARY",
+      "slug": "monster-796-abs-20th-anniversary",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "M5",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "06",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0497*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 797",
+      "slug": "monster-797",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "MD",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00021*01",
+                "e49*168/2013*00021*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "ME",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00031*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER 821",
+      "slug": "monster-821",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "M6",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*6025*01",
+                "e9*2002/24*6025*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "MC",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11002*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "MH",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00034*00",
+                "e49*168/2013*00034*01",
+                "e49*168/2013*00034*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "MK",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00036*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "M7",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*6038*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER, MONSTER +",
+      "slug": "monster-monster",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "3M",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00051*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER S2R",
+      "slug": "monster-s2r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2007,
+              "variant": "14",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*01",
+                "e3*2002/24*0281*01"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "15",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER SENNA",
+      "slug": "monster-senna",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "4M",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00090*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MONSTER SP",
+      "slug": "monster-sp",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "4M",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00090*03",
+                "e49*168/2013*00090*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1100",
+      "slug": "multistrada-1100",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2011,
+          "type": "A1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2011,
+              "variant": "09",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0283*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200",
+      "slug": "multistrada-1200",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2011,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0563*00",
+                "e3*2002/24*0563*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2014,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0139*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "AA",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00001*00",
+                "e3*168/2013*00001*01",
+                "e3*168/2013*00001*03",
+                "e3*168/2013*00001*04",
+                "e3*168/2013*00001*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 ABS",
+      "slug": "multistrada-1200-abs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0563*00",
+                "e3*2002/24*0563*01",
+                "e3*2002/24*0563*02",
+                "e3*2002/24*0563*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 ABS FRANCIA",
+      "slug": "multistrada-1200-abs-francia",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "01",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0563*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 ENDURO",
+      "slug": "multistrada-1200-enduro",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "AA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00001*04",
+                "e3*168/2013*00001*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 ENDURO PRO",
+      "slug": "multistrada-1200-enduro-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "AA",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00001*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 PIKES PEAK",
+      "slug": "multistrada-1200-pikes-peak",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "AA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00001*01",
+                "e3*168/2013*00001*03",
+                "e3*168/2013*00001*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 S",
+      "slug": "multistrada-1200-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0139*00",
+                "e24*2002/24*0139*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2015,
+          "to": 2019,
+          "type": "AA",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2019,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00001*01",
+                "e3*168/2013*00001*03",
+                "e3*168/2013*00001*04",
+                "e3*168/2013*00001*01",
+                "e3*168/2013*00001*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 S D AIR",
+      "slug": "multistrada-1200-s-d-air",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2016,
+          "type": "AA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00001*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 S GRANTURISMO",
+      "slug": "multistrada-1200-s-granturismo",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0139*01",
+                "e24*2002/24*0139*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 S PIKES PEAK",
+      "slug": "multistrada-1200-s-pikes-peak",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0139*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 S PIKES PEAK SPECIAL EDITION",
+      "slug": "multistrada-1200-s-pikes-peak-special-edition",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2013,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "00",
+              "version": "AE",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0563*02",
+                "e3*2002/24*0563*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 S SPORT",
+      "slug": "multistrada-1200-s-sport",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "00",
+              "version": "AD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0563*00",
+                "e3*2002/24*0563*02",
+                "e3*2002/24*0563*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 S TOURING",
+      "slug": "multistrada-1200-s-touring",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2013,
+          "type": "A2",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "00",
+              "version": "AC",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0563*00",
+                "e3*2002/24*0563*01",
+                "e3*2002/24*0563*02",
+                "e3*2002/24*0563*03",
+                "e3*2002/24*0563*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1200 S TOURING D-AIR",
+      "slug": "multistrada-1200-s-touring-d-air",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2015,
+          "type": "A3",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0139*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1260",
+      "slug": "multistrada-1260",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "AC",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00010*00",
+                "e3*168/2013*00010*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1260 ENDURO",
+      "slug": "multistrada-1260-enduro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "AC",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00010*02",
+                "e3*168/2013*00010*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1260 PIKES PEAK",
+      "slug": "multistrada-1260-pikes-peak",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "AC",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00010*00",
+                "e3*168/2013*00010*03"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "02",
+              "version": "FA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00010*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 1260 S",
+      "slug": "multistrada-1260-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "AC",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00010*00",
+                "e3*168/2013*00010*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 620",
+      "slug": "multistrada-620",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "A1",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0283*01",
+                "e3*2002/24*0283*01"
+              ]
+            },
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0283*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 950",
+      "slug": "multistrada-950",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "AA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "05",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00001*05",
+                "e3*168/2013*00001*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "AD",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00045*00",
+                "e49*168/2013*00045*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA 950 S",
+      "slug": "multistrada-950-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "2A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00029*00",
+                "e3*168/2013*00029*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "AD",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00045*00",
+                "e49*168/2013*00045*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V2",
+      "slug": "multistrada-v2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "12",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00125*00",
+                "e49*168/2013*00125*01",
+                "e49*168/2013*00125*02",
+                "e49*168/2013*00125*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "2A",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00029*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "4A",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00057*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V2, MULTISTRADA V2 S",
+      "slug": "multistrada-v2-multistrada-v2-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "2A",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00029*02",
+                "e3*168/2013*00029*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V2 S",
+      "slug": "multistrada-v2-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "12",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00125*00",
+                "e49*168/2013*00125*01",
+                "e49*168/2013*00125*02",
+                "e49*168/2013*00125*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "2A",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00029*02",
+                "e3*168/2013*00029*03",
+                "e3*168/2013*00029*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "4A",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00057*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V4",
+      "slug": "multistrada-v4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "10",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00120*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "6A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00082*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V4, MULTISTRADA V4 S",
+      "slug": "multistrada-v4-multistrada-v4-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "1A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11661*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "6A",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00082*00",
+                "e49*168/2013*00082*01",
+                "e49*168/2013*00082*02",
+                "e49*168/2013*00082*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V4, MULTISTRADA V4 S, MULTISTRADA V4 S",
+      "slug": "multistrada-v4-multistrada-v4-s-multistrada-v4-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "6A",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00082*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V4 PIKES PEAK",
+      "slug": "multistrada-v4-pikes-peak",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "10",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "01",
+              "version": "PP",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00120*00",
+                "e49*168/2013*00120*01",
+                "e49*168/2013*00120*02",
+                "e49*168/2013*00120*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "6A",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00082*00",
+                "e49*168/2013*00082*01",
+                "e49*168/2013*00082*02",
+                "e49*168/2013*00082*03",
+                "e49*168/2013*00082*04",
+                "e49*168/2013*00082*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V4 RALLY",
+      "slug": "multistrada-v4-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "10",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00120*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "06",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00120*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "6A",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00082*02",
+                "e49*168/2013*00082*03",
+                "e49*168/2013*00082*04",
+                "e49*168/2013*00082*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V4 RS",
+      "slug": "multistrada-v4-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "8A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00108*00",
+                "e49*168/2013*00108*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00108*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V4 S",
+      "slug": "multistrada-v4-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "10",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00120*00",
+                "e49*168/2013*00120*01",
+                "e49*168/2013*00120*02",
+                "e49*168/2013*00120*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "1A",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11661*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "6A",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00082*00",
+                "e49*168/2013*00082*01",
+                "e49*168/2013*00082*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MULTISTRADA V4 S GRAND TOUR",
+      "slug": "multistrada-v4-s-grand-tour",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "6A",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00082*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE R",
+      "slug": "panigale-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "H8",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "00",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0586*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "H9",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*2002/24*0001*00",
+                "e49*2002/24*0001*01",
+                "e49*2002/24*0001*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panigale V2",
+      "slug": "panigale-v2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2024,
+          "type": "1H",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2024,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00021*00",
+                "e3*168/2013*00021*01",
+                "e3*168/2013*00021*02",
+                "e3*168/2013*00021*03",
+                "e3*168/2013*00021*04",
+                "e3*168/2013*00021*05",
+                "e3*168/2013*00021*07"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "3H",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00129*01",
+                "e49*168/2013*00129*02",
+                "e49*168/2013*00129*03",
+                "e49*168/2013*00129*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V2 FB63",
+      "slug": "panigale-v2-fb63",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "3H",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00129*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V2 MM93",
+      "slug": "panigale-v2-mm93",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "3H",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00129*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "5H",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00132*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V2 S",
+      "slug": "panigale-v2-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "3H",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00129*00",
+                "e49*168/2013*00129*01",
+                "e49*168/2013*00129*02",
+                "e49*168/2013*00129*03",
+                "e49*168/2013*00129*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V2 SUPERQUADRO FINAL EDITION",
+      "slug": "panigale-v2-superquadro-final-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "1H",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00021*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panigale V4",
+      "slug": "panigale-v4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "1D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00038*00",
+                "e3*168/2013*00038*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "3D",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00080*00",
+                "e49*168/2013*00080*02",
+                "e49*168/2013*00080*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "5D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00113*00",
+                "e49*168/2013*00113*01",
+                "e49*168/2013*00113*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "DA",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00037*01",
+                "e49*168/2013*00037*02",
+                "e49*168/2013*00037*03",
+                "e49*168/2013*00037*04"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "08",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00037*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 25 ANNIVERSARIO 916",
+      "slug": "panigale-v4-25-anniversario-916",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "DA",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "06",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00037*05",
+                "e49*168/2013*00037*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 BAGNAIA 2022 WORLD CHAMPION REPLICA",
+      "slug": "panigale-v4-bagnaia-2022-world-champion-replica",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "3D",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "FB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00080*04",
+                "e49*168/2013*00080*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 BAGNAIA 2023 WORLD CHAMPION REPLICA",
+      "slug": "panigale-v4-bagnaia-2023-world-champion-replica",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "3D",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "FB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00080*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 BAUTISTA 2022 WORLD CHAMPION REPLICA",
+      "slug": "panigale-v4-bautista-2022-world-champion-replica",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "3D",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "AB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00080*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 BAUTISTA 2023 WORLD CHAMPION REPLICA",
+      "slug": "panigale-v4-bautista-2023-world-champion-replica",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "3D",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "AB",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00080*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 LAMBORGHINI",
+      "slug": "panigale-v4-lamborghini",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "5D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "DL",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00113*02",
+                "e49*168/2013*00113*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 LAMBORGHINI SPECIALE CLIENTI",
+      "slug": "panigale-v4-lamborghini-speciale-clienti",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "5D",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "DL",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00113*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 MARQUEZ 2025 WORLD CHAMPION REPLICA",
+      "slug": "panigale-v4-marquez-2025-world-champion-replica",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "5D",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 R",
+      "slug": "panigale-v4-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "3D",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "06",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00080*03",
+                "e49*168/2013*00080*04",
+                "e49*168/2013*00080*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "5D",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00113*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "DA",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "04",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00037*04",
+                "e49*168/2013*00037*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 S",
+      "slug": "panigale-v4-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "1D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00038*00",
+                "e3*168/2013*00038*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "3D",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00080*00",
+                "e49*168/2013*00080*01",
+                "e49*168/2013*00080*02",
+                "e49*168/2013*00080*03",
+                "e49*168/2013*00080*05",
+                "e49*168/2013*00080*06",
+                "e49*168/2013*00080*07",
+                "e49*168/2013*00081*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "5D",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00113*00",
+                "e49*168/2013*00113*01",
+                "e49*168/2013*00113*02",
+                "e49*168/2013*00113*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "DA",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00037*01",
+                "e49*168/2013*00037*02",
+                "e49*168/2013*00037*03",
+                "e49*168/2013*00037*04"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "08",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00037*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 S CORSE",
+      "slug": "panigale-v4-s-corse",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "DA",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00037*03",
+                "e49*168/2013*00037*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "DB",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "00",
+              "version": "FA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00038*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 SP",
+      "slug": "panigale-v4-sp",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "1D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00038*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 SP2",
+      "slug": "panigale-v4-sp2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "3D",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00080*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 SP2 30 ANNIVERSARIO 916",
+      "slug": "panigale-v4-sp2-30-anniversario-916",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "3D",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00080*06",
+                "e49*168/2013*00080*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 SPECIALE",
+      "slug": "panigale-v4-speciale",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2022,
+          "type": "DA",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00037*02",
+                "e49*168/2013*00037*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PANIGALE V4 TRICOLORE",
+      "slug": "panigale-v4-tricolore",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "5D",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00113*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAUL SMART 1000 LE",
+      "slug": "paul-smart-1000-le",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2015,
+          "type": "C1",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2015,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0343*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S2R",
+      "slug": "s2r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2006,
+              "variant": "14",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*04",
+                "e3*2002/24*0281*05"
+              ]
+            },
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "21",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S2R 1000",
+      "slug": "s2r-1000",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2009,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2009,
+              "variant": "16",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S4R",
+      "slug": "s4r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "05",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*05"
+              ]
+            },
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "17",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S4RS",
+      "slug": "s4rs",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2009,
+          "type": "M4",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2009,
+              "variant": "17",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0281*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER DUCATI 10 ANNIVERSARIO RIZOMA EDITION",
+      "slug": "scrambler-ducati-10-anniversario-rizoma-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "20",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00115*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER DUCATI 1100 PRO",
+      "slug": "scrambler-ducati-1100-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "1K",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00023*01",
+                "e3*168/2013*00023*02",
+                "e3*168/2013*00023*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "2K",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "35",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00024*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER DUCATI 1100 SPORT PRO",
+      "slug": "scrambler-ducati-1100-sport-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "1K",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00023*01",
+                "e3*168/2013*00023*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPORT 1000",
+      "slug": "sport-1000",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2012,
+          "type": "C1",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2012,
+              "variant": "01",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0343*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPORT 1000 BIPOSTO",
+      "slug": "sport-1000-biposto",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "C1",
+          "variants": [
+            {
+              "from": 2007,
+              "to": 2009,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0343*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPORT1000 S",
+      "slug": "sport1000-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2010,
+          "type": "C1",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2010,
+              "variant": "02",
+              "version": "AB",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0343*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ST3",
+      "slug": "st3",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "S3",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2008,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0418*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Streetfighter",
+      "slug": "streetfighter",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0539*00",
+                "e3*2002/24*0539*01",
+                "e3*2002/24*0539*02",
+                "e3*2002/24*0539*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER 848",
+      "slug": "streetfighter-848",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "02",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0539*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER 848 100CV",
+      "slug": "streetfighter-848-100cv",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0539*03",
+                "e3*2002/24*0539*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER 848 FRANCIA",
+      "slug": "streetfighter-848-francia",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0539*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER S",
+      "slug": "streetfighter-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2013,
+          "type": "F1",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2013,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*2002/24*0539*00",
+                "e3*2002/24*0539*01",
+                "e3*2002/24*0539*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER V2",
+      "slug": "streetfighter-v2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "30",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00135*01",
+                "e49*168/2013*00135*02",
+                "e49*168/2013*00135*03",
+                "e49*168/2013*00135*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "3F",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00088*00",
+                "e49*168/2013*00088*01",
+                "e49*168/2013*00088*02",
+                "e49*168/2013*00089*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER V2 S",
+      "slug": "streetfighter-v2-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "30",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00135*00",
+                "e49*168/2013*00135*01",
+                "e49*168/2013*00135*02",
+                "e49*168/2013*00135*03",
+                "e49*168/2013*00135*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER V4",
+      "slug": "streetfighter-v4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "1F",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00039*00",
+                "e3*168/2013*00039*01",
+                "e3*168/2013*00039*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "7F",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00133*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "FA",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11506*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER V4S",
+      "slug": "streetfighter-v4s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "1F",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00039*00",
+                "e3*168/2013*00039*01",
+                "e3*168/2013*00039*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "4F",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00103*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "FA",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11506*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "7F",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00133*00",
+                "e49*168/2013*00133*01",
+                "e49*168/2013*00133*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER V4 SP",
+      "slug": "streetfighter-v4-sp",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "1F",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00039*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER V4 SP2",
+      "slug": "streetfighter-v4-sp2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "4F",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "03",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00103*00",
+                "e49*168/2013*00103*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER V4, STREETFIGHTER V4S",
+      "slug": "streetfighter-v4-streetfighter-v4s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "FA",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11506*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREETFIGHTER V4, STREETFIGHTER V4S, DUCATI STREET",
+      "slug": "streetfighter-v4-streetfighter-v4s-ducati-street",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "4F",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00103*00",
+                "e49*168/2013*00103*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SUPERLEGGERA V4",
+      "slug": "superleggera-v4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "DC",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11507*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XDIAVEL",
+      "slug": "xdiavel",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "1G",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00031*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "GA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00009*00",
+                "e49*168/2013*00009*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XDIAVEL DARK",
+      "slug": "xdiavel-dark",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "1G",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00031*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XDIAVEL NERA",
+      "slug": "xdiavel-nera",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "1G",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "XDIAVEL S",
+      "slug": "xdiavel-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "1G",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e3*168/2013*00031*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2023,
+          "type": "GA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2023,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00009*00",
+                "e49*168/2013*00009*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XDIAVEL V4",
+      "slug": "xdiavel-v4",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "7G",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "00",
+              "version": "AA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e49*168/2013*00139*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1000SS",
+      "slug": "1000ss",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "400 SSJ",
+      "slug": "400-ssj",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "600 SUPERSPORT",
+      "slug": "600-supersport",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "620S",
+      "slug": "620s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "620SS",
+      "slug": "620ss",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "650 INDIANA",
+      "slug": "650-indiana",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "748",
+      "slug": "748",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "748S",
+      "slug": "748s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "748 SPS",
+      "slug": "748-sps",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "749",
+      "slug": "749",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "749R",
+      "slug": "749r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "749S",
+      "slug": "749s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "749S 04",
+      "slug": "749s-04",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "750 F1",
+      "slug": "750-f1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "750 INDIANA",
+      "slug": "750-indiana",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "750 PASO",
+      "slug": "750-paso",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "750 SPORT",
+      "slug": "750-sport",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "750 SS",
+      "slug": "750-ss",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "800SS",
+      "slug": "800ss",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "851 STRADA",
+      "slug": "851-strada",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "888 SP",
+      "slug": "888-sp",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "888 SPORT PRODUKTIE",
+      "slug": "888-sport-produktie",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "888 STRADA",
+      "slug": "888-strada",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "900 SS",
+      "slug": "900-ss",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "900 SUPERSPORT",
+      "slug": "900-supersport",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "906 PASO",
+      "slug": "906-paso",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "907 IE",
+      "slug": "907-ie",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "916",
+      "slug": "916",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "916 SPS",
+      "slug": "916-sps",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "996",
+      "slug": "996",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "996 SPS",
+      "slug": "996-sps",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "999",
+      "slug": "999",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "999R",
+      "slug": "999r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "999S",
+      "slug": "999s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "A1",
+      "slug": "a1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DUCATI 750 SS IE",
+      "slug": "ducati-750-ss-ie",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DUCATI M 600",
+      "slug": "ducati-m-600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DUCATI ST 4",
+      "slug": "ducati-st-4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "H1",
+      "slug": "h1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "H2",
+      "slug": "h2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "H3",
+      "slug": "h3",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "H3 748 BIPOSTO",
+      "slug": "h3-748-biposto",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M1",
+      "slug": "m1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M2",
+      "slug": "m2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M3",
+      "slug": "m3",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M3 MONSTER 600",
+      "slug": "m3-monster-600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M4",
+      "slug": "m4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M600",
+      "slug": "m600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M600 MONSTER",
+      "slug": "m600-monster",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M750 MONSTER",
+      "slug": "m750-monster",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "M900 MONSTER",
+      "slug": "m900-monster",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "MULTISTRADA 1000 DS",
+      "slug": "multistrada-1000-ds",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "S1",
+      "slug": "s1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "S2",
+      "slug": "s2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SS 750 I.E.",
+      "slug": "ss-750-i-e",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ST2",
+      "slug": "st2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ST-4",
+      "slug": "st-4",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ST4S",
+      "slug": "st4s",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ST4S ABS",
+      "slug": "st4s-abs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "V1",
+      "slug": "v1",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "V2",
+      "slug": "v2",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "V3",
+      "slug": "v3",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

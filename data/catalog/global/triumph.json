@@ -1,0 +1,6655 @@
+{
+  "brand": "triumph",
+  "label": "TRIUMPH",
+  "models": [
+    {
+      "name": "AMERICA",
+      "slug": "america",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2018,
+          "type": "986MK2",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTJ9118R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0605*05",
+                "e11*2002/24*0605*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bobber TFC",
+      "slug": "bobber-tfc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "DXB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16303*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE",
+      "slug": "bonneville",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2018,
+          "type": "986MF",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "1",
+              "version": "SMTTJ9107G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0609*06",
+                "e11*2002/24*0609*07",
+                "e11*2002/24*0609*08",
+                "e11*2002/24*0609*08"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2007,
+          "to": 2009,
+          "type": "986MFS2CBYGKK51",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "Bonneville Bobber",
+      "slug": "bonneville-bobber",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "DV01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00239*00",
+                "e11*168/2013*00239*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "19",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00239*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "DV01A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "1",
+              "version": "19",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11262*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DW50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16591*00",
+                "e9*168/2013*16591*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "DX04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11616*00",
+                "e9*168/2013*11616*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11616*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DXB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16303*00",
+                "e9*168/2013*16303*01",
+                "e9*168/2013*16303*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE BOBBER BLACK",
+      "slug": "bonneville-bobber-black",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "DV01",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "1",
+              "version": "11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00239*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "DV01A",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "2",
+              "version": "11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11262*00",
+                "e9*168/2013*11262*01",
+                "e9*168/2013*11262*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE BOBBER TFC",
+      "slug": "bonneville-bobber-tfc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "DV01A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11262*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bonneville Speedmaster",
+      "slug": "bonneville-speedmaster",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "DV01",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "1",
+              "version": "19",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00239*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00239*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "3",
+              "version": "17",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00239*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "DV01A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "3",
+              "version": "10",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11262*01",
+                "e9*168/2013*11262*02"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "3",
+              "version": "17",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11262*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DW50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16591*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "DX04",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11616*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11616*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DXB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16303*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bonneville T100",
+      "slug": "bonneville-t100",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "986MF",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTJ9157G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0609*06",
+                "e11*2002/24*0609*07",
+                "e11*2002/24*0609*08"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "1",
+              "version": "SMTTJ9187G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0609*06"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "3",
+              "version": "SMTTJ9357G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0609*07",
+                "e11*2002/24*0609*07"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2005,
+          "to": 2007,
+          "type": "986MFS2CBYGKK51",
+          "variants": []
+        },
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "DB01",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00214*00",
+                "e11*168/2013*00214*01"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00214*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "DB01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00003*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "DB04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01050*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01050*01",
+                "e13*168/2013*01050*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DB50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16566*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DBB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16378*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE T100 BLACK",
+      "slug": "bonneville-t100-black",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "DB01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00214*00",
+                "e11*168/2013*00214*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00214*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "DB01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00003*00",
+                "e5*168/2013*00003*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE T100 BUD EKINS",
+      "slug": "bonneville-t100-bud-ekins",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "DB01A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "1",
+              "version": "9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00003*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bonneville T120",
+      "slug": "bonneville-t120",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "DU01",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00207*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "DU01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11259*00",
+                "e9*168/2013*11259*01",
+                "e9*168/2013*11259*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "DU04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01049*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01049*01",
+                "e13*168/2013*01049*02",
+                "e13*168/2013*01049*03",
+                "e13*168/2013*01049*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DU50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16565*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DUB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16302*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE T120 ACE",
+      "slug": "bonneville-t120-ace",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "DU01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11259*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE T120 BLACK",
+      "slug": "bonneville-t120-black",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "DU01",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00207*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "DU01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11259*00",
+                "e9*168/2013*11259*01",
+                "e9*168/2013*11259*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "DU04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01049*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01049*01",
+                "e13*168/2013*01049*02",
+                "e13*168/2013*01049*03",
+                "e13*168/2013*01049*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DU50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16565*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "DUB0",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16302*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE T120 BLACK DGR LTD ED",
+      "slug": "bonneville-t120-black-dgr-ltd-ed",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "DU04",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01049*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE T120 BUD EKINS",
+      "slug": "bonneville-t120-bud-ekins",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "DU01A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "1",
+              "version": "13",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11259*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE T120 DIAMOND",
+      "slug": "bonneville-t120-diamond",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "DU01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11259*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BONNEVILLE T120 ELVIS PRESLEY",
+      "slug": "bonneville-t120-elvis-presley",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "DU04",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*01049*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAYTONA 650",
+      "slug": "daytona-650",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "Daytona 660",
+      "slug": "daytona-660",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "LG20",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16195*00",
+                "e9*168/2013*16195*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16195*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAYTONA 675",
+      "slug": "daytona-675",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "D67LC",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2014,
+              "variant": "1",
+              "version": "SMTTMD1066",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0803*02",
+                "e11*2002/24*0803*03",
+                "e11*2002/24*0803*02",
+                "e11*2002/24*0803*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "H67",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "1",
+              "version": "SMTTTA12FA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1592*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAYTONA 675R",
+      "slug": "daytona-675r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2012,
+          "type": "D67LC",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "1",
+              "version": "SMTTMD1166",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0803*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "H67",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTTA14FA",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1592*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAYTONA MOTO2 TM 765",
+      "slug": "daytona-moto2-tm-765",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "HB06",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00765*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXPLORER XCA",
+      "slug": "explorer-xca",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "V201",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00208*00",
+                "e11*168/2013*00208*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXPLORER XCX",
+      "slug": "explorer-xcx",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2020,
+          "type": "V201",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "14",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00208*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00208*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXPLORER XRT",
+      "slug": "explorer-xrt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "V201",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00208*00",
+                "e11*168/2013*00208*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXPLORER XRX",
+      "slug": "explorer-xrx",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "V201",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "13",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00208*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00208*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET 3 GT",
+      "slug": "rocket-3-gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "Y101",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*00",
+                "e9*168/2013*11453*01",
+                "e9*168/2013*11453*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "1",
+              "version": "7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "1",
+              "version": "9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET 3 GT EVEL KNIEVEL LE",
+      "slug": "rocket-3-gt-evel-knievel-le",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "Y010",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16189*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET 3 GT TRIPLE BLACK",
+      "slug": "rocket-3-gt-triple-black",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "Y101",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET 3 R",
+      "slug": "rocket-3-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "Y101",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*00",
+                "e9*168/2013*11453*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "2",
+              "version": "7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "2",
+              "version": "9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET 3 R BLACK",
+      "slug": "rocket-3-r-black",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "Y101",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "2",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET 3 R EVEL KNIEVEL LE",
+      "slug": "rocket-3-r-evel-knievel-le",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "Y010",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16189*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET 3 STORM GT",
+      "slug": "rocket-3-storm-gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "Y010",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16189*00",
+                "e9*168/2013*16189*01",
+                "e9*168/2013*16189*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET 3 STORM R",
+      "slug": "rocket-3-storm-r",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "Y010",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16189*00",
+                "e9*168/2013*16189*01",
+                "e9*168/2013*16189*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET 3 TFC",
+      "slug": "rocket-3-tfc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "Y101",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "3",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11453*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET III",
+      "slug": "rocket-iii",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2008,
+          "type": "C23XBS31RA5PP51",
+          "variants": []
+        },
+        {
+          "from": 2004,
+          "to": 2009,
+          "type": "C23XBS3IRA5PP51",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ROCKET III CLASSIC",
+      "slug": "rocket-iii-classic",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2015,
+          "type": "C23XBS31RA5PP51",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ROCKET III ROADSTER",
+      "slug": "rocket-iii-roadster",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2015,
+          "type": "C20",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2015,
+              "variant": "4",
+              "version": "SMTTLC1235",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0108*07",
+                "e11*2002/24*0108*08",
+                "e11*2002/24*0108*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ROCKET III TOURING",
+      "slug": "rocket-iii-touring",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "23XC",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "1",
+              "version": "SMTTLC4235",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0624*01",
+                "e11*2002/24*0624*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER",
+      "slug": "scrambler",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2018,
+          "type": "986MG2",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0610*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER 1200 BOND EDITION",
+      "slug": "scrambler-1200-bond-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "DS01",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "2",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00014*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER 1200 STEVE MCQUEEN EDITION",
+      "slug": "scrambler-1200-steve-mcqueen-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "DS04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11745*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scrambler 1200 X",
+      "slug": "scrambler-1200-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "DS50",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16129*00",
+                "e9*168/2013*16129*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER 1200 XC",
+      "slug": "scrambler-1200-xc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "DS01",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00014*00",
+                "e5*168/2013*00014*01",
+                "e5*168/2013*00014*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "DS04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11745*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER 1200 XC SHOWCASE MODEL",
+      "slug": "scrambler-1200-xc-showcase-model",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "DS01",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00014*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scrambler 1200 XE",
+      "slug": "scrambler-1200-xe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2022,
+          "type": "DS01",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2022,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00014*00",
+                "e5*168/2013*00014*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "DS04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11745*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "DS50",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16129*00"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16129*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER 1200 XE SHOWCASE MODEL",
+      "slug": "scrambler-1200-xe-showcase-model",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "DS01",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00014*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scrambler 400 X",
+      "slug": "scrambler-400-x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "T010",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16122*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "T0B0",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16316*01",
+                "e9*168/2013*16316*02",
+                "e9*168/2013*16316*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER 400XC",
+      "slug": "scrambler-400xc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "T0B0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16316*02",
+                "e9*168/2013*16316*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scrambler 900",
+      "slug": "scrambler-900",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "DC04",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11597*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DC50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16594*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DCB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16380*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Speed 400",
+      "slug": "speed-400",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "T010",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16122*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "T0B0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16316*01",
+                "e9*168/2013*16316*02",
+                "e9*168/2013*16316*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEEDMASTER",
+      "slug": "speedmaster",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2016,
+          "type": "986ML2",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0606*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "1",
+              "version": "SMTTJ9168R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0606*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED TRIPLE",
+      "slug": "speed-triple",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "515NJ",
+          "variants": []
+        },
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "515NV",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTPN105G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1049*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTPN115G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1049*01",
+                "e11*2002/24*1049*02",
+                "e11*2002/24*1049*03",
+                "e11*2002/24*1049*01"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTPN215G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1049*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Speed Triple 1200 RR",
+      "slug": "speed-triple-1200-rr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "PB01",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11690*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11690*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED TRIPLE 1200 RR BREITLING",
+      "slug": "speed-triple-1200-rr-breitling",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "PB01",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "3",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11690*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Speed Triple 1200 RS",
+      "slug": "speed-triple-1200-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "PB01",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11690*00",
+                "e9*168/2013*11690*01",
+                "e9*168/2013*11690*02",
+                "e9*168/2013*11690*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11690*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PB20",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16410*00",
+                "e9*168/2013*16410*01",
+                "e9*168/2013*16410*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Speed Triple 1200 RX",
+      "slug": "speed-triple-1200-rx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PB20",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16410*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED TRIPLE R",
+      "slug": "speed-triple-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2015,
+          "type": "515NV",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "1",
+              "version": "SMTTPN115G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1049*02"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTPN135G",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1049*02",
+                "e11*2002/24*1049*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "NN01",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00205*00",
+                "e11*168/2013*00205*01",
+                "e11*168/2013*00205*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED TRIPLE RS",
+      "slug": "speed-triple-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "NN02",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00294*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "NN02A",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11261*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED TRIPLE S",
+      "slug": "speed-triple-s",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "NN01",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00205*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "NN02",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00294*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "NN02A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11261*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED TWIN",
+      "slug": "speed-twin",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "DD01",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00013*00",
+                "e5*168/2013*00013*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "DD04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11746*00",
+                "e9*168/2013*11746*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11746*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Speed Twin 1200",
+      "slug": "speed-twin-1200",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DD50",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16358*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED TWIN 1200 RS",
+      "slug": "speed-twin-1200-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DD50",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16358*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Speed Twin 900",
+      "slug": "speed-twin-900",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "DP04",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11595*02",
+                "e9*168/2013*11595*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "DP50",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16395*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED TWIN BREITLING EDITION",
+      "slug": "speed-twin-breitling-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "DD04",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11746*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEED TWIN CAFE RACER EDITION",
+      "slug": "speed-twin-cafe-racer-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "DD50",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16358*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPRINT GT",
+      "slug": "sprint-gt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2014,
+          "type": "215ND",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2014,
+              "variant": "1",
+              "version": "SMTTF6885J",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0984*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPRINT ST",
+      "slug": "sprint-st",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "215NA",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "STREET CUP",
+      "slug": "street-cup",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "DZ01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00226*00",
+                "e11*168/2013*00226*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET SCRAMBLER",
+      "slug": "street-scrambler",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "DC01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00245*00",
+                "e11*168/2013*00245*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "DC03",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00009*00",
+                "e5*168/2013*00009*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "DC04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11597*00",
+                "e9*168/2013*11597*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11597*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET SCRAMBLER SANDSTORM",
+      "slug": "street-scrambler-sandstorm",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "DC04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11597*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET TRIPLE",
+      "slug": "street-triple",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2015,
+          "type": "D67LD",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTMD4066",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0611*04",
+                "e11*2002/24*0611*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "L67LR",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1512*02"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "1",
+              "version": "SMTTTL1066",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1512*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2017,
+              "variant": "1",
+              "version": "SMTTTL1166",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1512*00",
+                "e11*2002/24*1512*01",
+                "e11*2002/24*1512*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2014,
+          "to": 2016,
+          "type": "L67LR3",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1533*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTTL4166",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1533*01"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "2",
+              "version": "SMTTTL5166",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1533*00",
+                "e11*2002/24*1533*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET TRIPLE 765 RX",
+      "slug": "street-triple-765-rx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "H802",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "3",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16284*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET TRIPLE MOTO2 TM EDITION",
+      "slug": "street-triple-moto2-tm-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "H801",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11961*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "H802",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16284*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Street Triple R",
+      "slug": "street-triple-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2013,
+          "type": "D67LD",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "1",
+              "version": "SMTTMD4166",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0611*04",
+                "e11*2002/24*0611*05",
+                "e11*2002/24*0611*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "H801",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11961*00",
+                "e9*168/2013*11961*01",
+                "e9*168/2013*11961*02"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11961*00",
+                "e9*168/2013*11961*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "H802",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16284*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "6",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16284*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "HD01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00248*00",
+                "e11*168/2013*00248*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "HD01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00005*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "HD04",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11378*02",
+                "e9*168/2013*11378*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "2",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11378*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2013,
+          "to": 2018,
+          "type": "L67LR",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1512*00",
+                "e11*2002/24*1512*02"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2014,
+              "variant": "1",
+              "version": "SMTTTL1266",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1512*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTTL1366",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1512*00",
+                "e11*2002/24*1512*01",
+                "e11*2002/24*1512*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET TRIPLE R (LRH)",
+      "slug": "street-triple-r-lrh",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "HD01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "2",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00248*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "HD04",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11378*02"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "2",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11378*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Street Triple RS",
+      "slug": "street-triple-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "H801",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11961*00",
+                "e9*168/2013*11961*01",
+                "e9*168/2013*11961*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "H802",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16284*00",
+                "e9*168/2013*16284*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2020,
+          "type": "HD01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2020,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00248*00",
+                "e11*168/2013*00248*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "HD01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00005*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "HD04",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11378*00",
+                "e9*168/2013*11378*01",
+                "e9*168/2013*11378*02",
+                "e9*168/2013*11378*03"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11378*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET TRIPLE RX",
+      "slug": "street-triple-rx",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "L67LR",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1512*02"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTTL3466",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1512*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET TRIPLE S",
+      "slug": "street-triple-s",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "HD01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00248*00",
+                "e11*168/2013*00248*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "HD01A",
+          "variants": []
+        },
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "HD02",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2019,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00261*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "HD06",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11473*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET TRIPLE S (A2)",
+      "slug": "street-triple-s-a2",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "HD06",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11473*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET TWIN",
+      "slug": "street-twin",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "DP01",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00204*00",
+                "e11*168/2013*00204*01"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "1",
+              "version": "7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00204*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "DP02",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00249*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "DP03",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00011*00",
+                "e5*168/2013*00011*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2024,
+          "type": "DP04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2024,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11595*01",
+                "e9*168/2013*11595*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "STREET TWIN GOLDLINE",
+      "slug": "street-twin-goldline",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "DP04",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11595*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TF250-E",
+      "slug": "tf250-e",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "Z010",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16495*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TF450-E",
+      "slug": "tf450-e",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "Z010",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16495*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THRUXTON",
+      "slug": "thruxton",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2008,
+          "to": 2018,
+          "type": "986ME2",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0625*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2004,
+          "to": 2008,
+          "type": "986MES2CPQGNN51",
+          "variants": []
+        },
+        {
+          "from": 2016,
+          "to": 2022,
+          "type": "DE01",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2022,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00212*00",
+                "e11*168/2013*00212*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THRUXTON R",
+      "slug": "thruxton-r",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "DE01",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00212*00",
+                "e11*168/2013*00212*01"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2019,
+              "variant": "1",
+              "version": "11",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00212*01"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "21",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00212*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "DE01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "21",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11258*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thruxton RS",
+      "slug": "thruxton-rs",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2025,
+          "type": "DF01",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11491*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "1",
+              "version": "9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11491*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THRUXTON RS SHOWCASE",
+      "slug": "thruxton-rs-showcase",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "DF01",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11491*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THRUXTON TFC",
+      "slug": "thruxton-tfc",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "DE01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11258*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THUNDERBIRD",
+      "slug": "thunderbird",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2015,
+          "type": "B16BA",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2013,
+              "variant": "1",
+              "version": "SMTTNB1097",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0833*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTNB1197",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0833*01",
+                "e11*2002/24*0833*02",
+                "e11*2002/24*0833*03",
+                "e11*2002/24*0833*04",
+                "e11*2002/24*0833*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "1",
+              "version": "SMTTNB11C7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0833*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THUNDERBIRD COMMANDER",
+      "slug": "thunderbird-commander",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2018,
+          "type": "B17",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1674*00",
+                "e11*2002/24*1674*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THUNDERBIRD LT",
+      "slug": "thunderbird-lt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "B17",
+          "variants": []
+        },
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "BF01",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00227*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THUNDERBIRD STORM",
+      "slug": "thunderbird-storm",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "B16BA",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "1",
+              "version": "8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0833*05"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTNB13C7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0833*02",
+                "e11*2002/24*0833*03",
+                "e11*2002/24*0833*04",
+                "e11*2002/24*0833*05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER",
+      "slug": "tiger",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2007,
+          "to": 2014,
+          "type": "115NG",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2013,
+              "variant": "1",
+              "version": "SMTTG7455S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0440*06"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "1",
+              "version": "SMTTG7465S",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0440*06",
+                "e11*2002/24*0440*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 ALPINE",
+      "slug": "tiger-1200-alpine",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "V301A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "1",
+              "version": "25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00008*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 ALPINE EDITION",
+      "slug": "tiger-1200-alpine-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PVB0",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16304*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 DESERT",
+      "slug": "tiger-1200-desert",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2021,
+          "type": "V301A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "1",
+              "version": "26",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00008*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 DESERT EDITION",
+      "slug": "tiger-1200-desert-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "PVB0",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16304*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tiger 1200 GT",
+      "slug": "tiger-1200-gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2025,
+          "type": "PV01",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "9",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 GT EXPLORER",
+      "slug": "tiger-1200-gt-explorer",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2024,
+          "type": "PV01",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "4",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "8",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PVB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16304*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 GT PRO",
+      "slug": "tiger-1200-gt-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "PV01",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "6",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PVB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16304*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 RALLY EXPLORER",
+      "slug": "tiger-1200-rally-explorer",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "PV01",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "5",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "9",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PVB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16304*00",
+                "e9*168/2013*16304*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 RALLY PRO",
+      "slug": "tiger-1200-rally-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "PV01",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*00"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "3",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "7",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11821*01"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "PVB0",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16304*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 XCA",
+      "slug": "tiger-1200-xca",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "V301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00283*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "V301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 XCX",
+      "slug": "tiger-1200-xcx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "V301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00283*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "V301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 XR",
+      "slug": "tiger-1200-xr",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "V301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00283*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "V301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 XRT",
+      "slug": "tiger-1200-xrt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "V301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00283*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "V301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00008*00",
+                "e5*168/2013*00008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 1200 XRX",
+      "slug": "tiger-1200-xrx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "V301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00283*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00283*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2020,
+          "type": "V301A",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2020,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00008*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 800",
+      "slug": "tiger-800",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2020,
+          "type": "A08",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1048*01"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2013,
+              "variant": "1",
+              "version": "SMTTRE10B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1048*01",
+                "e11*2002/24*1048*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2020,
+              "variant": "1",
+              "version": "SMTTRE15B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1048*01",
+                "e11*2002/24*1048*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 800 XC",
+      "slug": "tiger-800-xc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2016,
+          "type": "A08",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1048*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2012,
+              "variant": "1",
+              "version": "SMTTRE11B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1048*01",
+                "e11*2002/24*1048*01"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTRE16B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1048*01",
+                "e11*2002/24*1048*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 800 XCA",
+      "slug": "tiger-800-xca",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "C301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00001*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 800 XRT",
+      "slug": "tiger-800-xrt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "C301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00001*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 800 XRX",
+      "slug": "tiger-800-xrx",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "C301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00001*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tiger 850 Sport",
+      "slug": "tiger-850-sport",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "C701",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "13",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*01"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "27",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*02",
+                "e9*168/2013*11520*03",
+                "e9*168/2013*11520*04"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "1",
+              "version": "40",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*04"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "1",
+              "version": "54",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*05",
+                "e9*168/2013*11520*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 900 ALPINE EDITION",
+      "slug": "tiger-900-alpine-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "C080",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "5",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16059*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 900 - BOND EDITION",
+      "slug": "tiger-900-bond-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "C701",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "1",
+              "version": "30",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 900 DESERT EDITION",
+      "slug": "tiger-900-desert-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "C080",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "6",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16059*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tiger 900 GT",
+      "slug": "tiger-900-gt",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "C701",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "16",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*00",
+                "e9*168/2013*11520*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 900 GT ARAGON EDITION",
+      "slug": "tiger-900-gt-aragon-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2024,
+          "type": "C701",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2024,
+              "variant": "1",
+              "version": "63",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 900 GT (LRH)",
+      "slug": "tiger-900-gt-lrh",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2023,
+          "type": "C701",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "1",
+              "version": "17",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*02",
+                "e9*168/2013*11520*03",
+                "e9*168/2013*11520*04"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*00",
+                "e9*168/2013*11520*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2023,
+              "variant": "1",
+              "version": "50",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*05",
+                "e9*168/2013*11520*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 900 GT PRO",
+      "slug": "tiger-900-gt-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "C080",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16059*00",
+                "e9*168/2013*16059*01",
+                "e9*168/2013*16059*02"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "2",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16059*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "C701",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "1",
+              "version": "19",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*02",
+                "e9*168/2013*11520*03",
+                "e9*168/2013*11520*04",
+                "e9*168/2013*11520*05"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*00",
+                "e9*168/2013*11520*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "1",
+              "version": "52",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*05",
+                "e9*168/2013*11520*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tiger 900 Rally",
+      "slug": "tiger-900-rally",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "C701",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "1",
+              "version": "18",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2023,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*00"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "1",
+              "version": "51",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 900 RALLY ARAGON EDITION",
+      "slug": "tiger-900-rally-aragon-edition",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2025,
+          "type": "C701",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "1",
+              "version": "62",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER 900 RALLY PRO",
+      "slug": "tiger-900-rally-pro",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2026,
+          "type": "C080",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2026,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16059*00",
+                "e9*168/2013*16059*01",
+                "e9*168/2013*16059*02"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "3",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16059*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "C701",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "1",
+              "version": "20",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*02",
+                "e9*168/2013*11520*03",
+                "e9*168/2013*11520*04",
+                "e9*168/2013*11520*05"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "1",
+              "version": "39",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*04"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2024,
+              "variant": "1",
+              "version": "53",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*05",
+                "e9*168/2013*11520*06"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11520*00",
+                "e9*168/2013*11520*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER EXPLORER",
+      "slug": "tiger-explorer",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2016,
+          "type": "V13VG",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTV1F11E9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1228*01",
+                "e11*2002/24*1228*04"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2012,
+              "variant": "1",
+              "version": "SMTV1F21E9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1228*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER EXPLORER XC",
+      "slug": "tiger-explorer-xc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "V13VG",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTV1F12E9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1228*04"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTV1F22E9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1228*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER SPORT",
+      "slug": "tiger-sport",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "115NG",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTG7475F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1604*00"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTG7525F",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1604*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2026,
+          "type": "L101",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11675*01",
+                "e9*168/2013*11675*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2021,
+          "type": "NH01",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00213*00",
+                "e11*168/2013*00213*01",
+                "e11*168/2013*00213*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2021,
+          "type": "NH01A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2021,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11260*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tiger Sport 660",
+      "slug": "tiger-sport-660",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "LG22",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16300*01",
+                "e9*168/2013*16300*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LT20",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16616*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tiger Sport 800",
+      "slug": "tiger-sport-800",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "LN20",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16411*00",
+                "e9*168/2013*16411*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER SPORT 800 TOUR",
+      "slug": "tiger-sport-800-tour",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LN20",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16411*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER XC",
+      "slug": "tiger-xc",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "A082",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*03"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTRE50B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*02",
+                "e11*2002/24*1831*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER XCA",
+      "slug": "tiger-xca",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "A082",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*04"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTRE18B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "C201",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00215*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "C301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00282*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "C301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00001*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER XCX",
+      "slug": "tiger-xcx",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2020,
+          "type": "A082",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2020,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*01",
+                "e11*2002/24*1831*02",
+                "e11*2002/24*1831*04"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*04"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTRE16B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*02"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTTRE54B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "C201",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00215*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00215*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "C301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00282*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER XR",
+      "slug": "tiger-xr",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2017,
+          "type": "A082",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*03"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTRE49B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "C201",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00215*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "C301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00282*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER XRT",
+      "slug": "tiger-xrt",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "A082",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTRE17B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*03"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "C201",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00215*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "C301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00282*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "C301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2020,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00001*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TIGER XRX",
+      "slug": "tiger-xrx",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2017,
+          "type": "A082",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*01",
+                "e11*2002/24*1831*02",
+                "e11*2002/24*1831*03",
+                "e11*2002/24*1831*04"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*04"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTRE15B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*02",
+                "e11*2002/24*1831*03"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "1",
+              "version": "SMTTRE53B8",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1831*04"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "C201",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00215*00"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2017,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00215*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "C301",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00282*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*168/2013*00282*00"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "C301A",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00001*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "1",
+              "version": "6",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00001*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRACKER 400",
+      "slug": "tracker-400",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "T0B0",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "4",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16316*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRIDENT",
+      "slug": "trident",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "L101",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11675*00",
+                "e9*168/2013*11675*01"
+              ]
+            },
+            {
+              "from": 2022,
+              "to": 2025,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11675*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trident 660",
+      "slug": "trident-660",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "LG22",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16300*00",
+                "e9*168/2013*16300*01",
+                "e9*168/2013*16300*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LT20",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "2",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16616*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRIDENT 660 - TRIPLE TRIBUTE",
+      "slug": "trident-660-triple-tribute",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "L101",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "1",
+              "version": "3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11675*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2025,
+          "to": 2026,
+          "type": "LG22",
+          "variants": [
+            {
+              "from": 2025,
+              "to": 2026,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16300*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TRIDENT 800",
+      "slug": "trident-800",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "LN20",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "3",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*16411*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TROPHY",
+      "slug": "trophy",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "V13VH",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTV2H10E9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1511*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TROPHY SE",
+      "slug": "trophy-se",
+      "sources": [
+        "nl0",
+        "history0"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2016,
+          "type": "V13VH",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "1",
+              "version": "4",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1511*00"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "1",
+              "version": "SMTV2H11E9",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*1511*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ADVENTURER",
+      "slug": "adventurer",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "BONNEVILLE AMERICA",
+      "slug": "bonneville-america",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DAYTONA 1000",
+      "slug": "daytona-1000",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DAYTONA 1200",
+      "slug": "daytona-1200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DAYTONA 600I",
+      "slug": "daytona-600i",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DAYTONA 900",
+      "slug": "daytona-900",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DAYTONA 955I",
+      "slug": "daytona-955i",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DAYTONA SUPER THREE",
+      "slug": "daytona-super-three",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "DAYTONA T595",
+      "slug": "daytona-t595",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "LEGEND TT",
+      "slug": "legend-tt",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPEED FOUR",
+      "slug": "speed-four",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPEED TRIPLE 750",
+      "slug": "speed-triple-750",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPRINT 900",
+      "slug": "sprint-900",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPRINT EXECUTIVE",
+      "slug": "sprint-executive",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPRINT RS",
+      "slug": "sprint-rs",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SPRINT SPORTS",
+      "slug": "sprint-sports",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "T509 SPEED TRIPLE",
+      "slug": "t509-speed-triple",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "T 595",
+      "slug": "t-595",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "THUNDERBIRD SPORT",
+      "slug": "thunderbird-sport",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TIGER 900",
+      "slug": "tiger-900",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TRIDENT 750",
+      "slug": "trident-750",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TRIDENT 900",
+      "slug": "trident-900",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TRIDENT SPRINT 900",
+      "slug": "trident-sprint-900",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TROPHY 1200",
+      "slug": "trophy-1200",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TROPHY 900",
+      "slug": "trophy-900",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "TT600",
+      "slug": "tt600",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

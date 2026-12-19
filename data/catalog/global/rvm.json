@@ -1,0 +1,36 @@
+{
+  "brand": "rvm",
+  "label": "RVM",
+  "models": [
+    {
+      "name": "500F",
+      "slug": "500f",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2023,
+          "type": "ZF500",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "500X",
+      "slug": "500x",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "KY500X-A",
+          "variants": []
+        }
+      ]
+    }
+  ]
+}

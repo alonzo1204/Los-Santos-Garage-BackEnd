@@ -1,0 +1,14 @@
+{
+  "brand": "izh",
+  "label": "IZH",
+  "models": [
+    {
+      "name": "PLANETA 5",
+      "slug": "planeta-5",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

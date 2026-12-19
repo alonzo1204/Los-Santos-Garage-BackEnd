@@ -1,0 +1,1472 @@
+{
+  "brand": "berini",
+  "label": "BERINI",
+  "models": [
+    {
+      "name": "25 SIXTIES",
+      "slug": "25-sixties",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2017,
+          "type": "YY50QT-21",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "00",
+              "version": "YY50QT-21B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1261*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "50RETRO",
+      "slug": "50retro",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2014,
+          "type": "YY50QT-21",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2014,
+              "variant": "00",
+              "version": "YY50QT-21A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1261*04"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "00",
+              "version": "YY50QT-21B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1261*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AIYUMO YOUNG",
+      "slug": "aiyumo-young",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "YY50QT-6",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2015,
+              "variant": "00",
+              "version": "YY50QT-6-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0714*15"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-6-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0714*15"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AR50QT-8A",
+      "slug": "ar50qt-8a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2018,
+          "type": "YY50QT-8A",
+          "variants": [
+            {
+              "from": 2012,
+              "to": 2018,
+              "variant": "00",
+              "version": "YY50QT-8A-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2790*01"
+              ]
+            },
+            {
+              "from": 2012,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-8A-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2790*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BELLA",
+      "slug": "bella",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "JJ50QT-26",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "0",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0804*00"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "1",
+              "version": "2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*2002/24*0804*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BELLA MILANO",
+      "slug": "bella-milano",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2026,
+          "type": "TY50QT-20D",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CLASSIC",
+      "slug": "classic",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2009,
+          "type": "YY50QT-31",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2009,
+              "variant": "00",
+              "version": "YY50QT-31-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CLASSIC 3",
+      "slug": "classic-3",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "JJ50QT-17",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11157*12",
+                "e9*168/2013*11157*17"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11157*12",
+                "e9*168/2013*11157*17"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CLASSIC 50",
+      "slug": "classic-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2009,
+          "to": 2018,
+          "type": "YY50QT-31",
+          "variants": [
+            {
+              "from": 2009,
+              "to": 2015,
+              "variant": "00",
+              "version": "YY50QT-31-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*02",
+                "e4*2002/24*2145*03"
+              ]
+            },
+            {
+              "from": 2009,
+              "to": 2016,
+              "variant": "00",
+              "version": "YY50QT-31-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2145*02",
+                "e4*2002/24*2145*03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CY50T-6",
+      "slug": "cy50t-6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "CY50T-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "DOLCEVITA 50",
+      "slug": "dolcevita-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2019,
+          "type": "YY50QT-15",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2018,
+              "variant": "00",
+              "version": "YY50QT-15-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0354*07",
+                "e4*2002/24*0354*08"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2019,
+              "variant": "00",
+              "version": "YY50QT-15-02A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0354*07",
+                "e4*2002/24*0354*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-NAPOLI",
+      "slug": "e-napoli",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "UGSP01",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "UG25A",
+              "version": "UGSPD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11117*02",
+                "e9*168/2013*11117*03"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "UG45A",
+              "version": "UGSPD",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e9*168/2013*11117*02"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2019,
+          "to": 2025,
+          "type": "UGSP02",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2025,
+              "variant": "UG25A",
+              "version": "UGSPB",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00567*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2024,
+              "variant": "UG45A",
+              "version": "UGSPA",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*00567*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GP50",
+      "slug": "gp50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2019,
+          "type": "JJ50QT-23",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GRANDE BELLA",
+      "slug": "grande-bella",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2019,
+          "type": "ZN50QT-E",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2016,
+              "variant": "1-ZN2A",
+              "version": "1-ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*16"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2015,
+              "variant": "1-ZN2A",
+              "version": "2-ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*16"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2017,
+              "variant": "1-ZN2A",
+              "version": "3-ZN50QT-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*16"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "1-ZN2A (MAX SPEED 45KM/H)",
+              "version": "2-ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*20"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2016,
+              "variant": "1-ZN2A (MAX SPEED 45KM/H)",
+              "version": "3-ZN50QT-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*20"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "2-ZN2B",
+              "version": "1-ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*14",
+                "e4*2002/24*1269*16"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2016,
+              "variant": "2-ZN2B",
+              "version": "2-ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*16"
+              ]
+            },
+            {
+              "from": 2013,
+              "to": 2019,
+              "variant": "2-ZN2B",
+              "version": "3-ZN50QT-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*16"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2016,
+              "variant": "2-ZN2B (MAX SPEED 25KM/H)",
+              "version": "1-ZN50QT-E",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*20"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "2-ZN2B (MAX SPEED 25KM/H)",
+              "version": "2-ZN50QT-E3",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*20"
+              ]
+            },
+            {
+              "from": 2015,
+              "to": 2017,
+              "variant": "2-ZN2B (MAX SPEED 25KM/H)",
+              "version": "3-ZN50QT-H",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*1269*20"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "ZNAM50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "BN25",
+              "version": "ZNAME",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00228*00"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "BN45",
+              "version": "ZNAME",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00228*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "H6",
+      "slug": "h6",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "H6",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "25B",
+              "version": "H6A",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e13*168/2013*01405*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IVA LUX50",
+      "slug": "iva-lux50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2018,
+          "type": "YY50QT-39",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2015,
+              "variant": "00",
+              "version": "YY50QT-39A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2597*00"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2018,
+              "variant": "00",
+              "version": "YY50QT-39B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2597*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JJ50QT-17",
+      "slug": "jj50qt-17",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "JJ50QT-17",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11157*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LIGHT 50",
+      "slug": "light-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2017,
+          "type": "YY50QT",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2014,
+              "variant": "00",
+              "version": "YY50QT-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0323*11"
+              ]
+            },
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "00",
+              "version": "YY50QT-01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0323*11"
+              ]
+            },
+            {
+              "from": 2010,
+              "to": 2017,
+              "variant": "00",
+              "version": "YY50QT-02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0323*11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M58",
+      "slug": "m58",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2022,
+          "type": "JJ50QT-3",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11212*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11212*00"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "00",
+              "version": "JJ50QT-3A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0622*11",
+                "e4*2002/24*0622*12"
+              ]
+            },
+            {
+              "from": 2014,
+              "to": 2018,
+              "variant": "00",
+              "version": "JJ50QT-3B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0622*11",
+                "e4*2002/24*0622*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M59",
+      "slug": "m59",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2018,
+          "type": "JJ50QT-17",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "M60",
+      "slug": "m60",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "NF50-A",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "B",
+              "version": "A0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0532*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "M62",
+      "slug": "m62",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "WB50QT-13",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "WB45A",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02637*01"
+              ]
+            },
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "WB45B",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*02637*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MATADOR",
+      "slug": "matador",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2025,
+          "type": "JJ50QT-17",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11157*01",
+                "e9*168/2013*11157*04"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "00",
+              "version": "03",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11157*17"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2022,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11157*00",
+                "e9*168/2013*11157*01",
+                "e9*168/2013*11157*04",
+                "e9*168/2013*11157*07"
+              ]
+            },
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "01",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11157*17"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MIO",
+      "slug": "mio",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2018,
+          "type": "JJ50QT-4",
+          "variants": [
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "00",
+              "version": "JJ50QT-4A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0628*04"
+              ]
+            },
+            {
+              "from": 2016,
+              "to": 2018,
+              "variant": "00",
+              "version": "JJ50QT-4B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0628*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MIO 50",
+      "slug": "mio-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "JJ50QT-3",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11212*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11212*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NAPOLI",
+      "slug": "napoli",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2026,
+          "type": "JJ50QT-21",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*01",
+                "e9*168/2013*11171*02"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*04",
+                "e9*168/2013*11171*06"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2024,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*01",
+                "e9*168/2013*11171*02"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2026,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*04",
+                "e9*168/2013*11171*05",
+                "e9*168/2013*11171*06"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2021,
+          "to": 2026,
+          "type": "TY50QT-5D",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "TY50QT-5D-03",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*04",
+                "e6*168/2013*00024*05"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2026,
+              "variant": "TY50QT-5D-04",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e6*168/2013*00024*04",
+                "e6*168/2013*00024*05"
+              ]
+            }
+          ]
+        },
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "TY50QT-5E",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "TY50QT-5E-03",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00039*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "TY50QT-5E-04",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00039*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NEW CITY",
+      "slug": "new-city",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2026,
+          "type": "TY50QT-5E",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2026,
+              "variant": "TY50QT-5E-03",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00039*00"
+              ]
+            },
+            {
+              "from": 2023,
+              "to": 2025,
+              "variant": "TY50QT-5E-04",
+              "version": "02",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e5*168/2013*00039*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NEW CITY 2",
+      "slug": "new-city-2",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2025,
+          "type": "JJ50QT-21",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2023,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*06"
+              ]
+            },
+            {
+              "from": 2021,
+              "to": 2025,
+              "variant": "01",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*04",
+                "e9*168/2013*11171*06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NEWTON",
+      "slug": "newton",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2022,
+          "type": "JJ50QT-21",
+          "variants": [
+            {
+              "from": 2020,
+              "to": 2021,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*02"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2022,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R15",
+      "slug": "r15",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2019,
+          "type": "JJ49Q-10",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RL-50",
+      "slug": "rl-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "Y7",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "00",
+              "version": "04",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11078*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S5",
+      "slug": "s5",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2025,
+          "type": "TY2000DQT-28E",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2025,
+              "variant": "00",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00071*00"
+              ]
+            },
+            {
+              "from": 2025,
+              "to": 2025,
+              "variant": "01",
+              "version": "02",
+              "fuel": "ELECTRIC",
+              "approvals": [
+                "e5*168/2013*00071*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SMART 50",
+      "slug": "smart-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2021,
+          "type": "JJ50QT-21",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*00"
+              ]
+            },
+            {
+              "from": 2018,
+              "to": 2021,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11171*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SNOOPY",
+      "slug": "snoopy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2020,
+          "to": 2024,
+          "type": "JJ50QT-3",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2022,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11212*04"
+              ]
+            },
+            {
+              "from": 2020,
+              "to": 2024,
+              "variant": "00",
+              "version": "01",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11212*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPEEDER 50",
+      "slug": "speeder-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2018,
+          "type": "JJ50QT-3",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "00",
+              "version": "JJ50QT-3A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0622*12"
+              ]
+            },
+            {
+              "from": 2017,
+              "to": 2018,
+              "variant": "00",
+              "version": "JJ50QT-3B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*0622*12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YY50QT",
+      "slug": "yy50qt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2016,
+          "to": 2017,
+          "type": "CY50T-6",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-22",
+      "slug": "yy50qt-22",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "CY50T-22",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "YY50QT-32A",
+      "slug": "yy50qt-32a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2016,
+          "type": "YY50QT-32A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZN50QT-38",
+      "slug": "zn50qt-38",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2020,
+          "type": "ZNPA50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2020,
+              "variant": "BN25A",
+              "version": "ZNPAD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00269*04"
+              ]
+            },
+            {
+              "from": 2019,
+              "to": 2019,
+              "variant": "BN45A",
+              "version": "ZNPAD",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00269*04"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

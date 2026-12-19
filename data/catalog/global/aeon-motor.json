@@ -1,0 +1,32 @@
+{
+  "brand": "aeon-motor",
+  "label": "AEON MOTOR",
+  "models": [
+    {
+      "name": "SA3",
+      "slug": "sa3",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "SA3",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "11",
+              "version": "0",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0043*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "brand": "romet-motors",
+  "label": "ROMET MOTORS",
+  "models": [
+    {
+      "name": "QM125GY-G",
+      "slug": "qm125gy-g",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2021,
+          "to": 2021,
+          "type": "QM125GY-G",
+          "variants": [
+            {
+              "from": 2021,
+              "to": 2021,
+              "variant": "0",
+              "version": "A1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00115*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCMB 250",
+      "slug": "scmb-250",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "LJ250-V",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "717",
+      "slug": "717",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "LJ50QT-3M",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "727",
+      "slug": "727",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "HT50QT-16",
+          "variants": [
+            {
+              "from": 2013,
+              "to": 2013,
+              "variant": "HT50QT-16",
+              "version": "HT50QT-16",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0586*08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "767",
+      "slug": "767",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2017,
+          "type": "LJ50QT-H",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2017,
+              "variant": "00",
+              "version": "LJ50QT-H-00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e4*2002/24*2279*01",
+                "e4*2002/24*2279*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "E-PONY",
+      "slug": "e-pony",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2024,
+          "type": "YG1500D-B",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "GY",
+      "slug": "gy",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2011,
+          "to": 2011,
+          "type": "GY",
+          "variants": [
+            {
+              "from": 2011,
+              "to": 2011,
+              "variant": "02",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0217*07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-25",
+      "slug": "ht50qt-25",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2010,
+          "type": "HT50QT-25",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2010,
+              "variant": "HT50QT-25",
+              "version": "HT50QT-25",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0589*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-29A",
+      "slug": "ht50qt-29a",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2010,
+          "to": 2011,
+          "type": "HT50QT-29A",
+          "variants": [
+            {
+              "from": 2010,
+              "to": 2011,
+              "variant": "HT50QT-29A",
+              "version": "HT50QT-29A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0728*02",
+                "e11*2002/24*0728*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-39",
+      "slug": "ht50qt-39",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2013,
+          "to": 2013,
+          "type": "HT50QT-39",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HT50QT-7",
+      "slug": "ht50qt-7",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "HT50QT-7",
+          "variants": [
+            {
+              "from": 2014,
+              "to": 2014,
+              "variant": "HT50QT-7",
+              "version": "HT50QT-7",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e11*2002/24*0584*04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OGAR 202",
+      "slug": "ogar-202",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "OGAR 202",
+          "variants": []
+        },
+        {
+          "from": 2021,
+          "to": 2022,
+          "type": "YG48Q-7",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PONY",
+      "slug": "pony",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2019,
+          "type": "YG48Q-5",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "PONY 50",
+      "slug": "pony-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2020,
+          "type": "YG48Q-5A",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ROMA",
+      "slug": "roma",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2023,
+          "to": 2023,
+          "type": "LJ50QT-8L",
+          "variants": [
+            {
+              "from": 2023,
+              "to": 2023,
+              "variant": "A1",
+              "version": "5",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11698*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YM50-10",
+      "slug": "ym50-10",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2025,
+          "to": 2025,
+          "type": "YM50-10",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "ZK50",
+      "slug": "zk50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "H3",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "01",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*2002/24*0414*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ZXT",
+      "slug": "zxt",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2022,
+          "to": 2022,
+          "type": "TD50Q-5",
+          "variants": [
+            {
+              "from": 2022,
+              "to": 2022,
+              "variant": "50Q",
+              "version": "C",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11737*00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "brand": "mz",
+  "label": "MZ",
+  "models": [
+    {
+      "name": "MZ 1000 SF",
+      "slug": "mz-1000-sf",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2005,
+          "to": 2005,
+          "type": "MZ 1000",
+          "variants": [
+            {
+              "from": 2005,
+              "to": 2005,
+              "variant": "MZ 1000 SF",
+              "version": "22A2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0202*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MZ 1000 SPORT",
+      "slug": "mz-1000-sport",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "MZ 1000",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "1",
+              "version": "1A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0202*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MZ 1000 ST",
+      "slug": "mz-1000-st",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2006,
+          "to": 2006,
+          "type": "MZ 1000",
+          "variants": [
+            {
+              "from": 2006,
+              "to": 2006,
+              "variant": "MZ 1000 ST",
+              "version": "32A2",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e1*2002/24*0202*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MZ ER",
+      "slug": "mz-er",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2012,
+          "to": 2012,
+          "type": "MZ ER",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "500 R",
+      "slug": "500-r",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ETZ 251",
+      "slug": "etz-251",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "ETZ 301",
+      "slug": "etz-301",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SKORPION SPORT",
+      "slug": "skorpion-sport",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "SKORPION TOUR",
+      "slug": "skorpion-tour",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}

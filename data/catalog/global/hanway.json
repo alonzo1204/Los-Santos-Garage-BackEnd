@@ -1,0 +1,334 @@
+{
+  "brand": "hanway",
+  "label": "HANWAY",
+  "models": [
+    {
+      "name": "BLACK CAFE",
+      "slug": "black-cafe",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2021,
+          "type": "H125I",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RAW125",
+      "slug": "raw125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2018,
+          "type": "RAW125I",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2018,
+              "variant": "00",
+              "version": "1",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e13*168/2013*00141*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RT 125",
+      "slug": "rt-125",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "RAW125",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "SCRAMBLER",
+      "slug": "scrambler",
+      "sources": [
+        "nl0"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2019,
+          "type": "H125I",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CAFERACER",
+      "slug": "caferacer",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "RAW50",
+          "variants": [
+            {
+              "from": 2015,
+              "to": 2015,
+              "variant": "00",
+              "version": "B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0237*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CLASSIC 50",
+      "slug": "classic-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2016,
+          "type": "RAW50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "CRS",
+      "slug": "crs",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2014,
+          "to": 2014,
+          "type": "STM50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "HC50",
+      "slug": "hc50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2019,
+          "type": "H50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2019,
+              "variant": "00",
+              "version": "HC50",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11208*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HM50",
+      "slug": "hm50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2023,
+          "type": "H50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2023,
+              "variant": "00",
+              "version": "HM50",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11208*00",
+                "e9*168/2013*11208*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HS50",
+      "slug": "hs50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2019,
+          "to": 2026,
+          "type": "H50",
+          "variants": [
+            {
+              "from": 2019,
+              "to": 2026,
+              "variant": "00",
+              "version": "HS50",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11208*00",
+                "e9*168/2013*11208*01",
+                "e9*168/2013*11208*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OGAN CAFFE",
+      "slug": "ogan-caffe",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2015,
+          "to": 2015,
+          "type": "RAW50",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "name": "RAW 50",
+      "slug": "raw-50",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2017,
+          "to": 2017,
+          "type": "RAW50",
+          "variants": [
+            {
+              "from": 2017,
+              "to": 2017,
+              "variant": "00",
+              "version": "A",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*2002/24*0237*02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RAW50IS",
+      "slug": "raw50is",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2026,
+          "to": 2026,
+          "type": "RAW50I",
+          "variants": [
+            {
+              "from": 2026,
+              "to": 2026,
+              "variant": "00",
+              "version": "00",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e24*168/2013*00189*00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RAW50S",
+      "slug": "raw50s",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2018,
+          "to": 2026,
+          "type": "W50",
+          "variants": [
+            {
+              "from": 2018,
+              "to": 2026,
+              "variant": "00",
+              "version": "W50R",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11209*00",
+                "e9*168/2013*11209*01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XRAY50B",
+      "slug": "xray50b",
+      "sources": [
+        "l10"
+      ],
+      "generations": [
+        {
+          "from": 2024,
+          "to": 2024,
+          "type": "STR50",
+          "variants": [
+            {
+              "from": 2024,
+              "to": 2024,
+              "variant": "00",
+              "version": "XRAY50B",
+              "fuel": "GASOLINE",
+              "approvals": [
+                "e9*168/2013*11301*04"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

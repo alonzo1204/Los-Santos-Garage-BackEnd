@@ -1,0 +1,22 @@
+{
+  "brand": "star-twin",
+  "label": "STAR TWIN",
+  "models": [
+    {
+      "name": "CHOPPER",
+      "slug": "chopper",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    },
+    {
+      "name": "XS 650",
+      "slug": "xs-650",
+      "sources": [
+        "history0"
+      ],
+      "generations": []
+    }
+  ]
+}
