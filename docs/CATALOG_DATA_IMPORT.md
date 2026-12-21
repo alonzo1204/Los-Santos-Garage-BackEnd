@@ -1,8 +1,25 @@
 # Carga de catálogo de desarrollo
 
+## Clasificación y equipamiento · 21 de diciembre de 2026
+
+Usar [fetch.cjs](../scripts/catalog/fetch.cjs) para obtener las páginas gear y category junto con las fuentes globales. Con la caché correspondiente ejecutar `node scripts/catalog/classify.cjs` y revisar el diff de technical.json. Ejecutar `node scripts/catalog/cli.cjs enrich-plan` y revisar también newSegments. Cada aplicación requiere un nuevo respaldo verificado y aprobación del plan. Verificar después con el mismo plan y `npm run catalog:smoke -- classified`.
+
+[Cobertura SQL](CATALOG_COVERAGE_REPORT.md). Trabajo local sin commit ni push. Sin cambios de esquema, API, permisos, integración ni producción. Los apartados siguientes son históricos.
+
+## Corrección de catálogo · 21 de diciembre de 2026
+
+Se actualizaron 6339 filas en lsg_development con respaldo privado y transacción. El plan aprobado coincidió con la huella revisada. Se conservaron los totales y las relaciones del catálogo. Para futuros lotes seguir el procedimiento de metadatos y revisar los campos opcionales aunque no haya altas pendientes.
+
+[Informe de cobertura](CATALOG_COVERAGE_REPORT.md) · [Fuentes y criterios](GLOBAL_MOTORCYCLE_CATALOG.md). Cambios locales sobre aa77240, sin commit ni push. Sin cambios de esquema, rutas, permisos, integración ni producción.
+
+
+## Verificación de metadatos · 19 de diciembre de 2026
+
+El plan de altas y el de correcciones son independientes. Después de importar, ejecutar node scripts/catalog/cli.cjs enrich-plan y revisar la cobertura de campos opcionales. La simulación propone actualizar 6339 filas de desarrollo. Falta autorización y validación posterior. En esta revisión no se escribieron datos en PostgreSQL. [Criterios y procedimiento](GLOBAL_MOTORCYCLE_CATALOG.md). Sin cambios de esquema, rutas, permisos, integración ni producción.
+
 ## Prompt 18 · 19 de diciembre de 2026
 
-El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
+Importación autorizada y confirmada en lsg_development el 19 de diciembre de 2026. Se insertaron 18 178 filas y se preservaron las anteriores, con 1352 coincidencias y cero conflictos. SQL confirmó 335 marcas, 5502 modelos, 5214 generaciones o tipos y 6970 variantes. La nueva planificación dio cero altas y cero conflictos. Pasó el smoke global. Sigue pendiente la regresión física de 31 casos en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
 
 ## Alcance y procedencia · 19 de diciembre de 2026
 

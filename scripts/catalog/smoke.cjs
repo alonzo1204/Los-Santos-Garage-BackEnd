@@ -47,10 +47,32 @@ async function check(){
   const second=await moto('models',{limit:10,brandId:brand.id,page:2});
   assert.equal(first.length,10);assert.equal(second.length,10);
   assert(!first.some(x=>second.some(y=>y.id===x.id)));
-  if(process.argv[2]==='global'){
+  if(process.argv[2]==='classified'){
+    const rtm=(await moto('brands',{search:'RTM'})).find(b=>b.slug==='rtm');
+    assert.equal(rtm.countryCode,'PE');
+    const moped=(await moto('segments',{search:'Moped'})).find(s=>s.slug==='moped');
+    const scooters=await moto('models',{segmentId:moped.id,limit:10});
+    assert.equal(scooters.length,10);
+    assert(scooters.every(m=>m.segmentId===moped.id));
+    const sport=(await moto('models',{brandId:brand.id,search:'Ninja 650'})).find(m=>m.slug==='ninja-650-abs');
+    const types=await moto('generations',{modelId:sport.id});
+    const trims=await moto('variants',{market:'NL',generationId:types.find(t=>t.slug==='nl-ex650k').id});
+    assert(trims.length&&trims.every(t=>t.hasAbs===true&&t.transmissionType==='MANUAL'));
+  }
+  if(['global','enriched','classified'].includes(process.argv[2])){
+    if(process.argv[2]!=='global'){
+      const ronco=(await moto('brands',{search:'Ronco'})).find(b=>b.slug==='ronco');
+      assert.equal(ronco.countryCode,'PE');
+      assert.equal(brand.countryCode,'JP');
+    }
     const nl=gens.find(x=>x.slug==='nl-ex500g');
     const versions=await moto('variants',{generationId:nl.id,market:'NL',year:2025});
     assert(versions.length && versions.every(x=>x.market==='NL'));
+    if(process.argv[2]!=='global'){
+      assert(versions.every(v=>v.displacementCc>0 && v.cylinderCount>0));
+      const filtered=await moto('variants',{generationId:nl.id,minCc:versions[0].displacementCc+1});
+      assert(!filtered.some(v=>v.id===versions[0].id));
+    }
     const seat=(await read('products',{search:'99994-2003-234'})).data.find(x=>x.sku==='LSG-DEMO-KAW-002');
     assert.equal((await read('products/'+seat.slug+'/compatibilities')).data.length,3);
     assert(!(await read('products',{variantId:versions[0].id,year:2025})).data.some(x=>x.id===seat.id));

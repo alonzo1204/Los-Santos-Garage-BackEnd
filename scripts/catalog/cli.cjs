@@ -208,7 +208,7 @@ async function rollback(q,dir,run){
 }
 async function main(){
   const [cmd,scope='all',approval]=process.argv.slice(2);
-  check(['validate','coverage','report','plan','import','rollback','permissions','backup'].includes(cmd),'Unknown command');
+  check(['enrich-plan','enrich','validate','coverage','report','plan','import','rollback','permissions','backup'].includes(cmd),'Unknown command');
   const data=validate();
   if(cmd==='validate')return {baseModels:data.bikes.length,global:require("../../data/catalog/global/manifest.json").counts,products:products(data.groups).length};
   const expected=path.join(require('node:os').homedir(),'Desktop','Los Santos Garage','Los-Santos-Garage-BackEnd');
@@ -218,7 +218,7 @@ async function main(){
   const q=async(sql,params)=>(await client.query(sql,params)).rows;
   await client.connect();
   try{
-    const write=['import','rollback','permissions'].includes(cmd);
+    const write=['enrich','import','rollback','permissions'].includes(cmd);
     await q('BEGIN ISOLATION LEVEL SERIALIZABLE '+(write?'READ WRITE':'READ ONLY'));
     await q("SET LOCAL lock_timeout='4s'");
     const [identity]=await q("SELECT current_user='lsg_app' AND session_user=current_user AS app,current_database() db, host(inet_server_addr()) host,inet_server_port() port,current_schema() schema,current_setting('server_version_num') v, pg_get_userbyid(datdba)=current_user AS owner FROM pg_database WHERE datname=current_database()");
@@ -241,6 +241,10 @@ async function main(){
     check(['all','products','motorcycles'].includes(scope),'Unknown scope');
     const current={};
     for(const table of tables)current[table]=await q('SELECT *, xmin::text AS revision FROM public.'+table+' ORDER BY id');
+    if(cmd==='enrich'||cmd==='enrich-plan'){
+      check(scope==='all','Unexpected correction scope');
+      return await require('./enrich.cjs').enrich({current,global:data.global,q,dir,dump,approval});
+    }
     const totals=Object.fromEntries(tables.map(t=>[t,current[t].length]));
     if(cmd==='report'){
       const [demo]=await q(`SELECT count(*)::int total,count(distinct upper(sku))::int skus,count(distinct p.slug)::int slugs,

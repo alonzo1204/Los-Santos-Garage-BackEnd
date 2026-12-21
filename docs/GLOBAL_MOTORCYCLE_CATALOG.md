@@ -1,5 +1,15 @@
 # Catálogo internacional · corte del 19 de diciembre de 2026
 
+## Clasificación y equipamiento · 21 de diciembre de 2026
+
+[Clasificador](../scripts/catalog/classify.cjs) y [reglas y fuentes](../data/catalog/classification.json) producen [datos técnicos](../data/catalog/technical.json). El [aplicador](../scripts/catalog/enrich.cjs) completó únicamente valores vacíos con 20 países de motos, 4 de productos, 2719 segmentos (1495 ciclomotores), 3571 transmisiones y 122 indicaciones positivas de ABS. La simulación inicial detectó una clasificación previa de Ninja ZX-6R que se preservó.
+
+Se registra el origen histórico de la marca. Moped agrupa modelos exclusivos de la fuente neerlandesa de ciclomotores sin categoría incompatible conocida. Otras asignaciones usan categorías de enduro y trial o reglas editoriales por familia. Para transmisión se exige coincidencia de homologación, variante y versión con código unánime en [RDW](https://opendata.rdw.nl/Typegoedkeuring/Open-Data-RDW-TGK-Versnelling-Uitvoering/7rjk-eycs) según [IVI, p. 104](https://www.ereg-association.eu/media/3115/version-111-ivi-messagebook.pdf#page=104). ABS positivo se basa en la denominación explícita del modelo neerlandés y requiere contraste para cada unidad.
+
+Quedan 77 marcas de motos y una de productos sin país, 2693 modelos sin segmento y 3397 variantes sin transmisión. Revisar Vortex por posible confusión con Vortex Racing. Contrastar las familias editoriales y las 6843 variantes sin información de ABS con fichas por mercado y versión. La omisión de ABS no implica ausencia. No deducir compatibilidad comercial.
+
+[Cobertura SQL](CATALOG_COVERAGE_REPORT.md). Trabajo local sin commit ni push. Sin cambios de esquema, API, permisos, integración ni producción. Los apartados siguientes son históricos.
+
 El [informe](CATALOG_COVERAGE_REPORT.md) distingue la lectura de desarrollo y la proyección. Las 318 marcas del suplemento se solapan con la base. El número de etiquetas no mide familias comerciales únicas. Existen códigos de registro, acabados incluidos en nombres comerciales y denominaciones regionales pendientes de conciliación. El núcleo técnico es neerlandés. No atribuir a Perú los acabados de otros mercados.
 
 ## Evidencia y límites
@@ -38,3 +48,22 @@ npm.cmd run catalog:smoke -- global
 ```
 
 Comprobar cero nuevas altas y cero conflictos en la segunda planificación. El [CLI](../scripts/catalog/cli.cjs) valida destino, sesión y propietario, bloquea relaciones en transacción serializable, inserta lotes parametrizados de hasta 300 filas y comprueba revisiones anteriores y repetición antes de confirmar. Conservar el manifiesto privado y el respaldo. Ver [recuperación selectiva](CATALOG_DATA_IMPORT.md). Nunca cargar en integración ni en producción.
+
+## Calidad de datos y correcciones · 19 de diciembre de 2026
+
+La importación inicial conserva referencias por slug y omitía país en las filas nuevas. El campo opcional countryCode del modelo Sequelize corresponde a country_code. Para el catálogo se utiliza el país de origen histórico de la marca con el código actual de dos letras del territorio. Una marca puede cambiar de dueño, producir en varios países o venderse en otros. No copiar el mercado NL a la marca. Ejemplos documentados son [Ronco](https://roncomotors.com/nosotros/), [Nexus](https://nexusmotos.com/nosotros/) y [Royal Enfield](https://www.royalenfield.com/uk/en/our-world/since-1901/). Los datos existentes no constituyen por sí solos una verificación histórica.
+
+[Fuentes por marca y segmento](../data/catalog/enrichment.json) contiene códigos y enlaces revisados de fabricantes, fichas sectoriales y referencias secundarias. Confianza desigual, revisar antes de usar como certificación de origen. Los segmentos son una clasificación editorial por denominación exacta y fabricante. No se asigna un segmento genérico por defecto. Revisar por separado posibles alias como Vortex y Vortex Racing, así como las etiquetas de construcción propia Eigenbouw y Zelfbouw y sus 62 modelos. Conservar las relaciones hasta decidir cómo representarlas.
+
+[RDW TGK Aandrijving Uitvoering](https://opendata.rdw.nl/d/4by9-ammk) permite recuperar datos del motor. [El adaptador](../scripts/catalog/engines.cjs) cruza número completo de homologación, variante y ejecución. Requiere coincidencia de todas las extensiones por campo, descarta valores ausentes o ambiguos y excluye motores eléctricos. El índice de [especificaciones](../data/catalog/engines.json) usa SHA-256 de la lista de homologaciones, variante, ejecución y combustible. Conserva fecha, consulta y huella de los lotes de origen. No deducir ABS, transmisión, equipamiento ni compatibilidad a partir del nombre.
+
+Tras cada importación de desarrollo, ejecutar desde el checkout principal el diagnóstico de metadatos por separado. El plan de altas vacío no asegura que los campos opcionales estén completos.
+
+```powershell
+node scripts/catalog/cli.cjs enrich-plan
+node scripts/catalog/cli.cjs coverage
+```
+
+Solo para reconstruir la fuente técnica, ejecutar primero node scripts/catalog/fetch.cjs y luego node scripts/catalog/engines.cjs. Revisar cambios de corte, enlaces y diferencias antes de aceptar el resultado. Para aplicar una corrección se requiere autorización explícita del plan, npm.cmd run catalog:backup y node scripts/catalog/cli.cjs enrich all seguido de la huella aprobada. [La corrección](../scripts/catalog/enrich.cjs) verifica el conjunto actual dentro de la transacción y registra valores anteriores y nuevos en un manifiesto privado. No utilizar la reversión de altas para estos cambios. Una reversión requeriría revisión y aprobación específica. Las revisiones de filas corregidas dejan de coincidir con el manifiesto original de altas.
+
+Comprobar enrich-plan vacío, catalog:report, catalog:plan, coverage y npm.cmd run catalog:smoke -- enriched. La prueba consulta el país de Ronco y Kawasaki y los filtros de cilindrada de Ninja 500 NL.

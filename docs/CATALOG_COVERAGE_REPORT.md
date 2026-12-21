@@ -1,26 +1,26 @@
-# Cobertura del catálogo · 19 de diciembre de 2026
+# Cobertura del catálogo · 21 de diciembre de 2026
 
 La columna SQL refleja la última lectura en desarrollo. Proyección suma únicamente altas sin conflicto. Base corresponde a la lectura previa del Prompt 18.
 
 | Relación | Base | SQL | Proyección |
 |---|---:|---:|---:|
-| motorcycle_brands | 84 | 84 | 335 |
-| motorcycle_segments | 26 | 26 | 26 |
-| motorcycle_models | 374 | 374 | 5502 |
-| motorcycle_generations | 2 | 2 | 5214 |
-| motorcycle_variants | 5 | 5 | 6970 |
+| motorcycle_brands | 84 | 335 | 335 |
+| motorcycle_segments | 26 | 27 | 27 |
+| motorcycle_models | 374 | 5502 | 5502 |
+| motorcycle_generations | 2 | 5214 | 5214 |
+| motorcycle_variants | 5 | 6970 | 6970 |
 | product_brands | 119 | 119 | 119 |
 | categories | 87 | 87 | 87 |
-| products | 110 | 110 | 213 |
-| product_identifiers | 5 | 5 | 6 |
-| product_listings | 109 | 109 | 212 |
-| product_images | 218 | 218 | 424 |
-| product_attributes | 218 | 218 | 424 |
-| product_compatibilities | 3 | 3 | 6 |
+| products | 110 | 213 | 213 |
+| product_identifiers | 5 | 6 | 6 |
+| product_listings | 109 | 212 | 212 |
+| product_images | 218 | 424 | 424 |
+| product_attributes | 218 | 424 | 424 |
+| product_compatibilities | 3 | 6 | 6 |
 
-## Proyección pendiente de importación
+## Catálogo observado en SQL
 
-Modelos con generación 4146. Generaciones con variante 4336. Modelos sin segmento 5500. Variantes sin cilindrada 6968.
+Modelos con generación 4146. Generaciones con variante 4336. Modelos sin segmento 2693. Variantes sin cilindrada 1069.
 
 Compatibilidades verificadas 6. Pendientes 0.
 
@@ -30,7 +30,7 @@ Denominaciones por mercado del suplemento, con posibles solapamientos. El catál
 
 AE 1 · AR 4 · AU 1 · BD 1 · BR 1 · CA 1 · CN 1 · CO 1 · EC 1 · ID 5 · IN 2 · MX 3 · MY 1 · NL 5296 · NZ 1 · PE 1 · PH 1 · PK 1 · TH 1 · TR 1 · US 40 · VN 2 · ZA 1
 
-Variantes por mercado en la jerarquía. US 3 · USA 2 · NL 6965
+Variantes por mercado en la jerarquía. NL 6965 · US 3 · USA 2
 
 Variantes por primer año del intervalo. En NL refleja primeras matriculaciones observadas. No acredita continuidad ni vigencia.
 
@@ -375,3 +375,60 @@ Variantes por primer año del intervalo. En NL refleja primeras matriculaciones 
 | zongshen | 11 | 11 | 5 |
 | zontes | 12 | 12 | 14 |
 | zundapp | 6 | 6 | 5 |
+
+## Calidad de los campos en SQL
+
+### motorcycle_brands · 77 sin país de 335
+
+adams, alfa-scooters, andes, bazooka, bobshop, borossi, btm, capri, cc, custom-cycle, d-p-p, djjd, ecooter, eigenbouw, enfield, golden-lion, gts, heshan-guoji-nanlian-mot, hr, hsun, janton, kaan, killerbee, kl-service, lbc, legend, lingben, lowtail, midland-choppers, monkeybikes, mosca, mtl, narmada, newbot, nimoto, norelli, omi, orion, pingandayun, pioneer, pro-street, qg, razzo, retelli, rezon, rhon, rocket-bike, roland, rso, sakura, san-yang, santee, senzo, stanford, street-machine, strix, swapper, swei, tianying, tinbot, trmotor, turbho, uncle-bunt, vmracing, vogepro, voltamp, walton, wbh, xgjao, xiaofeilu, yuan, yuhanzhen, zedka, zelfbouw, zera, zeraenergy, zhongyu
+
+### product_brands · 1 sin país de 119
+
+vortex
+
+## Segmentos y equipamiento en SQL
+
+| Segmento | Modelos |
+|---|---:|
+| adventure | 196 |
+| cafe-racer | 0 |
+| classic | 43 |
+| commuter | 0 |
+| cruiser | 219 |
+| custom | 0 |
+| dual-sport | 7 |
+| electric | 0 |
+| enduro | 94 |
+| hyper-naked | 0 |
+| maxi-scooter | 0 |
+| mini-moto | 4 |
+| moped | 1495 |
+| motocross | 17 |
+| naked | 177 |
+| other | 0 |
+| retro | 0 |
+| scooter | 146 |
+| scrambler | 23 |
+| sport | 167 |
+| sport-touring | 21 |
+| superbike | 0 |
+| supermoto | 33 |
+| supersport | 12 |
+| touring | 150 |
+| trial | 5 |
+| underbone | 0 |
+
+ABS afirmativo en 125 variantes, negativo en 2 y desconocido en 6843.
+
+| Transmisión | Variantes |
+|---|---:|
+| AUTOMATIC | 156 |
+| CVT | 822 |
+| Desconocida | 3397 |
+| FIXED_RATIO | 17 |
+| MANUAL | 2066 |
+| WHEEL_HUB | 512 |
+
+Variantes eléctricas excluidas del control de cilindrada y cilindros 991. De 5979 variantes restantes, 78 carecen de cilindrada y 8 de número de cilindros.
+
+Los campos sin evidencia permanecen vacíos. Ver [fuentes y criterios](GLOBAL_MOTORCYCLE_CATALOG.md).

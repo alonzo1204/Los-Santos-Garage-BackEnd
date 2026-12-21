@@ -1,10 +1,23 @@
 # Los Santos Garage · Contexto del backend
 
+## Clasificación y equipamiento · 21 de diciembre de 2026
+
+En lsg_development se completaron 6408 filas y se añadió Moped en una transacción autorizada con respaldo privado legible. SQL confirmó país en 258/335 marcas de motos y 118/119 de productos, segmento en 2809/5502 modelos y transmisión en 3573/6970 variantes. ABS figura en 125 como presente y en 2 como ausente. Se mantienen 5214 generaciones y 6970 variantes.
+
+[Cobertura SQL](CATALOG_COVERAGE_REPORT.md). Trabajo local sin commit ni push. Sin cambios de esquema, API, permisos, integración ni producción. Los apartados siguientes son históricos.
+
+## Corrección de catálogo · 21 de diciembre de 2026
+
+Se actualizaron 6339 filas en lsg_development con respaldo privado y transacción. El plan aprobado coincidió con la huella revisada. Se conservaron los totales y las relaciones del catálogo. SQL confirmó país en 238 de 335 marcas de motos y 114 de 119 marcas de productos, y segmento en 90 de 5502 modelos. De las 5979 variantes de gasolina, 5901 tienen cilindrada, 5971 número de cilindros y 5638 código de motor. Las 991 eléctricas se excluyen de cilindrada y cilindros.
+
+[Informe de cobertura](CATALOG_COVERAGE_REPORT.md) · [Fuentes y criterios](GLOBAL_MOTORCYCLE_CATALOG.md). Cambios locales sobre aa77240, sin commit ni push. Sin cambios de esquema, rutas, permisos, integración ni producción.
+
+
 ## Prompt 18 · 19 de diciembre de 2026
 
-El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
+Importación autorizada y confirmada en lsg_development el 19 de diciembre de 2026. Se insertaron 18 178 filas y se preservaron las anteriores, con 1352 coincidencias y cero conflictos. SQL confirmó 335 marcas, 5502 modelos, 5214 generaciones o tipos y 6970 variantes. La nueva planificación dio cero altas y cero conflictos. Pasó el smoke global. Sigue pendiente la regresión física de 31 casos en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
 
-**Fase 4.3.7 cerrada para la línea base del Prompt 16.** La [demo local](DEMO_PRESENTATION.md) tiene 101 publicaciones de ejemplo y 8 borradores. El [contrato administrativo](ADMIN_FRONTEND_API_CONTRACT.md) complementa la [tienda](FRONTEND_API_CONTRACT.md). Storage remoto y despliegue permanecen pendientes. [Hoja de ruta](ROADMAP.md).
+**Fase 4.3.7 cerrada para la línea base del Prompt 16.** La [demo local](DEMO_PRESENTATION.md) tiene 196 publicaciones de ejemplo y 16 borradores. El [contrato administrativo](ADMIN_FRONTEND_API_CONTRACT.md) complementa la [tienda](FRONTEND_API_CONTRACT.md). Storage remoto y despliegue permanecen pendientes. [Hoja de ruta](ROADMAP.md).
 
 ## Alcance del MVP
 

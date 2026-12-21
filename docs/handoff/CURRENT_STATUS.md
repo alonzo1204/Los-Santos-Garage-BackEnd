@@ -1,8 +1,25 @@
-# Prompt 18 · Catálogo internacional · 19 de diciembre de 2026
+# Prompt 18 · Catálogo internacional · 21 de diciembre de 2026
 
-El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. La [cobertura](../CATALOG_COVERAGE_REPORT.md) separa base, SQL y proyección. El MVP sigue en verificación local.
+## Clasificación y equipamiento · 21 de diciembre de 2026
 
-Cambios locales sobre c3ac0c1. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
+En lsg_development se completaron 6408 filas y se añadió Moped en una transacción autorizada con respaldo privado legible. SQL confirmó país en 258/335 marcas de motos y 118/119 de productos, segmento en 2809/5502 modelos y transmisión en 3573/6970 variantes. ABS figura en 125 como presente y en 2 como ausente. Se mantienen 5214 generaciones y 6970 variantes. El siguiente paso para el catálogo es verificar los casos sin evidencia documental.
+
+[Cobertura SQL](../CATALOG_COVERAGE_REPORT.md). Trabajo local sin commit ni push. Sin cambios de esquema, API, permisos, integración ni producción. Los apartados siguientes son históricos.
+
+## Corrección de catálogo · 21 de diciembre de 2026
+
+Se actualizaron 6339 filas en lsg_development con respaldo privado y transacción. El plan aprobado coincidió con la huella revisada. Se conservaron los totales y las relaciones del catálogo. SQL confirmó país en 238 de 335 marcas de motos y 114 de 119 marcas de productos, y segmento en 90 de 5502 modelos. De las 5979 variantes de gasolina, 5901 tienen cilindrada, 5971 número de cilindros y 5638 código de motor. Las 991 eléctricas se excluyen de cilindrada y cilindros.
+
+[Informe de cobertura](../CATALOG_COVERAGE_REPORT.md) · [Fuentes y criterios](../GLOBAL_MOTORCYCLE_CATALOG.md). Cambios locales sobre aa77240, sin commit ni push. Sin cambios de esquema, rutas, permisos, integración ni producción.
+
+
+## Verificación de metadatos · 19 de diciembre de 2026
+
+El catálogo tiene 262 marcas de motos y 118 marcas de productos sin país. La causa es la falta de metadatos en el dataset inicial y en la inserción de referencias. La API admite countryCode nulo. La simulación propone actualizar 6339 filas de desarrollo. Falta autorización y validación posterior. En esta revisión no se escribieron datos en PostgreSQL. [Criterios y procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md). Sin cambios de esquema, rutas, permisos, integración ni producción.
+
+Importación autorizada y confirmada en lsg_development el 19 de diciembre de 2026. Se insertaron 18 178 filas y se preservaron las anteriores, con 1352 coincidencias y cero conflictos. SQL confirmó 335 marcas, 5502 modelos, 5214 generaciones o tipos y 6970 variantes. La nueva planificación dio cero altas y cero conflictos. Pasó el smoke global. Sigue pendiente la regresión física de 31 casos en el checkout aislado. La [cobertura](../CATALOG_COVERAGE_REPORT.md) separa base, SQL y proyección. El MVP sigue en verificación local.
+
+Carga ejecutada desde aa77240. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
 
 # Prompt 17 · Backend MVP · 19 de diciembre de 2026
 

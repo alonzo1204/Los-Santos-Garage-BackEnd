@@ -1,8 +1,25 @@
-# Prompt 18 · Catálogo internacional · 19 de diciembre de 2026
+# Prompt 18 · Catálogo internacional · 21 de diciembre de 2026
 
-[Adquisición](../../scripts/catalog/fetch.cjs) y [normalización](../../scripts/catalog/global.cjs) por fuente y marca. [CLI](../../scripts/catalog/cli.cjs) con identidad de sesión, claves indexadas, lotes parametrizados y revisión de preservación. [Datos](../../data/catalog/global/manifest.json) con 5343 nombres y evidencia regional. 189 de 374 nombres previos tienen un tipo NL en el suplemento. 103 productos demo adicionales y aplicaciones US del colín Kawasaki. [Dependencias](../../package.json) y [huellas de integración](../integration/run.ps1) actualizadas.
+## Clasificación y equipamiento · 21 de diciembre de 2026
 
-Cambios locales sobre c3ac0c1. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
+[Clasificador](../../scripts/catalog/classify.cjs) y [reglas y fuentes](../../data/catalog/classification.json) producen [datos técnicos](../../data/catalog/technical.json). El [aplicador](../../scripts/catalog/enrich.cjs) completó únicamente valores vacíos con 20 países de motos, 4 de productos, 2719 segmentos (1495 ciclomotores), 3571 transmisiones y 122 indicaciones positivas de ABS. La simulación inicial detectó una clasificación previa de Ninja ZX-6R que se preservó.
+
+[Cobertura SQL](../CATALOG_COVERAGE_REPORT.md). Trabajo local sin commit ni push. Sin cambios de esquema, API, permisos, integración ni producción. Los apartados siguientes son históricos.
+
+## Corrección de catálogo · 21 de diciembre de 2026
+
+Se completaron 165 países de marcas de motos y 113 de productos. Royal Enfield pasó de IN a GB como origen histórico. También se completaron 88 segmentos, 5899 cilindradas, 5969 cantidades de cilindros y 5638 códigos de motor. El [CLI](../../scripts/catalog/cli.cjs) y el [adaptador de correcciones](../../scripts/catalog/enrich.cjs) registraron las diferencias en un manifiesto privado.
+
+[Informe de cobertura](../CATALOG_COVERAGE_REPORT.md) · [Fuentes y criterios](../GLOBAL_MOTORCYCLE_CATALOG.md). Cambios locales sobre aa77240, sin commit ni push. Sin cambios de esquema, rutas, permisos, integración ni producción.
+
+
+## Verificación de metadatos · 19 de diciembre de 2026
+
+Se añadieron [fuentes](../../data/catalog/enrichment.json), [adaptador RDW](../../scripts/catalog/engines.cjs), [plan y corrección transaccional](../../scripts/catalog/enrich.cjs) y pruebas de regresión. El CLI conserva los controles de destino, respaldo y manifiestos. La única sustitución propuesta de un valor no vacío es Royal Enfield de IN a GB. La simulación propone actualizar 6339 filas de desarrollo. Falta autorización y validación posterior. En esta revisión no se escribieron datos en PostgreSQL. [Criterios y procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md). Sin cambios de esquema, rutas, permisos, integración ni producción.
+
+[Adquisición](../../scripts/catalog/fetch.cjs) y [normalización](../../scripts/catalog/global.cjs) por fuente y marca. [CLI](../../scripts/catalog/cli.cjs) con identidad de sesión, claves indexadas, lotes parametrizados y revisión de preservación. [Datos](../../data/catalog/global/manifest.json) con 5343 nombres y evidencia regional. 189 de 374 nombres previos tienen un tipo NL en el suplemento. Se importaron 103 productos demo adicionales y aplicaciones US del colín Kawasaki. [Dependencias](../../package.json) y [huellas de integración](../integration/run.ps1) actualizadas.
+
+Carga ejecutada desde aa77240. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
 
 # Prompt 17 · Backend MVP · 19 de diciembre de 2026
 

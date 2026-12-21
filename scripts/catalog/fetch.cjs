@@ -40,6 +40,9 @@ async function run(){
   const group='merk,handelsbenaming,type,variant,uitvoering,typegoedkeuringsnummer';
   const cert="(typegoedkeuringsnummer like '%*168/2013*%' OR typegoedkeuringsnummer like '%*2002/24*%')";
   const tasks=[
+    ()=>rdw('byxc-wwua','category','typegoedkeuringsnummer,codevarianttgk,codeuitvoeringtgk,voertuigcategorie',"voertuigcategorie like 'L%' AND "+cert),
+    ()=>rdw('7rjk-eycs','gear','typegoedkeuringsnummer,codevarianttgk,codeuitvoeringtgk,codetypeversnellingsbak,aantalversnellingenondergrens,aantalversnellingenbovengrens',cert),
+    ()=>rdw('4by9-ammk','motor','typegoedkeuringsnummer,codevarianttgk,codeuitvoeringtgk,motorcode,cilinderinhoud,aantalcilinders',cert),
     ()=>rdw('m9d7-ebf2','history','merk,handelsbenaming,count(*) as n',
       "voertuigsoort='Motorfiets' AND datum_eerste_toelating=datum_eerste_tenaamstelling_in_nederland AND datum_eerste_toelating>='19900101' AND datum_eerste_toelating<'20170101'","merk,handelsbenaming"),
     ()=>rdw('x5v3-sewk','factory','typegoedkeuringsnummer,codevariantgk,codeuitvoeringtgk,typeaanduidingfabrikant,handelsbenamingfabrikant',cert),

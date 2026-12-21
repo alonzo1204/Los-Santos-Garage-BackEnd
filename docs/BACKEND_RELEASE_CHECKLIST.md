@@ -5,7 +5,7 @@
 | Build local | Node 24. npm.cmd test con destino offline, typecheck, typecheck:tests, lint y build aprobados. |
 | Dependencias | npm audit inicial con 1 crítico y 5 moderados en herramientas. Producción sin avisos. Overrides de cross-spawn, glob y minimatch, auditoría completa posterior en cero. Probar el CLI de migraciones en ventana autorizada antes de desplegar por el salto mayor de glob. |
 | Aplicación | JWT y refresh revocable, cookie HttpOnly, RBAC de producto y publicación separados, auditoría, límites globales y de autenticación, CORS por origen, SQL parametrizado y TLS verificado al activar SSL. Revalidar cookies, logs redactados, IP efectiva y bloqueo de orígenes en staging. |
-| Datos | Ver [cobertura](CATALOG_COVERAGE_REPORT.md). No usar el dump local para staging ni producción. Exigir replay vacío y smoke global tras la carga autorizada. |
+| Datos | Ver [cobertura](CATALOG_COVERAGE_REPORT.md). No usar el dump local para staging ni producción. Carga confirmada, replay vacío y smoke global aprobado. |
 | Integración | Checkout dedicado con código runtime, lockfile y [huellas](integration/run.ps1) locales actualizadas sobre f3592c2. Preflight Local, npm ci --ignore-scripts y build aprobados. Falta Tests con el operador y prueba del marcador clean. El 31/31 anterior no certifica esta revisión. |
 | Firebase | Falta validación real en bucket privado. Seguir únicamente la [guía ADC](FIREBASE_STORAGE_SETUP.md). Revisar rechazo por permisos, tamaño de 5 MiB, 16 MP, firma, MIME y formato, WebP de hasta 2000 px, lectura mediada, baja por generación y recuperación de huérfanos tras 24 h. |
 | Railway | Sin despliegue. [Variables y procedimiento](PRODUCTION_DEPLOYMENT.md). Base nueva privada, SSL, pool por proceso, proxy validado, secretos independientes, HTTPS, CORS, roles mínimos, migraciones aprobadas, copia y restauración ensayada. Validar WhatsApp, health y cierre por SIGTERM. |
@@ -30,4 +30,4 @@ Set-Location "$env:LOCALAPPDATA\LSG-Integration-Tests"
 
 Confirmar TEST-31 e introducir el secreto únicamente en el prompt seguro. Exigir PASS_31_CLEAN_19_HISTORY_8_SCHEMA_ACL_UNCHANGED. Ante fallo conservar el manifiesto y parar. No repetir grants.
 
-El cierre de desarrollo requiere evidencia sobre la carga y la regresión física. Staging requiere además entorno y secretos propios. Producción requiere ensayo de staging, recuperación, Storage y autorización de despliegue.
+Para cerrar desarrollo falta la regresión física del build actual. Staging requiere además entorno y secretos propios. Producción requiere ensayo de staging, recuperación, Storage y autorización de despliegue.

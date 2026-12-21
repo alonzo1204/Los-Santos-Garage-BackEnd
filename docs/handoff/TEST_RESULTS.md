@@ -1,12 +1,31 @@
-# Prompt 18 · Catálogo internacional · 19 de diciembre de 2026
+# Prompt 18 · Catálogo internacional · 21 de diciembre de 2026
 
-npm.cmd test 343/343 en 13 archivos con puerto 1. typecheck, typecheck:tests, lint, build y git diff --check correctos. npm audit pasó de seis avisos a cero. sequelize-cli --version fue rechazado por el guard existente. Se comprobó 6.6.5 en metadatos y js-beautify en memoria. Sin migraciones.
+## Clasificación y equipamiento · 21 de diciembre de 2026
+
+Pasaron npm.cmd test (347 pruebas offline en 14 archivos), npm.cmd run typecheck, typecheck:tests, lint y build. Tras catalog:backup y la aplicación autorizada con huella revisada, node scripts/catalog/cli.cjs con enrich-plan, report, coverage y plan confirmó cero ajustes adicionales, cero altas y cero conflictos. SQL de lectura confirmó cero variantes huérfanas. Pasó npm.cmd run catalog:smoke -- classified con RTM, Moped y Ninja 650 ABS. Sin suite persistente ni ensayo de restauración. Ver [pruebas](../../tests/catalog-enrichment.test.ts) y [smoke](../../scripts/catalog/smoke.cjs).
+
+[Cobertura SQL](../CATALOG_COVERAGE_REPORT.md). Trabajo local sin commit ni push. Sin cambios de esquema, API, permisos, integración ni producción. Los apartados siguientes son históricos.
+
+## Corrección de catálogo · 21 de diciembre de 2026
+
+Pasaron npm.cmd test (346 pruebas offline), typecheck, typecheck:tests, lint, build y catalog:smoke -- enriched. La API devolvió PE para Ronco y se comprobó el filtro de cilindrada de Ninja 500 NL. catalog:report y coverage confirmaron la integridad. enrich-plan devolvió cero ajustes y catalog:plan cero altas y cero conflictos. SQL detectó cero variantes huérfanas. La regresión física aislada sigue pendiente.
+
+[Informe de cobertura](../CATALOG_COVERAGE_REPORT.md) · [Fuentes y criterios](../GLOBAL_MOTORCYCLE_CATALOG.md). Cambios locales sobre aa77240, sin commit ni push. Sin cambios de esquema, rutas, permisos, integración ni producción.
+
+
+## Verificación de metadatos · 19 de diciembre de 2026
+
+Pasaron 346/346 pruebas offline, typecheck, typecheck:tests tras corregir TS7053 en la prueba, lint, build, catalog:report, coverage y catalog:smoke -- global. El replay en memoria quedó vacío. El smoke enriched qued? pendiente hasta el 21 de diciembre. La simulación propone actualizar 6339 filas de desarrollo. Falta autorización y validación posterior. En esta revisión no se escribieron datos en PostgreSQL. [Criterios y procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md). Sin cambios de esquema, rutas, permisos, integración ni producción.
+
+Después de la carga desde aa77240 se verificaron 212 SKU y slugs demo únicos, 196 publicaciones y 16 borradores, seis rangos de compatibilidad verificados, cero índices inválidos y cero restricciones sin validar. catalog:report, coverage y catalog:smoke -- global correctos. catalog:plan devolvió 19 530 coincidencias sin altas ni conflictos. EXPLAIN ANALYZE de los mismos cuatro SELECT dio 0,331 / 0,269 / 3,408 / 0,037 ms. Heap del informe 58 MiB. Respaldo privado previo de 126002 bytes verificado sin restaurar.
+
+Antes de la carga, npm.cmd test 343/343 en 13 archivos con puerto 1. typecheck, typecheck:tests, lint, build y git diff --check correctos. npm audit pasó de seis avisos a cero. sequelize-cli --version fue rechazado por el guard existente. Se comprobó 6.6.5 en metadatos y js-beautify en memoria. Sin migraciones.
 
 catalog:validate, catalog:report, catalog:backup, catalog:plan y [smoke](../../scripts/catalog/smoke.cjs) de lectura sobre la base original correctos. Backup legible de 126001 bytes con SHA-256, sin restaurar. EXPLAIN ANALYZE de SELECT de modelos, generaciones, variantes NL y compatibilidades dio 5,192 / 0,147 / 0,091 / 0,689 ms, respectivamente. Cero filas NL antes de la carga. Cero índices inválidos. Heap del informe proyectado de 52 MiB en una muestra. No es una prueba de carga.
 
 Preflight Local, npm ci --ignore-scripts y build aislados correctos tras corregir el directorio de comparación de la revisión. Sin ejecución física nueva. El resultado 31/31 es histórico.
 
-Cambios locales sobre c3ac0c1. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
+Carga ejecutada desde aa77240. Sin cambios en migraciones, permisos, .env, frontend o producción. Sin commit ni push. [Procedimiento](../GLOBAL_MOTORCYCLE_CATALOG.md).
 
 # Prompt 17 · Backend MVP · 19 de diciembre de 2026
 

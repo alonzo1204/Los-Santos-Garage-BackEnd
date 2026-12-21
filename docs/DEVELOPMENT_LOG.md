@@ -1,8 +1,29 @@
 # Historial de desarrollo
 
+## Clasificación y equipamiento · 21 de diciembre de 2026
+
+En lsg_development se completaron 6408 filas y se añadió Moped en una transacción autorizada con respaldo privado legible. SQL confirmó país en 258/335 marcas de motos y 118/119 de productos, segmento en 2809/5502 modelos y transmisión en 3573/6970 variantes. ABS figura en 125 como presente y en 2 como ausente. Se mantienen 5214 generaciones y 6970 variantes.
+
+[Clasificador](../scripts/catalog/classify.cjs) y [reglas y fuentes](../data/catalog/classification.json) producen [datos técnicos](../data/catalog/technical.json). El [aplicador](../scripts/catalog/enrich.cjs) completó únicamente valores vacíos con 20 países de motos, 4 de productos, 2719 segmentos (1495 ciclomotores), 3571 transmisiones y 122 indicaciones positivas de ABS. La simulación inicial detectó una clasificación previa de Ninja ZX-6R que se preservó.
+
+Pasaron npm.cmd test (347 pruebas offline en 14 archivos), npm.cmd run typecheck, typecheck:tests, lint y build. Tras catalog:backup y la aplicación autorizada con huella revisada, node scripts/catalog/cli.cjs con enrich-plan, report, coverage y plan confirmó cero ajustes adicionales, cero altas y cero conflictos. SQL de lectura confirmó cero variantes huérfanas. Pasó npm.cmd run catalog:smoke -- classified con RTM, Moped y Ninja 650 ABS. Sin suite persistente ni ensayo de restauración.
+
+[Cobertura SQL](CATALOG_COVERAGE_REPORT.md). Trabajo local sin commit ni push. Sin cambios de esquema, API, permisos, integración ni producción. Los apartados siguientes son históricos.
+
+## Corrección de catálogo · 21 de diciembre de 2026
+
+Se actualizaron 6339 filas en lsg_development con respaldo privado y transacción. El plan aprobado coincidió con la huella revisada. Se conservaron los totales y las relaciones del catálogo. Se completaron 165 países de marcas de motos y 113 de productos. Royal Enfield pasó de IN a GB como origen histórico. También se completaron 88 segmentos, 5899 cilindradas, 5969 cantidades de cilindros y 5638 códigos de motor. El [CLI](../scripts/catalog/cli.cjs) y el [adaptador de correcciones](../scripts/catalog/enrich.cjs) registraron las diferencias en un manifiesto privado. Pasaron npm.cmd test (346 pruebas offline), typecheck, typecheck:tests, lint, build y catalog:smoke -- enriched. La API devolvió PE para Ronco y se comprobó el filtro de cilindrada de Ninja 500 NL. catalog:report y coverage confirmaron la integridad. enrich-plan devolvió cero ajustes y catalog:plan cero altas y cero conflictos. SQL detectó cero variantes huérfanas. La regresión física aislada sigue pendiente.
+
+[Informe de cobertura](CATALOG_COVERAGE_REPORT.md) · [Fuentes y criterios](GLOBAL_MOTORCYCLE_CATALOG.md). Cambios locales sobre aa77240, sin commit ni push. Sin cambios de esquema, rutas, permisos, integración ni producción.
+
+
+## Verificación de metadatos · 19 de diciembre de 2026
+
+Se contrastaron los datos persistidos, las fuentes de país y la ficha de motor RDW. Se propusieron 279 cambios de país, 88 segmentos, 5899 cilindradas, 5969 cantidades de cilindros y 5638 códigos de motor. Pasaron 346 pruebas offline, ambos typechecks, lint, build y smoke global. La simulación propone actualizar 6339 filas de desarrollo. Falta autorización y validación posterior. En esta revisión no se escribieron datos en PostgreSQL. [Criterios y procedimiento](GLOBAL_MOTORCYCLE_CATALOG.md). Sin cambios de esquema, rutas, permisos, integración ni producción.
+
 ## Prompt 18 · 19 de diciembre de 2026
 
-El plan para lsg_development prevé 18 178 altas, 1352 coincidencias y cero conflictos. Respaldo privado verificado. Pendiente aprobación explícita del plan, importación y comprobación posterior. No hay altas persistidas en esta tarea. La regresión de 31 casos requiere ejecución interactiva en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
+Importación autorizada y confirmada en lsg_development el 19 de diciembre de 2026. Se insertaron 18 178 filas y se preservaron las anteriores, con 1352 coincidencias y cero conflictos. SQL confirmó 335 marcas, 5502 modelos, 5214 generaciones o tipos y 6970 variantes. La nueva planificación dio cero altas y cero conflictos. Pasó el smoke global. Sigue pendiente la regresión física de 31 casos en el checkout aislado. Pasaron 343 pruebas offline, ambos typechecks, lint, build y smoke de lectura de la base inicial. Ver [catálogo internacional](GLOBAL_MOTORCYCLE_CATALOG.md), [cobertura](CATALOG_COVERAGE_REPORT.md) y [condiciones de salida](BACKEND_RELEASE_CHECKLIST.md). La sección siguiente conserva la línea base histórica.
 
 ## Prompt 17 · 19 de diciembre de 2026
 

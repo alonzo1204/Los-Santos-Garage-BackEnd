@@ -3,7 +3,7 @@ const {key}=require('./global.cjs');
 const fs=require('node:fs');
 const baseline=[84,26,374,2,5,119,87,110,5,109,218,218,3];
 function coverage(current,creates,global){
-  const lines=['# Cobertura del catálogo · 19 de diciembre de 2026','',
+  const lines=['# Cobertura del catálogo · '+new Date().toLocaleDateString('es-PE',{timeZone:'America/Lima',dateStyle:'long'}),'',
     'La columna SQL refleja la última lectura en desarrollo. Proyección suma únicamente altas sin conflicto. Base corresponde a la lectura previa del Prompt 18.','',
     '| Relación | Base | SQL | Proyección |','|---|---:|---:|---:|'];
   const t={};
@@ -62,6 +62,30 @@ function coverage(current,creates,global){
     [...years].sort().map(x=>x.join(' ')).join(' · '),'','## Fabricantes y marcas registradas','',
     '| Marca | Modelos | Tipos o generaciones | Variantes |','|---|---:|---:|---:|');
   for(const row of [...counts.values()].sort())lines.push('| '+row.join(' | ')+' |');
+  lines.push('','## Calidad de los campos en SQL','');
+  for(const table of ['motorcycle_brands','product_brands']){
+    const missing=current[table].filter(r=>!r.country_code).map(r=>r.slug).sort();
+    lines.push('### '+table+' · '+missing.length+' sin país de '+current[table].length,'',missing.join(', ')||'Sin pendientes.','');
+  }
+  const engines=current.motorcycle_variants.filter(r=>r.fuel_type!=='ELECTRIC');
+  const actual=current.motorcycle_variants;
+  lines.push('## Segmentos y equipamiento en SQL','',
+    '| Segmento | Modelos |','|---|---:|');
+  for(const s of current.motorcycle_segments.slice().sort((a,b)=>a.slug.localeCompare(b.slug))){
+    lines.push('| '+s.slug+' | '+current.motorcycle_models.filter(m=>m.segment_id===s.id).length+' |');
+  }
+  lines.push('', 'ABS afirmativo en '+actual.filter(v=>v.has_abs===true).length+
+    ' variantes, negativo en '+actual.filter(v=>v.has_abs===false).length+
+    ' y desconocido en '+actual.filter(v=>v.has_abs===null).length+'.','',
+    '| Transmisión | Variantes |','|---|---:|');
+  for(const [kind,rows] of Object.entries(Object.groupBy(actual,v=>v.transmission_type||'Desconocida')).sort(([a],[b])=>a.localeCompare(b))){
+    lines.push('| '+kind+' | '+rows.length+' |');
+  }
+  lines.push('');
+  lines.push('Variantes eléctricas excluidas del control de cilindrada y cilindros '+(current.motorcycle_variants.length-engines.length)+
+    '. De '+engines.length+' variantes restantes, '+engines.filter(r=>!r.displacement_cc).length+' carecen de cilindrada y '+
+    engines.filter(r=>!r.cylinder_count).length+' de número de cilindros.','',
+    'Los campos sin evidencia permanecen vacíos. Ver [fuentes y criterios](GLOBAL_MOTORCYCLE_CATALOG.md).');
   fs.writeFileSync('docs/CATALOG_COVERAGE_REPORT.md',lines.join('\n')+'\n');
   return {projected:creates.length,heapMiB:Math.round(process.memoryUsage().heapUsed/1048576)};
 }

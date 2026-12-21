@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-21",
+  "origins": {
+    "mondial": [
+      "IT",
+      "https://www.bibliotecasalaborsa.it/bolognaonline/lang/fr/cronologia-di-bologna/1948/la_moto_mondial_debutta_a_faenza"
+    ],
+    "next": [
+      "ES",
+      "https://wearenextmotors.com/policies/legal-notice"
+    ],
+    "neco": [
+      "BE",
+      "https://www.la-becanerie.com/neco.html"
+    ],
+    "miku": [
+      "CN",
+      "https://www.sunraev.com/pro/MIKU/154.html"
+    ],
+    "mz-kanuni": [
+      "TR",
+      "https://www.parcaekuralkan.com/hakkimizda"
+    ],
+    "bisan-lifan": [
+      "TR",
+      "https://www.motorcular.com/tr/markalar/bisan-motosiklet-tarihi/2516"
+    ],
+    "kikker5150": [
+      "US",
+      "https://www.amdchampionship.com/bikes/2665-hardknock-motorcycles-kikker-5150-hardknock.html"
+    ],
+    "horwin": [
+      "CN",
+      "https://global.horwin.com/de/index.php/Home/Download/did/99892/relation_id/425349/onlinepreview/1/HORWIN-CATALOG.html#page=2"
+    ],
+    "valenti": [
+      "IT",
+      "https://www.valentiracing.it/home/storia"
+    ],
+    "rtm": [
+      "PE",
+      "https://compuempresa.com/marca/rtm-7a121df811f81d41"
+    ],
+    "okla": [
+      "CN",
+      "https://www.oklaglobal.com/about-us.html"
+    ],
+    "teyin": [
+      "CN",
+      "https://vpic.nhtsa.dot.gov/mfrportal/Manufacturers/Submission/3b0ba423-4ede-4149-84eb-2ad3923e7e1c"
+    ],
+    "tisong": [
+      "CN",
+      "https://wilenet.widoj.gov/sites/default/files/public_files-2025-04/NCICCodeManualTransformed%20%285%29.pdf#page=958"
+    ],
+    "xdao": [
+      "CN",
+      "https://www.xdaoev.com/about-xdao/"
+    ],
+    "xinling": [
+      "CN",
+      "https://www.xlmotos.com/about-us"
+    ],
+    "yashixin": [
+      "CN",
+      "https://yashixin.en.made-in-china.com/"
+    ],
+    "kl": [
+      "IT",
+      "https://www.insella.it/marca/kl"
+    ],
+    "terra-moto": [
+      "AU",
+      "https://www.thumpstar.com.au/about/"
+    ],
+    "star-twin": [
+      "NL",
+      "https://www.bovag.nl/bovag-certificaat/leden/star-twin-motors-bv/Loenen-Gld/00957600"
+    ],
+    "dresel-mct": [
+      "DE",
+      "https://manuals.plus/m/776e6af0d3815d7f9c4a57b8eb86d70c81dbc672892995d22f93567a6150784c.pdf#page=39"
+    ],
+    "gilles-tooling": [
+      "DE",
+      "https://www.yamaha-motor.eu/gb/en/experience/gilles-tooling/"
+    ],
+    "hiflofiltro": [
+      "GB",
+      "https://www.bikealert.com/about/"
+    ],
+    "shell": [
+      "GB",
+      "https://www.shell.com/who-we-are/our-history/our-company-history.html"
+    ],
+    "motul": [
+      "US",
+      "https://shopusa.motul.com/pages/heritage-oil-products"
+    ]
+  },
+  "sources": {
+    "kawasaki": "https://www.kawasaki.com/EN-US/motorcycle/z",
+    "ducati": "https://www.ducati.com/us/en/news/light-compact-accessible-and-fun-ducati-presents-new-monster",
+    "bmw-motorrad": "https://www.bmwmotorcycles.com/en/models/tour/overview-tour.html",
+    "suzuki": "https://suzukicycles.com/resources/become-a-dealer/suzuki-difference",
+    "honda": "https://powersports.honda.com/products",
+    "yamaha": "https://yamahamotorsports.com/motorcycles",
+    "harley-davidson": "https://www.harley-davidson.com/us/en/content/expert-advice/best-touring-motorcycles.html",
+    "husqvarna": "https://www.husqvarna-motorcycles.com/en-gb/models.html",
+    "indian-motorcycle": "https://www.indianmotorcycle.com/en-us/cruisers/",
+    "moto-guzzi": "https://www.motoguzzi.com/en_EN/models/v85/",
+    "royal-enfield": "https://www.royalenfield.com/content/dam/eicher-motors/investor/disclosures-under-regulation-46/financial-information/Annual%20Report%20Financial%20Year%202022-23.pdf#page=23",
+    "mv-agusta": "https://www.mvagusta.com/de/en/models/brutale",
+    "cfmoto": "https://www.cfmoto.com/content/dam/cfmoto/site/global/product/motorcycle/nk---naked/650nk-/documentation/2021_650NK%20brochure.pdf#page=1",
+    "ktm": "https://www.ktm.com/en-us/models/1001532880.html",
+    "triumph": "https://www.triumphmotorcycles.com/our-story",
+    "aprilia": "https://www.aprilia.com/en_EN/models/tuono-v4/tuono-v4-factory-1100-parallel-twin-4-stroke-2023/",
+    "kymco": "https://kymcousa.com/scooters/",
+    "piaggio": "https://www.piaggio.com/en_EN/",
+    "vespa": "https://storeusa.vespa.com/faq-riding-suggestions.aspx",
+    "sym": "https://www.sym-global.com/storage/system/catalogue/2024/2024Catalogue.pdf#page=14"
+  },
+  "rules": {
+    "kawasaki": {
+      "sport": "^NINJA (?:125|250|300|400|500|650|ZX|H2)|^ZX-?\\d+R",
+      "naked": "^Z ?(?:125|250|300|400|500|650|750|800|900|1000)(?!\\s*(?:SX|RS)|\\d)|^Z H2|^ER-?6N",
+      "cruiser": "^(VULCAN|ELIMINATOR|VN ?\\d+)",
+      "adventure": "^VERSYS|^KLR ?650",
+      "motocross": "^KX ?(65|85|112|250|450)$",
+      "scooter": "^J(125|300)\\b"
+    },
+    "ducati": {
+      "naked": "^(DUCATI )?(MONSTER|STREETFIGHTER)",
+      "sport": "PANIGALE|^SUPERSPORT",
+      "adventure": "MULTISTRADA|DESERT ?X",
+      "scrambler": "SCRAMBLER",
+      "supermoto": "HYPERMOTARD"
+    },
+    "bmw-motorrad": {
+      "adventure": "^[FRG] ?\\d+ ?GS",
+      "touring": "^R ?\\d+ ?RT|^K ?\\d+ ?(GT|LT)",
+      "sport": "^[SM] ?1000 ?RR",
+      "naked": "^[FSM] ?\\d+ ?R$",
+      "scooter": "^C ?(400|600|650) "
+    },
+    "suzuki": {
+      "sport": "^GSX-?R ?\\d|^GSX ?(250|8)R|HAYABUSA",
+      "adventure": "^DL ?(250|650|1000|1050)|V-?STROM",
+      "scooter": "^AN ?(400|650)|BURGMAN",
+      "motocross": "^RM-?Z|^RM ?85$",
+      "naked": "^GSX-S ?\\d+(?:A| ABS)?$|^SV ?650(A| ABS)?$"
+    },
+    "honda": {
+      "sport": "^CBR ?\\d",
+      "touring": "GOLD ?WING|^GL[- ]?(1500|1800)|^ST ?(1100|1300)",
+      "adventure": "AFRICA TWIN|TRANSALP|^XRV ?(650|750)|^CRF ?(1000|1100)L|^XL ?(600|650|700|750)V",
+      "cruiser": "REBEL|SHADOW|^CMX ?(250|300|500|1100)|^VTX ?(1300|1800)",
+      "motocross": "^CRF ?(150|250|450)R$",
+      "scooter": "^(PCX|ADV ?(125|150|160|350)|SH ?(50|100|125|150|300|350)|NSS ?(125|250|300|350)|FJS ?(400|600)|SCOOPY|BEAT$|VARIO)"
+    },
+    "yamaha": {
+      "supersport": "^YZF-?R(1|3|6|7|9)(M|S| |$)",
+      "naked": "^MT-?0?(3|7|9|10)( |$)|\\(MT-0[79]|^FZ[18](-?N|$)",
+      "motocross": "^YZ ?(65|85|125|250|250F|450F)$",
+      "sport-touring": "^FJR ?1300|TRACER",
+      "scooter": "X-?MAX|N-?MAX|TRICITY|^CYGNUS|^GPD ?(125|150|155)",
+      "adventure": "TENERE|^XTZ ?(660|750|1200)"
+    },
+    "ktm": {
+      "adventure": "ADVENTURE",
+      "enduro": "\\bEXC|ENDURO",
+      "supermoto": "SUPERMOTO|\\bSMC",
+      "naked": "DUKE(?!.*GT)",
+      "motocross": "\\bSX(-F)?\\b",
+      "supersport": "\\bRC ?(125|200|390|990)"
+    },
+    "harley-davidson": {
+      "touring": "ROAD KING|ROAD GLIDE|STREET GLIDE|ELECTRA GLIDE|ULTRA LIMITED",
+      "adventure": "PAN AMERICA",
+      "cruiser": "FAT BOY|FAT BOB|BREAKOUT|SOFTAIL|SPORTSTER|LOW RIDER|WIDE GLIDE|NIGHTSTER|V-ROD|FORTY-EIGHT|IRON 883"
+    },
+    "triumph": {
+      "classic": "^BONNEVILLE(?!.*(BOBBER|SPEEDMASTER))|^SPEED TWIN|^THRUXTON",
+      "adventure": "^TIGER(?!.*SPORT)|^EXPLORER",
+      "scrambler": "SCRAMBLER",
+      "naked": "^(SPEED TRIPLE|STREET TRIPLE|TRIDENT)",
+      "cruiser": "BOBBER|SPEEDMASTER|^ROCKET|^AMERICA",
+      "sport": "^DAYTONA",
+      "sport-touring": "^TIGER SPORT|^SPRINT"
+    },
+    "husqvarna": {
+      "enduro": "\\b(FE|TE) ?\\d|ENDURO",
+      "supermoto": "SUPERMOTO|^SM[R ]?\\d",
+      "adventure": "NORDEN",
+      "naked": "VITPILEN|SVARTPILEN"
+    },
+    "aprilia": {
+      "naked": "TUONO|SHIVER",
+      "adventure": "TUAREG",
+      "sport": "^RS ?\\d|^RSV",
+      "scooter": "^SR ?\\d|^SXR|^LEONARDO"
+    },
+    "kymco": {
+      "scooter": "AGILITY|DINK|DOWNTOWN|PEOPLE|LIKE|X-TOWN|XCITING"
+    },
+    "piaggio": {
+      "scooter": "BEVERLY|LIBERTY|MEDLEY|VESPA|TYPHOON|ZIP|HEXAGON|SFERA|SKIPPER"
+    },
+    "vespa": {
+      "scooter": "PRIMAVERA|SPRINT|GTS|LX|GTV"
+    },
+    "sym": {
+      "scooter": "JET|SYMPHONY|FIDDLE|CRUISYM|JOYMAX|JOYRIDE|MAXSYM|ORBIT"
+    },
+    "indian-motorcycle": {
+      "cruiser": "SCOUT|\\bCHIEF\\b",
+      "touring": "ROADMASTER|PURSUIT"
+    },
+    "moto-guzzi": {
+      "adventure": "V ?85 TT|STELVIO",
+      "classic": "^V ?7\\b"
+    },
+    "royal-enfield": {
+      "adventure": "HIMALAYAN",
+      "cruiser": "METEOR",
+      "classic": "CLASSIC|BULLET"
+    },
+    "mv-agusta": {
+      "naked": "BRUTALE|DRAGSTER",
+      "sport": "^F[34]\\b"
+    },
+    "cfmoto": {
+      "naked": "\\d+ ?NK",
+      "adventure": "\\d+ ?MT",
+      "sport": "\\d+ ?SR"
+    }
+  },
+  "dictionary": "https://www.ereg-association.eu/media/3115/version-111-ivi-messagebook.pdf#page=104",
+  "category": "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A02013R0168-20241127",
+  "l1": "https://www.rdw.nl/paginas/voertuigcategorieen"
+}
